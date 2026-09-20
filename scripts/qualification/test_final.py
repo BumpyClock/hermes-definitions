@@ -53,6 +53,17 @@ class FinalEvidenceTests(unittest.TestCase):
         self.reject_report_change(lambda report: report.update(production_eligible=True),
                                   "conformance boundary")
 
+    def test_previous_observation_tampering_fails(self):
+        path = self.root / "evidence/qualification/history/bc6d186/historical-observations.json"
+        data = path.read_bytes()
+        path.write_bytes(data + b" ")
+        try:
+            with patch.object(verify_final, "source_identity", return_value=self.source):
+                with self.assertRaisesRegex(ValueError, "previous historical observations changed"):
+                    verify_final.verify(self.root)
+        finally:
+            path.write_bytes(data)
+
 
 if __name__ == "__main__":
     unittest.main()

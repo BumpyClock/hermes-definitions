@@ -50,6 +50,18 @@ def verify(root=ROOT):
     require(comparison["candidate_engine"] == engine["source_revision"] and
             len(comparison["changed_observations"]) == review["changed_observations"] == 18 and
             comparison["comparison_exit_code"] == 1, "historical comparison identity differs")
+    if "previous_engine_revision" in review:
+        previous_path = root / "evidence/qualification/history/bc6d186/historical-observations.json"
+        require(digest(previous_path.read_bytes()) == review["previous_observations_sha256"],
+                "previous historical observations changed")
+        previous = json.loads(previous_path.read_bytes())
+        current = load("historical-observations.json")
+        require(previous["engine_revision"] == review["previous_engine_revision"] and
+                current["engine_revision"] == review["engine_revision"] == engine["source_revision"] and
+                review["all_observation_rows_equal_previous"] is True and
+                current["definition_identity"] == previous["definition_identity"] and
+                current["observations"] == previous["observations"],
+                "optimized engine changed historical observation rows")
     return {"definitions": len(spec["definitions"]), "case_format_runs": len(expected),
             "host_checks": 810, "historical_observations": 36, "production_eligible": False}
 

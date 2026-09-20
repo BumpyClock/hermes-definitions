@@ -1,0 +1,17 @@
+{
+  "protocol": 1,
+  "engine_revision": "bc6d1866871a50195fb5516eb5188527f3eca59d",
+  "definitions_revision": "fb626db414b875dcddad110174303d1e1bd34e84",
+  "comparison_sha256": "16e705f8a531242713af82416308cf5d6c547c6162b38578d31c8dd36ace6965",
+  "observations_sha256": "97bb35f67b41e3bd8e8e8a95c3398ee436fbab822979830e593e6f76b59026b9",
+  "observations": 36,
+  "unchanged_observations": 18,
+  "changed_observations": 18,
+  "review": [
+    "Deadspin custom routes now preserve the YouTube link, repairing the explicitly recorded missing-media baseline gap. Derived content, excerpt, word count and FormatMarkdown change.",
+    "NPR custom Markdown separates image and caption, preserving both and correcting concatenation. Derived word count changes from 61 to 62.",
+    "All remaining text-route differences preserve non-whitespace characters and change only block-boundary whitespace and the corresponding FormatMarkdown content."
+  ],
+  "legacy_goldens_modified": false,
+  "production_approval": false
+}
