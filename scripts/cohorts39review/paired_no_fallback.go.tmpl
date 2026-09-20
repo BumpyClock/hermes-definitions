@@ -1,0 +1,129 @@
+package main
+
+import (
+	"context"
+	"encoding/json"
+	"flag"
+	"fmt"
+	"net/url"
+	"os"
+	"strings"
+
+	"github.com/BumpyClock/hermes/internal/definitionbundle/offline"
+	"github.com/BumpyClock/hermes/internal/definitions"
+	"github.com/BumpyClock/hermes/internal/parser"
+)
+
+type evaluation struct {
+	ContentEmpty  bool   `json:"content_empty"`
+	ContentLength int    `json:"content_length"`
+	ExtractorUsed string `json:"extractor_used"`
+	Contains      []bool `json:"contains"`
+	Excludes      []bool `json:"excludes"`
+}
+
+type result struct {
+	DefinitionsConfigured bool       `json:"definitions_configured"`
+	Fallback              bool       `json:"fallback"`
+	ContentType           string     `json:"content_type"`
+	Legacy                evaluation `json:"legacy"`
+	Current               evaluation `json:"current"`
+}
+
+func evaluate(snapshot *definitions.Snapshot, html, articleURL string, contains, excludes []string) (evaluation, error) {
+	options := &parser.ParserOptions{
+		Definitions:           snapshot,
+		DefinitionsConfigured: true,
+		Fallback:              false,
+		ContentType:           "html",
+	}
+	parsed, err := parser.New().ParseHTMLWithContext(context.Background(), html, articleURL, options)
+	if err != nil {
+		return evaluation{}, err
+	}
+	out := evaluation{
+		ContentEmpty:  parsed.Content == "",
+		ContentLength: len(parsed.Content),
+		ExtractorUsed: parsed.ExtractorUsed,
+		Contains:      make([]bool, len(contains)),
+		Excludes:      make([]bool, len(excludes)),
+	}
+	for index, marker := range contains {
+		out.Contains[index] = strings.Contains(parsed.Content, marker)
+	}
+	for index, marker := range excludes {
+		out.Excludes[index] = !strings.Contains(parsed.Content, marker)
+	}
+	return out, nil
+}
+
+func all(values []bool) bool {
+	for _, value := range values {
+		if !value {
+			return false
+		}
+	}
+	return true
+}
+
+func main() {
+	currentDirectory := flag.String("current-definitions", "", "directory containing exactly one current definition")
+	legacyDirectory := flag.String("legacy-definitions", "", "directory containing exactly one frozen legacy-equivalent definition")
+	fixture := flag.String("fixture", "", "minimal synthetic fixture")
+	articleURL := flag.String("url", "", "fixture's public-source URL")
+	containsCSV := flag.String("contains", "", "comma-separated required positive markers")
+	excludesCSV := flag.String("excludes", "", "comma-separated required excluded markers")
+	flag.Parse()
+	if *currentDirectory == "" || *legacyDirectory == "" || *fixture == "" || *articleURL == "" || *containsCSV == "" {
+		fmt.Fprintln(os.Stderr, "current definitions, legacy definitions, fixture, URL, and positive markers are required")
+		os.Exit(2)
+	}
+	parsedURL, err := url.Parse(*articleURL)
+	if err != nil || parsedURL.Hostname() == "" {
+		panic("article URL must contain a hostname")
+	}
+	offline.Configure([]string{parsedURL.Hostname()})
+
+	html, err := os.ReadFile(*fixture)
+	if err != nil {
+		panic(err)
+	}
+	current, err := definitions.LoadDirectory(*currentDirectory)
+	if err != nil {
+		panic(err)
+	}
+	legacy, err := definitions.LoadDirectory(*legacyDirectory)
+	if err != nil {
+		panic(err)
+	}
+	contains := strings.Split(*containsCSV, ",")
+	var excludes []string
+	if *excludesCSV != "" {
+		excludes = strings.Split(*excludesCSV, ",")
+	}
+	oldResult, err := evaluate(legacy, string(html), *articleURL, contains, excludes)
+	if err != nil {
+		panic(err)
+	}
+	newResult, err := evaluate(current, string(html), *articleURL, contains, excludes)
+	if err != nil {
+		panic(err)
+	}
+	if !oldResult.ContentEmpty {
+		panic("legacy-equivalent definition unexpectedly extracted content with generic fallback disabled")
+	}
+	if newResult.ContentEmpty || !all(newResult.Contains) || !all(newResult.Excludes) {
+		panic("current definition did not extract the required custom content boundary")
+	}
+	output, err := json.Marshal(result{
+		DefinitionsConfigured: true,
+		Fallback:              false,
+		ContentType:           "html",
+		Legacy:                oldResult,
+		Current:               newResult,
+	})
+	if err != nil {
+		panic(err)
+	}
+	fmt.Println(string(output))
+}

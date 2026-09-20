@@ -1,0 +1,30 @@
+schema: 1
+site: 'www.linkedin.com'
+hosts: ['www.linkedin.com']
+metadata:
+  title:
+    - text: '.article-title'
+    - text: 'h1'
+  author:
+    - text: '.main-author-card h3'
+    - attribute: {selector: 'meta[name="article:author"]', name: value}
+    - text: '.entity-name a[rel=author]'
+    - text: '.publisher-author-card .sr-only'
+  date_published:
+    - text_capture:
+        selector: '.base-main-card__metadata'
+        pattern: '([A-Z][a-z]{2} [0-9]{1,2}, [0-9]{4})'
+        group: 1
+    - text: '.base-main-card__metadata'
+    - attribute: {selector: 'time[itemprop="datePublished"]', name: datetime}
+  lead_image_url:
+    - attribute: {selector: 'meta[name="og:image"]', name: value}
+content:
+  groups:
+    - ['.article-main__content']
+    - ['.article-content__body']
+    - ['header figure', '.prose']
+    - ['.prose']
+  remove:
+    - '.entity-image'
+  default_cleaner: true

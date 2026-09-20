@@ -1,0 +1,38 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_aol_com.go",
+  "cases": [
+    {
+      "file": "AOLExtractor-missing-optional.html",
+      "seed": "issue37 AOLExtractor selector-string-1 missing optional metadata edge case",
+      "url": "https://www.aol.com/issue37/missing-optional",
+      "title": "Synthetic AOLExtractor headline",
+      "exactly_once": [
+        "AOLExtractor primary paragraph.",
+        "AOLExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_AOLExtractor",
+        "OUTSIDE_RELATED_AOLExtractor"
+      ]
+    },
+    {
+      "file": "AOLExtractor-synthetic-article.html",
+      "seed": "issue37 AOLExtractor selector-string-1 synthetic article boundary",
+      "url": "https://www.aol.com/issue37/synthetic-article",
+      "title": "Synthetic AOLExtractor headline",
+      "exactly_once": [
+        "AOLExtractor primary paragraph.",
+        "AOLExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_AOLExtractor",
+        "OUTSIDE_RELATED_AOLExtractor"
+      ],
+      "author": "Synthetic AOLExtractor author",
+      "lead_image_url": "https://www.aol.com/assets/AOLExtractor.jpg",
+      "date_published": "2024-03-04"
+    }
+  ]
+}

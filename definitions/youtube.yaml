@@ -1,0 +1,20 @@
+schema: 1
+site: youtube
+hosts: [www.youtube.com]
+metadata:
+  title:
+    - attribute: {selector: 'meta[name="title"]', name: value}
+    - text: .watch-title
+    - text: h1.watch-title-container
+  author:
+    - attribute: {selector: 'link[itemprop="name"]', name: content}
+    - text: .yt-user-info
+  date_published:
+    - attribute: {selector: 'meta[itemprop="datePublished"]', name: value}
+  lead_image_url:
+    - attribute: {selector: 'meta[name="og:image"]', name: value}
+content:
+  groups:
+    - ['ytd-expandable-video-description-body-renderer #description']
+    - ['#description']
+  default_cleaner: false

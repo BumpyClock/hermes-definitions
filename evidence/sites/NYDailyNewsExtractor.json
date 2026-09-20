@@ -1,0 +1,392 @@
+{
+  "id": "NYDailyNewsExtractor",
+  "cohort": "selector-string-2",
+  "definition": "definitions/www.nydailynews.com.yaml",
+  "cases": [
+    "fixtures/NYDailyNewsExtractor/positive.html",
+    "fixtures/NYDailyNewsExtractor/missing-metadata.html"
+  ],
+  "sourcepin": {
+    "inventory_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+    "source_file": "internal/extractors/custom/www_nydailynews_com.go",
+    "source_sha256": "209bf752d8cba4bb0d5aca584b83a55c5b06d37836eb014a685be48681be1b30"
+  },
+  "freshattempts": [
+    {
+      "source_url": "https://www.nydailynews.com/2026/09/18/man-and-woman-killed-by-subway-in-lower-manhattan-were-hugging-and-kissing-before-falling-to-tracks/",
+      "final_url": "https://www.nydailynews.com/2026/09/18/man-and-woman-killed-by-subway-in-lower-manhattan-were-hugging-and-kissing-before-falling-to-tracks/",
+      "http_status": 200,
+      "bytes": 189913,
+      "html_sha256": "a9efaad58388e6b8f6333dfb653ecf737faddbe53787046ec0eb478fdb5750b0",
+      "attempted_at": "2026-09-19",
+      "response_body_retained": false,
+      "title_seen": "Man and woman killed by subway in lower Manhattan were hugging and kissing before falling to tracks"
+    }
+  ],
+  "status": "fresh-capture-only",
+  "actualoutcome": {
+    "review": "Representative public article parsed through the retained YAML definition. Current h1.entry-title was observed, but the explicit and legacy ParseHTML results were identical, so it is not claimed as a parser repair and the unsupported title/author additions were removed.",
+    "selector_signals": {
+      "article": 5,
+      "h1#ra-headline": 0,
+      "h1.headline": 0
+    },
+    "parser_evaluation": {
+      "entrypoint": "ParseHTML",
+      "formats": {
+        "html": {
+          "title": "Man and woman killed by subway in lower Manhattan were hugging and kissing before falling to tracks",
+          "author_present": true,
+          "date_present": true,
+          "lead_image_present": true,
+          "content_bytes": 6966,
+          "content_sha256": "075dc19ac46a62933f43725b0ed8492fc260eeaab5bf24af57c61bc8e4c094e6",
+          "word_count": 681,
+          "nonempty": true,
+          "paragraphs": {
+            "count": 18,
+            "first": {
+              "sha256": "c391d82c63b630dd658090e395afa026c758a6c52978e0a9e7a7de7f18314872",
+              "length": 254,
+              "present": true
+            },
+            "middle": {
+              "sha256": "18435f582a56494cf8dbd2fac1b1593b9aef347e6238ad36c3b2eaf831d6978b",
+              "length": 225,
+              "present": true
+            },
+            "last": {
+              "sha256": "942b14a87f762e0a169f8a3a1dd76c274bb9bcb35e4af0d4da88fb8aebef82b2",
+              "length": 36,
+              "present": true
+            }
+          }
+        },
+        "markdown": {
+          "title": "Man and woman killed by subway in lower Manhattan were hugging and kissing before falling to tracks",
+          "author_present": true,
+          "date_present": true,
+          "lead_image_present": true,
+          "content_bytes": 5558,
+          "content_sha256": "50a8a14acedf505141e4881883f77caa5e8fe77730ed5c9d4e57a7a68370c916",
+          "word_count": 710,
+          "nonempty": true,
+          "paragraphs": {
+            "count": 0,
+            "first": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "middle": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "last": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            }
+          }
+        },
+        "text": {
+          "title": "Man and woman killed by subway in lower Manhattan were hugging and kissing before falling to tracks",
+          "author_present": true,
+          "date_present": true,
+          "lead_image_present": true,
+          "content_bytes": 4026,
+          "content_sha256": "13e6d765bc6711e54009f639d743f38cd1a7bf314890a69379ebcd6f3f648ffc",
+          "word_count": 681,
+          "nonempty": true,
+          "paragraphs": {
+            "count": 0,
+            "first": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "middle": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "last": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            }
+          }
+        }
+      },
+      "substantive_body_observed": true,
+      "upstream_body_retained": false,
+      "engine": "full-transition-rich35-probe/migration-probe"
+    },
+    "noise_review": {
+      "dl#ra-tags": {
+        "source_matches": 0,
+        "source_observed": false,
+        "parser_html_evaluated": false,
+        "absence_proven": false
+      },
+      ".ra-related": {
+        "source_matches": 0,
+        "source_observed": false,
+        "parser_html_evaluated": false,
+        "absence_proven": false
+      },
+      "a.ra-editor": {
+        "source_matches": 0,
+        "source_observed": false,
+        "parser_html_evaluated": false,
+        "absence_proven": false
+      },
+      "dl#ra-share-bottom": {
+        "source_matches": 0,
+        "source_observed": false,
+        "parser_html_evaluated": false,
+        "absence_proven": false
+      }
+    },
+    "paragraph_retention": {
+      "first_middle_last": {
+        "first": true,
+        "middle": true,
+        "last": true
+      },
+      "source_paragraph_count": 18,
+      "evidence": "SHA-256/length/presence flags only; no publisher paragraph quotations or raw HTML retained."
+    },
+    "proposed_selector_signals": {
+      "h1.entry-title": 1,
+      "meta[name=\"mrf:authors\"]": 0
+    }
+  },
+  "known_changes": [
+    "Typed schema migration of effective selectors, content groups, removals and default-cleaner state.",
+    "Removed h1.entry-title and mrf:authors additions because the public comparison did not establish a parser-backed repair."
+  ],
+  "droppedsettings": [
+    "allowMultiple",
+    "format",
+    "timezone",
+    "Extend",
+    "NextPageURL",
+    "unsupported Dek/Excerpt outputs"
+  ],
+  "testedengine": {
+    "probe_path": "../hermes/bin/full-transition-rich35-probe/migration-probe",
+    "isolated_probe_sha256": "09386c379f2dac6d3d68f3827a22f2da330077fdd576859831274ae4901fc717",
+    "base_candidate": {
+      "algorithms": [],
+      "boundary": "fixture-resolver-v1",
+      "build_id": "a8c7ade4b6a6fd23a34e9c7a8f7592521fe45bc6c63fb30e4dc3c97f6c0c40e7",
+      "executable_sha256": "b42da73a8d10a3ca3971c407a237b1e5038b79c12bcaca994868cca382341348",
+      "operations": [
+        "condition.descendant",
+        "condition.exists",
+        "condition.number",
+        "condition.text",
+        "content.default_cleaner",
+        "content.groups",
+        "content.preserve",
+        "content.remove",
+        "hosts.exact-www",
+        "hosts.wildcard",
+        "metadata.attribute",
+        "metadata.text",
+        "transform.attribute.copy",
+        "transform.attribute.remove",
+        "transform.attribute.set",
+        "transform.element.create",
+        "transform.element.move",
+        "transform.element.remove",
+        "transform.element.rename",
+        "transform.element.retain",
+        "transform.element.unwrap",
+        "transform.noscript.recover",
+        "transform.regex.capture",
+        "transform.string.replace",
+        "transform.url.build",
+        "transform.url.resolve"
+      ],
+      "protocol": 1,
+      "schema": 1,
+      "source_revision": "d1db16178411f5a7f3b508047e37a2a216acb709",
+      "source_sha256": "c4fea7538aa21b2808e978b607b0066a116b013662ca1fe879df621114491df5"
+    },
+    "probe_source_sha256": "59a66f3b9648ebdf97d997d9110453d6bfa5ca069a0cc29a581d111a62da0040",
+    "parser_eval": "Stable rich35 migration-probe ParseHTML with explicit one-definition YAML sets, caller-supplied public HTML, and no probe HTTP or DNS."
+  },
+  "bundledigests": {
+    "base_revision": "8a2c997db78011cd41be6cae0fe4334b5a6f4119",
+    "manifest_sha256": "c64bdf82cdeb3a95a3c19286e39919bfe637e39ffdf027c03f0a445a946c3758",
+    "archive_sha256": "e6d9bf0f86446ede95283e0edeb61ee2e2c486a722209580ee15828b0897c225",
+    "version": "cohort-b-38-correction"
+  },
+  "canonical_domain": "www.nydailynews.com",
+  "hosts": [
+    "www.nydailynews.com"
+  ],
+  "declared_aliases": [],
+  "alias_semantics": "Exact source-declared hosts with engine exact/www normalization; no aliases beyond frozen configuration.",
+  "source_vs_parser": {
+    "expected_source": {
+      "headline": {
+        "source_document_title": "Man and woman killed by subway in lower Manhattan were hugging and kissing before falling to tracks",
+        "present": true
+      },
+      "paragraphs": {
+        "count": 18,
+        "first": {
+          "sha256": "c391d82c63b630dd658090e395afa026c758a6c52978e0a9e7a7de7f18314872",
+          "length": 254,
+          "present": true
+        },
+        "middle": {
+          "sha256": "18435f582a56494cf8dbd2fac1b1593b9aef347e6238ad36c3b2eaf831d6978b",
+          "length": 225,
+          "present": true
+        },
+        "last": {
+          "sha256": "942b14a87f762e0a169f8a3a1dd76c274bb9bcb35e4af0d4da88fb8aebef82b2",
+          "length": 36,
+          "present": true
+        }
+      },
+      "selector_signals": {
+        "article": 5,
+        "h1#ra-headline": 0,
+        "h1.headline": 0
+      },
+      "proposed_selector_signals": {
+        "h1.entry-title": 1,
+        "meta[name=\"mrf:authors\"]": 0
+      }
+    },
+    "actual_parser": {
+      "html": {
+        "title": "Man and woman killed by subway in lower Manhattan were hugging and kissing before falling to tracks",
+        "author_present": true,
+        "date_present": true,
+        "lead_image_present": true,
+        "content_bytes": 6966,
+        "content_sha256": "075dc19ac46a62933f43725b0ed8492fc260eeaab5bf24af57c61bc8e4c094e6",
+        "word_count": 681,
+        "nonempty": true,
+        "paragraphs": {
+          "count": 18,
+          "first": {
+            "sha256": "c391d82c63b630dd658090e395afa026c758a6c52978e0a9e7a7de7f18314872",
+            "length": 254,
+            "present": true
+          },
+          "middle": {
+            "sha256": "18435f582a56494cf8dbd2fac1b1593b9aef347e6238ad36c3b2eaf831d6978b",
+            "length": 225,
+            "present": true
+          },
+          "last": {
+            "sha256": "942b14a87f762e0a169f8a3a1dd76c274bb9bcb35e4af0d4da88fb8aebef82b2",
+            "length": 36,
+            "present": true
+          }
+        }
+      },
+      "markdown": {
+        "title": "Man and woman killed by subway in lower Manhattan were hugging and kissing before falling to tracks",
+        "author_present": true,
+        "date_present": true,
+        "lead_image_present": true,
+        "content_bytes": 5558,
+        "content_sha256": "50a8a14acedf505141e4881883f77caa5e8fe77730ed5c9d4e57a7a68370c916",
+        "word_count": 710,
+        "nonempty": true,
+        "paragraphs": {
+          "count": 0,
+          "first": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "middle": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "last": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          }
+        }
+      },
+      "text": {
+        "title": "Man and woman killed by subway in lower Manhattan were hugging and kissing before falling to tracks",
+        "author_present": true,
+        "date_present": true,
+        "lead_image_present": true,
+        "content_bytes": 4026,
+        "content_sha256": "13e6d765bc6711e54009f639d743f38cd1a7bf314890a69379ebcd6f3f648ffc",
+        "word_count": 681,
+        "nonempty": true,
+        "paragraphs": {
+          "count": 0,
+          "first": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "middle": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "last": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          }
+        }
+      }
+    },
+    "actual_clutter_meta": {
+      "dl#ra-tags": {
+        "source_matches": 0,
+        "source_observed": false,
+        "parser_html_evaluated": false,
+        "absence_proven": false
+      },
+      ".ra-related": {
+        "source_matches": 0,
+        "source_observed": false,
+        "parser_html_evaluated": false,
+        "absence_proven": false
+      },
+      "a.ra-editor": {
+        "source_matches": 0,
+        "source_observed": false,
+        "parser_html_evaluated": false,
+        "absence_proven": false
+      },
+      "dl#ra-share-bottom": {
+        "source_matches": 0,
+        "source_observed": false,
+        "parser_html_evaluated": false,
+        "absence_proven": false
+      }
+    },
+    "retained_prose": false
+  },
+  "droppedsettings_evidence": {
+    "source": "inventory/settings-audit.md",
+    "facts": {
+      "AllowMultiple": "No active true values; customFieldValue/custom field extraction takes the first result.",
+      "Format/Timezone": "No member reads; configured hints are ineffective and fixed date parsing remains the consumer.",
+      "Extend": "No consumer; public Result has no extension map.",
+      "NextPageURL": "No active configuration/traversal consumer and no public pagination field.",
+      "Dek/Excerpt": "Not read by tryCustomExtractor as site-specific outputs; generic fallback/result-derived behavior is separate."
+    }
+  }
+}

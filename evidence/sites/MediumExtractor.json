@@ -1,0 +1,30 @@
+{
+  "protocol": 1,
+  "registry_id": "MediumExtractor",
+  "cohort": "complex-exception-45",
+  "cohort_issue": 45,
+  "definition": "definitions/medium.yaml",
+  "offline_cases": [
+    "fixtures/medium/figure-caption.html",
+    "fixtures/medium/iframe-dropcap-small-image.html",
+    "fixtures/medium/lazy-iframe-data-thumbnail.html",
+    "fixtures/medium/lazy-iframe-hyphen-underscore.html",
+    "fixtures/medium/lazy-iframe-optional.html"
+  ],
+  "testedengine": {
+    "candidate_build_id": "47360ef99a27254df7d24f9733e66dad76207717577716ec60e2c6dfbf35e4e4",
+    "candidate_executable_sha256": "e3a3dabb1689f91ac0c7e13c96a6f2db6c8d3f8ba5473888efc06d5a64b095d7",
+    "probe_path": "/Users/adityasharma/Projects/hermes/bin/full-transition-corefinal-probe/migration-probe",
+    "probe_executable_sha256": "e81510f5819e3786ad3e6423c9b3fe521601e5a7440510ea3ed15b47438cba21",
+    "probe_provenance": "/Users/adityasharma/Projects/hermes/bin/full-transition-corefinal-probe/probe.json",
+    "host_binding": "only the supplied source hostname is mapped in memory; probe HTTP is denied"
+  },
+  "fresh": {
+    "url": "https://medium.com/@mithrietv/the-witcher-4-announcement-trailer-officially-revealed-28fc0faf8815",
+    "status": 403,
+    "response_body_retained": false,
+    "reason": "Bounded unauthenticated request was denied; no bypass was attempted."
+  },
+  "status": "current-layout-unverified",
+  "legacy_function_status": "Migrated: source-derived YouTube IDs accept [A-Za-z0-9_-]+ and become sanitizer-safe Watch video links while captions remain. The red \\w+ variant omits the ab-cD_1 link in HTML, Markdown, and text; malformed punctuation and non-YouTube values create no link, iframe, ID, or description."
+}

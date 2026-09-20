@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "site": "timesofindia.indiatimes.com",
+  "hosts": [
+    "timesofindia.indiatimes.com"
+  ],
+  "metadata": {
+    "title": [
+      {
+        "text": "h1"
+      }
+    ],
+    "date_published": [
+      {
+        "text": ".byline"
+      }
+    ],
+    "lead_image_url": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"og:image\"]",
+          "name": "value"
+        }
+      }
+    ]
+  },
+  "content": {
+    "groups": [
+      [
+        "div._s30J.clearfix"
+      ],
+      [
+        "div[data-articlebody]"
+      ],
+      [
+        "div.contentwrapper:has(section)"
+      ]
+    ],
+    "remove": [
+      "#poll-widget",
+      ".js_tbl_2ad",
+      ".mgid_second_mrec_parent",
+      ".mgid_country_osv_parent",
+      "section",
+      "h1",
+      ".byline",
+      ".img_cptn",
+      ".icon_share_wrap",
+      "ul[itemtype=\"https://schema.org/BreadcrumbList\"]"
+    ],
+    "default_cleaner": false
+  }
+}

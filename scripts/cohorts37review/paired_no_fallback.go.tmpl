@@ -1,0 +1,85 @@
+package main
+
+import (
+	"context"
+	"encoding/json"
+	"flag"
+	"fmt"
+	"os"
+
+	"github.com/BumpyClock/hermes/internal/definitionbundle/offline"
+	"github.com/BumpyClock/hermes/internal/definitions"
+	"github.com/BumpyClock/hermes/internal/parser"
+)
+
+type observation struct {
+	LeadImageURL string `json:"lead_image_url"`
+	ContentEmpty bool   `json:"content_empty"`
+}
+
+type result struct {
+	DefinitionsConfigured bool                   `json:"definitions_configured"`
+	Fallback              bool                   `json:"fallback"`
+	Formats               map[string]observation `json:"formats"`
+}
+
+func evaluate(snapshot *definitions.Snapshot, html, articleURL, format string) (observation, error) {
+	parsed, err := parser.New().ParseHTMLWithContext(context.Background(), html, articleURL, &parser.ParserOptions{
+		Definitions: snapshot, DefinitionsConfigured: true, Fallback: false, ContentType: format,
+	})
+	if err != nil {
+		return observation{}, err
+	}
+	return observation{LeadImageURL: parsed.LeadImageURL, ContentEmpty: parsed.Content == ""}, nil
+}
+
+func run(directory, html, articleURL string) (result, error) {
+	snapshot, err := definitions.LoadDirectory(directory)
+	if err != nil {
+		return result{}, err
+	}
+	out := result{DefinitionsConfigured: true, Fallback: false, Formats: map[string]observation{}}
+	for _, format := range []string{"html", "markdown", "text"} {
+		observation, err := evaluate(snapshot, html, articleURL, format)
+		if err != nil {
+			return result{}, err
+		}
+		out.Formats[format] = observation
+	}
+	return out, nil
+}
+
+func main() {
+	currentDirectory := flag.String("current-definitions", "", "current definition directory")
+	legacyDirectory := flag.String("legacy-definitions", "", "frozen equivalent definition directory")
+	fixture := flag.String("fixture", "", "synthetic fixture")
+	articleURL := flag.String("url", "", "fixture URL")
+	flag.Parse()
+	if *currentDirectory == "" || *legacyDirectory == "" || *fixture == "" || *articleURL == "" {
+		fmt.Fprintln(os.Stderr, "all arguments are required")
+		os.Exit(2)
+	}
+	offline.Configure([]string{"www.rockpapershotgun.com"})
+	html, err := os.ReadFile(*fixture)
+	if err != nil {
+		panic(err)
+	}
+	legacy, err := run(*legacyDirectory, string(html), *articleURL)
+	if err != nil {
+		panic(err)
+	}
+	current, err := run(*currentDirectory, string(html), *articleURL)
+	if err != nil {
+		panic(err)
+	}
+	for _, format := range []string{"html", "markdown", "text"} {
+		if legacy.Formats[format].LeadImageURL != "" || current.Formats[format].LeadImageURL == "" || current.Formats[format].ContentEmpty {
+			panic("prepared metadata boundary did not demonstrate the expected no-fallback red/green result")
+		}
+	}
+	encoded, err := json.Marshal(map[string]result{"legacy": legacy, "current": current})
+	if err != nil {
+		panic(err)
+	}
+	fmt.Println(string(encoded))
+}

@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "site": "www.asahi.com",
+  "hosts": [
+    "www.asahi.com"
+  ],
+  "metadata": {
+    "title": [
+      {
+        "text": "main h1"
+      },
+      {
+        "text": ".ArticleTitle h1"
+      }
+    ],
+    "author": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"article:author\"]",
+          "name": "value"
+        }
+      }
+    ],
+    "date_published": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"pubdate\"]",
+          "name": "value"
+        }
+      }
+    ],
+    "lead_image_url": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"og:image\"]",
+          "name": "value"
+        }
+      }
+    ]
+  },
+  "content": {
+    "groups": [
+      [
+        "main"
+      ]
+    ],
+    "remove": [
+      "div.AdMod",
+      "div.LoginSelectArea",
+      "time",
+      "div.notPrint"
+    ],
+    "default_cleaner": false
+  }
+}

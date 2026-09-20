@@ -1,0 +1,23 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_ossnews_jp.go",
+  "cases": [
+    {
+      "file": "OssnewsJpExtractor-synthetic-article.html",
+      "seed": "issue39 OssnewsJpExtractor selector-string-4 synthetic article boundary",
+      "url": "https://www.ossnews.jp/issue39/synthetic-article",
+      "title": "Synthetic OssnewsJpExtractor headline",
+      "exactly_once": [
+        "OssnewsJpExtractor primary paragraph.",
+        "OssnewsJpExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_OssnewsJpExtractor",
+        "DO_NOT_INCLUDE_OssnewsJpExtractor"
+      ],
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.ossnews.jp/assets/OssnewsJpExtractor.jpg"
+    }
+  ]
+}

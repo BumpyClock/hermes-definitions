@@ -1,0 +1,20 @@
+schema: 1
+site: "www.prospectmagazine.co.uk"
+hosts: ["www.prospectmagazine.co.uk"]
+metadata:
+  title:
+    - text: ".blog-header__title"
+    - text: ".page-title"
+  author:
+    - attribute: {selector: "meta[name=\"author\"]", name: "value"}
+    - text: ".blog-header__author-link"
+    - text: ".aside_author .title"
+  date_published:
+    - attribute: {selector: "meta[name=\"article:published_time\"]", name: "value"}
+    - text: ".post-info"
+  lead_image_url:
+    - attribute: {selector: "meta[name=\"og:image\"]", name: "value"}
+content:
+  groups:
+    - [".blog__container"]
+    - ["article .post_content"]

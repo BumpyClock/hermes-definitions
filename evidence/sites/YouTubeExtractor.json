@@ -1,0 +1,102 @@
+{
+  "protocol": 1,
+  "registry_id": "YouTubeExtractor",
+  "cohort": "complex-exception-45",
+  "cohort_issue": 45,
+  "definition": "definitions/youtube.yaml",
+  "offline_cases": [
+    "fixtures/youtube/description.html"
+  ],
+  "testedengine": {
+    "candidate_build_id": "da92c850c103263560eb818227225104a8d914b81b584c88539154dbaee86557",
+    "candidate_executable_sha256": "bdbeeb7182f0af5eb1d431f23efbcd6136f28cc0b541a89770e1d58678b269b6",
+    "probe_path": "/Users/adityasharma/Projects/hermes/bin/full-transition-structured41-probe/migration-probe",
+    "probe_executable_sha256": "e64c98838ebfde3e9be59de048eec7e41f19e46406b3e097d3ded964ebb179ac",
+    "host_binding": "only the supplied source hostname is mapped in memory; probe HTTP is denied"
+  },
+  "fresh": {
+    "url": "https://www.youtube.com/watch?v=jNQXAC9IVRw",
+    "attempted_at_utc": "2026-09-19T13:00:00Z",
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=jNQXAC9IVRw",
+    "bytes": 1282423,
+    "response_body_retained": false,
+    "declared_encoding": "utf-8",
+    "original_raw_sha256": "3a2fb0957d239715a540aaa655043d8026e8c30fbe8b0bddce831e2db1df9dd2",
+    "decoded_input_sha256": "3a2fb0957d239715a540aaa655043d8026e8c30fbe8b0bddce831e2db1df9dd2",
+    "transcoded": false
+  },
+  "independent_expected": {
+    "headline": null,
+    "meta": {
+      "og:title": "Me at the zoo",
+      "datePublished": "2005-04-23T20:31:52-07:00",
+      "og:image": "https://i.ytimg.com/vi/jNQXAC9IVRw/hqdefault.jpg?sqp=-oaymwEmCOADEOgC8quKqQMa8AEB-AG-AoAC8AGKAgwIABABGFUgWShlMA8=&rs=AOn4CLA9eLBatYv9WbkD4BbZ2Im-biSPTw",
+      "title": "Me at the zoo"
+    },
+    "paragraph_normalization": "HTML entities decoded, Unicode NFKC, and whitespace collapsed before SHA-256; publisher prose is not retained.",
+    "source_paragraphs": 0,
+    "paragraph_sha256": [],
+    "clutter_markers": [
+      "placeholder_video_id",
+      "Video description"
+    ]
+  },
+  "yaml_parser": {
+    "entrypoint": "migration-probe ParseHTML with caller-supplied strictly decoded UTF-8 capture, actual source URL, and per-host in-memory DNS",
+    "formats": {
+      "html": {
+        "exit_code": 0,
+        "title": "Me at the zoo",
+        "author": "jawed",
+        "date_published": "2005-04-23T20:31:52-07:00",
+        "lead_image_url": "https://i.ytimg.com/vi/jNQXAC9IVRw/hqdefault.jpg?sqp=-oaymwEmCOADEOgC8quKqQMa8AEB-AG-AoAC8AGKAgwIABABGFUgWShlMA8=&rs=AOn4CLA9eLBatYv9WbkD4BbZ2Im-biSPTw",
+        "content_sha256": "d8496d208b67e43f6466820f3a0eae0b746d8cf34227abed47890cacc43f96d6",
+        "visible_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "paragraph_sha256_match": [],
+        "clutter_markers_absent": true,
+        "clutter_markers_present": []
+      },
+      "markdown": {
+        "exit_code": 0,
+        "title": "Me at the zoo",
+        "author": "jawed",
+        "date_published": "2005-04-23T20:31:52-07:00",
+        "lead_image_url": "https://i.ytimg.com/vi/jNQXAC9IVRw/hqdefault.jpg?sqp=-oaymwEmCOADEOgC8quKqQMa8AEB-AG-AoAC8AGKAgwIABABGFUgWShlMA8=&rs=AOn4CLA9eLBatYv9WbkD4BbZ2Im-biSPTw",
+        "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "visible_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "paragraph_sha256_match": [],
+        "clutter_markers_absent": true,
+        "clutter_markers_present": []
+      },
+      "text": {
+        "exit_code": 0,
+        "title": "Me at the zoo",
+        "author": "jawed",
+        "date_published": "2005-04-23T20:31:52-07:00",
+        "lead_image_url": "https://i.ytimg.com/vi/jNQXAC9IVRw/hqdefault.jpg?sqp=-oaymwEmCOADEOgC8quKqQMa8AEB-AG-AoAC8AGKAgwIABABGFUgWShlMA8=&rs=AOn4CLA9eLBatYv9WbkD4BbZ2Im-biSPTw",
+        "content_sha256": "d8496d208b67e43f6466820f3a0eae0b746d8cf34227abed47890cacc43f96d6",
+        "visible_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "paragraph_sha256_match": [],
+        "clutter_markers_absent": true,
+        "clutter_markers_present": []
+      }
+    },
+    "errors": []
+  },
+  "status": "current-layout-unverified",
+  "actualoutcome": {
+    "review": "The static public watch-page capture contained usable metadata but no available description DOM. Rendered description content was not fetched with browser JavaScript.",
+    "source_edge_retention": {
+      "html": [],
+      "markdown": [],
+      "text": []
+    },
+    "clutter_absence": {
+      "html": true,
+      "markdown": true,
+      "text": true
+    }
+  },
+  "legacy_function_status": "Metadata remains useful without the legacy fabricated player ID or description; rendered description extraction is unverified."
+}

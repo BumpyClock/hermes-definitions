@@ -1,0 +1,183 @@
+{
+  "protocol": 1,
+  "engine_source_copy": "bin/issue39-cohortD-paired-proof-v2-source",
+  "engine_source_sha256": "e6eef232bff995a187d5faa1db725c5384a9a7c94ae6c850769ff01a71789c1c",
+  "generic_fallback": false,
+  "results": {
+    "GeniusExtractor": {
+      "definitions_configured": true,
+      "fallback": false,
+      "content_type": "html",
+      "legacy": {
+        "content_empty": true,
+        "content_length": 0,
+        "extractor_used": "custom:genius.com",
+        "contains": [
+          false,
+          false
+        ],
+        "excludes": [
+          true,
+          true
+        ]
+      },
+      "current": {
+        "content_empty": false,
+        "content_length": 159,
+        "extractor_used": "custom:genius.com",
+        "contains": [
+          true,
+          true
+        ],
+        "excludes": [
+          true,
+          true
+        ]
+      },
+      "fixture": "fixtures/GeniusExtractor/GeniusExtractor-synthetic-article.html",
+      "url": "https://genius.com/issue39/synthetic-article",
+      "current_definition": "bin/issue39-cohortD-paired-proof-v2/current-definitions/GeniusExtractor/genius.com.yaml",
+      "legacy_definition": "bin/issue39-cohortD-paired-proof-v2/legacy-equivalent-definitions/GeniusExtractor/genius.com.yaml"
+    },
+    "IciRadioCanadaCaExtractor": {
+      "definitions_configured": true,
+      "fallback": false,
+      "content_type": "html",
+      "legacy": {
+        "content_empty": true,
+        "content_length": 0,
+        "extractor_used": "custom:ici.radio-canada.ca",
+        "contains": [
+          false,
+          false
+        ],
+        "excludes": [
+          true,
+          true
+        ]
+      },
+      "current": {
+        "content_empty": false,
+        "content_length": 195,
+        "extractor_used": "custom:ici.radio-canada.ca",
+        "contains": [
+          true,
+          true
+        ],
+        "excludes": [
+          true,
+          true
+        ]
+      },
+      "fixture": "fixtures/IciRadioCanadaCaExtractor/IciRadioCanadaCaExtractor-synthetic-article.html",
+      "url": "https://ici.radio-canada.ca/issue39/synthetic-article",
+      "current_definition": "bin/issue39-cohortD-paired-proof-v2/current-definitions/IciRadioCanadaCaExtractor/ici.radio-canada.ca.yaml",
+      "legacy_definition": "bin/issue39-cohortD-paired-proof-v2/legacy-equivalent-definitions/IciRadioCanadaCaExtractor/ici.radio-canada.ca.yaml"
+    },
+    "LittleThingsExtractor": {
+      "definitions_configured": true,
+      "fallback": false,
+      "content_type": "html",
+      "legacy": {
+        "content_empty": true,
+        "content_length": 0,
+        "extractor_used": "custom:www.littlethings.com",
+        "contains": [
+          false,
+          false
+        ],
+        "excludes": [
+          true,
+          true
+        ]
+      },
+      "current": {
+        "content_empty": false,
+        "content_length": 193,
+        "extractor_used": "custom:www.littlethings.com",
+        "contains": [
+          true,
+          true
+        ],
+        "excludes": [
+          true,
+          true
+        ]
+      },
+      "fixture": "fixtures/LittleThingsExtractor/LittleThingsExtractor-synthetic-article.html",
+      "url": "https://www.littlethings.com/issue39/synthetic-article",
+      "current_definition": "bin/issue39-cohortD-paired-proof-v2/current-definitions/LittleThingsExtractor/www.littlethings.com.yaml",
+      "legacy_definition": "bin/issue39-cohortD-paired-proof-v2/legacy-equivalent-definitions/LittleThingsExtractor/www.littlethings.com.yaml"
+    },
+    "SBNationExtractor": {
+      "definitions_configured": true,
+      "fallback": false,
+      "content_type": "html",
+      "legacy": {
+        "content_empty": true,
+        "content_length": 0,
+        "extractor_used": "custom:www.sbnation.com",
+        "contains": [
+          false,
+          false
+        ],
+        "excludes": [
+          true,
+          true
+        ]
+      },
+      "current": {
+        "content_empty": false,
+        "content_length": 173,
+        "extractor_used": "custom:www.sbnation.com",
+        "contains": [
+          true,
+          true
+        ],
+        "excludes": [
+          true,
+          true
+        ]
+      },
+      "fixture": "fixtures/SBNationExtractor/SBNationExtractor-synthetic-article.html",
+      "url": "https://www.sbnation.com/issue39/synthetic-article",
+      "current_definition": "bin/issue39-cohortD-paired-proof-v2/current-definitions/SBNationExtractor/www.sbnation.com.yaml",
+      "legacy_definition": "bin/issue39-cohortD-paired-proof-v2/legacy-equivalent-definitions/SBNationExtractor/www.sbnation.com.yaml"
+    },
+    "ThoughtCatalogExtractor": {
+      "definitions_configured": true,
+      "fallback": false,
+      "content_type": "html",
+      "legacy": {
+        "content_empty": true,
+        "content_length": 0,
+        "extractor_used": "custom:thoughtcatalog.com",
+        "contains": [
+          false,
+          false
+        ],
+        "excludes": [
+          true,
+          true
+        ]
+      },
+      "current": {
+        "content_empty": false,
+        "content_length": 199,
+        "extractor_used": "custom:thoughtcatalog.com",
+        "contains": [
+          true,
+          true
+        ],
+        "excludes": [
+          true,
+          true
+        ]
+      },
+      "fixture": "fixtures/ThoughtCatalogExtractor/ThoughtCatalogExtractor-synthetic-article.html",
+      "url": "https://thoughtcatalog.com/issue39/synthetic-article",
+      "current_definition": "bin/issue39-cohortD-paired-proof-v2/current-definitions/ThoughtCatalogExtractor/thoughtcatalog.com.yaml",
+      "legacy_definition": "bin/issue39-cohortD-paired-proof-v2/legacy-equivalent-definitions/ThoughtCatalogExtractor/thoughtcatalog.com.yaml"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_newyorker_com.go",
+  "cases": [
+    {
+      "file": "NewYorkerExtractor-synthetic-article.html",
+      "seed": "issue40 NewYorkerExtractor selector-string-3 synthetic article boundary",
+      "url": "https://www.newyorker.com/issue40/synthetic-article",
+      "title": "Synthetic NewYorkerExtractor headline",
+      "exactly_once": [
+        "Main article paragraph one.",
+        "Main article paragraph two."
+      ],
+      "exclude": [
+        "Noise marker footer-class-articlefooter-footer",
+        "Noise marker aside"
+      ],
+      "author": "Ada Reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.newyorker.com/assets/NewYorkerExtractor.jpg"
+    }
+  ]
+}

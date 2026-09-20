@@ -1,0 +1,24 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_americanow_com.go",
+  "cases": [
+    {
+      "file": "AmericanowExtractor-synthetic-article.html",
+      "seed": "issue40 AmericanowExtractor selector-string-3 synthetic article boundary",
+      "url": "https://www.americanow.com/issue40/synthetic-article",
+      "title": "Synthetic AmericanowExtractor headline",
+      "exactly_once": [
+        "Main article paragraph one.",
+        "Main article paragraph two."
+      ],
+      "exclude": [
+        "Noise marker article-video-wrapper",
+        "Noise marker show-for-small-only"
+      ],
+      "author": "Ada Reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.americanow.com/assets/AmericanowExtractor.jpg"
+    }
+  ]
+}

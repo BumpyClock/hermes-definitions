@@ -1,0 +1,38 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_rawstory_com.go",
+  "cases": [
+    {
+      "file": "RawStoryExtractor-missing-optional.html",
+      "seed": "issue37 RawStoryExtractor missing optional metadata edge case",
+      "url": "https://www.rawstory.com/issue37/missing-optional",
+      "title": "Synthetic RawStoryExtractor headline",
+      "exactly_once": [
+        "RawStoryExtractor primary paragraph.",
+        "RawStoryExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_RawStoryExtractor",
+        "OUTSIDE_RELATED_RawStoryExtractor"
+      ]
+    },
+    {
+      "file": "RawStoryExtractor-synthetic-article.html",
+      "seed": "issue37 RawStoryExtractor synthetic article boundary",
+      "url": "https://www.rawstory.com/issue37/synthetic-article",
+      "title": "Synthetic RawStoryExtractor headline",
+      "exactly_once": [
+        "RawStoryExtractor primary paragraph.",
+        "RawStoryExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_RawStoryExtractor",
+        "OUTSIDE_RELATED_RawStoryExtractor"
+      ],
+      "author": "Synthetic RawStoryExtractor author",
+      "lead_image_url": "https://www.rawstory.com/assets/RawStoryExtractor.jpg",
+      "date_published": "2024-03-04"
+    }
+  ]
+}

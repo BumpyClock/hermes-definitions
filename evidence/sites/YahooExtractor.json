@@ -1,0 +1,131 @@
+{
+  "protocol": 1,
+  "registry_id": "YahooExtractor",
+  "cohort": "selector-string-3",
+  "cohort_issue": 40,
+  "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "definition": "definitions/www.yahoo.com.yaml",
+  "source_file": "internal/extractors/custom/www_yahoo_com.go",
+  "canonical_domain": "www.yahoo.com",
+  "hosts": [
+    "www.yahoo.com"
+  ],
+  "declared_aliases": [],
+  "alias_semantics": "exact canonical host with reviewed www normalization; no additional aliases declared in frozen inventory",
+  "migrated": {
+    "metadata": [
+      "title",
+      "author",
+      "date_published",
+      "lead_image_url"
+    ],
+    "content_groups": [
+      [
+        ".content-canvas"
+      ]
+    ],
+    "remove": [
+      ".figure-caption"
+    ],
+    "default_cleaner": true,
+    "tag_renames": {}
+  },
+  "omitted_or_unsupported": [],
+  "offline_cases": [
+    "YahooExtractor-synthetic-article"
+  ],
+  "fresh": {
+    "attempts": [
+      {
+        "requested_at_utc": "2026-09-19T12:10:20.713715+00:00",
+        "status": 200,
+        "final_url": "https://www.yahoo.com/",
+        "redirects": [],
+        "bytes": 1209711,
+        "html_sha256": "cafb3bf5b8289bb4dc378d68ae809dcb856c22dbcb43d0ab9208248cc46fb4f5",
+        "content_type": "text/html; charset=utf-8",
+        "error": null
+      }
+    ],
+    "observations": {
+      "titles": [
+        "Yahoo | Mail, Weather, Search, Politics, News, Finance, Sports & Videos"
+      ],
+      "media_element_count": 180,
+      "metadata_names": [
+        "conf:cjs:consent-flow",
+        "conf:cjs:locale",
+        "description",
+        "fb:app_id",
+        "fb:pages",
+        "keywords",
+        "next-size-adjust",
+        "oath:guce:consent-host",
+        "og:description",
+        "og:image",
+        "og:title",
+        "og:type",
+        "og:url",
+        "viewport"
+      ],
+      "noise_class_observations": [
+        "class=\"absolute left-1/2 z-10 hidden w-max max-w-[280px] -translate-x-1/2 translate-y-full whitespace-normal break-words rounded-lg bg-[rgb(35_42_49/80%)] px-3.5 py-2 text-xs text-white [box-shadow:0_4px_8px_0_rgb(0_0_0/10%),_0_0_1px_0_rgb(0_0_0/10%)] group-hover:block group-focus-visible:block\"",
+        "class=\"bg-transparent dark:bg-uds-secondary-dark caret-uh-purple dark:caret-uds-brand-dark text-gray-800 dark:text-ymp-uh-grey-hair shrink grow basis-0 border-none text-base font-normal leading-tight !shadow-none outline-none [transition:margin-left_.2s_ease-in-out] placeholder:text-ymp-uh-battleship focus-visible:outline-none dark:placeholder:text-ymp-uh-bob [&::-webkit-search-cancel-button]:hidden md:h-[46px]\"",
+        "class=\"bg-white dark:bg-uds-secondary-dark dark:border dark:border-[rgba(255,255,255,0.12)] z-20 mx-3 h-0 overflow-hidden rounded-lg p-6 opacity-0 [box-shadow:0px_4px_16px_0px_rgba(0,_0,_0,_0.20),_0px_0px_2px_0px_rgba(0,_0,_0,_0.05)] [transition:opacity_.3s_ease-in,_height_.3s_ease-in,_visibility_.3s_ease-in]\"",
+        "class=\"chromatic-ignore flex flex-row items-center justify-start gap-3 text-shadow\"",
+        "class=\"cls-ad-top-center border-y border-y-tertiary bg-always-black/5 dark:bg-always-black/33 flex items-center overflow-x-hidden min-h-[50px] md:min-h-[250px]\"",
+        "class=\"cls-footer px-2 pb-4 lg:hidden\"",
+        "class=\"flex size-full items-center justify-center text-center leading-3 bg-accent/2\"",
+        "class=\"focus-visible:outline-[rgb(96_1_210/80%)] dark:focus-visible:outline-[rgb(149_126_252/80%)] focus-visible:text-ymp-uh-grape-jelly dark:focus-visible:text-uds-brand-dark items-center font-medium tracking-tight focus-visible:outline-offset-[12px] whitespace-nowrap text-sm text-ymp-uh-battleship dark:text-ymp-uh-bob relative top-0 flex py-0.5 text-center leading-5 focus-visible:rounded-[1px] focus-visible:outline focus-visible:outline-4 group-hover:text-ymp-uh-grape-jelly dark:group-hover:text-uds-brand-dark\"",
+        "class=\"focus-visible:outline-[rgb(96_1_210/80%)] dark:focus-visible:outline-[rgb(149_126_252/80%)] group relative z-1 flex h-10 w-auto min-w-10 items-center justify-center rounded-[100px] text-sm font-medium [transition:all_.06s_ease-in] hover:cursor-pointer hover:[box-shadow:0_4px_8px_0_rgb(0_0_0/10%),_0_0_1px_0_rgb(0_0_0/10%)] focus-visible:outline focus-visible:outline-4 focus-visible:outline-offset-1 bg-white dark:bg-uds-secondary-dark text-uh-purple dark:text-uds-brand-dark hover:text-ymp-uh-grape-jelly outline !outline-2 outline-offset-[-2px] outline-[rgb(70_31_140/60%)] dark:outline-[#b09ffc] hover:shadow-elevation-3 hover:outline-[rgb(70_31_140/80%)] dark:hover:outline-ymp-uh-grape-jelly-hover\"",
+        "class=\"focus-visible:outline-[rgb(96_1_210/80%)] dark:focus-visible:outline-[rgb(149_126_252/80%)] relative overflow-hidden rounded-3xl bg-ymp-uh-grey-hair transition-shadow duration-[.3s] ease-in group-hover:[box-shadow:0_6px_4px_0_rgb(0_0_0/10%),_0_0_1px_0_rgb(0_0_0/10%)] md:z-10 dark:bg-uds-tertiary-dark focus-visible:rounded-[15px] focus-visible:outline focus-visible:outline-4 focus-visible:outline-offset-0 md:focus-visible:rounded-[19px] block leading-none size-7 md:size-10\"",
+        "class=\"font-yahoosans top-0 z-20 inline-flex w-full flex-col items-start bg-uds-primary-light dark:bg-uds-primary-dark md:items-center [transition:background-color_0.12s_ease,_box-shadow_0.12s_ease] dark:duration-300 md:bg-secondary dark:md:bg-secondary sticky\"",
+        "class=\"gap-1 z-10 h-10 justify-start py-1 pl-6 outline backdrop-blur-0 [transition:height_.2s_ease-in-out] md:inline-flex pr-1 md:h-[46px] relative items-center max-w-[702px] [transition:outline_.3s_ease-in-out] hover:outline-2 hover:drop-shadow-md md:rounded-[100px] md:bg-ymp-uh-marshmallow dark:md:bg-uds-secondary-dark relative hidden items-center max-w-[702px] outline-2 outline-offset-[-2px] hover:shadow-elevation-3 outline-[rgb(70_31_140/60%)] hover:outline-[rgb(70_31_140/80%)] dark:outline-[#464e56] dark:hover:outline-uds-brand-dark w-full\"",
+        "class=\"hidden leading-none xl:block\"",
+        "class=\"line-clamp-3 text-[1.25rem] font-semibold leading-[1.375rem] text-always-white sm:text-[1.875rem] sm:font-[550] sm:leading-9 sm:tracking-[-0.0375rem]\"",
+        "class=\"m-0 p-0 text-sm font-bold leading-5\"",
+        "class=\"max-w-40 text-on-color headline-s-emphasized\"",
+        "class=\"min-w-[26px] whitespace-nowrap leading-tight\"",
+        "class=\"mx-auto flex max-w-[280px] flex-wrap items-center justify-center gap-x-1.5 gap-y-2.5 pt-2 text-xs leading-3 md:mb-0 md:text-[13px]\"",
+        "class=\"pointer-events-none absolute inset-y-0 size-full rounded-lg bg-gradient-to-b from-transparent md:hidden via-[rgba(0,0,0,0.06)_30%,rgba(0,0,0,0.1)_35%,rgba(0,_0,_0,_0.30)_40%,rgba(0,_0,_0,_0.40)_60%,rgba(0,_0,_0,_0.62)_82%,rgba(0,_0,_0,_0.9)_100%]\"",
+        "class=\"pointer-events-none inset-y-0 size-full rounded-lg bg-gradient-to-b from-transparent md:absolute md:rounded-xl via-[rgba(0,0,0,0.06)_36%,rgba(0,0,0,0.15)_50%,rgba(0,_0,_0,_0.30)_60%,rgba(0,_0,_0,_0.40)_65%,rgba(0,_0,_0,_0.62)_75%,rgba(0,_0,_0,_0.9)_100%]\""
+      ],
+      "selector_marker_checks": []
+    },
+    "reviewed_expectations": {
+      "metadata": [
+        "title",
+        "author",
+        "date_published",
+        "lead_image_url"
+      ],
+      "body": [
+        "substantive article paragraphs"
+      ],
+      "media": "lead image URL selector where declared",
+      "noise": [
+        ".figure-caption"
+      ]
+    },
+    "status": "current-layout-unverified",
+    "validation_note": "No representative article body was obtained after article-specific attempts; homepage/login/blocked/timeout results are not treated as article validation. Offline synthetic coverage remains required.",
+    "parser_evaluation": {
+      "parser": "not-run",
+      "reason": "no obtainable representative article response; homepage/login/blocked/timeout only",
+      "validation_scope": "not treated as parser success"
+    },
+    "yaml_repairs": [],
+    "repair_status": "no selector repair accepted; no safe failing-before/passing-after evidence",
+    "article_link_discovery": {
+      "source": "frozen fixture articleURL/og:url hint or site permalink",
+      "filtering": "article/content permalink only; feeds, static assets, fonts, manifests, navigation, privacy, index and listing URLs excluded",
+      "sample_kind": "no obtainable representative article"
+    }
+  },
+  "consumer_audit": {
+    "CustomExtractor.Dek": "not consumed by custom path; generic GenericDekExtractor supplies current Dek behavior",
+    "CustomExtractor.Excerpt": "not consumed by custom path; Excerpt is derived from content",
+    "CustomExtractor.Extend": "no current consumer or public Result field; known unused"
+  },
+  "status": "current-layout-unverified"
+}

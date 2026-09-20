@@ -1,0 +1,307 @@
+{
+  "protocol": 1,
+  "id": "SBNationExtractor",
+  "cohort": "selector-string-4",
+  "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "definition": "definitions/www.sbnation.com.yaml",
+  "live_capture": {
+    "attempted_at": "2026-09-19T12:07:50.941287+00:00",
+    "homepage_url": "https://www.sbnation.com/",
+    "article_url": "https://www.sbnation.com/womens-sports/post/mkXpviIcInip",
+    "homepage": {
+      "status": 200,
+      "final_url": "https://www.sbnation.com/",
+      "bytes": 822398,
+      "sha256": "58794cfde24e098a9630711d3259da2edf72897d0968e3b6da7c0dc5325252c8",
+      "content_type": "text/html; charset=utf-8"
+    },
+    "article": {
+      "status": 200,
+      "final_url": "https://www.sbnation.com/womens-sports/post/mkXpviIcInip",
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "542c2956f6442df274f33be002d0cc67b57dfd251c40c9743565bf2badbe9085",
+      "bytes": 275090
+    },
+    "status": "fresh-validated",
+    "observations": {
+      "content_score": 20,
+      "title_or_h1_present": true,
+      "substantive_paragraph_count": 9,
+      "media_element_count": 10
+    },
+    "errors": [],
+    "candidate_links": [
+      "https://www.sbnation.com/womens-sports/post/mkXpviIcInip",
+      "https://www.sbnation.com/c/2025/4/1/24394919/soccer-usmnt-fifa-club-world-cup-football-frenzy",
+      "https://www.sbnation.com/post/qPX2iSCwL6N5"
+    ],
+    "discovery_method": "homepage anchor scoring with article/card text, dated/permalink paths, and content-shape validation; max 3 candidates",
+    "candidate_attempts": [
+      {
+        "url": "https://www.sbnation.com/womens-sports/post/mkXpviIcInip",
+        "status": 200,
+        "final_url": "https://www.sbnation.com/womens-sports/post/mkXpviIcInip",
+        "content_type": "text/html; charset=utf-8",
+        "content_score": 20
+      },
+      {
+        "url": "https://www.sbnation.com/c/2025/4/1/24394919/soccer-usmnt-fifa-club-world-cup-football-frenzy",
+        "status": 200,
+        "final_url": "https://www.sbnation.com/c/2025/4/1/24394919/soccer-usmnt-fifa-club-world-cup-football-frenzy",
+        "content_type": "text/html",
+        "content_score": 18
+      },
+      {
+        "url": "https://www.sbnation.com/post/qPX2iSCwL6N5",
+        "status": 200,
+        "final_url": "https://www.sbnation.com/post/qPX2iSCwL6N5",
+        "content_type": "text/html; charset=utf-8",
+        "content_score": 20
+      }
+    ],
+    "representative_candidate_shape": true,
+    "parser_probe": {
+      "url": "https://www.sbnation.com/womens-sports/post/mkXpviIcInip",
+      "title": "Who's your pick to win the WNBA title?",
+      "author": "",
+      "date": "",
+      "lead_image_url": "https://platform.sbnation.com/wp-content/uploads/sites/2/2025/07/sbn_og.png?quality=90&strip=all&crop=0.021666666666668,0,99.956666666667,100",
+      "content_nonempty": true,
+      "content_length": 108,
+      "content_marker_observations": []
+    }
+  },
+  "offline_cases": [
+    "SBNationExtractor-synthetic-article"
+  ],
+  "source_inventory": "inventory/sites/SBNationExtractor.json",
+  "legacy_audit": {
+    "omitted_or_unsupported": [
+      "Extend=null (no active behavior)",
+      "NextPageURL=null (no active behavior)"
+    ],
+    "evidence_source": "inventory/settings-audit.md and inventory/settings.json; isolated baseline differential probe recorded at inventory/settings-audit.md:16-21",
+    "effectiveness_evidence": {
+      "allowMultiple": "inventory/settings-audit.md: active definitions never set it true; customFieldValue always selects First and firstCustomField returns the first nonempty selector.",
+      "format_timezone": "inventory/settings-audit.md: no FieldExtractor.Format or timezone member reads; the isolated baseline probe found unchanged results and Japanese custom dates fail the fixed parser.",
+      "Extend": "inventory/settings-audit.md: no consumer; extraction constructs fixed results and public Result exposes no extension map.",
+      "NextPageURL": "inventory/settings-audit.md: no consumer; extraction does not set it and public Result does not expose pagination."
+    }
+  },
+  "representative_sample": {
+    "url": "https://www.sbnation.com/womens-sports/post/mkXpviIcInip",
+    "sha256": "542c2956f6442df274f33be002d0cc67b57dfd251c40c9743565bf2badbe9085",
+    "bytes": 275090,
+    "storage": "platform session-state capture area"
+  },
+  "live_field_gaps": [
+    "Author selector alternatives produced no value on current representative page",
+    "DatePublished selector alternatives produced no value on current representative page"
+  ],
+  "fresh_validation": {
+    "source": {
+      "url": "https://www.sbnation.com/womens-sports/post/mkXpviIcInip",
+      "sha256": "542c2956f6442df274f33be002d0cc67b57dfd251c40c9743565bf2badbe9085",
+      "bytes": 275090,
+      "headline": "Who's your pick to win the WNBA title? | SB Nation",
+      "metadata_keys": [
+        "apple-itunes-app",
+        "apple-mobile-web-app-title",
+        "bingbot",
+        "description",
+        "fb:app_id",
+        "google-site-verification",
+        "og:description",
+        "og:image",
+        "og:site_name",
+        "og:title",
+        "og:type",
+        "og:url",
+        "parsely-author",
+        "parsely-tags",
+        "parsely-type",
+        "robots",
+        "twitter:card",
+        "twitter:site",
+        "viewport"
+      ],
+      "paragraph_boundaries": {
+        "count": 9,
+        "first": {
+          "present": true,
+          "sha256": "9c45d01d0e362dfb5a48b24fb18fca341227b50ec456ba5296c73b60d77a7bd6",
+          "length": 100
+        },
+        "middle": {
+          "present": true,
+          "sha256": "9bb72dfd058fb355d99ec9599e22c7ac9067fec62c4df93ba9f5f1f450713f2c",
+          "length": 43
+        },
+        "last": {
+          "present": true,
+          "sha256": "db1d8ce7dbd9a563245615b77e79b40e08b1ec806d995d9166b7b2ce190603d6",
+          "length": 47
+        }
+      },
+      "clutter_markers_observed": [
+        "class=\"ad3cho1\"",
+        "class=\"ad3cho2\"",
+        "class=\"duet--ad--native-fan-post hidden vjrp803 _3067u40 _3067u41 _8mve4x2\"",
+        "class=\"duet--ad--native-fan-post hidden vjrp803 _3067u40 _3067u41\"",
+        "class=\"duet--navigation--footer\"",
+        "class=\"duet--navigation--sticky-nav _1fhrsq30\"",
+        "class=\"dynamic-native-ad-fan-post\"",
+        "class=\"sticky-nav-trigger\""
+      ],
+      "retained_outside_repository": true
+    },
+    "parser": {
+      "headline": "Who's your pick to win the WNBA title?",
+      "author_present": false,
+      "date_present": false,
+      "lead_image_present": true,
+      "paragraph_boundaries": {
+        "count": 1,
+        "first": {
+          "present": true,
+          "sha256": "9c45d01d0e362dfb5a48b24fb18fca341227b50ec456ba5296c73b60d77a7bd6",
+          "length": 100
+        },
+        "middle": {
+          "present": true,
+          "sha256": "9c45d01d0e362dfb5a48b24fb18fca341227b50ec456ba5296c73b60d77a7bd6",
+          "length": 100
+        },
+        "last": {
+          "present": true,
+          "sha256": "9c45d01d0e362dfb5a48b24fb18fca341227b50ec456ba5296c73b60d77a7bd6",
+          "length": 100
+        }
+      },
+      "content_length": 108,
+      "clutter_absent": true
+    },
+    "comparison": {
+      "headline_normalized_match": true,
+      "source_has_first_middle_last": true,
+      "parser_has_first_middle_last": true,
+      "actual_clutter_absent": true
+    }
+  },
+  "encoding_contract": {
+    "original_raw_sha256": "542c2956f6442df274f33be002d0cc67b57dfd251c40c9743565bf2badbe9085",
+    "original_bytes": 275090,
+    "declared_encoding": "utf-8",
+    "used_encoding": "utf-8",
+    "decoded_input_sha256": "542c2956f6442df274f33be002d0cc67b57dfd251c40c9743565bf2badbe9085",
+    "transcoded": false,
+    "replacement_errors": false,
+    "probe_input_contract": "migration-probe received the strict UTF-8 decoded string"
+  },
+  "independent_capture_2026_09_19": {
+    "capture": {
+      "attempted_at": "2026-09-19T13:20:30.655027+00:00",
+      "http_status": 200,
+      "final_url": "https://www.sbnation.com/womens-sports/post/mkXpviIcInip",
+      "content_type": "text/html; charset=utf-8",
+      "encoding": "utf-8",
+      "raw_sha256": "98f7ea6d0d146f834486373eff0ec023ba73ffb6c934c0e38c641d7411c3dbe1",
+      "decoded_utf8_sha256": "98f7ea6d0d146f834486373eff0ec023ba73ffb6c934c0e38c641d7411c3dbe1"
+    },
+    "source": {
+      "headline": "Who's your pick to win the WNBA title?",
+      "headline_sha256": "846c5eef6b25e1de2e7f213f9560498694ab803fe6a49e6e006264e543f7b932",
+      "headline_selector": "meta[property=\"og:title\"]",
+      "body_selector": "div.duet--article--dangerously-set-cms-markup",
+      "body_selector_reason": "The semantic CMS-markup block is the fan post's prose, excluding page-layout, reply, rail, and footer content.",
+      "body_kind": "paragraphs",
+      "paragraph_count": 1,
+      "paragraph_sha256": [
+        "9c45d01d0e362dfb5a48b24fb18fca341227b50ec456ba5296c73b60d77a7bd6"
+      ],
+      "paragraph_lengths": [
+        100
+      ]
+    },
+    "parser": {
+      "formats": {
+        "html": {
+          "headline": "Who's your pick to win the WNBA title?",
+          "headline_matches_source": true,
+          "content_sha256": "a5efc2143a7d30eca057f8cae52b70fdad87e8c383e95450f9dc8b2dfbf8f2f2",
+          "content_length": 100,
+          "source_parts_present_anywhere": [
+            true
+          ]
+        },
+        "markdown": {
+          "headline": "Who's your pick to win the WNBA title?",
+          "headline_matches_source": true,
+          "content_sha256": "a5efc2143a7d30eca057f8cae52b70fdad87e8c383e95450f9dc8b2dfbf8f2f2",
+          "content_length": 100,
+          "source_parts_present_anywhere": [
+            true
+          ]
+        },
+        "text": {
+          "headline": "Who's your pick to win the WNBA title?",
+          "headline_matches_source": true,
+          "content_sha256": "a5efc2143a7d30eca057f8cae52b70fdad87e8c383e95450f9dc8b2dfbf8f2f2",
+          "content_length": 100,
+          "source_parts_present_anywhere": [
+            true
+          ]
+        }
+      }
+    }
+  },
+  "fresh_validation_superseded": {
+    "replaced_by": "independent_capture_2026_09_19",
+    "reason": "The prior comparison recorded only source/parser field-presence booleans. It did not establish independently selected source-body retention in parser output.",
+    "historical_capture_preserved": true
+  },
+  "paired_no_fallback_proof": {
+    "artifact": "bin/issue39-cohortD-paired-proof-v2/paired-results.json",
+    "artifact_sha256": "734d69e1f214a08117cf7e1428964be20e5175396f1133fef7e7471aa881b4c9",
+    "result": {
+      "definitions_configured": true,
+      "fallback": false,
+      "content_type": "html",
+      "legacy": {
+        "content_empty": true,
+        "content_length": 0,
+        "extractor_used": "custom:www.sbnation.com",
+        "contains": [
+          false,
+          false
+        ],
+        "excludes": [
+          true,
+          true
+        ]
+      },
+      "current": {
+        "content_empty": false,
+        "content_length": 173,
+        "extractor_used": "custom:www.sbnation.com",
+        "contains": [
+          true,
+          true
+        ],
+        "excludes": [
+          true,
+          true
+        ]
+      },
+      "fixture": "fixtures/SBNationExtractor/SBNationExtractor-synthetic-article.html",
+      "url": "https://www.sbnation.com/issue39/synthetic-article",
+      "current_definition": "bin/issue39-cohortD-paired-proof-v2/current-definitions/SBNationExtractor/www.sbnation.com.yaml",
+      "legacy_definition": "bin/issue39-cohortD-paired-proof-v2/legacy-equivalent-definitions/SBNationExtractor/www.sbnation.com.yaml"
+    },
+    "legacy_equivalent": {
+      "source": "../hermes/bin/issue39-parent-verified/loaded-definitions/www.sbnation.com.yaml",
+      "dead_fields_omitted": "The frozen schema-1 baseline has no runtime-only legacy fields; no dead field was reintroduced."
+    },
+    "scope_note": "This proves the new custom rule repairs this fixture with generic fallback disabled. It does not claim generic fallback was broken on public pages."
+  }
+}

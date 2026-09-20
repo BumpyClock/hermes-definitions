@@ -1,0 +1,18 @@
+schema: 1
+site: "www.itmedia.co.jp"
+hosts: ["www.itmedia.co.jp", "www.atmarkit.co.jp", "techtarget.itmedia.co.jp", "nlab.itmedia.co.jp"]
+metadata:
+  title:
+    - text: "#cmsTitle h1"
+  author:
+    - text: "#byline"
+  date_published:
+    - attribute: {selector: "meta[name=\"article:modified_time\"]", name: "value"}
+  lead_image_url:
+    - attribute: {selector: "meta[name=\"og:image\"]", name: "value"}
+content:
+  groups:
+    - ["#cmsBody"]
+  remove:
+    - "#snsSharebox"
+  default_cleaner: false

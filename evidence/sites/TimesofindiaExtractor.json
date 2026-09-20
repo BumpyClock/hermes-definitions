@@ -1,0 +1,1237 @@
+{
+  "protocol": 1,
+  "id": "TimesofindiaExtractor",
+  "cohort": "selector-string-1",
+  "definition": "definitions/timesofindia.indiatimes.com.yaml",
+  "source_pin": {
+    "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+    "inventory": "inventory/sites/TimesofindiaExtractor.json",
+    "extractor": "internal/extractors/custom/timesofindia_indiatimes_com.go"
+  },
+  "case_paths": [
+    "fixtures/TimesofindiaExtractor/cases.json",
+    "fixtures/TimesofindiaExtractor/current-article-br.html",
+    "fixtures/TimesofindiaExtractor/TimesofindiaExtractor-missing-optional.html",
+    "fixtures/TimesofindiaExtractor/TimesofindiaExtractor-synthetic-article.html"
+  ],
+  "attempts": [
+    {
+      "kind": "homepage",
+      "url": "https://timesofindia.indiatimes.com/",
+      "attempted_at": "2026-09-19T13:06:59.219873+00:00",
+      "status": 200,
+      "final_url": "https://timesofindia.indiatimes.com/us",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 741618,
+      "original_html_sha256": "df776635daa6ea4cb09a2c7e9968cb4726b1473e97cd68458f0eb04267798d4a",
+      "error": null
+    },
+    {
+      "kind": "article-specific",
+      "url": "https://timesofindia.indiatimes.com/india/china-snubs-imran-says-resolve-jk-bilaterally/articleshow/71496416.cms",
+      "attempted_at": "2026-09-19T13:18:05.418651+00:00",
+      "status": 200,
+      "final_url": "https://timesofindia.indiatimes.com/india/china-snubs-imran-says-resolve-jk-bilaterally/articleshow/71496416.cms",
+      "content_type": "text/html",
+      "bytes": 477457,
+      "original_html_sha256": "c64a9f484d0f673e6c87394e741a2c5f1b8cd5e09f60a1e72c7d17a59e673241",
+      "error": null
+    }
+  ],
+  "status": "repaired",
+  "status_reason": "Current-layout selector repair has all-format source proof and a generic-fallback-disabled red/green artifact.",
+  "observations": {
+    "homepage_candidate_links": [
+      "https://timesofindia.indiatimes.com/entertainment/top-rated-movies/telugu/best-movies/2026/2742911",
+      "https://timesofindia.indiatimes.com/entertainment/top-rated-movies/tamil/best-movies/2026/2742916",
+      "https://timesofindia.indiatimes.com/entertainment/top-rated-movies/malayalam/best-movies/2026/12198692",
+      "https://timesofindia.indiatimes.com/entertainment/top-rated-movies/hindi/best-movies/2026/2742919",
+      "https://timesofindia.indiatimes.com/world/us/who-is-karandeep-anand-disneys-newly-appointed-chief-technology-officer/articleshow/134351681.cms"
+    ],
+    "titles": [
+      "Best Telugu Movies of 2026 | Top Rated Telugu Films of 2026 | Top 30 Best Telugu Movies  of 2026 | Etimes",
+      "Select a City",
+      "News",
+      "Movie Reviews",
+      "Haiwaan"
+    ],
+    "substantive_paragraph_hashes": [
+      {
+        "sha256": "d0a7e32476c9cc4ba68d33fe0f056f94343f925a2931bae814f6e49a1ccc4caa",
+        "length": 112
+      },
+      {
+        "sha256": "561c673f618634a7fd76db713b39cdee26fef457730ae4a67483bce99646828a",
+        "length": 146
+      },
+      {
+        "sha256": "65395276cd1b92fa95bbc6e22eaf96ceb4c01d92deb5a09bb93c236c06b5a711",
+        "length": 153
+      }
+    ],
+    "media_element_count": 126,
+    "noise_observations": [
+      {
+        "selector": "section",
+        "source_marker_present": true,
+        "output_marker_present": false
+      },
+      {
+        "selector": "h1",
+        "source_marker_present": true,
+        "output_marker_present": false
+      },
+      {
+        "selector": ".byline",
+        "source_marker_present": true,
+        "output_marker_present": false
+      },
+      {
+        "selector": ".img_cptn",
+        "source_marker_present": true,
+        "output_marker_present": false
+      },
+      {
+        "selector": ".icon_share_wrap",
+        "source_marker_present": true,
+        "output_marker_present": false
+      },
+      {
+        "selector": "ul[itemtype=\"https://schema.org/BreadcrumbList\"]",
+        "source_marker_present": true,
+        "output_marker_present": false
+      }
+    ],
+    "article_specific_candidate": "https://timesofindia.indiatimes.com/india/china-snubs-imran-says-resolve-jk-bilaterally/articleshow/71496416.cms",
+    "article_specific_titles": [
+      "Kashmir issue: China snubs Imran Khan, says resolve Jammu and Kashmir bilaterally | India News - Times of India"
+    ],
+    "article_specific_substantive_paragraph_hashes": [
+      {
+        "sha256": "bfb4ecb2ef378d10c7b1e88576f36e45abadfd32a1f13682adf8c3056a40f18c",
+        "length": 74
+      },
+      {
+        "sha256": "f3f06bbcd3738a2be0d62b3c08abcef47deff5e943c3203b71bc7b60939c221f",
+        "length": 56
+      },
+      {
+        "sha256": "13be00b9e1524644c1023a338fc1cf15d871b9eac7b46f2b702295db894953dc",
+        "length": 48
+      }
+    ],
+    "article_specific_media_element_count": 36
+  },
+  "intentional_output_changes": {
+    "metadata": "Ordered typed title/author/date/image selectors preserve frozen alternatives; Dek/Excerpt are omitted because the legacy custom path does not publish them.",
+    "content": "Ordered groups, removals, default-cleaner state, and simple renames are represented in schema 1.",
+    "fresh_repairs": []
+  },
+  "dead_settings": {
+    "omitted": [
+      "allowMultiple",
+      "format",
+      "timezone",
+      "Extend",
+      "NextPageURL"
+    ],
+    "evidence": "inventory/settings-audit.md",
+    "site_note": "Date or lead-image assertion omitted where frozen selector is composite/ineffective against the prepared document; no unsupported semantics invented.",
+    "consumer_evidence": {
+      "allowMultiple": "Frozen customFieldValue always selects First and firstCustomField returns the first nonempty selector; no active definition relies on multivalue output.",
+      "format_timezone": "Frozen extract_all_fields never reads FieldExtractor.Format or Timezone; parseDate uses fixed layouts, and the baseline differential probe found unchanged results when these settings vary.",
+      "Extend": "Frozen custom extraction constructs fixed public results and the public Result has no extension map; Extend is not consumed.",
+      "NextPageURL": "Frozen extraction does not set pagination and public Result does not expose it; no active pagination consumer exists."
+    }
+  },
+  "tested_engine": {
+    "contract": "hermes-local-definitions-v1",
+    "build_id": "64e66221884dbcff2b8ec9cd2e66ed8d8f6693f0a99d8ba63575d487ba6324ce",
+    "executable_sha256": "e09da3a4bd8e891409fe4602f51e0be532aaeab9f4d82bae4f765cc7b5f86172",
+    "receipt": "../hermes/bin/full-transition-acceptance-candidate-v3/engine.json",
+    "scope": "current canonical fixture conformance; individual public-capture proofs retain their own pinned probe identities"
+  },
+  "bundle": {
+    "version": "cohort37-acceptance-v3",
+    "scope": "pilot",
+    "spec": "evidence/cohorts/37-spec.json",
+    "manifest_sha256": "a297cfdfe5c361a478fddd0e30887cce8dfaa4765fc56e5e0c8c52ede1d50ac7",
+    "archive_sha256": "0ac90a5c384d88216890022edbc344819ce57083b634908014f4f0240398cee0",
+    "case_format_runs": 183,
+    "http_operations": 0,
+    "offline_lookups": 366,
+    "report": "../hermes/bin/cohort37-acceptance-v3/conformance-report.json",
+    "report_sha256": "d92c294f598c865bef843ee0de08118074242bef34fb96298f2210f2932a3d5d"
+  },
+  "source_inventory": "inventory/sites/TimesofindiaExtractor.json",
+  "parser_probe": {
+    "entrypoint": "hermes.New(WithDefinitions).ParseHTML",
+    "url": "https://timesofindia.indiatimes.com/india/china-snubs-imran-says-resolve-jk-bilaterally/articleshow/71496416.cms",
+    "title": "China snubs Imran Khan, says resolve J&K bilaterally",
+    "author_present": true,
+    "date_published": "",
+    "lead_image_present": true,
+    "content_nonempty": true,
+    "content_length": 5102,
+    "content_sha256": "c5cf52fcf0abe3fcc4fcd1e4b8bd26362f8229a14f52498a7769bdee5b489698",
+    "errors": ""
+  },
+  "independent_source_parser": {
+    "source_capture": {
+      "url": "https://timesofindia.indiatimes.com/india/china-snubs-imran-says-resolve-jk-bilaterally/articleshow/71496416.cms",
+      "raw_file": "TimesofindiaExtractor-article-specific.html",
+      "bytes": 477457,
+      "sha256": "c64a9f484d0f673e6c87394e741a2c5f1b8cd5e09f60a1e72c7d17a59e673241",
+      "retained_outside_repository": true,
+      "encoding": {
+        "original_raw_sha256": "c64a9f484d0f673e6c87394e741a2c5f1b8cd5e09f60a1e72c7d17a59e673241",
+        "declared_content_type": "text/html",
+        "decoded_input_encoding": "UTF-8",
+        "decoded_input_sha256": "c64a9f484d0f673e6c87394e741a2c5f1b8cd5e09f60a1e72c7d17a59e673241",
+        "transcoded": false,
+        "decoding_errors": false
+      }
+    },
+    "source_expected": {
+      "title_present": true,
+      "title_sha256": "91d0a9aa28513c5e2ad640966b7b6b6435fc4d6f503511c5274fbff5964ef16c",
+      "author_present": false,
+      "date_present": false,
+      "lead_image_present": true,
+      "paragraphs": {
+        "count": 8,
+        "first": {
+          "present": true,
+          "length": 74,
+          "sha256": "bfb4ecb2ef378d10c7b1e88576f36e45abadfd32a1f13682adf8c3056a40f18c"
+        },
+        "middle": {
+          "present": true,
+          "length": 51,
+          "sha256": "40f9dd00847cd8621fcfc7c74f7b43130efb96fb3ee1291a78fcc2c5de1ae674"
+        },
+        "last": {
+          "present": true,
+          "length": 56,
+          "sha256": "bbc450f88eced3183a2133980ae75c6417e24416180a27a5fbbccec5acff2eff"
+        }
+      }
+    },
+    "parser_observed": {
+      "title_present": true,
+      "title_sha256": "91d0a9aa28513c5e2ad640966b7b6b6435fc4d6f503511c5274fbff5964ef16c",
+      "author_present": true,
+      "date_present": false,
+      "lead_image_present": true,
+      "content_nonempty": true
+    },
+    "source_vs_parser": {
+      "headline_match": true,
+      "metadata_presence_match": {
+        "author": false,
+        "date": true,
+        "lead_image": true
+      },
+      "paragraph_boundaries": {
+        "source": {
+          "count": 8,
+          "first": {
+            "present": true,
+            "length": 74,
+            "sha256": "bfb4ecb2ef378d10c7b1e88576f36e45abadfd32a1f13682adf8c3056a40f18c"
+          },
+          "middle": {
+            "present": true,
+            "length": 51,
+            "sha256": "40f9dd00847cd8621fcfc7c74f7b43130efb96fb3ee1291a78fcc2c5de1ae674"
+          },
+          "last": {
+            "present": true,
+            "length": 56,
+            "sha256": "bbc450f88eced3183a2133980ae75c6417e24416180a27a5fbbccec5acff2eff"
+          }
+        },
+        "parser": {
+          "count": 0,
+          "first": {
+            "present": false
+          },
+          "middle": {
+            "present": false
+          },
+          "last": {
+            "present": false
+          }
+        },
+        "comparison": {
+          "first": {
+            "source_present": true,
+            "parser_present": false,
+            "hash_match": false,
+            "source_length": 74,
+            "parser_length": 0
+          },
+          "middle": {
+            "source_present": true,
+            "parser_present": false,
+            "hash_match": false,
+            "source_length": 51,
+            "parser_length": 0
+          },
+          "last": {
+            "source_present": true,
+            "parser_present": false,
+            "hash_match": false,
+            "source_length": 56,
+            "parser_length": 0
+          }
+        }
+      }
+    },
+    "actual_clutter_absence": [
+      {
+        "selector": "section",
+        "source_marker_present": true,
+        "parser_marker_present": false,
+        "absent_after_parse": true
+      },
+      {
+        "selector": "h1",
+        "source_marker_present": true,
+        "parser_marker_present": false,
+        "absent_after_parse": true
+      },
+      {
+        "selector": "ul[itemtype=\"https://schema.org/BreadcrumbList\"]",
+        "source_marker_present": true,
+        "parser_marker_present": true,
+        "absent_after_parse": false
+      }
+    ]
+  },
+  "stable_rich35_probe": {
+    "binary_sha256": "09386c379f2dac6d3d68f3827a22f2da330077fdd576859831274ae4901fc717",
+    "binary": "bin/full-transition-rich35-probe/migration-probe",
+    "url": "https://timesofindia.indiatimes.com/india/china-snubs-imran-says-resolve-jk-bilaterally/articleshow/71496416.cms",
+    "formats": {
+      "html": {
+        "title_present": true,
+        "title_sha256": "91d0a9aa28513c5e2ad640966b7b6b6435fc4d6f503511c5274fbff5964ef16c",
+        "author_present": true,
+        "date_present": false,
+        "lead_image_present": true,
+        "content_nonempty": true,
+        "content_length": 5050,
+        "content_sha256": "c5cf52fcf0abe3fcc4fcd1e4b8bd26362f8229a14f52498a7769bdee5b489698",
+        "word_count": 574,
+        "paragraph_boundaries": {
+          "count": 0,
+          "first": {
+            "present": false
+          },
+          "middle": {
+            "present": false
+          },
+          "last": {
+            "present": false
+          }
+        }
+      },
+      "markdown": {
+        "title_present": true,
+        "title_sha256": "91d0a9aa28513c5e2ad640966b7b6b6435fc4d6f503511c5274fbff5964ef16c",
+        "author_present": true,
+        "date_present": false,
+        "lead_image_present": true,
+        "content_nonempty": true,
+        "content_length": 4196,
+        "content_sha256": "8ec549247f19eb00ff72e603dbfab129727fc49b5384bd39829f130fb4165883",
+        "word_count": 597
+      },
+      "text": {
+        "title_present": true,
+        "title_sha256": "91d0a9aa28513c5e2ad640966b7b6b6435fc4d6f503511c5274fbff5964ef16c",
+        "author_present": true,
+        "date_present": false,
+        "lead_image_present": true,
+        "content_nonempty": true,
+        "content_length": 3658,
+        "content_sha256": "0adb34086f91613a6e5c8e9ab0d7bee6503cddacf2a9f91bd827385395103803",
+        "word_count": 574
+      }
+    },
+    "source_vs_stable_probe": {
+      "paragraph_boundaries": {
+        "source": {
+          "count": 8,
+          "first": {
+            "present": true,
+            "length": 74,
+            "sha256": "bfb4ecb2ef378d10c7b1e88576f36e45abadfd32a1f13682adf8c3056a40f18c"
+          },
+          "middle": {
+            "present": true,
+            "length": 51,
+            "sha256": "40f9dd00847cd8621fcfc7c74f7b43130efb96fb3ee1291a78fcc2c5de1ae674"
+          },
+          "last": {
+            "present": true,
+            "length": 56,
+            "sha256": "bbc450f88eced3183a2133980ae75c6417e24416180a27a5fbbccec5acff2eff"
+          }
+        },
+        "probe_html": {
+          "count": 0,
+          "first": {
+            "present": false
+          },
+          "middle": {
+            "present": false
+          },
+          "last": {
+            "present": false
+          }
+        },
+        "comparison": {
+          "first": {
+            "source_present": true,
+            "probe_present": false,
+            "hash_match": false,
+            "source_length": 74,
+            "probe_length": 0
+          },
+          "middle": {
+            "source_present": true,
+            "probe_present": false,
+            "hash_match": false,
+            "source_length": 51,
+            "probe_length": 0
+          },
+          "last": {
+            "source_present": true,
+            "probe_present": false,
+            "hash_match": false,
+            "source_length": 56,
+            "probe_length": 0
+          }
+        }
+      },
+      "metadata_presence_match": {
+        "author_present": false,
+        "date_present": true,
+        "lead_image_present": true
+      },
+      "headline_exact_hash_match": true
+    },
+    "input_encoding": {
+      "original_raw_sha256": "c64a9f484d0f673e6c87394e741a2c5f1b8cd5e09f60a1e72c7d17a59e673241",
+      "declared_content_type": "text/html",
+      "decoded_input_encoding": "UTF-8",
+      "decoded_input_sha256": "c64a9f484d0f673e6c87394e741a2c5f1b8cd5e09f60a1e72c7d17a59e673241",
+      "transcoded": false,
+      "decoding_errors": false
+    }
+  },
+  "superseded_2026_09_19": {
+    "reason": "The earlier positional paragraph/hash claim is not acceptance evidence after the corrected independent-oracle review.",
+    "correction": "correction_2026_09_19"
+  },
+  "correction_2026_09_19": {
+    "protocol": 1,
+    "capture_artifact": {
+      "path": "../hermes/bin/issue37-cohortA-correction/toi-article-br-v1.json",
+      "sha256": "fb58305f2518f0ae71474232f4508b7c4e2ea6279d56af92223576ba596d6df7"
+    },
+    "probe": {
+      "binary": "../hermes/bin/full-transition-structured41-probe/migration-probe",
+      "sha256": "e81510f5819e3786ad3e6423c9b3fe521601e5a7440510ea3ed15b47438cba21"
+    },
+    "independent_oracle": {
+      "capture": {
+        "captured_at": "2026-09-19T14:55:51.179780+00:00",
+        "content_type": "text/html",
+        "encoding": {
+          "declared": "utf-8",
+          "declared_by": "html-meta",
+          "decoded_utf8_sha256": "c64a9f484d0f673e6c87394e741a2c5f1b8cd5e09f60a1e72c7d17a59e673241",
+          "strict_decode": true
+        },
+        "final_url": "https://timesofindia.indiatimes.com/india/china-snubs-imran-says-resolve-jk-bilaterally/articleshow/71496416.cms",
+        "http_status": 200,
+        "raw_bytes": 477457,
+        "raw_sha256": "c64a9f484d0f673e6c87394e741a2c5f1b8cd5e09f60a1e72c7d17a59e673241"
+      },
+      "parser": {
+        "errors": [],
+        "formats": {
+          "html": {
+            "author_present": true,
+            "body_segments": [
+              {
+                "contained_anywhere": true,
+                "length": 68,
+                "selector": "direct-text",
+                "source_sha256": "5f6edf04444f99bd473f9f0ddcd7e40ed94efcb30f36314332a3bd048eae658e"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 10,
+                "selector": "a",
+                "source_sha256": "68449a5ccca4ba7743b1f736c27f931814bcc83c771f7237054b19095505b516"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 208,
+                "selector": "direct-text",
+                "source_sha256": "134c362dac9801ad01999cab8dcc36796209e3ee58dd14d4eb79dec25e90c3fe"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 9,
+                "selector": "direct-text",
+                "source_sha256": "56247fb8d8b053bdfce3027f38a4767920ce6a004df2350c0bcdfbf83fe4a984"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 56,
+                "selector": "direct-text",
+                "source_sha256": "b0faf4102882f064e6653e674ab45c51eef6a4c2ff737f57d660b0a794669724"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 143,
+                "selector": "direct-text",
+                "source_sha256": "c0f99e7bd6c9409894edf138ac95169f626b894da29270e82040aad2ba05a986"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 151,
+                "selector": "direct-text",
+                "source_sha256": "09c163c58d29300460be38c2785ac88c80742c1a674b8638c45dbc7e8034d992"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 48,
+                "selector": "direct-text",
+                "source_sha256": "61e22c682bbca65c76a05d5fea74c827ec0be28b2435945d6c06b80349495151"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 10,
+                "selector": "a",
+                "source_sha256": "05236d6c438eecc60196aaa53af2a2e980c53b7a0b2e1c7d49b31d5fdc5eff5d"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 579,
+                "selector": "direct-text",
+                "source_sha256": "530ca09dd1de547888dfa40ce181e3ffb32d6c4bc5f125d734fbbe5654eefcfd"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 654,
+                "selector": "direct-text",
+                "source_sha256": "10f02102b1b7ae268eba80df222c1687a4c6e78e074406c1269c2595e8253939"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 393,
+                "selector": "direct-text",
+                "source_sha256": "a2dbf71dd28eadcb520a32db9e5e8d6c26a4790dbe83875b6452740ad40fa297"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 576,
+                "selector": "direct-text",
+                "source_sha256": "0b4040590d51ce9bd51ba801770c19f5156f886fac0c19df1cdf0294842bb6b1"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 203,
+                "selector": "direct-text",
+                "source_sha256": "53a7b9116e802eab7e4003566b078498d12c37c76dfbdb9a8c17f8981f220562"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 285,
+                "selector": "direct-text",
+                "source_sha256": "eee159030491f1d51cafb4c94d65ea1901b6b9028c06496cef17d9f99d6284c8"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 159,
+                "selector": "direct-text",
+                "source_sha256": "fae25d2024c42e999768d7b132ee07e11a0e4f9726762ba49bc7488767e606af"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 10,
+                "selector": "a",
+                "source_sha256": "37d11b7e81e1dbaf268668f18bb65575eb1a3003124fc9991441fc6a95f75642"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 64,
+                "selector": "direct-text",
+                "source_sha256": "70093610d21420e522c1af3a0acf297a50e7eda7543878ff059f62bd1e0bbd60"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 26,
+                "selector": "a",
+                "source_sha256": "6f413185c38915713b5fd7e761df56e45d1b8e157bf145f6377b7dc159476b79"
+              }
+            ],
+            "clutter": [],
+            "date_published_present": false,
+            "headline_matches_source": true,
+            "headline_sha256": "91d0a9aa28513c5e2ad640966b7b6b6435fc4d6f503511c5274fbff5964ef16c",
+            "lead_image_present": true,
+            "named_body_edges": {
+              "first": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "0adb34086f91613a6e5c8e9ab0d7bee6503cddacf2a9f91bd827385395103803",
+                "source_sha256": "5f6edf04444f99bd473f9f0ddcd7e40ed94efcb30f36314332a3bd048eae658e"
+              },
+              "last": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "0adb34086f91613a6e5c8e9ab0d7bee6503cddacf2a9f91bd827385395103803",
+                "source_sha256": "6f413185c38915713b5fd7e761df56e45d1b8e157bf145f6377b7dc159476b79"
+              },
+              "middle": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "0adb34086f91613a6e5c8e9ab0d7bee6503cddacf2a9f91bd827385395103803",
+                "source_sha256": "530ca09dd1de547888dfa40ce181e3ffb32d6c4bc5f125d734fbbe5654eefcfd"
+              }
+            },
+            "rendered_visible_text_length": 3658,
+            "rendered_visible_text_sha256": "0adb34086f91613a6e5c8e9ab0d7bee6503cddacf2a9f91bd827385395103803",
+            "source_body_exactly_contained": false
+          },
+          "markdown": {
+            "author_present": true,
+            "body_segments": [
+              {
+                "contained_anywhere": true,
+                "length": 68,
+                "selector": "direct-text",
+                "source_sha256": "5f6edf04444f99bd473f9f0ddcd7e40ed94efcb30f36314332a3bd048eae658e"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 10,
+                "selector": "a",
+                "source_sha256": "68449a5ccca4ba7743b1f736c27f931814bcc83c771f7237054b19095505b516"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 208,
+                "selector": "direct-text",
+                "source_sha256": "134c362dac9801ad01999cab8dcc36796209e3ee58dd14d4eb79dec25e90c3fe"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 9,
+                "selector": "direct-text",
+                "source_sha256": "56247fb8d8b053bdfce3027f38a4767920ce6a004df2350c0bcdfbf83fe4a984"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 56,
+                "selector": "direct-text",
+                "source_sha256": "b0faf4102882f064e6653e674ab45c51eef6a4c2ff737f57d660b0a794669724"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 143,
+                "selector": "direct-text",
+                "source_sha256": "c0f99e7bd6c9409894edf138ac95169f626b894da29270e82040aad2ba05a986"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 151,
+                "selector": "direct-text",
+                "source_sha256": "09c163c58d29300460be38c2785ac88c80742c1a674b8638c45dbc7e8034d992"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 48,
+                "selector": "direct-text",
+                "source_sha256": "61e22c682bbca65c76a05d5fea74c827ec0be28b2435945d6c06b80349495151"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 10,
+                "selector": "a",
+                "source_sha256": "05236d6c438eecc60196aaa53af2a2e980c53b7a0b2e1c7d49b31d5fdc5eff5d"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 579,
+                "selector": "direct-text",
+                "source_sha256": "530ca09dd1de547888dfa40ce181e3ffb32d6c4bc5f125d734fbbe5654eefcfd"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 654,
+                "selector": "direct-text",
+                "source_sha256": "10f02102b1b7ae268eba80df222c1687a4c6e78e074406c1269c2595e8253939"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 393,
+                "selector": "direct-text",
+                "source_sha256": "a2dbf71dd28eadcb520a32db9e5e8d6c26a4790dbe83875b6452740ad40fa297"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 576,
+                "selector": "direct-text",
+                "source_sha256": "0b4040590d51ce9bd51ba801770c19f5156f886fac0c19df1cdf0294842bb6b1"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 203,
+                "selector": "direct-text",
+                "source_sha256": "53a7b9116e802eab7e4003566b078498d12c37c76dfbdb9a8c17f8981f220562"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 285,
+                "selector": "direct-text",
+                "source_sha256": "eee159030491f1d51cafb4c94d65ea1901b6b9028c06496cef17d9f99d6284c8"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 159,
+                "selector": "direct-text",
+                "source_sha256": "fae25d2024c42e999768d7b132ee07e11a0e4f9726762ba49bc7488767e606af"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 10,
+                "selector": "a",
+                "source_sha256": "37d11b7e81e1dbaf268668f18bb65575eb1a3003124fc9991441fc6a95f75642"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 64,
+                "selector": "direct-text",
+                "source_sha256": "70093610d21420e522c1af3a0acf297a50e7eda7543878ff059f62bd1e0bbd60"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 26,
+                "selector": "a",
+                "source_sha256": "6f413185c38915713b5fd7e761df56e45d1b8e157bf145f6377b7dc159476b79"
+              }
+            ],
+            "clutter": [],
+            "date_published_present": false,
+            "headline_matches_source": true,
+            "headline_sha256": "91d0a9aa28513c5e2ad640966b7b6b6435fc4d6f503511c5274fbff5964ef16c",
+            "lead_image_present": true,
+            "named_body_edges": {
+              "first": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "f24d589505dc5e727ea1c1e69f3d6dcc9836492aa6670e50598a1ceca1292f8b",
+                "source_sha256": "5f6edf04444f99bd473f9f0ddcd7e40ed94efcb30f36314332a3bd048eae658e"
+              },
+              "last": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "f24d589505dc5e727ea1c1e69f3d6dcc9836492aa6670e50598a1ceca1292f8b",
+                "source_sha256": "6f413185c38915713b5fd7e761df56e45d1b8e157bf145f6377b7dc159476b79"
+              },
+              "middle": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "f24d589505dc5e727ea1c1e69f3d6dcc9836492aa6670e50598a1ceca1292f8b",
+                "source_sha256": "530ca09dd1de547888dfa40ce181e3ffb32d6c4bc5f125d734fbbe5654eefcfd"
+              }
+            },
+            "rendered_visible_text_length": 3742,
+            "rendered_visible_text_sha256": "f24d589505dc5e727ea1c1e69f3d6dcc9836492aa6670e50598a1ceca1292f8b",
+            "source_body_exactly_contained": false
+          },
+          "text": {
+            "author_present": true,
+            "body_segments": [
+              {
+                "contained_anywhere": true,
+                "length": 68,
+                "selector": "direct-text",
+                "source_sha256": "5f6edf04444f99bd473f9f0ddcd7e40ed94efcb30f36314332a3bd048eae658e"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 10,
+                "selector": "a",
+                "source_sha256": "68449a5ccca4ba7743b1f736c27f931814bcc83c771f7237054b19095505b516"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 208,
+                "selector": "direct-text",
+                "source_sha256": "134c362dac9801ad01999cab8dcc36796209e3ee58dd14d4eb79dec25e90c3fe"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 9,
+                "selector": "direct-text",
+                "source_sha256": "56247fb8d8b053bdfce3027f38a4767920ce6a004df2350c0bcdfbf83fe4a984"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 56,
+                "selector": "direct-text",
+                "source_sha256": "b0faf4102882f064e6653e674ab45c51eef6a4c2ff737f57d660b0a794669724"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 143,
+                "selector": "direct-text",
+                "source_sha256": "c0f99e7bd6c9409894edf138ac95169f626b894da29270e82040aad2ba05a986"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 151,
+                "selector": "direct-text",
+                "source_sha256": "09c163c58d29300460be38c2785ac88c80742c1a674b8638c45dbc7e8034d992"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 48,
+                "selector": "direct-text",
+                "source_sha256": "61e22c682bbca65c76a05d5fea74c827ec0be28b2435945d6c06b80349495151"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 10,
+                "selector": "a",
+                "source_sha256": "05236d6c438eecc60196aaa53af2a2e980c53b7a0b2e1c7d49b31d5fdc5eff5d"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 579,
+                "selector": "direct-text",
+                "source_sha256": "530ca09dd1de547888dfa40ce181e3ffb32d6c4bc5f125d734fbbe5654eefcfd"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 654,
+                "selector": "direct-text",
+                "source_sha256": "10f02102b1b7ae268eba80df222c1687a4c6e78e074406c1269c2595e8253939"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 393,
+                "selector": "direct-text",
+                "source_sha256": "a2dbf71dd28eadcb520a32db9e5e8d6c26a4790dbe83875b6452740ad40fa297"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 576,
+                "selector": "direct-text",
+                "source_sha256": "0b4040590d51ce9bd51ba801770c19f5156f886fac0c19df1cdf0294842bb6b1"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 203,
+                "selector": "direct-text",
+                "source_sha256": "53a7b9116e802eab7e4003566b078498d12c37c76dfbdb9a8c17f8981f220562"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 285,
+                "selector": "direct-text",
+                "source_sha256": "eee159030491f1d51cafb4c94d65ea1901b6b9028c06496cef17d9f99d6284c8"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 159,
+                "selector": "direct-text",
+                "source_sha256": "fae25d2024c42e999768d7b132ee07e11a0e4f9726762ba49bc7488767e606af"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 10,
+                "selector": "a",
+                "source_sha256": "37d11b7e81e1dbaf268668f18bb65575eb1a3003124fc9991441fc6a95f75642"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 64,
+                "selector": "direct-text",
+                "source_sha256": "70093610d21420e522c1af3a0acf297a50e7eda7543878ff059f62bd1e0bbd60"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 26,
+                "selector": "a",
+                "source_sha256": "6f413185c38915713b5fd7e761df56e45d1b8e157bf145f6377b7dc159476b79"
+              }
+            ],
+            "clutter": [],
+            "date_published_present": false,
+            "headline_matches_source": true,
+            "headline_sha256": "91d0a9aa28513c5e2ad640966b7b6b6435fc4d6f503511c5274fbff5964ef16c",
+            "lead_image_present": true,
+            "named_body_edges": {
+              "first": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "0adb34086f91613a6e5c8e9ab0d7bee6503cddacf2a9f91bd827385395103803",
+                "source_sha256": "5f6edf04444f99bd473f9f0ddcd7e40ed94efcb30f36314332a3bd048eae658e"
+              },
+              "last": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "0adb34086f91613a6e5c8e9ab0d7bee6503cddacf2a9f91bd827385395103803",
+                "source_sha256": "6f413185c38915713b5fd7e761df56e45d1b8e157bf145f6377b7dc159476b79"
+              },
+              "middle": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "0adb34086f91613a6e5c8e9ab0d7bee6503cddacf2a9f91bd827385395103803",
+                "source_sha256": "530ca09dd1de547888dfa40ce181e3ffb32d6c4bc5f125d734fbbe5654eefcfd"
+              }
+            },
+            "rendered_visible_text_length": 3658,
+            "rendered_visible_text_sha256": "0adb34086f91613a6e5c8e9ab0d7bee6503cddacf2a9f91bd827385395103803",
+            "source_body_exactly_contained": false
+          }
+        }
+      },
+      "source": {
+        "body": {
+          "body_exclusions": [
+            {
+              "reason": "article-adjacent poll or related-card container",
+              "selector": "div.MwN2O"
+            }
+          ],
+          "kind": "semantic-br-chunks",
+          "named_edges": {
+            "first": {
+              "length": 68,
+              "sha256": "5f6edf04444f99bd473f9f0ddcd7e40ed94efcb30f36314332a3bd048eae658e"
+            },
+            "last": {
+              "length": 26,
+              "sha256": "6f413185c38915713b5fd7e761df56e45d1b8e157bf145f6377b7dc159476b79"
+            },
+            "middle": {
+              "length": 579,
+              "sha256": "530ca09dd1de547888dfa40ce181e3ffb32d6c4bc5f125d734fbbe5654eefcfd"
+            }
+          },
+          "normalized_length": 3670,
+          "normalized_sha256": "f14c1962fb5689800bafbe490dc7277c512d6d67b35bb28dfd7b89bf38ef3d82",
+          "root": "div._s30J.clearfix",
+          "segments": [
+            {
+              "length": 68,
+              "selector": "direct-text",
+              "sha256": "5f6edf04444f99bd473f9f0ddcd7e40ed94efcb30f36314332a3bd048eae658e"
+            },
+            {
+              "length": 10,
+              "selector": "a",
+              "sha256": "68449a5ccca4ba7743b1f736c27f931814bcc83c771f7237054b19095505b516"
+            },
+            {
+              "length": 208,
+              "selector": "direct-text",
+              "sha256": "134c362dac9801ad01999cab8dcc36796209e3ee58dd14d4eb79dec25e90c3fe"
+            },
+            {
+              "length": 9,
+              "selector": "direct-text",
+              "sha256": "56247fb8d8b053bdfce3027f38a4767920ce6a004df2350c0bcdfbf83fe4a984"
+            },
+            {
+              "length": 56,
+              "selector": "direct-text",
+              "sha256": "b0faf4102882f064e6653e674ab45c51eef6a4c2ff737f57d660b0a794669724"
+            },
+            {
+              "length": 143,
+              "selector": "direct-text",
+              "sha256": "c0f99e7bd6c9409894edf138ac95169f626b894da29270e82040aad2ba05a986"
+            },
+            {
+              "length": 151,
+              "selector": "direct-text",
+              "sha256": "09c163c58d29300460be38c2785ac88c80742c1a674b8638c45dbc7e8034d992"
+            },
+            {
+              "length": 48,
+              "selector": "direct-text",
+              "sha256": "61e22c682bbca65c76a05d5fea74c827ec0be28b2435945d6c06b80349495151"
+            },
+            {
+              "length": 10,
+              "selector": "a",
+              "sha256": "05236d6c438eecc60196aaa53af2a2e980c53b7a0b2e1c7d49b31d5fdc5eff5d"
+            },
+            {
+              "length": 579,
+              "selector": "direct-text",
+              "sha256": "530ca09dd1de547888dfa40ce181e3ffb32d6c4bc5f125d734fbbe5654eefcfd"
+            },
+            {
+              "length": 654,
+              "selector": "direct-text",
+              "sha256": "10f02102b1b7ae268eba80df222c1687a4c6e78e074406c1269c2595e8253939"
+            },
+            {
+              "length": 393,
+              "selector": "direct-text",
+              "sha256": "a2dbf71dd28eadcb520a32db9e5e8d6c26a4790dbe83875b6452740ad40fa297"
+            },
+            {
+              "length": 576,
+              "selector": "direct-text",
+              "sha256": "0b4040590d51ce9bd51ba801770c19f5156f886fac0c19df1cdf0294842bb6b1"
+            },
+            {
+              "length": 203,
+              "selector": "direct-text",
+              "sha256": "53a7b9116e802eab7e4003566b078498d12c37c76dfbdb9a8c17f8981f220562"
+            },
+            {
+              "length": 285,
+              "selector": "direct-text",
+              "sha256": "eee159030491f1d51cafb4c94d65ea1901b6b9028c06496cef17d9f99d6284c8"
+            },
+            {
+              "length": 159,
+              "selector": "direct-text",
+              "sha256": "fae25d2024c42e999768d7b132ee07e11a0e4f9726762ba49bc7488767e606af"
+            },
+            {
+              "length": 10,
+              "selector": "a",
+              "sha256": "37d11b7e81e1dbaf268668f18bb65575eb1a3003124fc9991441fc6a95f75642"
+            },
+            {
+              "length": 64,
+              "selector": "direct-text",
+              "sha256": "70093610d21420e522c1af3a0acf297a50e7eda7543878ff059f62bd1e0bbd60"
+            },
+            {
+              "length": 26,
+              "selector": "a",
+              "sha256": "6f413185c38915713b5fd7e761df56e45d1b8e157bf145f6377b7dc159476b79"
+            }
+          ]
+        },
+        "body_candidates": [
+          {
+            "paragraph_count": 10,
+            "selector": "div#app",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 8101
+          },
+          {
+            "paragraph_count": 10,
+            "selector": "div.nonAppView.layout_type_2",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 8101
+          },
+          {
+            "paragraph_count": 10,
+            "selector": "div.contentwrapper.clearfix",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 8064
+          },
+          {
+            "paragraph_count": 10,
+            "selector": "div#toi-article-container-71496416.clearfix.rel",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 8064
+          },
+          {
+            "paragraph_count": 10,
+            "selector": "div.NvaTO",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 8064
+          },
+          {
+            "paragraph_count": 10,
+            "selector": "div.cCU6C.innerbody",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 8064
+          },
+          {
+            "paragraph_count": 10,
+            "selector": "div.okf2Z",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 6482
+          },
+          {
+            "paragraph_count": 10,
+            "selector": "div.JuyWl.CpKyX",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 5825
+          },
+          {
+            "paragraph_count": 10,
+            "selector": "div.vSlIC",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 5825
+          },
+          {
+            "paragraph_count": 10,
+            "selector": "div.heightCalc",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 5825
+          },
+          {
+            "paragraph_count": 10,
+            "selector": "div",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 580
+          },
+          {
+            "paragraph_count": 10,
+            "selector": "div.visualstoriesas_wrapper",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 580
+          }
+        ],
+        "clutter": [],
+        "headline_candidates": {
+          "document_h1": {
+            "length": 52,
+            "sha256": "91d0a9aa28513c5e2ad640966b7b6b6435fc4d6f503511c5274fbff5964ef16c"
+          },
+          "document_title": {
+            "length": 111,
+            "sha256": "e8066dca198c25a82b0233b8ac957c695748690f0b7ccaaec66d1b24c19c6fcf"
+          },
+          "og_title": {
+            "length": 111,
+            "sha256": "e8066dca198c25a82b0233b8ac957c695748690f0b7ccaaec66d1b24c19c6fcf"
+          }
+        },
+        "headline_length": 52,
+        "headline_origin": "document h1",
+        "headline_sha256": "91d0a9aa28513c5e2ad640966b7b6b6435fc4d6f503511c5274fbff5964ef16c"
+      }
+    },
+    "metadata_presence": {
+      "source": {
+        "author": false,
+        "date_published": false,
+        "lead_image": true
+      },
+      "rendered_html": {
+        "author": true,
+        "date_published": false,
+        "lead_image": true
+      },
+      "matches": {
+        "author": false,
+        "date_published": true,
+        "lead_image": true
+      }
+    },
+    "content_no_fallback_proof": {
+      "artifact": {
+        "path": "../hermes/bin/issue37-cohortA-content-repairs-v5/results.json",
+        "sha256": "1941e65f5912da41832822e4d66d2e130e4e86a03cc0c05a02e4c22201c956b6"
+      },
+      "result": {
+        "current": {
+          "definitions_configured": true,
+          "fallback": false,
+          "content_empty": false,
+          "contains": [
+            true,
+            true
+          ],
+          "excludes": [
+            true
+          ]
+        },
+        "legacy": {
+          "definitions_configured": true,
+          "fallback": false,
+          "content_empty": true,
+          "contains": [
+            false,
+            false
+          ],
+          "excludes": [
+            true
+          ]
+        }
+      }
+    }
+  },
+  "historical_conformance": {
+    "before_final_cohort_reconciliation": {
+      "tested_engine": {
+        "contract": "hermes-local-definitions-v1",
+        "build_id": "f727851a7ca4123d73ce939f2830f2d9b35f8a8cc2293a94b6547b4b8d4f03b2",
+        "executable_sha256": "9245d570c9396867228f4e68e5f54c6e3e58610f947fa2027b683c40ada6d91c",
+        "receipt": "bin/issue33-current-candidate-final/engine.json"
+      },
+      "bundle": {
+        "version": "cohort37-pilot",
+        "scope": "pilot",
+        "spec": "evidence/cohorts/37-spec.json",
+        "manifest_sha256": "824558ce15a0c653f5545215ef2a61233596913a8990698e12237ce0e9fb69b7",
+        "archive_sha256": "732bc4f2d8018b11d01916897c87eef29fdb3e0ac567c8d0993688a6a675f933",
+        "case_format_runs": 141,
+        "http_operations": 0,
+        "offline_lookups": 282
+      }
+    }
+  }
+}

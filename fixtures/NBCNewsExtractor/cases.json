@@ -1,0 +1,38 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_nbcnews_com.go",
+  "cases": [
+    {
+      "file": "NBCNewsExtractor-missing-optional.html",
+      "seed": "issue37 NBCNewsExtractor missing optional metadata edge case",
+      "url": "https://www.nbcnews.com/issue37/missing-optional",
+      "title": "Synthetic NBCNewsExtractor headline",
+      "exactly_once": [
+        "NBCNewsExtractor primary paragraph.",
+        "NBCNewsExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_NBCNewsExtractor",
+        "OUTSIDE_RELATED_NBCNewsExtractor"
+      ]
+    },
+    {
+      "file": "NBCNewsExtractor-synthetic-article.html",
+      "seed": "issue37 NBCNewsExtractor synthetic article boundary",
+      "url": "https://www.nbcnews.com/issue37/synthetic-article",
+      "title": "Synthetic NBCNewsExtractor headline",
+      "exactly_once": [
+        "NBCNewsExtractor primary paragraph.",
+        "NBCNewsExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_NBCNewsExtractor",
+        "OUTSIDE_RELATED_NBCNewsExtractor"
+      ],
+      "author": "Synthetic NBCNewsExtractor author",
+      "lead_image_url": "https://www.nbcnews.com/assets/NBCNewsExtractor.jpg",
+      "date_published": "2024-03-04"
+    }
+  ]
+}

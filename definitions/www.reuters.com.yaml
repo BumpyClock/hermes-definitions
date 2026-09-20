@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "site": "www.reuters.com",
+  "hosts": [
+    "www.reuters.com"
+  ],
+  "metadata": {
+    "title": [
+      {
+        "text": "h1[data-testid=\"Heading\"]"
+      },
+      {
+        "text": "h1[class*=\"ArticleHeader-headline-\"]"
+      },
+      {
+        "text": "h1.article-headline"
+      }
+    ],
+    "author": [
+      {
+        "text": "[data-testid=\"AuthorName\"]"
+      },
+      {
+        "attribute": {
+          "selector": "meta[name=\"article:author\"]",
+          "name": "value"
+        }
+      },
+      {
+        "attribute": {
+          "selector": "meta[name=\"og:article:author\"]",
+          "name": "value"
+        }
+      },
+      {
+        "text": ".author"
+      }
+    ],
+    "date_published": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"article:published_time\"]",
+          "name": "value"
+        }
+      },
+      {
+        "attribute": {
+          "selector": "meta[name=\"og:article:published_time\"]",
+          "name": "value"
+        }
+      }
+    ],
+    "lead_image_url": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"og:image\"]",
+          "name": "value"
+        }
+      }
+    ]
+  },
+  "content": {
+    "groups": [
+      [
+        "[data-testid=\"ArticleBody\"]"
+      ],
+      [
+        "div.ArticleBodyWrapper"
+      ],
+      [
+        "#article-text"
+      ]
+    ],
+    "remove": [
+      "[data-testid=\"promo-box\"]",
+      "[data-testid=\"ContextWidget\"]",
+      "div[class^=\"ArticleBody-byline-container-\"]",
+      "#article-byline .author"
+    ],
+    "transforms": [
+      {
+        "target": "descendants",
+        "selector": ".article-subtitle",
+        "element.rename": {
+          "tag": "h4"
+        }
+      }
+    ]
+  }
+}

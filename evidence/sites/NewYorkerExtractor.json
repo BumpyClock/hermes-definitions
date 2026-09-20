@@ -1,0 +1,748 @@
+{
+  "protocol": 1,
+  "registry_id": "NewYorkerExtractor",
+  "cohort": "selector-string-3",
+  "cohort_issue": 40,
+  "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "definition": "definitions/www.newyorker.com.yaml",
+  "source_file": "internal/extractors/custom/www_newyorker_com.go",
+  "canonical_domain": "www.newyorker.com",
+  "hosts": [
+    "www.newyorker.com"
+  ],
+  "declared_aliases": [],
+  "alias_semantics": "exact canonical host with reviewed www normalization; no additional aliases declared in frozen inventory",
+  "migrated": {
+    "metadata": [
+      "title",
+      "author",
+      "date_published",
+      "lead_image_url"
+    ],
+    "content_groups": [
+      [
+        ".article__body"
+      ],
+      [
+        "article.article.main-content"
+      ],
+      [
+        "main[class^=\"Layout__content\"]"
+      ]
+    ],
+    "remove": [
+      "footer[class^=\"ArticleFooter__footer\"]",
+      "aside"
+    ],
+    "default_cleaner": true,
+    "tag_renames": {
+      ".caption__credit": {
+        "kind": "string",
+        "target_tag": "figcaption"
+      },
+      ".caption__text": {
+        "kind": "string",
+        "target_tag": "figcaption"
+      }
+    }
+  },
+  "omitted_or_unsupported": [
+    {
+      "setting": "Dek",
+      "value": {
+        "allowMultiple": false,
+        "format": "",
+        "selectors": [
+          {
+            "Attribute": "",
+            "Selector": "div[class^=\"ContentHeaderDek\"]"
+          },
+          {
+            "Attribute": "",
+            "Selector": "div.content-header__dek"
+          },
+          {
+            "Attribute": "",
+            "Selector": "h2[class^=\"ArticleHeader__dek\"]"
+          }
+        ],
+        "timezone": ""
+      },
+      "reason": "Frozen CustomExtractor.Dek is populated in the registry but the custom execution path does not read it; current output uses GenericDekExtractor instead. No site-specific declarative equivalent is claimed; the runtime consumer gap is recorded.",
+      "status": "site-selector-unused-by-current-parser"
+    }
+  ],
+  "offline_cases": [
+    "NewYorkerExtractor-synthetic-article"
+  ],
+  "fresh": {
+    "attempts": [
+      {
+        "requested_at_utc": "2026-09-19T12:10:07.870687+00:00",
+        "status": 200,
+        "final_url": "https://www.newyorker.com/tech/annals-of-technology/hacking-cryptography-and-the-countdown-to-quantum-computing",
+        "redirects": [],
+        "bytes": 882634,
+        "html_sha256": "833164236c4a1822f61371ed03ecc1fec638b7c120a5e2696709ce6e5b0c7693",
+        "content_type": "text/html; charset=utf-8",
+        "error": null
+      }
+    ],
+    "observations": {
+      "titles": [
+        "Hacking, Cryptography, and the Countdown to Quantum Computing | The New Yorker",
+        "Search",
+        "Menu",
+        "Save this story",
+        "Save this story",
+        "Instagram",
+        "Tiktok",
+        "Threads",
+        "X",
+        "Facebook",
+        "LinkedIn",
+        "YouTube"
+      ],
+      "media_element_count": 21,
+      "metadata_names": [
+        "article:author",
+        "article:content_tier",
+        "article:modified_time",
+        "article:opinion",
+        "article:published_time",
+        "article:section",
+        "author",
+        "content-type",
+        "copyright",
+        "description",
+        "fb:app_id",
+        "fb:pages",
+        "google",
+        "google-signin-client_id",
+        "id",
+        "keywords",
+        "msapplication-tap-highlight",
+        "news_keywords",
+        "og:description",
+        "og:image",
+        "og:image:secure_url",
+        "og:locale",
+        "og:site_name",
+        "og:title",
+        "og:type",
+        "og:url",
+        "parsely-metadata",
+        "parsely-post-id",
+        "pinterest:image",
+        "robots",
+        "twitter:card",
+        "twitter:creator",
+        "twitter:description",
+        "twitter:domain",
+        "twitter:image",
+        "twitter:image:src",
+        "twitter:site",
+        "twitter:title",
+        "viewport"
+      ],
+      "noise_class_observations": [
+        "class=\"AdWrapper-fGiLaV iGDxYx BasePageAd-hwVUmA ekbFop ad ad--out-of-page\"",
+        "class=\"AdWrapper-fGiLaV iGDxYx BasePageAd-hwVUmA ekbFop ad ad--outstream\"",
+        "class=\"AdWrapper-fGiLaV iGDxYx BasePageAd-hwVUmA ekbFop ad ad--overlay\"",
+        "class=\"AdWrapper-fGiLaV iGDxYx ad ad--footer should-hold-space\"",
+        "class=\"AdWrapper-fGiLaV iGDxYx ad ad--hero should-hold-space\"",
+        "class=\"AdsSpacer-cDKmWP ljxQEZ\"",
+        "class=\"BaseButton-bcGmUs ButtonWrapper-dPMEWm hEvdJo kmmCpt button button--utility StackedNavigationDrawerToggle-cRxXVn dileSj\"",
+        "class=\"BaseButton-bcGmUs ButtonWrapper-dPMEWm hEvdJo kmmCpt button button--utility StackedNavigationSearch-jDvNPE ohBpD\"",
+        "class=\"BasePageMainFooterFiller-ihhsej jeOdmq page__main-footer-filler\"",
+        "class=\"BasePageNavigationBackgroundFiller-iwwSIR geELrs\"",
+        "class=\"BaseText-fEwdHD ContentHeaderHed-kobZuw hvPGFz ggKExi\"",
+        "class=\"BaseText-fEwdHD ContentHeaderPublishDate-kcslvE gsdIcD edCxm\"",
+        "class=\"BaseText-fEwdHD TagCloudSectionHeader-byWhDi gBsKET kIFOiP\"",
+        "class=\"BaseWrap-sc-SkJtP RowWrapper-efRjVu dZoWtJ dNXSll BasePageSiteFooterRow-efkcBp fVGmuA\"",
+        "class=\"BaseWrap-sc-SkJtP RowWrapper-efRjVu dZoWtJ dNXSll ContentFooterRelated-gScfmk cBCZl\"",
+        "class=\"BylinesWrapper-hmpxZW fjZjfe bylines ContentHeaderBylines-kclYwb fcuTEK\"",
+        "class=\"ConsumerMarketingUnitThemedWrapper-kjbXjp gnOkbl consumer-marketing-unit consumer-marketing-unit--article-footer\"",
+        "class=\"ConsumerMarketingUnitThemedWrapper-kjbXjp gnOkbl consumer-marketing-unit consumer-marketing-unit--cm-footer\"",
+        "class=\"ConsumerMarketingUnitThemedWrapper-kjbXjp gnOkbl consumer-marketing-unit consumer-marketing-unit--mob-nav-cta\"",
+        "class=\"ConsumerMarketingUnitThemedWrapper-kjbXjp gnOkbl consumer-marketing-unit consumer-marketing-unit--nav-cta\""
+      ],
+      "selector_marker_checks": [],
+      "substantive_paragraphs_summary": [
+        {
+          "sha256": "07c48bb44605b1355e16ddf5bf74845f376cbeb70e66f6a160524cb925e829be",
+          "chars": 240,
+          "words": 35
+        },
+        {
+          "sha256": "0c44cd658787697a4a747064e1b3bfceccc9996cab4cf9a7b79d5584798d3ac3",
+          "chars": 240,
+          "words": 33
+        },
+        {
+          "sha256": "0d0745bdd92528e70be181db51e00a0b669e474df392643c63d9446ebf4e27e9",
+          "chars": 240,
+          "words": 39
+        },
+        {
+          "sha256": "632f80594efeb4e44072df4a8a0e738e9832610b6ea3b81e9a1981a6ab144682",
+          "chars": 240,
+          "words": 39
+        },
+        {
+          "sha256": "d582a596636e7bbfbd677ba9869c16796801a1e79595f806bde12d71c5cccd61",
+          "chars": 240,
+          "words": 44
+        },
+        {
+          "sha256": "25e90c917712ed3fd82ea99ae41c4f490d10f789b398896495b665b9ce0f0d69",
+          "chars": 240,
+          "words": 42
+        },
+        {
+          "sha256": "fc6e6676bab8964613b3e951f997786786d94d87f674155baac5edaece4832a1",
+          "chars": 239,
+          "words": 44
+        },
+        {
+          "sha256": "b9c29a6a788801e46f02eadc15500875cf40627fbde5030928fbf4aa48ac430f",
+          "chars": 240,
+          "words": 36
+        }
+      ]
+    },
+    "reviewed_expectations": {
+      "metadata": [
+        "title",
+        "author",
+        "date_published",
+        "lead_image_url"
+      ],
+      "body": [
+        "substantive article paragraphs"
+      ],
+      "media": "lead image URL selector where declared",
+      "noise": [
+        "footer[class^=\"ArticleFooter__footer\"]",
+        "aside"
+      ]
+    },
+    "status": "fresh-validated",
+    "validation_note": "Corrected bounded source-to-output reconciliation: all unique first-group editorial paragraph nodes retain across HTML, Goldmark-rendered Markdown, and escaped-plaintext text.",
+    "yaml_repairs": [],
+    "repair_status": "no selector repair accepted; no safe failing-before/passing-after evidence",
+    "article_link_discovery": {
+      "source": "frozen fixture articleURL/og:url hint or site permalink",
+      "filtering": "article/content permalink only; feeds, static assets, fonts, manifests, navigation, privacy, index and listing URLs excluded",
+      "sample_kind": "representative public article"
+    },
+    "reconciliation": {
+      "manifest": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/files/issue40-four-reconciliation/repro-manifest.json",
+      "corrected_evidence": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/files/issue40-four-reconciliation/corrected-text-evidence.json",
+      "actual_url": "https://www.newyorker.com/tech/annals-of-technology/hacking-cryptography-and-the-countdown-to-quantum-computing",
+      "source_group_selector": ".article__body",
+      "unique_editorial_paragraph_count": 9,
+      "source_edge_sha256": [
+        "2668eec684f4db6d96b12fed3828896286c0730d9e0184bdafa82b382b48350e",
+        "b6910e0f3cb072aca6478b68dc32e7bfc77ed8265dc4405200ed0fef7102eb07",
+        "60db9f921f28211154db344af990bb863f4fb8de581cc0065fb4bc7054a57342",
+        "de99de2c85425527ccaa7540192acd379171f014aa721d12d83ce31a036843bf",
+        "c7697712f604882ec1b2e512b647d285d3b76057dce3adef0b307d760fc4c48d",
+        "f5cff5edf897b0d4d5d62175f6ac43a719b1d6af5272e1f3450f49cc5e97da97",
+        "37822eec7e2f4a26306f46e6dc995fc861d4f7f9c0adeba1e23e49ba32700219",
+        "7fbb2dccd7f58abf8565fc70982b6d101ba8693e45d3f58783c7b297a45c50b4",
+        "46491e09559590c731cf7dc0c2c5a4f32766ad3f318c9048785f2d1452bec12b"
+      ],
+      "formats": {
+        "html": {
+          "all_paragraphs_present": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "markdown": {
+          "all_paragraphs_present": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "text": {
+          "all_paragraphs_present": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "metadata": {
+        "html": {
+          "title": "Hacking, Cryptography, and the Countdown to Quantum Computing",
+          "author": "Alex Hutchinson",
+          "date_published": "2016-09-26T14:04:22Z",
+          "lead_image_url": "https://media.newyorker.com/photos/59097a5e8b51cf59fc4239f5/16:9/w_1280,c_limit/Hutchinson-Quantum-Computing.jpg"
+        },
+        "markdown": {
+          "title": "Hacking, Cryptography, and the Countdown to Quantum Computing",
+          "author": "Alex Hutchinson",
+          "date_published": "2016-09-26T14:04:22Z",
+          "lead_image_url": "https://media.newyorker.com/photos/59097a5e8b51cf59fc4239f5/16:9/w_1280,c_limit/Hutchinson-Quantum-Computing.jpg"
+        },
+        "text": {
+          "title": "Hacking, Cryptography, and the Countdown to Quantum Computing",
+          "author": "Alex Hutchinson",
+          "date_published": "2016-09-26T14:04:22Z",
+          "lead_image_url": "https://media.newyorker.com/photos/59097a5e8b51cf59fc4239f5/16:9/w_1280,c_limit/Hutchinson-Quantum-Computing.jpg"
+        }
+      },
+      "normalizer": "scripts/migration/text_evidence.py::normalized_fragment_text; text output HTML-escaped before normalization",
+      "capture": {
+        "raw_sha256": "833164236c4a1822f61371ed03ecc1fec638b7c120a5e2696709ce6e5b0c7693",
+        "decoded_input_sha256": "833164236c4a1822f61371ed03ecc1fec638b7c120a5e2696709ce6e5b0c7693"
+      }
+    },
+    "historical_probes": {
+      "previously_recorded": [
+        {
+          "superseded": true,
+          "reason": "Prior NNY text flags used BeautifulSoup get_text(\" \", strip=True), which inserts inline spaces, and did not HTML-escape plaintext before normalized_fragment_text. Parent verified the retained capture/output files with the corrected API."
+        }
+      ],
+      "pre_final_review_assertions": {
+        "reviewed_expected": {
+          "headline": "Hacking, Cryptography, and the Countdown to Quantum Computing",
+          "source_metadata": {
+            "source_author_candidates": [
+              "By",
+              "Alex Hutchinson",
+              "September 26, 2016",
+              "Rivka Galchen",
+              "Anthony Lydgate"
+            ],
+            "source_date_candidates": [
+              "2016-09-26T14:04:22.000Z"
+            ],
+            "parser_author": "Alex Hutchinson",
+            "parser_date_published": "2016-09-26T14:04:22Z",
+            "author_matches_source": true,
+            "date_matches_source": true
+          },
+          "body_assertions": {
+            "source_edges": {
+              "first": {
+                "sha256": "c23a771c4fa5bf37f6d7910581aa12e44b28e5e58059c053e9b26335e1aea8cd",
+                "chars": 986,
+                "words": 152
+              },
+              "middle": {
+                "sha256": "20a8da683ed1d057f0d23daebe47ced49a3d5237815fd01660c72409b9608cd2",
+                "chars": 853,
+                "words": 134
+              },
+              "last": {
+                "sha256": "76fcd6c6deadac4088d754d03a15c2ccf5dde94264e8539cd79f62af09d65423",
+                "chars": 354,
+                "words": 58
+              }
+            },
+            "output_presence": {
+              "first": {
+                "source": {
+                  "sha256": "c23a771c4fa5bf37f6d7910581aa12e44b28e5e58059c053e9b26335e1aea8cd",
+                  "chars": 986,
+                  "words": 152
+                },
+                "present_in_output": false
+              },
+              "middle": {
+                "source": {
+                  "sha256": "20a8da683ed1d057f0d23daebe47ced49a3d5237815fd01660c72409b9608cd2",
+                  "chars": 853,
+                  "words": 134
+                },
+                "present_in_output": false
+              },
+              "last": {
+                "source": {
+                  "sha256": "76fcd6c6deadac4088d754d03a15c2ccf5dde94264e8539cd79f62af09d65423",
+                  "chars": 354,
+                  "words": 58
+                },
+                "present_in_output": false
+              }
+            },
+            "substantive_output_count": 9
+          },
+          "noise_assertions": [
+            {
+              "selector": "footer[class^=\"ArticleFooter__footer\"]",
+              "source_present": true,
+              "output_present": false,
+              "expected_absent": true
+            },
+            {
+              "selector": "aside",
+              "source_present": true,
+              "output_present": false,
+              "expected_absent": true
+            }
+          ],
+          "finding": "independent source-markup versus parser-output comparison; publisher body prose retained only as hashes/lengths"
+        },
+        "source_output_comparison": {
+          "source_html_sha256": "833164236c4a1822f61371ed03ecc1fec638b7c120a5e2696709ce6e5b0c7693",
+          "source_html_bytes": 882634,
+          "headline": {
+            "source_markup": {
+              "sha256": "3ee70d318b99a9a0bf6c50c76fdf5a03717eaa0ae77d166c5678351c34e77c2e",
+              "chars": 61,
+              "value": "Hacking, Cryptography, and the Countdown to Quantum Computing"
+            },
+            "parser_output": {
+              "sha256": "3ee70d318b99a9a0bf6c50c76fdf5a03717eaa0ae77d166c5678351c34e77c2e",
+              "chars": 61,
+              "value": "Hacking, Cryptography, and the Countdown to Quantum Computing"
+            },
+            "output_matches_source": true
+          },
+          "body": {
+            "source_substantive_count": 10,
+            "source_edges": {
+              "first": {
+                "sha256": "c23a771c4fa5bf37f6d7910581aa12e44b28e5e58059c053e9b26335e1aea8cd",
+                "chars": 986,
+                "words": 152
+              },
+              "middle": {
+                "sha256": "20a8da683ed1d057f0d23daebe47ced49a3d5237815fd01660c72409b9608cd2",
+                "chars": 853,
+                "words": 134
+              },
+              "last": {
+                "sha256": "76fcd6c6deadac4088d754d03a15c2ccf5dde94264e8539cd79f62af09d65423",
+                "chars": 354,
+                "words": 58
+              }
+            },
+            "output_substantive_count": 9,
+            "output_edges": {
+              "first": {
+                "sha256": "c23a771c4fa5bf37f6d7910581aa12e44b28e5e58059c053e9b26335e1aea8cd",
+                "chars": 986,
+                "words": 152
+              },
+              "middle": {
+                "sha256": "e093965ecaabf2c7caac234c90e8e1c70a9bf04902d62c88662a85e7eb3412d1",
+                "chars": 734,
+                "words": 122
+              },
+              "last": {
+                "sha256": "46491e09559590c731cf7dc0c2c5a4f32766ad3f318c9048785f2d1452bec12b",
+                "chars": 1423,
+                "words": 227
+              }
+            },
+            "source_edge_presence_in_output": {
+              "first": {
+                "source": {
+                  "sha256": "c23a771c4fa5bf37f6d7910581aa12e44b28e5e58059c053e9b26335e1aea8cd",
+                  "chars": 986,
+                  "words": 152
+                },
+                "present_in_output": false
+              },
+              "middle": {
+                "source": {
+                  "sha256": "20a8da683ed1d057f0d23daebe47ced49a3d5237815fd01660c72409b9608cd2",
+                  "chars": 853,
+                  "words": 134
+                },
+                "present_in_output": false
+              },
+              "last": {
+                "source": {
+                  "sha256": "76fcd6c6deadac4088d754d03a15c2ccf5dde94264e8539cd79f62af09d65423",
+                  "chars": 354,
+                  "words": 58
+                },
+                "present_in_output": false
+              }
+            }
+          },
+          "noise": {
+            "configured_removals": [
+              {
+                "selector": "footer[class^=\"ArticleFooter__footer\"]",
+                "source_present": true,
+                "output_present": false,
+                "expected_absent": true
+              },
+              {
+                "selector": "aside",
+                "source_present": true,
+                "output_present": false,
+                "expected_absent": true
+              }
+            ],
+            "generic_clutter_class_count": {
+              "source": 207,
+              "output": 1
+            }
+          },
+          "findings": {
+            "headline_present": true,
+            "substantive_body_present": true,
+            "known_configured_noise_absent": true
+          },
+          "metadata": {
+            "source_author_candidates": [
+              "By",
+              "Alex Hutchinson",
+              "September 26, 2016",
+              "Rivka Galchen",
+              "Anthony Lydgate"
+            ],
+            "source_date_candidates": [
+              "2016-09-26T14:04:22.000Z"
+            ],
+            "parser_author": "Alex Hutchinson",
+            "parser_date_published": "2016-09-26T14:04:22Z",
+            "author_matches_source": true,
+            "date_matches_source": true
+          }
+        },
+        "parser_evaluation": {
+          "parser": "bin/hermes",
+          "definitions": "bin/issue40-cohortC-candidate/loaded-definitions",
+          "url": "https://www.newyorker.com/tech/annals-of-technology/hacking-cryptography-and-the-countdown-to-quantum-computing",
+          "validation_scope": "real parser evaluation of obtained public article; content retained only as hashes/counts",
+          "exit_code": 0,
+          "stderr": "",
+          "parsed": true,
+          "result": {
+            "url": "https://www.newyorker.com/tech/annals-of-technology/hacking-cryptography-and-the-countdown-to-quantum-computing",
+            "title": "Hacking, Cryptography, and the Countdown to Quantum Computing",
+            "author": "Alex Hutchinson",
+            "date_published": "2016-09-26T14:04:22Z",
+            "lead_image_url": "https://media.newyorker.com/photos/59097a5e8b51cf59fc4239f5/16:9/w_1280,c_limit/Hutchinson-Quantum-Computing.jpg",
+            "word_count": 1486
+          },
+          "content_observation": {
+            "html_sha256": "4a41946cae8b233ac202aedc7e46be5d06fe3b1a40d633e6af4e39c0cccb5585",
+            "text_sha256": "e70294dbf967b3d16fe793d8cbac5a7821ed6dcf39a0a79ec02a60946e1506c7",
+            "html_chars": 11936,
+            "text_chars": 9374,
+            "word_count": 1503
+          },
+          "final_candidate": {
+            "exit_code": 0,
+            "parsed": true,
+            "result": {
+              "title": "Hacking, Cryptography, and the Countdown to Quantum Computing",
+              "author": "Alex Hutchinson",
+              "date_published": "2016-09-26T14:04:22Z",
+              "lead_image_url": "https://media.newyorker.com/photos/59097a5e8b51cf59fc4239f5/16:9/w_1280,c_limit/Hutchinson-Quantum-Computing.jpg"
+            },
+            "content": {
+              "html_sha256": "4a41946cae8b233ac202aedc7e46be5d06fe3b1a40d633e6af4e39c0cccb5585",
+              "text_sha256": "e70294dbf967b3d16fe793d8cbac5a7821ed6dcf39a0a79ec02a60946e1506c7",
+              "html_chars": 11936,
+              "text_chars": 9374,
+              "word_count": 1503
+            },
+            "archive_sha256": "8da04b8731d5ded52d56246712f6ebfa8c1b271cc3341e2548b345749597fc12"
+          }
+        }
+      },
+      "metadata_before_active_date_capture": {
+        "path": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/files/issue40-four-reconciliation/metadata-proof-corrected.json",
+        "source": {
+          "title": "Hacking, Cryptography, and the Countdown to Quantum Computing",
+          "author": "Alex Hutchinson",
+          "date_raw": "2016-09-26T14:04:22-04:00",
+          "date_iso": "2016-09-26",
+          "image": "https://media.newyorker.com/photos/59097a5e8b51cf59fc4239f5/16:9/w_1280,c_limit/Hutchinson-Quantum-Computing.jpg",
+          "selectors": {
+            "title": "h1[data-testid=\"ContentHeaderHed\"]",
+            "author": "meta[property=\"article:author\"]",
+            "date": "time[data-testid=\"ContentHeaderPublishDate\"]@datetime",
+            "image": "meta[property=\"og:image\"]"
+          },
+          "value_sha256": {
+            "title": "3ee70d318b99a9a0bf6c50c76fdf5a03717eaa0ae77d166c5678351c34e77c2e",
+            "author": "cdac34bc53f29a5cc32ac03bc82a023c444092645ff59a6c8c888478587e1ef5",
+            "date_raw": "cca33fb4e0124a9f004fbb70eb4828197b394de9717dd1934b3917d183d8c4a8",
+            "date_iso": "13144c319969bf5fed5c7c5ab519d7919ef0bcce353a32e75fd1d97184c891e4",
+            "image": "b4b0f5402397dca3258c03b481927c9f164f0f816b515c988e2e6813d4373be9"
+          }
+        },
+        "result": {
+          "title": "Hacking, Cryptography, and the Countdown to Quantum Computing",
+          "author": "Alex Hutchinson",
+          "date_published": "2016-09-26T14:04:22Z",
+          "lead_image_url": "https://media.newyorker.com/photos/59097a5e8b51cf59fc4239f5/16:9/w_1280,c_limit/Hutchinson-Quantum-Computing.jpg",
+          "value_sha256": {
+            "title": "3ee70d318b99a9a0bf6c50c76fdf5a03717eaa0ae77d166c5678351c34e77c2e",
+            "author": "cdac34bc53f29a5cc32ac03bc82a023c444092645ff59a6c8c888478587e1ef5",
+            "date_published": "611b77846793b98ca3a2e26b698e3e433f5f5374616212fefc10fa2c734295fb",
+            "lead_image_url": "b4b0f5402397dca3258c03b481927c9f164f0f816b515c988e2e6813d4373be9"
+          }
+        },
+        "comparison": {
+          "title_equal": true,
+          "author_equal": true,
+          "date_equal": true,
+          "image_equal": true
+        },
+        "input": {
+          "actual_url": "https://www.newyorker.com/tech/annals-of-technology/hacking-cryptography-and-the-countdown-to-quantum-computing",
+          "site_id": "www.newyorker.com",
+          "source_group_selector": ".article__body",
+          "selected_root_count": 4,
+          "editorial_paragraph_count": 9,
+          "raw_html": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/files/issue40-four-reconciliation/captures/NewYorkerExtractor.raw.html",
+          "decoded_html": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/files/issue40-four-reconciliation/captures/NewYorkerExtractor.decoded-utf8.html",
+          "raw_sha256": "833164236c4a1822f61371ed03ecc1fec638b7c120a5e2696709ce6e5b0c7693",
+          "decoded_input_sha256": "833164236c4a1822f61371ed03ecc1fec638b7c120a5e2696709ce6e5b0c7693",
+          "declared_encoding": "utf-8",
+          "source_edge_sha256": [
+            "c23a771c4fa5bf37f6d7910581aa12e44b28e5e58059c053e9b26335e1aea8cd",
+            "e093965ecaabf2c7caac234c90e8e1c70a9bf04902d62c88662a85e7eb3412d1",
+            "46491e09559590c731cf7dc0c2c5a4f32766ad3f318c9048785f2d1452bec12b"
+          ],
+          "formats": {
+            "html": [
+              true,
+              true,
+              true
+            ],
+            "markdown": [
+              true,
+              true,
+              true
+            ],
+            "text": [
+              false,
+              false,
+              true
+            ]
+          },
+          "outputs": {
+            "html": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/files/issue40-four-reconciliation/outputs/NewYorkerExtractor.html",
+            "markdown": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/files/issue40-four-reconciliation/outputs/NewYorkerExtractor.markdown",
+            "text": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/files/issue40-four-reconciliation/outputs/NewYorkerExtractor.text"
+          },
+          "goldmark_html": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/files/issue40-four-reconciliation/outputs/NewYorkerExtractor.markdown.goldmark.html",
+          "yaml_sha256": "ae7edb7e3a289d9e1fc23bd29678cb8828294ff8c05bc1a76dfbbae80a12e2f2"
+        }
+      }
+    },
+    "authoritative_evidence": "fresh.reconciliation",
+    "metadata_proof": {
+      "artifact": "../hermes/bin/parent-cohort40-metadata-v4/proof.json",
+      "artifact_sha256": "5b2820fed3e02efa2a3d68e5d8d6c7761311f1283d8e2c20e3d79a282887813a",
+      "probe_sha256": "62a56f9f6a122df4ca1f66d457e37eaf80dbb78bc3d627a0b02590a5ca0f0530",
+      "definition_sha256": "ae7edb7e3a289d9e1fc23bd29678cb8828294ff8c05bc1a76dfbbae80a12e2f2",
+      "decoded_input_sha256": "833164236c4a1822f61371ed03ecc1fec638b7c120a5e2696709ce6e5b0c7693",
+      "actual_url": "https://www.newyorker.com/tech/annals-of-technology/hacking-cryptography-and-the-countdown-to-quantum-computing",
+      "source": {
+        "title_selector": "h1[data-testid=\"ContentHeaderHed\"]",
+        "title_sha256": "3ee70d318b99a9a0bf6c50c76fdf5a03717eaa0ae77d166c5678351c34e77c2e",
+        "author_selector": "meta[property=\"article:author\"]",
+        "author_sha256": "cdac34bc53f29a5cc32ac03bc82a023c444092645ff59a6c8c888478587e1ef5",
+        "image_selector": "meta[property=\"og:image\"]",
+        "resolved_image": "https://media.newyorker.com/photos/59097a5e8b51cf59fc4239f5/16:9/w_1280,c_limit/Hutchinson-Quantum-Computing.jpg",
+        "date_selector": "meta[property=\"article:published_time\"]",
+        "date_raw": "2016-09-26T14:04:22.000Z",
+        "date_iso": "2016-09-26T14:04:22+00:00",
+        "date_note": {
+          "precedence": "The explicit publisher publication meta value retains priority over conflicting visible-time markup.",
+          "visible_time": "2016-09-26T14:04:22-04:00"
+        },
+        "paragraph_sha256": [
+          "2668eec684f4db6d96b12fed3828896286c0730d9e0184bdafa82b382b48350e",
+          "b6910e0f3cb072aca6478b68dc32e7bfc77ed8265dc4405200ed0fef7102eb07",
+          "60db9f921f28211154db344af990bb863f4fb8de581cc0065fb4bc7054a57342",
+          "de99de2c85425527ccaa7540192acd379171f014aa721d12d83ce31a036843bf",
+          "c7697712f604882ec1b2e512b647d285d3b76057dce3adef0b307d760fc4c48d",
+          "f5cff5edf897b0d4d5d62175f6ac43a719b1d6af5272e1f3450f49cc5e97da97",
+          "37822eec7e2f4a26306f46e6dc995fc861d4f7f9c0adeba1e23e49ba32700219",
+          "7fbb2dccd7f58abf8565fc70982b6d101ba8693e45d3f58783c7b297a45c50b4",
+          "46491e09559590c731cf7dc0c2c5a4f32766ad3f318c9048785f2d1452bec12b"
+        ]
+      },
+      "formats": {
+        "html": {
+          "checks": {
+            "definition_bound": true,
+            "title": true,
+            "author": true,
+            "date": true,
+            "image": true,
+            "all_paragraphs": true
+          },
+          "date_published": "2016-09-26T14:04:22Z",
+          "title_sha256": "3ee70d318b99a9a0bf6c50c76fdf5a03717eaa0ae77d166c5678351c34e77c2e",
+          "author_sha256": "cdac34bc53f29a5cc32ac03bc82a023c444092645ff59a6c8c888478587e1ef5",
+          "content_sha256": "4a41946cae8b233ac202aedc7e46be5d06fe3b1a40d633e6af4e39c0cccb5585",
+          "paragraphs_retained": 9
+        },
+        "markdown": {
+          "checks": {
+            "definition_bound": true,
+            "title": true,
+            "author": true,
+            "date": true,
+            "image": true,
+            "all_paragraphs": true
+          },
+          "date_published": "2016-09-26T14:04:22Z",
+          "title_sha256": "3ee70d318b99a9a0bf6c50c76fdf5a03717eaa0ae77d166c5678351c34e77c2e",
+          "author_sha256": "cdac34bc53f29a5cc32ac03bc82a023c444092645ff59a6c8c888478587e1ef5",
+          "content_sha256": "8dfd1295d9dc75731270bcedb4c9fe6b14a89ec96dbf49916067ed7a4f888980",
+          "paragraphs_retained": 9
+        },
+        "text": {
+          "checks": {
+            "definition_bound": true,
+            "title": true,
+            "author": true,
+            "date": true,
+            "image": true,
+            "all_paragraphs": true
+          },
+          "date_published": "2016-09-26T14:04:22Z",
+          "title_sha256": "3ee70d318b99a9a0bf6c50c76fdf5a03717eaa0ae77d166c5678351c34e77c2e",
+          "author_sha256": "cdac34bc53f29a5cc32ac03bc82a023c444092645ff59a6c8c888478587e1ef5",
+          "content_sha256": "94be1b00c575db4f6842f577de63e900d238481ae5731475ca15618b4bb7840e",
+          "paragraphs_retained": 9
+        }
+      }
+    }
+  },
+  "consumer_audit": {
+    "CustomExtractor.Dek": "not consumed by custom path; generic GenericDekExtractor supplies current Dek behavior",
+    "CustomExtractor.Excerpt": "not consumed by custom path; Excerpt is derived from content",
+    "CustomExtractor.Extend": "no current consumer or public Result field; known unused"
+  },
+  "status": "fresh-validated"
+}

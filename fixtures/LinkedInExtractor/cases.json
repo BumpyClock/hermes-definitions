@@ -1,0 +1,49 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_linkedin_com.go",
+  "cases": [
+    {
+      "file": "LinkedInExtractor-synthetic-article.html",
+      "seed": "issue40 LinkedInExtractor selector-string-3 synthetic article boundary",
+      "url": "https://www.linkedin.com/issue40/synthetic-article",
+      "title": "Synthetic LinkedInExtractor headline",
+      "exactly_once": [
+        "Main article paragraph one.",
+        "Main article paragraph two."
+      ],
+      "exclude": [
+        "Noise marker entity-image"
+      ],
+      "author": "Ada Reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.linkedin.com/assets/LinkedInExtractor.jpg"
+    },
+    {
+      "file": "LinkedInExtractor-fallback-selector.html",
+      "seed": "issue40 LinkedInExtractor fresh-selector fallback regression",
+      "url": "https://www.linkedin.com/issue40/fallback-selector",
+      "title": "Fallback LinkedIn headline",
+      "exactly_once": [
+        "Fallback LinkedInExtractor paragraph one.",
+        "Fallback LinkedInExtractor paragraph two."
+      ],
+      "exclude": [
+        "Fallback noise 0"
+      ],
+      "author": "Fallback Reporter",
+      "lead_image_url": "https://www.linkedin.com/fallback.jpg"
+    },
+    {
+      "file": "LinkedInExtractor-current-article-main.html",
+      "seed": "issue40 current article-main content selector with fallback disabled",
+      "url": "https://www.linkedin.com/pulse/current-article-main",
+      "title": "Current LinkedIn headline",
+      "author": "Current Reporter",
+      "date_published": "2016-12-19",
+      "exactly_once": ["Current LinkedIn paragraph one.", "Current LinkedIn paragraph two.", "Current LinkedIn paragraph three."],
+      "exclude": ["OUTSIDE_LINKEDIN_NAVIGATION", "OUTSIDE_LINKEDIN_RECOMMENDATIONS"],
+      "lead_image_url": "https://www.linkedin.com/current.jpg"
+    }
+  ]
+}

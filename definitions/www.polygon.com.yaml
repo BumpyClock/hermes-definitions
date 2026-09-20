@@ -1,0 +1,19 @@
+schema: 1
+site: www.polygon.com
+hosts: [www.polygon.com]
+metadata:
+  title: [{text: h1.article-header-title}, {text: 'h1[class*="article"]'}, {text: h1}, {attribute: {selector: 'meta[name="og:title"]', name: value}}, {attribute: {selector: 'meta[name="twitter:title"]', name: value}}]
+  author: [{text: .article-author}, {text: .meta_txt.article-author}, {text: '.w-author-name .article-author'}, {attribute: {selector: 'meta[name="author"]', name: value}}, {attribute: {selector: 'meta[name="article:author"]', name: value}}]
+  date_published: [{attribute: {selector: 'meta[name="article:published_time"]', name: value}}, {attribute: {selector: 'meta[name="og:published_time"]', name: value}}, {text: .article-date}, {text: .meta_txt.article-date}]
+  lead_image_url: [{attribute: {selector: 'meta[name="og:image"]', name: value}}, {attribute: {selector: 'meta[name="twitter:image"]', name: value}}]
+content:
+  groups: [[article], ['#article-body'], [.article-body], ['article.w-article .article-body'], ['main .w-article'], [.entry-content], [.post-content]]
+  transforms:
+    - target: descendants
+      selector: noscript
+      noscript.recover:
+        source: {self: true}
+        target: {self: true}
+        position: replace
+  remove: ['.w-directory-warning', 'nav.article-directory-sidenav', '.sidenav-level', '.sidenav-item', '.directory-warning', 'a.directory-warning', '.article-footer-nav', '.pagination-nav', '.article-nav', '[class*="ad-"]', '[id*="ad-"]', '.advertisement', '.promo', '.social-share', '.share-buttons', '.w-sharing-copy', '.follow-container', '.w-follow-btn', '.w-like-btn', '.option-btn', '.btn-fab', '.disqus-load-btn', '.w-related-content', '.related-articles', '.newsletter-signup', '.email-signup', '.comments-section', '.comment-form', '#disqus_thread', '.article-comments', '[class*="trending"]', '[class*="popular"]', '[id*="trending"]', '[id*="popular"]', '.w-login', '.valnet-login', '.w-valnet-login', '[id*="login"]', '.article-header-bg', '.thread-option', '.fab-label', script, style, 'img.c-dynamic-image']
+  default_cleaner: true

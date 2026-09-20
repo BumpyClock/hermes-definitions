@@ -1,0 +1,24 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/pastebin_com.go",
+  "cases": [
+    {
+      "file": "PastebinExtractor-synthetic-article.html",
+      "seed": "issue39 PastebinExtractor selector-string-4 synthetic article boundary",
+      "url": "https://pastebin.com/issue39/synthetic-article",
+      "title": "Synthetic PastebinExtractor headline",
+      "exactly_once": [
+        "PastebinExtractor primary paragraph.",
+        "PastebinExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_PastebinExtractor",
+        "DO_NOT_INCLUDE_PastebinExtractor"
+      ],
+      "author": "Ada Reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://pastebin.com/assets/PastebinExtractor.jpg"
+    }
+  ]
+}

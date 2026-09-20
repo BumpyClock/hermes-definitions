@@ -1,0 +1,19 @@
+schema: 1
+site: www.si.com
+hosts: [www.si.com]
+metadata:
+  title: [{text: h1}, {text: h1.headline}]
+  author: [{attribute: {selector: 'meta[name="author"]', name: value}}]
+  date_published: [{attribute: {selector: 'meta[name="published"]', name: value}}]
+  lead_image_url: [{attribute: {selector: 'meta[name="og:image"]', name: value}}]
+content:
+  groups: [[article], [.m-detail--body], [p, .marquee_large_2x, '.component.image']]
+  transforms:
+    - target: descendants
+      selector: noscript
+      noscript.recover:
+        source: {self: true}
+        target: {self: true}
+        position: replace
+  remove: [.inline-thumb, .primary-message, .description, .instructions]
+  default_cleaner: true

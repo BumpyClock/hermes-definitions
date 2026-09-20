@@ -1,0 +1,30 @@
+{
+  "synthetic": true,
+  "source_commit": "d1db16178411f5a7f3b508047e37a2a216acb709",
+  "source_file": "BumpyClock/hermes/internal/extractors/custom/www_apartmenttherapy_com.go",
+  "cases": [
+    {
+      "file": "lazy-picture.html",
+      "seed": "Original synthetic Apartment Therapy data-props media case",
+      "url": "https://www.apartmenttherapy.com/synthetic/lazy-picture",
+      "title": "Synthetic Apartment Therapy report",
+      "author": "Ada Reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.apartmenttherapy.com/images/lead.jpg",
+      "exactly_once": ["Opening Apartment Therapy report.", "Closing Apartment Therapy report."],
+      "contains": ["https://www.apartmenttherapy.com/images/structured.jpg"],
+      "exclude": ["data-render-react-id", "javascript:"]
+    },
+    {
+      "file": "optional-lazy-picture.html",
+      "seed": "Original synthetic Apartment Therapy optional malformed and missing lazy-picture data",
+      "url": "https://www.apartmenttherapy.com/synthetic/optional-lazy-picture",
+      "title": "Synthetic Apartment Therapy optional report",
+      "author": "Ada Reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.apartmenttherapy.com/images/lead.jpg",
+      "exactly_once": ["Opening optional Apartment Therapy report.", "Closing optional Apartment Therapy report."],
+      "exclude": ["fabricated-media-slot", "javascript:"]
+    }
+  ]
+}

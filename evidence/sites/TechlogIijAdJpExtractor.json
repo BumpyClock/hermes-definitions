@@ -1,0 +1,743 @@
+{
+  "protocol": 1,
+  "id": "TechlogIijAdJpExtractor",
+  "cohort": "selector-string-1",
+  "definition": "definitions/techlog.iij.ad.jp.yaml",
+  "source_pin": {
+    "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+    "inventory": "inventory/sites/TechlogIijAdJpExtractor.json",
+    "extractor": "internal/extractors/custom/techlog_iij_ad_jp.go"
+  },
+  "case_paths": [
+    "fixtures/TechlogIijAdJpExtractor/cases.json",
+    "fixtures/TechlogIijAdJpExtractor/TechlogIijAdJpExtractor-missing-optional.html",
+    "fixtures/TechlogIijAdJpExtractor/TechlogIijAdJpExtractor-synthetic-article.html"
+  ],
+  "attempts": [
+    {
+      "kind": "homepage",
+      "url": "https://techlog.iij.ad.jp/",
+      "attempted_at": "2026-09-19T13:06:57.123657+00:00",
+      "status": 200,
+      "final_url": "https://techlog.iij.ad.jp/",
+      "content_type": "text/html",
+      "bytes": 95392,
+      "original_html_sha256": "b4a27fd7e64cf8573bdfbb456d78cafd9c6ea5f2843eed856f12e57e2ce43b0d",
+      "error": null
+    },
+    {
+      "kind": "article-specific",
+      "url": "https://techlog.iij.ad.jp/archives/2562",
+      "attempted_at": "2026-09-19T13:18:04.405185+00:00",
+      "status": 200,
+      "final_url": "https://techlog.iij.ad.jp/archives/2562/",
+      "content_type": "text/html",
+      "bytes": 38039,
+      "original_html_sha256": "ea0f3a65497a992d4d6edd10e0a53244ca86dd3ffbfae7250249c047387f0fa1",
+      "error": null
+    }
+  ],
+  "status": "fresh-validated",
+  "status_reason": "The actual hostname selects the intended YAML definition; independently selected article paragraphs and source headline/byline/date/image values pass in HTML, rendered Markdown and text. Timestamp instants and relative image URLs are compared after their documented normalization. Earlier source-oracle failures are historical.",
+  "observations": {
+    "homepage_candidate_links": [
+      "https://techlog.iij.ad.jp/contents/iijmio-meeting",
+      "https://techlog.iij.ad.jp/contents/iijmio-ios",
+      "https://techlog.iij.ad.jp/archives/iijnews181",
+      "https://techlog.iij.ad.jp/archives/iijnews180",
+      "https://techlog.iij.ad.jp/archives/iijnews179"
+    ],
+    "titles": [
+      "\u3066\u304f\u308d\u3050: IIJmio meeting ARCHIVE",
+      "\u3066\u304f\u308d\u3050",
+      "IIJ\u306e\u30a8\u30f3\u30b8\u30cb\u30a2\u306b\u3088\u308b\u516c\u5f0fblog (\u3066\u304f\u308d\u3050=tech\u30fbblog)",
+      "Main menu",
+      "IIJmio meeting ARCHIVE"
+    ],
+    "substantive_paragraph_hashes": [
+      {
+        "sha256": "f9a894c1e07a7ff0656a2849d13f0e83e5b29e3ba36e03b953769933b36b4a51",
+        "length": 202
+      },
+      {
+        "sha256": "77c7f91c1f9df3d97bbce7b7734469c325edecc137bdcd632bd1b12960fc16c7",
+        "length": 142
+      },
+      {
+        "sha256": "e79d77d798be23ec383844360320e76119f8c3ba8098404eb2f13d0487c9683e",
+        "length": 47
+      }
+    ],
+    "media_element_count": 2,
+    "noise_observations": [
+      {
+        "note": "No declared removal selector marker was present in the fetched article source; substantive body was still present."
+      }
+    ],
+    "article_specific_candidate": "https://techlog.iij.ad.jp/archives/2562",
+    "article_specific_titles": [
+      "\u3066\u304f\u308d\u3050: 2019\u5e74\u306e\u30b9\u30de\u30db\u30fbDNS\u30d5\u30a3\u30eb\u30bf\u30ea\u30f3\u30b0\u30fb\u30b9\u30de\u30db\u653f\u7b56 (IIJmio meeting 23\u8cc7\u6599\u516c\u958b)"
+    ],
+    "article_specific_substantive_paragraph_hashes": [
+      {
+        "sha256": "902878ad76b3aec4eb5f09a5021afb62908e845e5ea82bd986fc548f65fc5e20",
+        "length": 87
+      },
+      {
+        "sha256": "fcc9b272562f9f233448139dead633d3fc5c29b2c2727a087cbb56a6fdb71bb9",
+        "length": 75
+      },
+      {
+        "sha256": "6038a02daaef50c92127f3a690ff6b698ce6088e375a2512226aed7840282426",
+        "length": 150
+      }
+    ],
+    "article_specific_media_element_count": 2
+  },
+  "intentional_output_changes": {
+    "metadata": "Ordered typed title/author/date/image selectors preserve frozen alternatives; Dek/Excerpt are omitted because the legacy custom path does not publish them.",
+    "content": "Ordered groups, removals, default-cleaner state, and simple renames are represented in schema 1.",
+    "fresh_repairs": []
+  },
+  "dead_settings": {
+    "omitted": [
+      "allowMultiple",
+      "format",
+      "timezone",
+      "Extend",
+      "NextPageURL"
+    ],
+    "evidence": "inventory/settings-audit.md",
+    "consumer_evidence": {
+      "allowMultiple": "Frozen customFieldValue always selects First and firstCustomField returns the first nonempty selector; no active definition relies on multivalue output.",
+      "format_timezone": "Frozen extract_all_fields never reads FieldExtractor.Format or Timezone; parseDate uses fixed layouts, and the baseline differential probe found unchanged results when these settings vary.",
+      "Extend": "Frozen custom extraction constructs fixed public results and the public Result has no extension map; Extend is not consumed.",
+      "NextPageURL": "Frozen extraction does not set pagination and public Result does not expose it; no active pagination consumer exists."
+    }
+  },
+  "tested_engine": {
+    "contract": "hermes-local-definitions-v1",
+    "build_id": "64e66221884dbcff2b8ec9cd2e66ed8d8f6693f0a99d8ba63575d487ba6324ce",
+    "executable_sha256": "e09da3a4bd8e891409fe4602f51e0be532aaeab9f4d82bae4f765cc7b5f86172",
+    "receipt": "../hermes/bin/full-transition-acceptance-candidate-v3/engine.json",
+    "scope": "current canonical fixture conformance; individual public-capture proofs retain their own pinned probe identities"
+  },
+  "bundle": {
+    "version": "cohort37-acceptance-v3",
+    "scope": "pilot",
+    "spec": "evidence/cohorts/37-spec.json",
+    "manifest_sha256": "a297cfdfe5c361a478fddd0e30887cce8dfaa4765fc56e5e0c8c52ede1d50ac7",
+    "archive_sha256": "0ac90a5c384d88216890022edbc344819ce57083b634908014f4f0240398cee0",
+    "case_format_runs": 183,
+    "http_operations": 0,
+    "offline_lookups": 366,
+    "report": "../hermes/bin/cohort37-acceptance-v3/conformance-report.json",
+    "report_sha256": "d92c294f598c865bef843ee0de08118074242bef34fb96298f2210f2932a3d5d"
+  },
+  "source_inventory": "inventory/sites/TechlogIijAdJpExtractor.json",
+  "parser_probe": {
+    "entrypoint": "hermes.New(WithDefinitions).ParseHTML",
+    "url": "https://techlog.iij.ad.jp/archives/2562",
+    "title": "2019\u5e74\u306e\u30b9\u30de\u30db\u30fbDNS\u30d5\u30a3\u30eb\u30bf\u30ea\u30f3\u30b0\u30fb\u30b9\u30de\u30db\u653f\u7b56 (IIJmio meeting 23\u8cc7\u6599\u516c\u958b)",
+    "author_present": true,
+    "date_published": "2019-04-13",
+    "lead_image_present": true,
+    "content_nonempty": true,
+    "content_length": 4926,
+    "content_sha256": "70fd73a84321da2edc4b5a721f14f83dd4aa6d551baf39d27caae04ff63dfa24",
+    "errors": "",
+    "evidence_status": "historical; superseded by final_acceptance"
+  },
+  "independent_source_parser": {
+    "source_capture": {
+      "url": "https://techlog.iij.ad.jp/archives/2562",
+      "raw_file": "TechlogIijAdJpExtractor-article-specific.html",
+      "bytes": 38039,
+      "sha256": "ea0f3a65497a992d4d6edd10e0a53244ca86dd3ffbfae7250249c047387f0fa1",
+      "retained_outside_repository": true,
+      "encoding": {
+        "original_raw_sha256": "ea0f3a65497a992d4d6edd10e0a53244ca86dd3ffbfae7250249c047387f0fa1",
+        "declared_content_type": "text/html",
+        "decoded_input_encoding": "UTF-8",
+        "decoded_input_sha256": "ea0f3a65497a992d4d6edd10e0a53244ca86dd3ffbfae7250249c047387f0fa1",
+        "transcoded": false,
+        "decoding_errors": false
+      }
+    },
+    "source_expected": {
+      "title_present": true,
+      "title_sha256": "8a1004d24b25c65f44598b58db3ebbd9feaed5e911349063e55c432e26e349dc",
+      "author_present": false,
+      "date_present": true,
+      "lead_image_present": true,
+      "paragraphs": {
+        "count": 8,
+        "first": {
+          "present": true,
+          "length": 85,
+          "sha256": "268dc58fc89a1f70e4e01ee9eea733bf5fe40f9993b0c6ba2a2a71c7b1478d36"
+        },
+        "middle": {
+          "present": true,
+          "length": 70,
+          "sha256": "641f9eee1abfe8cf512fae70fc7092a8f7deb51d45890fe73347f208ab972d94"
+        },
+        "last": {
+          "present": true,
+          "length": 247,
+          "sha256": "b250cc7aa892dff7c5fd02ea6b8b43d20c5e729b682858260d9d0be5871f3fa3"
+        }
+      }
+    },
+    "parser_observed": {
+      "title_present": true,
+      "title_sha256": "37e76d44afad8efab862a47357ea332d138714ff15dc21d86f0c55e5e44b1145",
+      "author_present": true,
+      "date_present": true,
+      "lead_image_present": true,
+      "content_nonempty": true
+    },
+    "source_vs_parser": {
+      "headline_match": false,
+      "metadata_presence_match": {
+        "author": false,
+        "date": true,
+        "lead_image": true
+      },
+      "paragraph_boundaries": {
+        "source": {
+          "count": 8,
+          "first": {
+            "present": true,
+            "length": 85,
+            "sha256": "268dc58fc89a1f70e4e01ee9eea733bf5fe40f9993b0c6ba2a2a71c7b1478d36"
+          },
+          "middle": {
+            "present": true,
+            "length": 70,
+            "sha256": "641f9eee1abfe8cf512fae70fc7092a8f7deb51d45890fe73347f208ab972d94"
+          },
+          "last": {
+            "present": true,
+            "length": 247,
+            "sha256": "b250cc7aa892dff7c5fd02ea6b8b43d20c5e729b682858260d9d0be5871f3fa3"
+          }
+        },
+        "parser": {
+          "count": 3,
+          "first": {
+            "present": true,
+            "length": 85,
+            "sha256": "268dc58fc89a1f70e4e01ee9eea733bf5fe40f9993b0c6ba2a2a71c7b1478d36"
+          },
+          "middle": {
+            "present": true,
+            "length": 75,
+            "sha256": "fcc9b272562f9f233448139dead633d3fc5c29b2c2727a087cbb56a6fdb71bb9"
+          },
+          "last": {
+            "present": true,
+            "length": 146,
+            "sha256": "85d86258825b925b8dc4d09b120fd4b9701a443665e8ea047712f20759827268"
+          }
+        },
+        "comparison": {
+          "first": {
+            "source_present": true,
+            "parser_present": true,
+            "hash_match": true,
+            "source_length": 85,
+            "parser_length": 85
+          },
+          "middle": {
+            "source_present": true,
+            "parser_present": true,
+            "hash_match": false,
+            "source_length": 70,
+            "parser_length": 75
+          },
+          "last": {
+            "source_present": true,
+            "parser_present": true,
+            "hash_match": false,
+            "source_length": 247,
+            "parser_length": 146
+          }
+        }
+      }
+    },
+    "actual_clutter_absence": [],
+    "evidence_status": "historical; superseded by final_acceptance"
+  },
+  "stable_rich35_probe": {
+    "binary_sha256": "09386c379f2dac6d3d68f3827a22f2da330077fdd576859831274ae4901fc717",
+    "binary": "bin/full-transition-rich35-probe/migration-probe",
+    "url": "https://techlog.iij.ad.jp/archives/2562",
+    "formats": {
+      "html": {
+        "title_present": true,
+        "title_sha256": "37e76d44afad8efab862a47357ea332d138714ff15dc21d86f0c55e5e44b1145",
+        "author_present": true,
+        "date_present": true,
+        "lead_image_present": true,
+        "content_nonempty": true,
+        "content_length": 3606,
+        "content_sha256": "70fd73a84321da2edc4b5a721f14f83dd4aa6d551baf39d27caae04ff63dfa24",
+        "word_count": 137,
+        "paragraph_boundaries": {
+          "count": 3,
+          "first": {
+            "present": true,
+            "length": 85,
+            "sha256": "268dc58fc89a1f70e4e01ee9eea733bf5fe40f9993b0c6ba2a2a71c7b1478d36"
+          },
+          "middle": {
+            "present": true,
+            "length": 75,
+            "sha256": "fcc9b272562f9f233448139dead633d3fc5c29b2c2727a087cbb56a6fdb71bb9"
+          },
+          "last": {
+            "present": true,
+            "length": 146,
+            "sha256": "85d86258825b925b8dc4d09b120fd4b9701a443665e8ea047712f20759827268"
+          }
+        }
+      },
+      "markdown": {
+        "title_present": true,
+        "title_sha256": "37e76d44afad8efab862a47357ea332d138714ff15dc21d86f0c55e5e44b1145",
+        "author_present": true,
+        "date_present": true,
+        "lead_image_present": true,
+        "content_nonempty": true,
+        "content_length": 2614,
+        "content_sha256": "af9328d081d01b45cc329957b80f2135f0623ace72726e6b3a10d27981c2edcc",
+        "word_count": 156
+      },
+      "text": {
+        "title_present": true,
+        "title_sha256": "37e76d44afad8efab862a47357ea332d138714ff15dc21d86f0c55e5e44b1145",
+        "author_present": true,
+        "date_present": true,
+        "lead_image_present": true,
+        "content_nonempty": true,
+        "content_length": 1456,
+        "content_sha256": "36243ab3385d65292c4f61086670a72eef675393b188fe64a3a9cd435c5d35d0",
+        "word_count": 137
+      }
+    },
+    "source_vs_stable_probe": {
+      "paragraph_boundaries": {
+        "source": {
+          "count": 8,
+          "first": {
+            "present": true,
+            "length": 85,
+            "sha256": "268dc58fc89a1f70e4e01ee9eea733bf5fe40f9993b0c6ba2a2a71c7b1478d36"
+          },
+          "middle": {
+            "present": true,
+            "length": 70,
+            "sha256": "641f9eee1abfe8cf512fae70fc7092a8f7deb51d45890fe73347f208ab972d94"
+          },
+          "last": {
+            "present": true,
+            "length": 247,
+            "sha256": "b250cc7aa892dff7c5fd02ea6b8b43d20c5e729b682858260d9d0be5871f3fa3"
+          }
+        },
+        "probe_html": {
+          "count": 3,
+          "first": {
+            "present": true,
+            "length": 85,
+            "sha256": "268dc58fc89a1f70e4e01ee9eea733bf5fe40f9993b0c6ba2a2a71c7b1478d36"
+          },
+          "middle": {
+            "present": true,
+            "length": 75,
+            "sha256": "fcc9b272562f9f233448139dead633d3fc5c29b2c2727a087cbb56a6fdb71bb9"
+          },
+          "last": {
+            "present": true,
+            "length": 146,
+            "sha256": "85d86258825b925b8dc4d09b120fd4b9701a443665e8ea047712f20759827268"
+          }
+        },
+        "comparison": {
+          "first": {
+            "source_present": true,
+            "probe_present": true,
+            "hash_match": true,
+            "source_length": 85,
+            "probe_length": 85
+          },
+          "middle": {
+            "source_present": true,
+            "probe_present": true,
+            "hash_match": false,
+            "source_length": 70,
+            "probe_length": 75
+          },
+          "last": {
+            "source_present": true,
+            "probe_present": true,
+            "hash_match": false,
+            "source_length": 247,
+            "probe_length": 146
+          }
+        }
+      },
+      "metadata_presence_match": {
+        "author_present": false,
+        "date_present": true,
+        "lead_image_present": true
+      },
+      "headline_exact_hash_match": false
+    },
+    "input_encoding": {
+      "original_raw_sha256": "ea0f3a65497a992d4d6edd10e0a53244ca86dd3ffbfae7250249c047387f0fa1",
+      "declared_content_type": "text/html",
+      "decoded_input_encoding": "UTF-8",
+      "decoded_input_sha256": "ea0f3a65497a992d4d6edd10e0a53244ca86dd3ffbfae7250249c047387f0fa1",
+      "transcoded": false,
+      "decoding_errors": false
+    },
+    "evidence_status": "historical; superseded by final_acceptance"
+  },
+  "superseded_2026_09_19": {
+    "reason": "The earlier positional paragraph/hash claim is not acceptance evidence after the corrected independent-oracle review.",
+    "correction": "correction_2026_09_19"
+  },
+  "correction_2026_09_19": {
+    "protocol": 1,
+    "capture_artifact": {
+      "path": "../hermes/bin/issue37-cohortA-correction/capture-report-v2.json",
+      "sha256": "e6d9d23d68ea6d1e24c4cc48078cd7c3c33ee7f5fa5b6965652bb7d0baca5d10"
+    },
+    "probe": {
+      "binary": "../hermes/bin/full-transition-structured41-probe/migration-probe",
+      "sha256": "e64c98838ebfde3e9be59de048eec7e41f19e46406b3e097d3ded964ebb179ac"
+    },
+    "independent_oracle": {
+      "capture": {
+        "captured_at": "2026-09-19T13:43:28.591924+00:00",
+        "content_type": "text/html",
+        "encoding": {
+          "declared": "UTF-8",
+          "declared_by": "html-meta",
+          "decoded_utf8_sha256": "ea0f3a65497a992d4d6edd10e0a53244ca86dd3ffbfae7250249c047387f0fa1",
+          "strict_decode": true
+        },
+        "final_url": "https://techlog.iij.ad.jp/archives/2562/",
+        "http_status": 200,
+        "raw_bytes": 38039,
+        "raw_sha256": "ea0f3a65497a992d4d6edd10e0a53244ca86dd3ffbfae7250249c047387f0fa1"
+      },
+      "parser": {
+        "errors": [],
+        "formats": {
+          "html": {
+            "clutter": [],
+            "headline_matches_source": true,
+            "headline_sha256": "37e76d44afad8efab862a47357ea332d138714ff15dc21d86f0c55e5e44b1145",
+            "named_body_edges": {
+              "first": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "e1067232f33e8be24279eab7e937fbaa18cf81a3a1449e1f2a45bda7b4d46ad4",
+                "source_sha256": "75258ff73f4e93cceb712dce34ac2ae9ef03272863065f2ab6f0a5e04c722356"
+              },
+              "last": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "e1067232f33e8be24279eab7e937fbaa18cf81a3a1449e1f2a45bda7b4d46ad4",
+                "source_sha256": "85d86258825b925b8dc4d09b120fd4b9701a443665e8ea047712f20759827268"
+              },
+              "middle": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "e1067232f33e8be24279eab7e937fbaa18cf81a3a1449e1f2a45bda7b4d46ad4",
+                "source_sha256": "fcc9b272562f9f233448139dead633d3fc5c29b2c2727a087cbb56a6fdb71bb9"
+              }
+            },
+            "rendered_visible_text_length": 1456,
+            "rendered_visible_text_sha256": "e1067232f33e8be24279eab7e937fbaa18cf81a3a1449e1f2a45bda7b4d46ad4",
+            "source_body_exactly_contained": false
+          },
+          "markdown": {
+            "clutter": [],
+            "headline_matches_source": true,
+            "headline_sha256": "37e76d44afad8efab862a47357ea332d138714ff15dc21d86f0c55e5e44b1145",
+            "named_body_edges": {
+              "first": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "be71cc3a840734c6c302714d5bcaadb59b309aa5bb72b0ce51186a4dce163646",
+                "source_sha256": "75258ff73f4e93cceb712dce34ac2ae9ef03272863065f2ab6f0a5e04c722356"
+              },
+              "last": {
+                "contained_anywhere": false,
+                "rendered_visible_text_sha256": "be71cc3a840734c6c302714d5bcaadb59b309aa5bb72b0ce51186a4dce163646",
+                "source_sha256": "85d86258825b925b8dc4d09b120fd4b9701a443665e8ea047712f20759827268"
+              },
+              "middle": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "be71cc3a840734c6c302714d5bcaadb59b309aa5bb72b0ce51186a4dce163646",
+                "source_sha256": "fcc9b272562f9f233448139dead633d3fc5c29b2c2727a087cbb56a6fdb71bb9"
+              }
+            },
+            "rendered_visible_text_length": 1459,
+            "rendered_visible_text_sha256": "be71cc3a840734c6c302714d5bcaadb59b309aa5bb72b0ce51186a4dce163646",
+            "source_body_exactly_contained": false
+          },
+          "text": {
+            "clutter": [],
+            "headline_matches_source": true,
+            "headline_sha256": "37e76d44afad8efab862a47357ea332d138714ff15dc21d86f0c55e5e44b1145",
+            "named_body_edges": {
+              "first": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "e1067232f33e8be24279eab7e937fbaa18cf81a3a1449e1f2a45bda7b4d46ad4",
+                "source_sha256": "75258ff73f4e93cceb712dce34ac2ae9ef03272863065f2ab6f0a5e04c722356"
+              },
+              "last": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "e1067232f33e8be24279eab7e937fbaa18cf81a3a1449e1f2a45bda7b4d46ad4",
+                "source_sha256": "85d86258825b925b8dc4d09b120fd4b9701a443665e8ea047712f20759827268"
+              },
+              "middle": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "e1067232f33e8be24279eab7e937fbaa18cf81a3a1449e1f2a45bda7b4d46ad4",
+                "source_sha256": "fcc9b272562f9f233448139dead633d3fc5c29b2c2727a087cbb56a6fdb71bb9"
+              }
+            },
+            "rendered_visible_text_length": 1456,
+            "rendered_visible_text_sha256": "e1067232f33e8be24279eab7e937fbaa18cf81a3a1449e1f2a45bda7b4d46ad4",
+            "source_body_exactly_contained": false
+          }
+        }
+      },
+      "source": {
+        "body": {
+          "body_exclusions": [],
+          "kind": "semantic-paragraphs",
+          "named_edges": {
+            "first": {
+              "length": 26,
+              "sha256": "75258ff73f4e93cceb712dce34ac2ae9ef03272863065f2ab6f0a5e04c722356"
+            },
+            "last": {
+              "length": 146,
+              "sha256": "85d86258825b925b8dc4d09b120fd4b9701a443665e8ea047712f20759827268"
+            },
+            "middle": {
+              "length": 75,
+              "sha256": "fcc9b272562f9f233448139dead633d3fc5c29b2c2727a087cbb56a6fdb71bb9"
+            }
+          },
+          "normalized_length": 335,
+          "normalized_sha256": "505f88830db230f79e5c7c88c2a5ae452a23067dbc2cad50588efd0b0185e63d",
+          "root": "article#post-2562.post-2562.post.type-post.status-publish.format-standard.hentry.category-iijmio.category-8.category-35.category-12",
+          "segments": [
+            {
+              "length": 26,
+              "selector": "p",
+              "sha256": "75258ff73f4e93cceb712dce34ac2ae9ef03272863065f2ab6f0a5e04c722356"
+            },
+            {
+              "length": 85,
+              "selector": "p",
+              "sha256": "268dc58fc89a1f70e4e01ee9eea733bf5fe40f9993b0c6ba2a2a71c7b1478d36"
+            },
+            {
+              "length": 75,
+              "selector": "p",
+              "sha256": "fcc9b272562f9f233448139dead633d3fc5c29b2c2727a087cbb56a6fdb71bb9"
+            },
+            {
+              "length": 146,
+              "selector": "p",
+              "sha256": "85d86258825b925b8dc4d09b120fd4b9701a443665e8ea047712f20759827268"
+            }
+          ]
+        },
+        "clutter": [],
+        "headline_length": 50,
+        "headline_origin": "article h1",
+        "headline_sha256": "37e76d44afad8efab862a47357ea332d138714ff15dc21d86f0c55e5e44b1145"
+      }
+    },
+    "metadata_presence": {
+      "source": {
+        "author": false,
+        "date_published": true,
+        "lead_image": true
+      },
+      "rendered_html": {
+        "author": true,
+        "date_published": true,
+        "lead_image": true
+      },
+      "matches": {
+        "author": false,
+        "date_published": true,
+        "lead_image": true
+      }
+    },
+    "evidence_status": "historical; superseded by final_acceptance"
+  },
+  "final_acceptance": {
+    "capture": {
+      "captured_at": "2026-09-19T14:50:02.951897+00:00",
+      "content_type": "text/html",
+      "encoding": {
+        "declared": "UTF-8",
+        "declared_by": "html-meta",
+        "decoded_utf8_sha256": "ea0f3a65497a992d4d6edd10e0a53244ca86dd3ffbfae7250249c047387f0fa1",
+        "strict_decode": true
+      },
+      "final_url": "https://techlog.iij.ad.jp/archives/2562/",
+      "http_status": 200,
+      "raw_bytes": 38039,
+      "raw_sha256": "ea0f3a65497a992d4d6edd10e0a53244ca86dd3ffbfae7250249c047387f0fa1",
+      "retained_decoded_path": "../hermes/bin/issue37-cohortA-correction/retained-markdown-v1/TechlogIijAdJpExtractor-ea0f3a65497a992d4d6edd10e0a53244ca86dd3ffbfae7250249c047387f0fa1.utf8.html"
+    },
+    "definition": "definitions/techlog.iij.ad.jp.yaml",
+    "definition_sha256": "99372a1b88847f8ccc20740f1544a82e2391833b494316b997b832e248fb0ac5",
+    "source": {
+      "root": "div.entry-content",
+      "exclusions_by_role": [
+        "nonvisible script/style/template text",
+        "site author/social controls outside the article region"
+      ],
+      "title": {
+        "length": 50,
+        "sha256": "37e76d44afad8efab862a47357ea332d138714ff15dc21d86f0c55e5e44b1145"
+      },
+      "author": {
+        "length": 6,
+        "sha256": "15f18d561ab7284ddb528aee561c3484c1b9d1f65f46241b3c58d01effa68999"
+      },
+      "date_published": "2019-04-13T16:08:44+09:00",
+      "lead_image_url": "https://techlog.iij.ad.jp/images/og-icon.png",
+      "segments": [
+        {
+          "length": 26,
+          "sha256": "75258ff73f4e93cceb712dce34ac2ae9ef03272863065f2ab6f0a5e04c722356"
+        },
+        {
+          "length": 85,
+          "sha256": "268dc58fc89a1f70e4e01ee9eea733bf5fe40f9993b0c6ba2a2a71c7b1478d36"
+        },
+        {
+          "length": 75,
+          "sha256": "fcc9b272562f9f233448139dead633d3fc5c29b2c2727a087cbb56a6fdb71bb9"
+        },
+        {
+          "length": 146,
+          "sha256": "85d86258825b925b8dc4d09b120fd4b9701a443665e8ea047712f20759827268"
+        }
+      ],
+      "lead_image_source": "/images/og-icon.png",
+      "clutter_markers": []
+    },
+    "formats": {
+      "html": {
+        "checks": {
+          "definition_bound": true,
+          "title": true,
+          "author": true,
+          "date_published": true,
+          "lead_image_url": true,
+          "body_segments": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "clutter_absent": [],
+          "cover": true
+        },
+        "content_sha256": "70fd73a84321da2edc4b5a721f14f83dd4aa6d551baf39d27caae04ff63dfa24",
+        "visible_text": {
+          "length": 1456,
+          "sha256": "e1067232f33e8be24279eab7e937fbaa18cf81a3a1449e1f2a45bda7b4d46ad4"
+        },
+        "matched_segments": 4,
+        "segment_count": 4
+      },
+      "markdown": {
+        "checks": {
+          "definition_bound": true,
+          "title": true,
+          "author": true,
+          "date_published": true,
+          "lead_image_url": true,
+          "body_segments": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "clutter_absent": [],
+          "cover": true
+        },
+        "content_sha256": "af9328d081d01b45cc329957b80f2135f0623ace72726e6b3a10d27981c2edcc",
+        "visible_text": {
+          "length": 1456,
+          "sha256": "e1067232f33e8be24279eab7e937fbaa18cf81a3a1449e1f2a45bda7b4d46ad4"
+        },
+        "matched_segments": 4,
+        "segment_count": 4
+      },
+      "text": {
+        "checks": {
+          "definition_bound": true,
+          "title": true,
+          "author": true,
+          "date_published": true,
+          "lead_image_url": true,
+          "body_segments": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "clutter_absent": [],
+          "cover": true
+        },
+        "content_sha256": "36243ab3385d65292c4f61086670a72eef675393b188fe64a3a9cd435c5d35d0",
+        "visible_text": {
+          "length": 1456,
+          "sha256": "e1067232f33e8be24279eab7e937fbaa18cf81a3a1449e1f2a45bda7b4d46ad4"
+        },
+        "matched_segments": 4,
+        "segment_count": 4
+      }
+    },
+    "status": "fresh-validated",
+    "artifact": "../hermes/bin/cohort37-parent-raw-tech-v2/proof.json",
+    "artifact_sha256": "eefda707ef74859a7fc735818eb4f7d2c0e0903b75a9dc57ab1a32642d2612f5",
+    "probe_sha256": "4d6dd1ec744710e7b0dc7d17405ef1039e040220c0716983300e258c8ea36d0a",
+    "normalizer_sha256": "9ae1c43595f9593fd8f547173cdc062d15b01d2c8bb268e42d8dbf6b3e146287",
+    "markdown_renderer_sha256": "280987c220bc8a3cbe788a1c634d2d31926ad78114e27d506d8429375b11c7e0",
+    "all_checks_passed": true
+  },
+  "historical_conformance": {
+    "before_final_cohort_reconciliation": {
+      "tested_engine": {
+        "contract": "hermes-local-definitions-v1",
+        "build_id": "f727851a7ca4123d73ce939f2830f2d9b35f8a8cc2293a94b6547b4b8d4f03b2",
+        "executable_sha256": "9245d570c9396867228f4e68e5f54c6e3e58610f947fa2027b683c40ada6d91c",
+        "receipt": "bin/issue33-current-candidate-final/engine.json"
+      },
+      "bundle": {
+        "version": "cohort37-pilot",
+        "scope": "pilot",
+        "spec": "evidence/cohorts/37-spec.json",
+        "manifest_sha256": "824558ce15a0c653f5545215ef2a61233596913a8990698e12237ce0e9fb69b7",
+        "archive_sha256": "732bc4f2d8018b11d01916897c87eef29fdb3e0ac567c8d0993688a6a675f933",
+        "case_format_runs": 141,
+        "http_operations": 0,
+        "offline_lookups": 282
+      }
+    }
+  }
+}

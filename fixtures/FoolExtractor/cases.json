@@ -1,0 +1,35 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_fool_com.go",
+  "cases": [
+    {
+      "file": "FoolExtractor-synthetic.html",
+      "seed": "issue44 FoolExtractor current article-body selector and active .caption > img parent-replacement corrective regression",
+      "url": "https://www.fool.com/issue44/foolextractor-synthetic",
+      "title": "Fool migrated headline",
+      "author": "Fran Fool",
+      "exactly_once": [
+        "FoolExtractor opening article paragraph.",
+        "FoolExtractor closing article paragraph."
+      ],
+      "exclude": [
+        "Placeholder image",
+        "Advertisement noise",
+        "Related noise",
+        "Footer noise",
+        "Button noise",
+        "Share noise",
+        "Newsletter noise",
+        "Pitch noise",
+        "Description noise"
+      ],
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.fool.com/assets/lead.jpg",
+      "contains": [
+        "https://www.fool.com/assets/photo.jpg",
+        "Fool caption preserves its photograph."
+      ]
+    }
+  ]
+}

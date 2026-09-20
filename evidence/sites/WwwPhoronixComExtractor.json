@@ -1,0 +1,263 @@
+{
+  "protocol": 1,
+  "id": "WwwPhoronixComExtractor",
+  "cohort": "selector-string-4",
+  "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "definition": "definitions/www.phoronix.com.yaml",
+  "live_capture": {
+    "attempted_at": "2026-09-19T12:07:58.865413+00:00",
+    "homepage_url": "https://www.phoronix.com/",
+    "article_url": "https://www.phoronix.com/news/libinput-1.32-Released",
+    "homepage": {
+      "status": 200,
+      "final_url": "https://www.phoronix.com/",
+      "bytes": 77335,
+      "sha256": "8cbcada26372ac38360b8c5acd9137586cc3098429bf0008e5e96024c07f1b84",
+      "content_type": "text/html; charset=UTF-8"
+    },
+    "article": {
+      "status": 200,
+      "final_url": "https://www.phoronix.com/news/libinput-1.32-Released",
+      "bytes": 79240,
+      "sha256": "1d4808c8e3e2028069fa57ce83da57462f645c76a4bf25db40fec151efd152ac",
+      "content_type": "text/html"
+    },
+    "status": "current-layout-unverified",
+    "observations": {
+      "titles": [
+        "libinput 1.32 Released With Circular Scrolling Support For Circular Touchpads"
+      ],
+      "media_element_count": 3,
+      "noise_class_observations": [
+        "about-author",
+        "article-box",
+        "premium"
+      ],
+      "substantive_paragraph_hashes": [
+        {
+          "sha256": "65642d91e9fe697c9b93fa9238ea75f78bfa08d745198ddf68195c380251b6c9",
+          "length": 120
+        },
+        {
+          "sha256": "b41e692e9a218a526a4832fc7218f1f30ad55ee392c535a498b2461e90aa2aa5",
+          "length": 120
+        }
+      ]
+    },
+    "errors": [
+      "The reachable article matched title, author, content, and image markup; current metadata text extraction returned no date from the inline `.author` sentence."
+    ],
+    "candidate_links": [
+      "https://www.phoronix.com/news/libinput-1.32-Released",
+      "https://www.phoronix.com/reviews",
+      "https://www.phoronix.com/news"
+    ],
+    "parser_probe": {
+      "entrypoint": "hermes.New(WithDefinitions).ParseHTML",
+      "title": "libinput 1.32 Released With Circular Scrolling Support For Circular Touchpads",
+      "author": "Michael Larabel",
+      "date_published": "",
+      "lead_image_url": "",
+      "content_nonempty": false,
+      "content_marker_count": 2,
+      "content_length": 0,
+      "content_marker_observations": [
+        "With libinput 1.32 the only device where this circular scrolling is used is for the touchpad on the Panasonic CF-SV1 laptop as an aging Tigerlake era laptop.",
+        "In addition to circular scrolling, libinput 1.32 now automatically enables a drag lock if dragging on a touchpad if the finger is near the edge."
+      ]
+    }
+  },
+  "offline_cases": [
+    "WwwPhoronixComExtractor-synthetic-article",
+    "WwwPhoronixComExtractor-missing-author",
+    "WwwPhoronixComExtractor-current-date",
+    "WwwPhoronixComExtractor-historical-date"
+  ],
+  "source_inventory": "inventory/sites/WwwPhoronixComExtractor.json",
+  "legacy_audit": {
+    "omitted_or_unsupported": [
+      "Extend=null (no active behavior)",
+      "NextPageURL=null (no active behavior)"
+    ],
+    "evidence_source": "inventory/settings-audit.md and inventory/settings.json; isolated baseline differential probe recorded at inventory/settings-audit.md:16-21",
+    "effectiveness_evidence": {
+      "allowMultiple": "inventory/settings-audit.md: active definitions never set it true; customFieldValue always selects First and firstCustomField returns the first nonempty selector.",
+      "format_timezone": "inventory/settings-audit.md: no FieldExtractor.Format or timezone member reads; the isolated baseline probe found unchanged results and Japanese custom dates fail the fixed parser.",
+      "Extend": "inventory/settings-audit.md: no consumer; extraction constructs fixed results and public Result exposes no extension map.",
+      "NextPageURL": "inventory/settings-audit.md: no consumer; extraction does not set it and public Result does not expose pagination."
+    }
+  },
+  "representative_sample": {
+    "url": "https://www.phoronix.com/news/libinput-1.32-Released",
+    "sha256": "1d4808c8e3e2028069fa57ce83da57462f645c76a4bf25db40fec151efd152ac",
+    "bytes": 79240,
+    "stored_outside_repository": true,
+    "storage": "platform session-state capture area"
+  },
+  "migration_disposition": {
+    "status": "verified-repair",
+    "date_selector": ".author",
+    "parser_result": "date capture verified as 2026-09-17 under date-fixed candidate",
+    "missing_runtime_contract": null
+  },
+  "date_disposition": {
+    "source_selector": ".author",
+    "source_text_sha256": "911ce3d15a276ea060a098cc44f9c246909cd324fc0fc8717ceebb6dfadcf6cc",
+    "source_text_length": 87,
+    "obtainable_expected_date": "2026-09-17",
+    "frozen_parseDate_behavior": "the exact inline sentence is not one of the frozen exact layouts, so parseDate returns an error and DatePublished remains absent",
+    "current_parser_behavior": "same absent date on the obtained article",
+    "status": "verified-repair",
+    "requirement": "resolved by reviewed common date-parser fix; no per-site engine behavior added",
+    "structured41_engine": "da92c850c103263560eb818227225104a8d914b81b584c88539154dbaee86557",
+    "actual_direct_parsehtml_date_published": "2026-09-17",
+    "synthetic_regressions": [
+      "2026-09-17",
+      "2019-06-01"
+    ],
+    "structured41_engine_build": "cf0f4510869c9343a88f4a5f655d20dabe5957d4e9c1127cd305cfa9222cc9d6",
+    "verified_regressions": [
+      "2026-09-17",
+      "2019-06-01"
+    ]
+  },
+  "source_format_disposition": {
+    "representative_url": "https://www.phoronix.com/news/libinput-1.32-Released",
+    "current_capture_sha256": "1d4808c8e3e2028069fa57ce83da57462f645c76a4bf25db40fec151efd152ac",
+    "current_capture_bytes": 79240,
+    "current_dom": {
+      "article_container": "article.full",
+      "title": "article h1",
+      "author_date_container": "div.author",
+      "author_child": "div.author > a:first-child",
+      "date_encoding": "plain trailing text after the author/category links",
+      "time_elements": 0,
+      "datetime_attributes": 0,
+      "meta_article_published_time": 0,
+      "jsonld_datePublished": 0
+    },
+    "chosen_expected_date": "2026-09-17",
+    "existing_fixture": {
+      "path": "internal/fixtures/www.phoronix.com.html",
+      "sha256": "69de5fc82ce68969b9e6dbd14bf276aac58a72df7aebc3a6dbf91768d8d6ac0b",
+      "bytes": 29332,
+      "article_container": "article.full",
+      "author_date_container": "div.author",
+      "date_encoding": "plain trailing text after the author/category links",
+      "time_elements": 0,
+      "datetime_attributes": 0,
+      "meta_article_published_time": 0,
+      "jsonld_datePublished": 0,
+      "fixture_expected_date": "2019-06-01"
+    },
+    "conclusion": "Both current and existing fixture layouts expose the date only as inline text in .author; no exact supported metadata selector is available. Route typed metadata extraction to the runtime owner; do not add a per-site Go hack."
+  },
+  "rich35_probe": {
+    "binary_sha256": "09386c379f2dac6d3d68f3827a22f2da330077fdd576859831274ae4901fc717",
+    "probe_json_sha256": "94f380b6712ddf5442c527ca8ad9cff43fa439500b27675e7434d324422cc5c9",
+    "source_capture_area": "platform session-state issue39-captures",
+    "formats": {
+      "html": {
+        "title": "libinput 1.32 Released With Circular Scrolling Support For Circular Touchpads",
+        "content_sha256": "f8bfcfc99343fe7f98eff8ac11f392099fd67374ee895ee6024f8c7d1e6efb8d",
+        "content_length": 1363,
+        "word_count": 176,
+        "lead_image_url_present": false,
+        "clutter_markers": []
+      },
+      "markdown": {
+        "title": "libinput 1.32 Released With Circular Scrolling Support For Circular Touchpads",
+        "content_sha256": "b3fa3515076599d1b8500948ec25ecab1dc48f528bfb8c1eb4329e07213a9f1d",
+        "content_length": 1257,
+        "word_count": 179,
+        "lead_image_url_present": false,
+        "clutter_markers": []
+      },
+      "text": {
+        "title": "libinput 1.32 Released With Circular Scrolling Support For Circular Touchpads",
+        "content_sha256": "6de416289543b03d3e1b7c86264f57e42d9e4550b3a32c97ff5a27ee12dcf90f",
+        "content_length": 1077,
+        "word_count": 176,
+        "lead_image_url_present": false,
+        "clutter_markers": []
+      }
+    },
+    "http_operations": 0,
+    "memory_dns_only": true
+  },
+  "encoding_contract": {
+    "original_raw_sha256": "1d4808c8e3e2028069fa57ce83da57462f645c76a4bf25db40fec151efd152ac",
+    "original_bytes": 79240,
+    "declared_encoding": "UTF-8",
+    "used_encoding": "utf-8",
+    "decoded_input_sha256": "1d4808c8e3e2028069fa57ce83da57462f645c76a4bf25db40fec151efd152ac",
+    "transcoded": false,
+    "replacement_errors": false,
+    "probe_input_contract": "migration-probe received the strict UTF-8 decoded string"
+  },
+  "structured41_date_probe": {
+    "probe_binary_sha256": "e64c98838ebfde3e9be59de048eec7e41f19e46406b3e097d3ded964ebb179ac",
+    "source_capture_sha256": "1d4808c8e3e2028069fa57ce83da57462f645c76a4bf25db40fec151efd152ac",
+    "source_regex_match": "17 September 2026",
+    "direct_current_parsehtml_date_published": null,
+    "synthetic_current_date": "2026-09-17",
+    "synthetic_historical_date": "2019-06-01",
+    "synthetic_conformance_formats": [
+      "html",
+      "markdown",
+      "text"
+    ],
+    "result": "capture pattern and synthetic date normalization pass; actual day-first source remains unparsed by current date parser"
+  },
+  "synthetic_fixture_shape": {
+    "author_text_shape": "Written by <a>AUTHOR</a> in <a>CATEGORY</a> on DAY MONTH YEAR.",
+    "source_dates": [
+      "19 September 2026",
+      "17 September 2026",
+      "1 June 2019"
+    ],
+    "expected_results": [
+      "2026-09-19",
+      "2026-09-17",
+      "2019-06-01"
+    ],
+    "candidate_status": "awaiting refreshed date-parser candidate"
+  },
+  "rich41_date_probe": {
+    "binary_sha256": "152d51582e01e713492f636e4babd1454992c33ca8d2ac4faa00d22dcc9b8d5f",
+    "source_url": "https://www.phoronix.com/news/libinput-1.32-Released",
+    "formats": {
+      "html": {
+        "title": "libinput 1.32 Released With Circular Scrolling Support For Circular Touchpads",
+        "date_published": "2026-09-17T00:00:00Z",
+        "content_sha256": "f8bfcfc99343fe7f98eff8ac11f392099fd67374ee895ee6024f8c7d1e6efb8d",
+        "content_length": 1363,
+        "word_count": 176,
+        "author_present": true,
+        "lead_image_present": false
+      },
+      "markdown": {
+        "title": "libinput 1.32 Released With Circular Scrolling Support For Circular Touchpads",
+        "date_published": "2026-09-17T00:00:00Z",
+        "content_sha256": "b3fa3515076599d1b8500948ec25ecab1dc48f528bfb8c1eb4329e07213a9f1d",
+        "content_length": 1257,
+        "word_count": 179,
+        "author_present": true,
+        "lead_image_present": false
+      },
+      "text": {
+        "title": "libinput 1.32 Released With Circular Scrolling Support For Circular Touchpads",
+        "date_published": "2026-09-17T00:00:00Z",
+        "content_sha256": "6de416289543b03d3e1b7c86264f57e42d9e4550b3a32c97ff5a27ee12dcf90f",
+        "content_length": 1077,
+        "word_count": 176,
+        "author_present": true,
+        "lead_image_present": false
+      }
+    },
+    "http_operations": 0,
+    "memory_dns_only": true,
+    "actual_date_verified": "2026-09-17",
+    "body_and_noise_observation": "content hashes and lengths retained; no clutter marker excerpts retained"
+  }
+}

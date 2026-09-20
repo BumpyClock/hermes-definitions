@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "site": "www.ipa.go.jp",
+  "hosts": [
+    "www.ipa.go.jp"
+  ],
+  "metadata": {
+    "title": [
+      {
+        "text": "h1"
+      }
+    ],
+    "lead_image_url": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"og:image\"]",
+          "name": "value"
+        }
+      }
+    ],
+    "date_published": [
+      {
+        "text": "p.ipar_text_right"
+      }
+    ]
+  },
+  "content": {
+    "groups": [
+      [
+        "#mainContent"
+      ],
+      [
+        "#ipar_main"
+      ]
+    ],
+    "remove": [
+      "p.article-txt--right",
+      "p.ipar_text_right"
+    ],
+    "default_cleaner": false
+  }
+}

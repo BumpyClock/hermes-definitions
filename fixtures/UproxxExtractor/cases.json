@@ -1,0 +1,38 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/uproxx_com.go",
+  "cases": [
+    {
+      "file": "positive.html",
+      "seed": "issue38 UproxxExtractor positive",
+      "url": "https://uproxx.com/cohort-b/positive",
+      "exactly_once": [
+        "Positive UproxxExtractor body paragraph one."
+      ],
+      "exclude": [
+        "REMOVED_UproxxExtractor",
+        "SHOULD_NOT_SURVIVE_UproxxExtractor"
+      ],
+      "title": "uproxx-com cohort B article",
+      "author": "uproxx-com reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://uproxx.com/assets/cohort-b.jpg",
+      "contains": [
+        "inline credit"
+      ]
+    },
+    {
+      "file": "missing-metadata.html",
+      "seed": "issue38 UproxxExtractor missing-metadata",
+      "url": "https://uproxx.com/cohort-b/missing-metadata",
+      "exactly_once": [
+        "Positive UproxxExtractor body paragraph one."
+      ],
+      "exclude": [
+        "REMOVED_UproxxExtractor",
+        "SHOULD_NOT_SURVIVE_UproxxExtractor"
+      ]
+    }
+  ]
+}

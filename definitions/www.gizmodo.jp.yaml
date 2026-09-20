@@ -1,0 +1,21 @@
+schema: 1
+site: www.gizmodo.jp
+hosts: [www.gizmodo.jp]
+metadata:
+  title: [{text: h1.p-post-title}]
+  author: [{attribute: {selector: 'meta[name="author"]', name: value}}, {text: li.p-post-AssistAuthor}]
+  date_published: [{attribute: {selector: 'meta[name="article:published_time"]', name: value}}, {attribute: {selector: 'li.p-post-AssistTime time', name: datetime}}]
+  lead_image_url: [{attribute: {selector: 'meta[name="og:image"]', name: value}}]
+content:
+  groups:
+    - [article.p-post]
+    - ['div[class^="article_pArticle_Body__"]']
+  remove: [h1.p-post-title, ul.p-post-Assist, aside]
+  default_cleaner: true
+  transforms:
+    - target: descendants
+      selector: img.p-post-thumbnailImage
+      string.replace: {attribute: src, old: '%27', new: "'", required: false}
+    - target: descendants
+      selector: img.p-post-thumbnailImage
+      regex.capture: {attribute: src, pattern: "^.*='(.*)';$", group: 1, required: false}

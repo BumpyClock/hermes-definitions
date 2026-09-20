@@ -1,0 +1,35 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_today_com.go",
+  "cases": [
+    {
+      "file": "positive.html",
+      "seed": "issue38 TodayExtractor positive",
+      "url": "https://www.today.com/cohort-b/positive",
+      "exactly_once": [
+        "Positive TodayExtractor body paragraph one."
+      ],
+      "exclude": [
+        "REMOVED_TodayExtractor",
+        "SHOULD_NOT_SURVIVE_TodayExtractor"
+      ],
+      "title": "today-com cohort B article",
+      "author": "today-com reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.today.com/assets/cohort-b.jpg"
+    },
+    {
+      "file": "missing-metadata.html",
+      "seed": "issue38 TodayExtractor missing-metadata",
+      "url": "https://www.today.com/cohort-b/missing-metadata",
+      "exactly_once": [
+        "Positive TodayExtractor body paragraph one."
+      ],
+      "exclude": [
+        "REMOVED_TodayExtractor",
+        "SHOULD_NOT_SURVIVE_TodayExtractor"
+      ]
+    }
+  ]
+}

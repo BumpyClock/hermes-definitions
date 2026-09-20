@@ -1,0 +1,139 @@
+{
+  "protocol": 1,
+  "id": "DMagazineExtractor",
+  "cohort": "selector-string-1",
+  "definition": "definitions/www.dmagazine.com.yaml",
+  "source_pin": {
+    "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+    "inventory": "inventory/sites/DMagazineExtractor.json",
+    "extractor": "internal/extractors/custom/www_dmagazine_com.go"
+  },
+  "case_paths": [
+    "fixtures/DMagazineExtractor/cases.json",
+    "fixtures/DMagazineExtractor/DMagazineExtractor-missing-optional.html",
+    "fixtures/DMagazineExtractor/DMagazineExtractor-synthetic-article.html"
+  ],
+  "attempts": [
+    {
+      "kind": "homepage",
+      "url": "https://www.dmagazine.com/",
+      "attempted_at": "2026-09-19T13:06:44.302373+00:00",
+      "status": 200,
+      "final_url": "https://www.dmagazine.com/",
+      "content_type": "text/html;charset=UTF-8",
+      "bytes": 381143,
+      "original_html_sha256": "44c437055a7a06ca6f6b7e2634e9c7ab25d704c4375463f6adb3ea37b47f7eeb",
+      "error": null
+    },
+    {
+      "kind": "article-specific",
+      "url": "https://www.dmagazine.com/sports/2026/09/cowboys-giants-rangers-stars-podcast/",
+      "attempted_at": "2026-09-19T13:18:01.765194+00:00",
+      "status": 403,
+      "final_url": "https://www.dmagazine.com/sports/2026/09/cowboys-giants-rangers-stars-podcast/",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 5691,
+      "original_html_sha256": "e39e563a759196e829b962b21069418fdd3d8424db4610e08a83166a84596509",
+      "error": null
+    }
+  ],
+  "status": "current-layout-unverified",
+  "status_reason": "The current sports article candidate returned HTTP 403/anti-bot content; a second current article-shaped candidate was not bypassed.",
+  "observations": {
+    "homepage_candidate_links": [
+      "https://www.dmagazine.com/weddings/2026/09/the-one-awards-readers-choice-voting-is-open-now/",
+      "https://www.dmagazine.com/publications/d-weddings/2026/fall-winter/wedding-bouquet-styles-trends-2026-brides/",
+      "https://www.dmagazine.com/publications/d-weddings/2026/fall-winter/vintage-inspired-wedding/",
+      "https://www.dmagazine.com/publications/d-weddings/2026/fall-winter/top-honeymoon-destinations-2026/",
+      "https://www.dmagazine.com/publications/d-weddings/2026/fall-winter/sydney-sacks-peter-dunn-wedding-arlington-hall/"
+    ],
+    "titles": [
+      "Just a moment..."
+    ],
+    "substantive_paragraph_hashes": [],
+    "media_element_count": 0,
+    "noise_observations": [
+      "Publisher HTML was reviewed in session-state only; no raw publisher body is committed."
+    ],
+    "article_specific_candidate": "https://www.dmagazine.com/sports/2026/09/cowboys-giants-rangers-stars-podcast/",
+    "article_specific_titles": [
+      "Just a moment..."
+    ],
+    "article_specific_substantive_paragraph_hashes": [],
+    "article_specific_media_element_count": 0
+  },
+  "intentional_output_changes": {
+    "metadata": "Ordered typed title/author/date/image selectors preserve frozen alternatives; Dek/Excerpt are omitted because the legacy custom path does not publish them.",
+    "content": "Ordered groups, removals, default-cleaner state, and simple renames are represented in schema 1.",
+    "fresh_repairs": []
+  },
+  "dead_settings": {
+    "omitted": [
+      "allowMultiple",
+      "format",
+      "timezone",
+      "Extend",
+      "NextPageURL"
+    ],
+    "evidence": "inventory/settings-audit.md",
+    "site_note": "Date or lead-image assertion omitted where frozen selector is composite/ineffective against the prepared document; no unsupported semantics invented.",
+    "consumer_evidence": {
+      "allowMultiple": "Frozen customFieldValue always selects First and firstCustomField returns the first nonempty selector; no active definition relies on multivalue output.",
+      "format_timezone": "Frozen extract_all_fields never reads FieldExtractor.Format or Timezone; parseDate uses fixed layouts, and the baseline differential probe found unchanged results when these settings vary.",
+      "Extend": "Frozen custom extraction constructs fixed public results and the public Result has no extension map; Extend is not consumed.",
+      "NextPageURL": "Frozen extraction does not set pagination and public Result does not expose it; no active pagination consumer exists."
+    }
+  },
+  "tested_engine": {
+    "contract": "hermes-local-definitions-v1",
+    "build_id": "64e66221884dbcff2b8ec9cd2e66ed8d8f6693f0a99d8ba63575d487ba6324ce",
+    "executable_sha256": "e09da3a4bd8e891409fe4602f51e0be532aaeab9f4d82bae4f765cc7b5f86172",
+    "receipt": "../hermes/bin/full-transition-acceptance-candidate-v3/engine.json",
+    "scope": "current canonical fixture conformance; individual public-capture proofs retain their own pinned probe identities"
+  },
+  "bundle": {
+    "version": "cohort37-acceptance-v3",
+    "scope": "pilot",
+    "spec": "evidence/cohorts/37-spec.json",
+    "manifest_sha256": "a297cfdfe5c361a478fddd0e30887cce8dfaa4765fc56e5e0c8c52ede1d50ac7",
+    "archive_sha256": "0ac90a5c384d88216890022edbc344819ce57083b634908014f4f0240398cee0",
+    "case_format_runs": 183,
+    "http_operations": 0,
+    "offline_lookups": 366,
+    "report": "../hermes/bin/cohort37-acceptance-v3/conformance-report.json",
+    "report_sha256": "d92c294f598c865bef843ee0de08118074242bef34fb96298f2210f2932a3d5d"
+  },
+  "source_inventory": "inventory/sites/DMagazineExtractor.json",
+  "parser_probe": {
+    "entrypoint": "hermes.New(WithDefinitions).ParseHTML",
+    "url": "https://www.dmagazine.com/sports/2026/09/cowboys-giants-rangers-stars-podcast/",
+    "title": "Just a moment...",
+    "author_present": false,
+    "date_published": "",
+    "lead_image_present": false,
+    "content_nonempty": false,
+    "content_length": 0,
+    "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "errors": ""
+  },
+  "historical_conformance": {
+    "before_final_cohort_reconciliation": {
+      "tested_engine": {
+        "contract": "hermes-local-definitions-v1",
+        "build_id": "f727851a7ca4123d73ce939f2830f2d9b35f8a8cc2293a94b6547b4b8d4f03b2",
+        "executable_sha256": "9245d570c9396867228f4e68e5f54c6e3e58610f947fa2027b683c40ada6d91c",
+        "receipt": "bin/issue33-current-candidate-final/engine.json"
+      },
+      "bundle": {
+        "version": "cohort37-pilot",
+        "scope": "pilot",
+        "spec": "evidence/cohorts/37-spec.json",
+        "manifest_sha256": "824558ce15a0c653f5545215ef2a61233596913a8990698e12237ce0e9fb69b7",
+        "archive_sha256": "732bc4f2d8018b11d01916897c87eef29fdb3e0ac567c8d0993688a6a675f933",
+        "case_format_runs": 141,
+        "http_operations": 0,
+        "offline_lookups": 282
+      }
+    }
+  }
+}

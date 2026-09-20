@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "site": "www.spektrum.de",
+  "hosts": [
+    "www.spektrum.de"
+  ],
+  "metadata": {
+    "title": [
+      {
+        "text": ".content__title"
+      }
+    ],
+    "author": [
+      {
+        "text": ".content__author__info__name"
+      }
+    ],
+    "date_published": [
+      {
+        "text": ".content__meta__date"
+      }
+    ],
+    "lead_image_url": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"og:image\"]",
+          "name": "value"
+        }
+      },
+      {
+        "attribute": {
+          "selector": "meta[property=\"og:image\"]",
+          "name": "content"
+        }
+      },
+      {
+        "text": ".image__article__top img"
+      }
+    ]
+  },
+  "content": {
+    "groups": [
+      [
+        "article.content"
+      ]
+    ],
+    "remove": [
+      ".breadcrumbs",
+      ".hide-for-print",
+      "aside",
+      "header h2",
+      ".image__article__top",
+      ".content__author",
+      ".copyright",
+      ".callout-box"
+    ]
+  }
+}

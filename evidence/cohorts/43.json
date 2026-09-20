@@ -1,0 +1,498 @@
+{
+  "protocol": 1,
+  "issue": 43,
+  "cohort": "attribute-text-cleanup-43",
+  "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "scope": "pilot",
+  "members": [
+    "NYTimesExtractor",
+    "NewsMynaviJpExtractor",
+    "ElecomCoJpExtractor",
+    "WiredJpExtractor",
+    "LifehackerJpExtractor",
+    "WwwGizmodoJpExtractor",
+    "DaringFireballExtractor",
+    "CNNExtractor",
+    "DeadspinExtractor",
+    "RedditExtractor",
+    "ArstechnicaComExtractor",
+    "MaTtiasBeExtractor"
+  ],
+  "fresh_capture_records": {
+    "NewsMynaviJpExtractor": {
+      "url": "https://news.mynavi.jp/techplus/article/20260919-4993167/",
+      "captured_at_utc": "2026-09-19T13:10:06Z",
+      "status": 200,
+      "declared_encoding": "utf-8",
+      "original_raw_sha256": "16a08834394046b52f81396a84d1d186e9cb407b8ba10ebcb41a89c5d3ee6f81",
+      "decoded_input_sha256": "16a08834394046b52f81396a84d1d186e9cb407b8ba10ebcb41a89c5d3ee6f81",
+      "probe_sha256": "e64c98838ebfde3e9be59de048eec7e41f19e46406b3e097d3ded964ebb179ac",
+      "headline_sha256": "0846ecaf36954529e8495108f36b9e0b15c4b28e55d3dead4327a37a698fae16",
+      "body_edges": {
+        "first": {
+          "source_sha256": "cd6373780613030929de2eeea9f43102564fa5fd4d403d03d2ab2c3b45449bdb",
+          "retained": true
+        },
+        "middle": {
+          "source_sha256": "73236523f8908c092c16dd9695f6bdad88b7473dd62900712e4c90c7067c7213",
+          "retained": true
+        },
+        "last": {
+          "source_sha256": "54200d3708e52d465a003674314f03ec61e4ec72afaec033138ef4b449f7c004",
+          "retained": true
+        }
+      },
+      "clutter_absent": true
+    },
+    "LifehackerJpExtractor": {
+      "url": "https://www.lifehacker.jp/article/23512-matome-work-theory-2025/",
+      "captured_at_utc": "2026-09-19T13:10:07Z",
+      "status": 200,
+      "declared_encoding": "utf-8",
+      "original_raw_sha256": "4bb868169dabc0dcdf8d74c23db7c5f9478c888a18aab682dd29f374bce1e1f5",
+      "decoded_input_sha256": "4bb868169dabc0dcdf8d74c23db7c5f9478c888a18aab682dd29f374bce1e1f5",
+      "probe_sha256": "e64c98838ebfde3e9be59de048eec7e41f19e46406b3e097d3ded964ebb179ac",
+      "headline_sha256": "2f081123ab2c0dfc15569946a42c0a01da0f668f009234fde2fca0c6e8122ef2",
+      "body_edges": {
+        "first": {
+          "source_sha256": "a65ae423ba7400cff7f3e66003ae290953d918f6abbc44c06a757b707bf94165",
+          "retained": true
+        },
+        "middle": {
+          "source_sha256": "5e4b893a46da1ac8f0bb88398c34a4b53e0c31173286866f2a69878c796a5fe8",
+          "retained": true
+        },
+        "last": {
+          "source_sha256": "5a058c12c44ae4e6a98f6c70df56bbf16d3efead57ccb15de9ddd4251ba4403b",
+          "retained": false,
+          "exception": {
+            "classification": "intentional-non-article-removal",
+            "selector": "div.article_pArticle_Premium__wAbK_ p.article_pArticle_PremiumTitle__bHRoj",
+            "reason": "The exact source edge hash was reidentified inside the premium-subscription promotion, under PremiumInfo and PremiumLink containers. The enabled default cleaner removes this promotional node; it is not body prose.",
+            "verification": "Parent reviewed the original owner’s bounded public refetch and exact edge-hash DOM ancestry confirmation; no publisher prose retained."
+          }
+        }
+      },
+      "clutter_absent": true,
+      "nonarticle_exception": "final edge is a premium promotion"
+    },
+    "WwwGizmodoJpExtractor": {
+      "url": "https://www.gizmodo.jp/article/azeron_cyborg2_keyzen_tgs2026/",
+      "captured_at_utc": "2026-09-19T13:10:07Z",
+      "status": 200,
+      "declared_encoding": "utf-8",
+      "original_raw_sha256": "ce28a7c8d703fccada275156171f83db30f7b0311b0c372f470990c575506041",
+      "decoded_input_sha256": "ce28a7c8d703fccada275156171f83db30f7b0311b0c372f470990c575506041",
+      "probe_sha256": "e64c98838ebfde3e9be59de048eec7e41f19e46406b3e097d3ded964ebb179ac",
+      "headline_sha256": "3294cf9d2de16c5d80e9caa39351413e2dc9d0135cdab1e0c2bf02d049797cd1",
+      "body_edges": {
+        "first": {
+          "source_sha256": "50b7fde0ffb1dbe33e067716c1e6a27ef1af9579edfcb59596791d6a489c5a34",
+          "retained": true
+        },
+        "middle": {
+          "source_sha256": "63c4bbe6c3a57656f7cd7a20fa6b6255950a5f1b765a405b1573b6cef07673c3",
+          "retained": true
+        },
+        "last": {
+          "source_sha256": "745e296f40fe942f291e54abe27df96f8fb840a4ebdc5fcd7fa85e8242d367db",
+          "retained": true
+        }
+      },
+      "clutter_absent": true
+    },
+    "DaringFireballExtractor": {
+      "url": "https://daringfireball.net/2026/09/iphone_18_pro_dynamic_island",
+      "captured_at_utc": "2026-09-19T13:10:07Z",
+      "status": 200,
+      "declared_encoding": "UTF-8",
+      "original_raw_sha256": "7bbaa57c7dd6525566e0673f95e3bf7ccdc96ddd8f99fecd8811548b252a9e65",
+      "decoded_input_sha256": "7bbaa57c7dd6525566e0673f95e3bf7ccdc96ddd8f99fecd8811548b252a9e65",
+      "probe_sha256": "e64c98838ebfde3e9be59de048eec7e41f19e46406b3e097d3ded964ebb179ac",
+      "headline_sha256": "fbea58ba33ca54334980ab35c80f945a556a296f5a59c3d56f80f5bb45f78176",
+      "body_edges": {
+        "first": {
+          "source_sha256": "2053bf8e94259c8927f269ff281a7e95579a9586c904b77017e687a4b618857c",
+          "retained": true
+        },
+        "middle": {
+          "source_sha256": "0257af2487885acd1a892203b2e4bfeeb888e44e376f56ff463c023ff6604c94",
+          "retained": true
+        },
+        "last": {
+          "source_sha256": "b15a1a05882af1e9f702d664203390b35ada99330adbafe83ee4bcef50ab0045",
+          "retained": false,
+          "exception": {
+            "classification": "intentional-non-article-removal",
+            "selector": "div#Footer p.smallprint",
+            "reason": "The exact source edge hash was reidentified as footer smallprint inside #Main. The definition explicitly removes div#Footer and .smallprint, preserving the frozen exclusion rather than losing article body prose.",
+            "verification": "Parent reviewed the original owner’s bounded public refetch and exact edge-hash DOM ancestry confirmation; no publisher prose retained."
+          }
+        }
+      },
+      "clutter_absent": true,
+      "nonarticle_exception": "final edge is filtered smallprint"
+    },
+    "CNNExtractor": {
+      "url": "https://www.cnn.com/2016/11/29/politics/donald-trump-transition-presidency/index.html",
+      "captured_at_utc": "2026-09-19T13:10:08Z",
+      "status": 200,
+      "declared_encoding": "utf-8",
+      "original_raw_sha256": "024991c6798685c5930464f320eb1f5f1258026d5e1220c637e6700d048f8803",
+      "decoded_input_sha256": "024991c6798685c5930464f320eb1f5f1258026d5e1220c637e6700d048f8803",
+      "probe_sha256": "e64c98838ebfde3e9be59de048eec7e41f19e46406b3e097d3ded964ebb179ac",
+      "headline_sha256": "1e7929905be2722db1346fdb090cab88cd663dabf5b54635e6b9fb08cf5b2e68",
+      "body_edges": {
+        "first": {
+          "source_sha256": "dc724f0135fafcd651521950e2f218bd36ee679b8a623065c1f62fe7e6fd98b6",
+          "retained": true
+        },
+        "middle": {
+          "source_sha256": "76a4c77e7294c698d3f7568f4a84bd91f8ba94a0df77a1b4086988f16419526a",
+          "retained": true
+        },
+        "last": {
+          "source_sha256": "4e88959bf7adfc98c43d51af4730052ec92ff28025bd7a892dcd87512801a89b",
+          "retained": true
+        }
+      },
+      "clutter_absent": true
+    },
+    "DeadspinExtractor": {
+      "url": "https://deadspin.com/why-the-2026-nhl-drafts-biggest-story-might-not-be-the-no-1-pick/",
+      "captured_at_utc": "2026-09-19T13:10:08Z",
+      "status": 200,
+      "declared_encoding": "utf-8",
+      "original_raw_sha256": "b1007346a5cd61043e7057df8950a8cf12c82bb51b26519fd688051bc4d31cd0",
+      "decoded_input_sha256": "b1007346a5cd61043e7057df8950a8cf12c82bb51b26519fd688051bc4d31cd0",
+      "probe_sha256": "e64c98838ebfde3e9be59de048eec7e41f19e46406b3e097d3ded964ebb179ac",
+      "headline_sha256": "a5afdc7b1008f24b29962db3801071e6b0d2c6509f7ba41cd898781e8ff833f5",
+      "body_edges": {
+        "first": {
+          "source_sha256": "89bb46198264984e6c914f353b19dcf7e1a9e3f92187c5ce500da1efae634c62",
+          "retained": true
+        },
+        "middle": {
+          "source_sha256": "b7728b9340805ee55e9956223d3b1b57064868c434f9f9059144e6df6839754c",
+          "retained": true
+        },
+        "last": {
+          "source_sha256": "facf8aa1296347e43cb74a4e8572c6d5e7779cd562e54a401e70ee5284ed76c1",
+          "retained": true
+        }
+      },
+      "clutter_absent": true
+    },
+    "ArstechnicaComExtractor": {
+      "url": "https://arstechnica.com/tech-policy/2026/09/microsoft-exec-called-ai-scraping-the-largest-theft-of-labor-in-human-history/",
+      "captured_at_utc": "2026-09-19T13:10:09Z",
+      "status": 200,
+      "declared_encoding": "UTF-8",
+      "original_raw_sha256": "602044295461a77a8475308bb84baa26e22e3667eaa404263aaecdf18fab3c39",
+      "decoded_input_sha256": "602044295461a77a8475308bb84baa26e22e3667eaa404263aaecdf18fab3c39",
+      "probe_sha256": "e64c98838ebfde3e9be59de048eec7e41f19e46406b3e097d3ded964ebb179ac",
+      "headline_sha256": "55f3f6bce4f32e121c7624e2a33d7854d7134df42e5a115ffd1815929d800975",
+      "body_edges": {
+        "first": {
+          "source_sha256": "66f533f95ab6ce4d3d2aee5abc39591a00999992c8e92a421558b0c9073ac85e",
+          "retained": false,
+          "exception": {
+            "classification": "intentional-non-article-removal",
+            "selector": "article > header p",
+            "reason": "The exact source edge hash was reidentified in the article header/deck region. The inherited explicit article > header removal excludes that region from body content; it is not a new loss introduced by YAML conversion.",
+            "verification": "Parent reviewed the original owner’s bounded public refetch and exact edge-hash DOM ancestry confirmation; no publisher prose retained."
+          }
+        },
+        "middle": {
+          "source_sha256": "5659f08ef6f83dc7045c81110642918f21675fc33b1439ea9d7650ad634bce98",
+          "retained": true
+        },
+        "last": {
+          "source_sha256": "0f427f2227bc67bd2945afa1f07e13ca522c89319d4e8ec0b1aebfa1d99c891e",
+          "retained": true
+        }
+      },
+      "clutter_absent": true,
+      "nonarticle_exception": "first edge is removed by configured article header removal"
+    },
+    "MaTtiasBeExtractor": {
+      "url": "https://ma.ttias.be/deduplicating-git-worktrees-ext4-jdupes/",
+      "captured_at_utc": "2026-09-19T13:10:09Z",
+      "status": 200,
+      "declared_encoding": "utf-8",
+      "original_raw_sha256": "52903ac8025d18a4e8353961b651bbcd31ded13e7ffd75a8ad07ad6674a2ec01",
+      "decoded_input_sha256": "52903ac8025d18a4e8353961b651bbcd31ded13e7ffd75a8ad07ad6674a2ec01",
+      "probe_sha256": "e64c98838ebfde3e9be59de048eec7e41f19e46406b3e097d3ded964ebb179ac",
+      "headline_sha256": "f695bdab37149f7800b655b833bd5c20740a233027c35f43ab67318cc7799745",
+      "body_edges": {
+        "first": {
+          "source_sha256": "b9cbb42ec36f8f4f16decf8b31072a8538d89cab3b97820ad9849074586dd8f7",
+          "retained": true
+        },
+        "middle": {
+          "source_sha256": "550c2d5f98f59ef946d9717309c61a9cd5f31d371faf4c4c76df1a5e1a434717",
+          "retained": true
+        },
+        "last": {
+          "source_sha256": "99ac74001c1525677049cad38abbe60c24b6befae7366b8afdd9ff60bdd8cd20",
+          "retained": true
+        }
+      },
+      "clutter_absent": true
+    },
+    "WiredJpExtractor": {
+      "url": "https://wired.jp/article/august-2026-is-hottest-month-ever-recorded/",
+      "captured_at_utc": "2026-09-19T13:10:10Z",
+      "status": 200,
+      "declared_encoding": "utf-8",
+      "original_raw_sha256": "39974e80175e7cef48e4f1997397dfa33923d56f8880e0cd5e02e77391ceea83",
+      "decoded_input_sha256": "39974e80175e7cef48e4f1997397dfa33923d56f8880e0cd5e02e77391ceea83",
+      "probe_sha256": "e64c98838ebfde3e9be59de048eec7e41f19e46406b3e097d3ded964ebb179ac",
+      "headline_sha256": "cf784af4eb0b6bc8c357379b5da75b850144b98590411fb0df3d3c8fa48f16aa",
+      "body_edges": {
+        "first": {
+          "source_sha256": "e6a2cb86d920971684d2c763ea7c1cae8ce0bf3b94272bc2de8cbb6b4016d522",
+          "retained": true
+        },
+        "middle": {
+          "source_sha256": "7021578626dce77d4e4831e3fff8825864665fa96bef456281a5f52e971c9266",
+          "retained": true
+        },
+        "last": {
+          "source_sha256": "27819cc6b3398d487c142f46518ea1d07aedd508d5271b8bf83f3125d002282e",
+          "retained": true
+        }
+      },
+      "clutter_absent": true
+    }
+  },
+  "fresh_exceptions": [
+    {
+      "site": "NYTimesExtractor",
+      "status": "current-layout-unverified",
+      "reason": "bounded no-auth request returned 403"
+    },
+    {
+      "site": "ElecomCoJpExtractor",
+      "status": "current-layout-unverified",
+      "reason": "bounded no-auth request returned 403"
+    },
+    {
+      "site": "RedditExtractor",
+      "status": "current-layout-unverified",
+      "reason": "bounded homepage inspection yielded no static public comment permalink"
+    }
+  ],
+  "fresh_metadata_proof_semantics": "Every proof references the identically named fresh_capture_records entry. Source headline/author values are parsed directly from the captured source; headline and author hashes compare Unicode values after whitespace collapse. Rendered body hashes normalize whitespace after HTML parsing. Dates compare RFC3339 instants, so +00:00 and Z are equivalent.",
+  "fresh_metadata_proofs": {
+    "NewsMynaviJpExtractor": {
+      "headline": {
+        "source_sha256": "0846ecaf36954529e8495108f36b9e0b15c4b28e55d3dead4327a37a698fae16",
+        "result_sha256": "0846ecaf36954529e8495108f36b9e0b15c4b28e55d3dead4327a37a698fae16",
+        "normalized_match": true,
+        "source_present": true
+      },
+      "author": {
+        "source_present": false,
+        "status": "source selector absent"
+      },
+      "date": {
+        "source_present": true,
+        "expectedISO": "2026-09-19T11:30:00+09:00",
+        "resultISO": "2026-09-19T11:30:00+09:00",
+        "match": true
+      },
+      "rendered_body_sha256": "a23f5f2c56e26fa4f1b5aa1c6ae34ea269966296e9628fec7599e8f6c1ce7eb3"
+    },
+    "LifehackerJpExtractor": {
+      "headline": {
+        "source_sha256": "2f081123ab2c0dfc15569946a42c0a01da0f668f009234fde2fca0c6e8122ef2",
+        "result_sha256": "2f081123ab2c0dfc15569946a42c0a01da0f668f009234fde2fca0c6e8122ef2",
+        "normalized_match": true,
+        "source_present": true
+      },
+      "author": {
+        "source_present": true,
+        "source_sha256": "9dfae2efd58c54f2ca2ab5f05740bf65ee1a8343dce89552e9a1327ef5447f9a",
+        "result_sha256": "9dfae2efd58c54f2ca2ab5f05740bf65ee1a8343dce89552e9a1327ef5447f9a",
+        "normalized_match": true
+      },
+      "date": {
+        "source_present": true,
+        "expectedISO": "2025-12-29T09:00:00+09:00",
+        "resultISO": "2025-12-29T09:00:00+09:00",
+        "match": true
+      },
+      "rendered_body_sha256": "2f0796277708737eb023440b1699001f5d2a90183783bca9b8e738a605550620"
+    },
+    "WwwGizmodoJpExtractor": {
+      "headline": {
+        "source_sha256": "3294cf9d2de16c5d80e9caa39351413e2dc9d0135cdab1e0c2bf02d049797cd1",
+        "result_sha256": "3294cf9d2de16c5d80e9caa39351413e2dc9d0135cdab1e0c2bf02d049797cd1",
+        "normalized_match": true,
+        "source_present": true
+      },
+      "author": {
+        "source_present": true,
+        "source_sha256": "f4ccbc9549df057b4e4784deb3bd7fec7a830ccc81b67620b7995a3a81fd2487",
+        "result_sha256": "f4ccbc9549df057b4e4784deb3bd7fec7a830ccc81b67620b7995a3a81fd2487",
+        "normalized_match": true
+      },
+      "date": {
+        "source_present": true,
+        "expectedISO": "2026-09-17T21:30:00+09:00",
+        "resultISO": "2026-09-17T21:30:00+09:00",
+        "match": true
+      },
+      "rendered_body_sha256": "4b8c5ab08e9e6fabd33bcc935fc6a5f5798ff2d5a860599486e23fe9ee6be569"
+    },
+    "DaringFireballExtractor": {
+      "headline": {
+        "source_sha256": "fbea58ba33ca54334980ab35c80f945a556a296f5a59c3d56f80f5bb45f78176",
+        "result_sha256": "fbea58ba33ca54334980ab35c80f945a556a296f5a59c3d56f80f5bb45f78176",
+        "normalized_match": true,
+        "source_present": true
+      },
+      "author": {
+        "source_present": false,
+        "status": "source selector absent"
+      },
+      "date": {
+        "source_present": false,
+        "resultISO": "2026-09-18T07:00:00Z",
+        "status": "source datetime unavailable"
+      },
+      "rendered_body_sha256": "5dc16d7430b39bd0099a084bb06f5774754e7354a323ab95fba8faa29c818c4c"
+    },
+    "CNNExtractor": {
+      "headline": {
+        "source_sha256": "1e7929905be2722db1346fdb090cab88cd663dabf5b54635e6b9fb08cf5b2e68",
+        "result_sha256": "1e7929905be2722db1346fdb090cab88cd663dabf5b54635e6b9fb08cf5b2e68",
+        "normalized_match": true,
+        "source_present": true
+      },
+      "author": {
+        "source_present": true,
+        "source_sha256": "88077d6ba990e9c87724431d4db0bd14a200ca702b5976530877362a1d407496",
+        "result_sha256": "88077d6ba990e9c87724431d4db0bd14a200ca702b5976530877362a1d407496",
+        "normalized_match": true
+      },
+      "date": {
+        "source_present": true,
+        "expectedISO": "2016-11-29T10:39:35Z",
+        "resultISO": "2016-11-29T10:39:35Z",
+        "match": true
+      },
+      "rendered_body_sha256": "2d187f00313872eaa06e9a8a8753703e76e962b7b4d12b7412e0a58438dbc737"
+    },
+    "DeadspinExtractor": {
+      "headline": {
+        "source_sha256": "a5afdc7b1008f24b29962db3801071e6b0d2c6509f7ba41cd898781e8ff833f5",
+        "result_sha256": "a5afdc7b1008f24b29962db3801071e6b0d2c6509f7ba41cd898781e8ff833f5",
+        "normalized_match": true,
+        "source_present": true
+      },
+      "author": {
+        "source_present": false,
+        "status": "source selector absent"
+      },
+      "date": {
+        "source_present": false,
+        "status": "source metadata absent"
+      },
+      "rendered_body_sha256": "27670c86bf2ac6036979b55a0f07a6dc5cac483db3f9bce82cc1645334590ff0"
+    },
+    "ArstechnicaComExtractor": {
+      "headline": {
+        "source_sha256": "55f3f6bce4f32e121c7624e2a33d7854d7134df42e5a115ffd1815929d800975",
+        "result_sha256": "55f3f6bce4f32e121c7624e2a33d7854d7134df42e5a115ffd1815929d800975",
+        "normalized_match": true,
+        "source_present": true
+      },
+      "author": {
+        "source_present": false,
+        "status": "source selector absent"
+      },
+      "date": {
+        "source_present": true,
+        "expectedISO": "2026-09-17T20:10:41+00:00",
+        "resultISO": "2026-09-17T20:10:41Z",
+        "match": true,
+        "normalization_reason": "same RFC3339 instant rendered with Z"
+      },
+      "rendered_body_sha256": "766a0f303d2be91c34249273002e3bcc8343fe13444557f67e6182f40a0b45c0"
+    },
+    "MaTtiasBeExtractor": {
+      "headline": {
+        "source_sha256": "f695bdab37149f7800b655b833bd5c20740a233027c35f43ab67318cc7799745",
+        "result_sha256": "f695bdab37149f7800b655b833bd5c20740a233027c35f43ab67318cc7799745",
+        "normalized_match": true,
+        "source_present": true
+      },
+      "author": {
+        "source_present": true,
+        "source_sha256": "b02c071976e3a5aa699ca7728f839a5fe8ce460aa8728c687fc071b80e449036",
+        "result_sha256": "b02c071976e3a5aa699ca7728f839a5fe8ce460aa8728c687fc071b80e449036",
+        "normalized_match": true
+      },
+      "date": {
+        "source_present": true,
+        "expectedISO": "2026-07-24T00:00:00+00:00",
+        "resultISO": "2026-07-24T00:00:00Z",
+        "match": true,
+        "normalization_reason": "same RFC3339 instant rendered with Z"
+      },
+      "rendered_body_sha256": "bed47c1747201a7847ef92df90a8cb65b4d3c38918b3201eed1a60c2c7ea4f46"
+    },
+    "WiredJpExtractor": {
+      "headline": {
+        "source_sha256": "cf784af4eb0b6bc8c357379b5da75b850144b98590411fb0df3d3c8fa48f16aa",
+        "result_sha256": "cf784af4eb0b6bc8c357379b5da75b850144b98590411fb0df3d3c8fa48f16aa",
+        "normalized_match": true,
+        "source_present": true
+      },
+      "author": {
+        "source_present": true,
+        "source_sha256": "be679e19805ddf10e420d7ee691e291f564b8c1b936b7e29b279bf70c8f4d11e",
+        "result_sha256": "be679e19805ddf10e420d7ee691e291f564b8c1b936b7e29b279bf70c8f4d11e",
+        "normalized_match": true
+      },
+      "date": {
+        "source_present": true,
+        "expectedISO": "2026-09-14T00:00:00.000Z",
+        "resultISO": "2026-09-14T00:00:00Z",
+        "match": true,
+        "normalization_reason": "same RFC3339 instant with fractional seconds elided"
+      },
+      "rendered_body_sha256": "daf32bfc8b027b29d4b5daebdeb00eb0af0f17df76205aed1fd48008bc69b107"
+    }
+  },
+  "fresh_metadata_validation": {
+    "validator": "scripts/cohorts43review/validate.py",
+    "tests": "scripts/cohorts43review/test_validate.py",
+    "semantics": "scripts/cohorts43review/README.md",
+    "status": "Execute the validator to verify this exact evidence record; this field does not itself certify success."
+  },
+  "function_migration_summary": {
+    "fully_expressed_with_declared_typed_operations": 12,
+    "blocked_on_proven_shared_primitives": 0,
+    "structural_cleaner_repairs": 3
+  },
+  "candidate": {
+    "engine_path": "bin/full-transition-structured41-candidate/definition-conformance",
+    "engine_receipt": "bin/full-transition-structured41-candidate/engine.json",
+    "engine_build_id": "da92c850c103263560eb818227225104a8d914b81b584c88539154dbaee86557",
+    "engine_executable_sha256": "bdbeeb7182f0af5eb1d431f23efbcd6136f28cc0b541a89770e1d58678b269b6",
+    "probe_path": "bin/full-transition-structured41-probe/migration-probe",
+    "probe_executable_sha256": "e64c98838ebfde3e9be59de048eec7e41f19e46406b3e097d3ded964ebb179ac",
+    "source_base_revision": "8a2c997db78011cd41be6cae0fe4334b5a6f4119",
+    "manifest_sha256": "bc51d0619e505bde3a42178fa93e426ee7254e87e3784957571b3a653f54e9ac",
+    "archive_sha256": "ebf75946356175cbcbf15822443365382bedd8a01faa9f6da84f97a65043b5e9",
+    "passed": true,
+    "case_format_runs": 60,
+    "offline_lookups": 120,
+    "http_operations": 0,
+    "production_eligible": false
+  },
+  "review_state": "parent-review-required; issue remains open"
+}

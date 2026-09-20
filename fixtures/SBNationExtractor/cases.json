@@ -1,0 +1,24 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_sbnation_com.go",
+  "cases": [
+    {
+      "file": "SBNationExtractor-synthetic-article.html",
+      "seed": "issue39 SBNationExtractor selector-string-4 synthetic article boundary",
+      "url": "https://www.sbnation.com/issue39/synthetic-article",
+      "title": "Synthetic SBNationExtractor headline",
+      "exactly_once": [
+        "SBNationExtractor primary paragraph.",
+        "SBNationExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_SBNationExtractor",
+        "DO_NOT_INCLUDE_SBNationExtractor"
+      ],
+      "author": "Ada Reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.sbnation.com/assets/SBNationExtractor.jpg"
+    }
+  ]
+}

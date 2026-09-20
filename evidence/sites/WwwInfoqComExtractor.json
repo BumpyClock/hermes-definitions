@@ -1,0 +1,274 @@
+{
+  "protocol": 1,
+  "id": "WwwInfoqComExtractor",
+  "cohort": "selector-string-4",
+  "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "definition": "definitions/www.infoq.com.yaml",
+  "live_capture": {
+    "attempted_at": "2026-09-19T12:07:58.264979+00:00",
+    "homepage_url": "https://www.infoq.com/",
+    "article_url": "https://www.infoq.com/articles/securing-autonomous-ai-agents-kubernetes/",
+    "homepage": {
+      "status": 200,
+      "final_url": "https://www.infoq.com/",
+      "bytes": 241154,
+      "sha256": "aa0caba8dfdcf27cd22930eddec7155e9584a811f67417cbf1ddad3f9f4815c1",
+      "content_type": "text/html;charset=utf-8"
+    },
+    "article": {
+      "status": 200,
+      "final_url": "https://www.infoq.com/articles/securing-autonomous-ai-agents-kubernetes/",
+      "content_type": "text/html;charset=utf-8",
+      "sha256": "fc9661ce5e48ef9379dbdf7507659b270bed0aca834dfb8a0a481b331c62b8b6",
+      "bytes": 223016
+    },
+    "status": "fresh-validated",
+    "observations": {
+      "content_score": 20,
+      "title_or_h1_present": true,
+      "substantive_paragraph_count": 76,
+      "media_element_count": 12
+    },
+    "errors": [],
+    "candidate_links": [
+      "https://www.infoq.com/articles/securing-autonomous-ai-agents-kubernetes/",
+      "https://www.infoq.com/articles/solving-ai-productivity-paradox-test-automation/",
+      "https://www.infoq.com/news/2026/09/htmx-4-released/"
+    ],
+    "discovery_method": "homepage anchor scoring with article/card text, dated/permalink paths, and content-shape validation; max 3 candidates",
+    "candidate_attempts": [
+      {
+        "url": "https://www.infoq.com/articles/securing-autonomous-ai-agents-kubernetes/",
+        "status": 200,
+        "final_url": "https://www.infoq.com/articles/securing-autonomous-ai-agents-kubernetes/",
+        "content_type": "text/html;charset=utf-8",
+        "content_score": 20
+      },
+      {
+        "url": "https://www.infoq.com/articles/solving-ai-productivity-paradox-test-automation/",
+        "status": 200,
+        "final_url": "https://www.infoq.com/articles/solving-ai-productivity-paradox-test-automation/",
+        "content_type": "text/html;charset=utf-8",
+        "content_score": 20
+      },
+      {
+        "url": "https://www.infoq.com/news/2026/09/htmx-4-released/",
+        "status": 200,
+        "final_url": "https://www.infoq.com/news/2026/09/htmx-4-released/",
+        "content_type": "text/html;charset=utf-8",
+        "content_score": 20
+      }
+    ],
+    "representative_candidate_shape": true,
+    "parser_probe": {
+      "url": "https://www.infoq.com/articles/securing-autonomous-ai-agents-kubernetes/",
+      "title": "Securing Autonomous AI Agents on Kubernetes: Trust Boundaries, Secrets, and Observability for a New Category of Cloud Workload",
+      "author": "Nik Kale",
+      "date": "",
+      "lead_image_url": "https://res.infoq.com/articles/securing-autonomous-ai-agents-kubernetes/en/headerimage/securing-autonomous-ai-agents-kubernetes-header-1777378848477.jpg",
+      "content_nonempty": true,
+      "content_length": 30143,
+      "content_marker_observations": []
+    }
+  },
+  "offline_cases": [
+    "WwwInfoqComExtractor-synthetic-article"
+  ],
+  "source_inventory": "inventory/sites/WwwInfoqComExtractor.json",
+  "legacy_audit": {
+    "omitted_or_unsupported": [
+      "Extend=null (no active behavior)",
+      "NextPageURL=null (no active behavior)"
+    ],
+    "evidence_source": "inventory/settings-audit.md and inventory/settings.json; isolated baseline differential probe recorded at inventory/settings-audit.md:16-21",
+    "effectiveness_evidence": {
+      "allowMultiple": "inventory/settings-audit.md: active definitions never set it true; customFieldValue always selects First and firstCustomField returns the first nonempty selector.",
+      "format_timezone": "inventory/settings-audit.md: no FieldExtractor.Format or timezone member reads; the isolated baseline probe found unchanged results and Japanese custom dates fail the fixed parser.",
+      "Extend": "inventory/settings-audit.md: no consumer; extraction constructs fixed results and public Result exposes no extension map.",
+      "NextPageURL": "inventory/settings-audit.md: no consumer; extraction does not set it and public Result does not expose pagination."
+    }
+  },
+  "representative_sample": {
+    "url": "https://www.infoq.com/articles/securing-autonomous-ai-agents-kubernetes/",
+    "sha256": "fc9661ce5e48ef9379dbdf7507659b270bed0aca834dfb8a0a481b331c62b8b6",
+    "bytes": 223016,
+    "storage": "platform session-state capture area"
+  },
+  "live_field_gaps": [
+    "DatePublished selector alternatives produced no value on current representative page"
+  ],
+  "representative_validation": {
+    "source": {
+      "url": "https://www.infoq.com/articles/securing-autonomous-ai-agents-kubernetes/",
+      "sha256": "fc9661ce5e48ef9379dbdf7507659b270bed0aca834dfb8a0a481b331c62b8b6",
+      "bytes": 223016,
+      "headline": "Securing Autonomous AI Agents on Kubernetes: Trust Boundaries, Secrets, and Observability for a New Category of Cloud Workload",
+      "metadata_keys": [
+        "copyright",
+        "description",
+        "google-site-verification",
+        "ifq:pagetype",
+        "keywords",
+        "msapplication-tilecolor",
+        "msapplication-tileimage",
+        "og:description",
+        "og:image",
+        "og:site_name",
+        "og:title",
+        "og:type",
+        "og:url",
+        "tprox",
+        "twitter:card",
+        "twitter:description",
+        "twitter:image",
+        "twitter:title",
+        "viewport",
+        "wb:webmaster"
+      ],
+      "paragraph_boundaries": {
+        "count": 80,
+        "first": {
+          "present": true,
+          "sha256": "afb7696c753193cd4713b961a426510a902c822e2448fa43986d8aa12609a308",
+          "length": 84
+        },
+        "middle": {
+          "present": true,
+          "sha256": "e707d5a3f39942ae0e2f49b0895fd8c2cf56012863d6498f454b11c2bf0a54b3",
+          "length": 312
+        },
+        "last": {
+          "present": true,
+          "sha256": "29a9ee47aa7f2cd389d8f0bcd53636d0a8d1ee5cb0f16283b553b1540df2155d",
+          "length": 114
+        }
+      },
+      "clutter_markers_observed": [
+        "class=\"actions header__bottom header__bottom__events\"",
+        "class=\"actions header__top\"",
+        "class=\"actions heading__container article__heading\"",
+        "class=\"article__metadata metadata\"",
+        "class=\"article__readTime date\"",
+        "class=\"bookmarkReading\"",
+        "class=\"box__header\"",
+        "class=\"burger header__toggle button\"",
+        "class=\"button related__topic button__small button__black\"",
+        "class=\"button__dropdown dropdown header__more my-0 dropdown__center\"",
+        "class=\"card__header\"",
+        "class=\"container section section__newsletter\""
+      ],
+      "retained_outside_repository": true
+    },
+    "parser": {
+      "headline": "Securing Autonomous AI Agents on Kubernetes: Trust Boundaries, Secrets, and Observability for a New Category of Cloud Workload",
+      "author_present": true,
+      "date_present": false,
+      "lead_image_present": true,
+      "paragraph_boundaries": {
+        "count": 99,
+        "first": {
+          "present": true,
+          "sha256": "35a1082b47d9b2b497861cd41b51ffd8a8176b1ed94b647c471a9c87fc8a4ba9",
+          "length": 217
+        },
+        "middle": {
+          "present": true,
+          "sha256": "582809de7213a2e8cb89d1207c23844b8a47249a1d757baf91b5d5def43e8f30",
+          "length": 363
+        },
+        "last": {
+          "present": true,
+          "sha256": "796095a5e2ad2d0932d83c6e0495e9c0e7d2fd5e54a5ee479849ab59e333422e",
+          "length": 802
+        }
+      },
+      "content_length": 30143,
+      "clutter_absent": false
+    },
+    "comparison": {
+      "headline_normalized_match": true,
+      "source_has_first_middle_last": true,
+      "parser_has_first_middle_last": true,
+      "actual_clutter_absent": false
+    }
+  },
+  "clutter_repair": {
+    "source_url": "https://www.infoq.com/articles/securing-autonomous-ai-agents-kubernetes/",
+    "source_html_sha256": "fc9661ce5e48ef9379dbdf7507659b270bed0aca834dfb8a0a481b331c62b8b6",
+    "before": {
+      "parser_content_sha256": "146b8cd2ad4083915f3341ccb7b5ec688ae6ed7bc7ce206a4f3100b98bb53b3a",
+      "clutter_markers": [
+        "author",
+        "author-section-full",
+        "avatar author__avatar",
+        "content-author",
+        "related__group related__vc nocontent f_rvcbox",
+        "show-author-bio"
+      ],
+      "clutter_present": true
+    },
+    "after": {
+      "parser_content_sha256": "10260273d416ec66c22b06ea08d3872ffc585ec11570a44c50f769c34a329771",
+      "clutter_markers": [],
+      "clutter_present": false,
+      "rich35_html_content_sha256": "10260273d416ec66c22b06ea08d3872ffc585ec11570a44c50f769c34a329771",
+      "rich35_html_clutter_markers": [],
+      "rich35_html_clutter_absent": true
+    },
+    "regression": {
+      "definition": "definitions/www.infoq.com.yaml",
+      "fixture": "fixtures/WwwInfoqComExtractor/WwwInfoqComExtractor-synthetic-article.html",
+      "excluded_markers": [
+        "OUTSIDE_NAV_WwwInfoqComExtractor",
+        "DO_NOT_INCLUDE_WwwInfoqComExtractor",
+        "REMOVE_InfoQRelated",
+        "REMOVE_InfoQAuthorBio",
+        "REMOVE_InfoQNewsletter"
+      ],
+      "real_before_after_observed": true
+    }
+  },
+  "rich35_probe": {
+    "binary_sha256": "09386c379f2dac6d3d68f3827a22f2da330077fdd576859831274ae4901fc717",
+    "probe_json_sha256": "94f380b6712ddf5442c527ca8ad9cff43fa439500b27675e7434d324422cc5c9",
+    "source_capture_area": "platform session-state issue39-captures",
+    "formats": {
+      "html": {
+        "title": "Securing Autonomous AI Agents on Kubernetes: Trust Boundaries, Secrets, and Observability for a New Category of Cloud Workload",
+        "content_sha256": "10260273d416ec66c22b06ea08d3872ffc585ec11570a44c50f769c34a329771",
+        "content_length": 29041,
+        "word_count": 3737,
+        "lead_image_url_present": true,
+        "clutter_markers": []
+      },
+      "markdown": {
+        "title": "Securing Autonomous AI Agents on Kubernetes: Trust Boundaries, Secrets, and Observability for a New Category of Cloud Workload",
+        "content_sha256": "042fec1a2c1b254ebba4cf7edc37e82a5799bb67bde9782439d550da7b82f9ba",
+        "content_length": 26763,
+        "word_count": 3792,
+        "lead_image_url_present": true,
+        "clutter_markers": []
+      },
+      "text": {
+        "title": "Securing Autonomous AI Agents on Kubernetes: Trust Boundaries, Secrets, and Observability for a New Category of Cloud Workload",
+        "content_sha256": "48d0be0c4e6990fa8b9fdda49708767270bbb5ead37d2a95ed842a2412f854c5",
+        "content_length": 25876,
+        "word_count": 3737,
+        "lead_image_url_present": true,
+        "clutter_markers": []
+      }
+    },
+    "http_operations": 0,
+    "memory_dns_only": true
+  },
+  "encoding_contract": {
+    "original_raw_sha256": "fc9661ce5e48ef9379dbdf7507659b270bed0aca834dfb8a0a481b331c62b8b6",
+    "original_bytes": 223016,
+    "declared_encoding": "utf-8",
+    "used_encoding": "utf-8",
+    "decoded_input_sha256": "fc9661ce5e48ef9379dbdf7507659b270bed0aca834dfb8a0a481b331c62b8b6",
+    "transcoded": false,
+    "replacement_errors": false,
+    "probe_input_contract": "migration-probe received the strict UTF-8 decoded string"
+  }
+}

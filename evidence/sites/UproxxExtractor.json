@@ -1,0 +1,332 @@
+{
+  "id": "UproxxExtractor",
+  "cohort": "selector-string-2",
+  "definition": "definitions/uproxx.com.yaml",
+  "cases": [
+    "fixtures/UproxxExtractor/positive.html",
+    "fixtures/UproxxExtractor/missing-metadata.html"
+  ],
+  "sourcepin": {
+    "inventory_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+    "source_file": "internal/extractors/custom/uproxx_com.go",
+    "source_sha256": "bb4db2539d511fe484b8945db4a1738514b11986f281e19a8a8684b5ec5c5022"
+  },
+  "freshattempts": [
+    {
+      "source_url": "https://uproxx.com/music/love-songs-alex-warren-chelley-watch/",
+      "final_url": "https://uproxx.com/music/love-songs-alex-warren-chelley-watch/",
+      "http_status": 200,
+      "bytes": 82166,
+      "html_sha256": "915e9a2493af912f6964beaf11c2883bd47c3b4de8549a6219edac01171cede7",
+      "attempted_at": "2026-09-19",
+      "response_body_retained": false,
+      "title_seen": "WATCH: 'Love, Songs' With Chelley And Alex Warren"
+    }
+  ],
+  "status": "fresh-capture-only",
+  "actualoutcome": {
+    "review": "Representative public Uproxx article was discovered from the homepage and parsed through the retained YAML definition. This replaces the earlier category redirect claim; no selector repair is asserted.",
+    "selector_signals": {
+      ".entry-content": 1,
+      "div.entry-header h1": 1
+    },
+    "parser_evaluation": {
+      "entrypoint": "ParseHTML",
+      "formats": {
+        "html": {
+          "title": "Chelley Bissainthe And Alex Warren Bond Over The Music They Love In ‘Love, Songs’",
+          "author_present": true,
+          "date_present": true,
+          "lead_image_present": true,
+          "content_bytes": 1819,
+          "content_sha256": "d70fe44cb83199774b646213629eff8d327733cc5d0ccc49309c842fe08808a0",
+          "word_count": 222,
+          "nonempty": true,
+          "paragraphs": {
+            "count": 5,
+            "first": {
+              "sha256": "77cd2f1ca051bded918dac2718ccab1b02c2074435c516be3cb91096e55f1e27",
+              "length": 168,
+              "present": true
+            },
+            "middle": {
+              "sha256": "49d7f14d7954ffd3196072ca53da918436ae9ae13a264d1260c3c3ff56a45b65",
+              "length": 516,
+              "present": true
+            },
+            "last": {
+              "sha256": "38e391cc43b547313e1202c5da7f787c6dc0ab1a30fb5f753aa85cf6ca39fd63",
+              "length": 79,
+              "present": true
+            }
+          }
+        },
+        "markdown": {
+          "title": "Chelley Bissainthe And Alex Warren Bond Over The Music They Love In ‘Love, Songs’",
+          "author_present": true,
+          "date_present": true,
+          "lead_image_present": true,
+          "content_bytes": 1568,
+          "content_sha256": "70c4ede271fb6584be1be39ded99660d226795bb927f95eb6434b540e72ef88a",
+          "word_count": 222,
+          "nonempty": true,
+          "paragraphs": {
+            "count": 0,
+            "first": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "middle": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "last": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            }
+          }
+        },
+        "text": {
+          "title": "Chelley Bissainthe And Alex Warren Bond Over The Music They Love In ‘Love, Songs’",
+          "author_present": true,
+          "date_present": true,
+          "lead_image_present": true,
+          "content_bytes": 1271,
+          "content_sha256": "1204e347e99bedf0a9c387a7a9b00a4e5e3a7b3233177822acfdf0768ee6a4aa",
+          "word_count": 222,
+          "nonempty": true,
+          "paragraphs": {
+            "count": 0,
+            "first": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "middle": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "last": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            }
+          }
+        }
+      },
+      "substantive_body_observed": true,
+      "upstream_body_retained": false,
+      "engine": "full-transition-rich35-probe/migration-probe"
+    },
+    "noise_review": {},
+    "paragraph_retention": {
+      "first_middle_last": {
+        "first": true,
+        "middle": true,
+        "last": true
+      },
+      "source_paragraph_count": 5,
+      "evidence": "SHA-256/length/presence flags only; no publisher paragraph quotations or raw HTML retained."
+    }
+  },
+  "known_changes": [
+    "Typed schema migration of effective selectors, ordered content group, and default-cleaner state.",
+    "Ordered child-before-parent element renames preserve both legacy simple-tag transforms under the typed executor."
+  ],
+  "droppedsettings": [
+    "allowMultiple",
+    "format",
+    "timezone",
+    "Extend",
+    "NextPageURL",
+    "unsupported Dek/Excerpt outputs"
+  ],
+  "testedengine": {
+    "probe_path": "../hermes/bin/full-transition-rich35-probe/migration-probe",
+    "isolated_probe_sha256": "09386c379f2dac6d3d68f3827a22f2da330077fdd576859831274ae4901fc717",
+    "base_candidate": {
+      "algorithms": [],
+      "boundary": "fixture-resolver-v1",
+      "build_id": "a8c7ade4b6a6fd23a34e9c7a8f7592521fe45bc6c63fb30e4dc3c97f6c0c40e7",
+      "executable_sha256": "b42da73a8d10a3ca3971c407a237b1e5038b79c12bcaca994868cca382341348",
+      "operations": [
+        "condition.descendant",
+        "condition.exists",
+        "condition.number",
+        "condition.text",
+        "content.default_cleaner",
+        "content.groups",
+        "content.preserve",
+        "content.remove",
+        "hosts.exact-www",
+        "hosts.wildcard",
+        "metadata.attribute",
+        "metadata.text",
+        "transform.attribute.copy",
+        "transform.attribute.remove",
+        "transform.attribute.set",
+        "transform.element.create",
+        "transform.element.move",
+        "transform.element.remove",
+        "transform.element.rename",
+        "transform.element.retain",
+        "transform.element.unwrap",
+        "transform.noscript.recover",
+        "transform.regex.capture",
+        "transform.string.replace",
+        "transform.url.build",
+        "transform.url.resolve"
+      ],
+      "protocol": 1,
+      "schema": 1,
+      "source_revision": "d1db16178411f5a7f3b508047e37a2a216acb709",
+      "source_sha256": "c4fea7538aa21b2808e978b607b0066a116b013662ca1fe879df621114491df5"
+    },
+    "probe_source_sha256": "59a66f3b9648ebdf97d997d9110453d6bfa5ca069a0cc29a581d111a62da0040",
+    "parser_eval": "Stable rich35 migration-probe ParseHTML with explicit one-definition YAML sets, caller-supplied public HTML, and no probe HTTP or DNS."
+  },
+  "bundledigests": {
+    "base_revision": "8a2c997db78011cd41be6cae0fe4334b5a6f4119",
+    "manifest_sha256": "c64bdf82cdeb3a95a3c19286e39919bfe637e39ffdf027c03f0a445a946c3758",
+    "archive_sha256": "e6d9bf0f86446ede95283e0edeb61ee2e2c486a722209580ee15828b0897c225",
+    "version": "cohort-b-38-correction"
+  },
+  "canonical_domain": "uproxx.com",
+  "hosts": [
+    "uproxx.com"
+  ],
+  "declared_aliases": [],
+  "alias_semantics": "Exact source-declared hosts with engine exact/www normalization; no aliases beyond frozen configuration.",
+  "source_vs_parser": {
+    "expected_source": {
+      "headline": {
+        "source_document_title": "WATCH: 'Love, Songs' With Chelley And Alex Warren",
+        "present": true
+      },
+      "paragraphs": {
+        "count": 5,
+        "first": {
+          "sha256": "77cd2f1ca051bded918dac2718ccab1b02c2074435c516be3cb91096e55f1e27",
+          "length": 168,
+          "present": true
+        },
+        "middle": {
+          "sha256": "49d7f14d7954ffd3196072ca53da918436ae9ae13a264d1260c3c3ff56a45b65",
+          "length": 516,
+          "present": true
+        },
+        "last": {
+          "sha256": "38e391cc43b547313e1202c5da7f787c6dc0ab1a30fb5f753aa85cf6ca39fd63",
+          "length": 79,
+          "present": true
+        }
+      },
+      "selector_signals": {
+        ".entry-content": 1,
+        "div.entry-header h1": 1
+      }
+    },
+    "actual_parser": {
+      "html": {
+        "title": "Chelley Bissainthe And Alex Warren Bond Over The Music They Love In ‘Love, Songs’",
+        "author_present": true,
+        "date_present": true,
+        "lead_image_present": true,
+        "content_bytes": 1819,
+        "content_sha256": "d70fe44cb83199774b646213629eff8d327733cc5d0ccc49309c842fe08808a0",
+        "word_count": 222,
+        "nonempty": true,
+        "paragraphs": {
+          "count": 5,
+          "first": {
+            "sha256": "77cd2f1ca051bded918dac2718ccab1b02c2074435c516be3cb91096e55f1e27",
+            "length": 168,
+            "present": true
+          },
+          "middle": {
+            "sha256": "49d7f14d7954ffd3196072ca53da918436ae9ae13a264d1260c3c3ff56a45b65",
+            "length": 516,
+            "present": true
+          },
+          "last": {
+            "sha256": "38e391cc43b547313e1202c5da7f787c6dc0ab1a30fb5f753aa85cf6ca39fd63",
+            "length": 79,
+            "present": true
+          }
+        }
+      },
+      "markdown": {
+        "title": "Chelley Bissainthe And Alex Warren Bond Over The Music They Love In ‘Love, Songs’",
+        "author_present": true,
+        "date_present": true,
+        "lead_image_present": true,
+        "content_bytes": 1568,
+        "content_sha256": "70c4ede271fb6584be1be39ded99660d226795bb927f95eb6434b540e72ef88a",
+        "word_count": 222,
+        "nonempty": true,
+        "paragraphs": {
+          "count": 0,
+          "first": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "middle": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "last": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          }
+        }
+      },
+      "text": {
+        "title": "Chelley Bissainthe And Alex Warren Bond Over The Music They Love In ‘Love, Songs’",
+        "author_present": true,
+        "date_present": true,
+        "lead_image_present": true,
+        "content_bytes": 1271,
+        "content_sha256": "1204e347e99bedf0a9c387a7a9b00a4e5e3a7b3233177822acfdf0768ee6a4aa",
+        "word_count": 222,
+        "nonempty": true,
+        "paragraphs": {
+          "count": 0,
+          "first": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "middle": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "last": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          }
+        }
+      }
+    },
+    "actual_clutter_meta": {},
+    "retained_prose": false
+  },
+  "droppedsettings_evidence": {
+    "source": "inventory/settings-audit.md",
+    "facts": {
+      "AllowMultiple": "No active true values; customFieldValue/custom field extraction takes the first result.",
+      "Format/Timezone": "No member reads; configured hints are ineffective and fixed date parsing remains the consumer.",
+      "Extend": "No consumer; public Result has no extension map.",
+      "NextPageURL": "No active configuration/traversal consumer and no public pagination field.",
+      "Dek/Excerpt": "Not read by tryCustomExtractor as site-specific outputs; generic fallback/result-derived behavior is separate."
+    }
+  }
+}

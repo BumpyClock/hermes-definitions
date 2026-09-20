@@ -1,0 +1,22 @@
+schema: 1
+site: wired.jp
+hosts: [wired.jp]
+metadata:
+  title: [{text: 'h1[data-testid="ContentHeaderHed"]'}, {text: 'h1.post-title'}]
+  author: [{attribute: {selector: 'meta[name="article:author"]', name: value}}, {text: 'p[itemprop="author"]'}]
+  date_published: [{attribute: {selector: 'meta[name="article:published_time"]', name: value}}, {attribute: {selector: time, name: datetime}}]
+  lead_image_url: [{attribute: {selector: 'meta[name="og:image"]', name: value}}]
+content:
+  groups: [['div[data-attribute-verso-pattern="article-body"]'], ['article.article-detail']]
+  remove: [.post-category, time, h1.post-title, .social-area-syncer]
+  default_cleaner: true
+  transforms:
+    - target: descendants
+      selector: 'img[data-original]'
+      when:
+        - exists: {attribute: src}
+      url.resolve:
+        attribute: data-original
+        to: src
+        base: {attribute: src, required: true}
+        required: false

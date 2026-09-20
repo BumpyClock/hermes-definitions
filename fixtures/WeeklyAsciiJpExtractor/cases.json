@@ -1,0 +1,24 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/weekly_ascii_jp.go",
+  "cases": [
+    {
+      "file": "WeeklyAsciiJpExtractor-synthetic-article.html",
+      "seed": "issue39 WeeklyAsciiJpExtractor selector-string-4 synthetic article boundary",
+      "url": "https://weekly.ascii.jp/issue39/synthetic-article",
+      "title": "Synthetic WeeklyAsciiJpExtractor headline",
+      "exactly_once": [
+        "WeeklyAsciiJpExtractor primary paragraph.",
+        "WeeklyAsciiJpExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_WeeklyAsciiJpExtractor",
+        "DO_NOT_INCLUDE_WeeklyAsciiJpExtractor"
+      ],
+      "author": "Ada Reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://weekly.ascii.jp/assets/WeeklyAsciiJpExtractor.jpg"
+    }
+  ]
+}

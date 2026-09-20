@@ -1,0 +1,88 @@
+schema: 1
+site: medium
+hosts: [medium.com]
+metadata:
+  title: [{text: h1}]
+  author:
+    - attribute: {selector: 'meta[name="author"]', name: value}
+  date_published:
+    - attribute: {selector: 'meta[name="article:published_time"]', name: value}
+  lead_image_url:
+    - attribute: {selector: 'meta[name="og:image"]', name: value}
+content:
+  groups: [[article]]
+  remove: [button, svg, '[class*="follow"]']
+  preserve: [figure]
+  default_cleaner: true
+  transforms:
+    - target: descendants
+      selector: 'section span:first-of-type'
+      element.unwrap: {}
+    - target: descendants
+      selector: 'figure iframe[data-thumbnail]'
+      string.replace: {attribute: data-thumbnail, old: '%3A', new: ':'}
+    - target: descendants
+      selector: 'figure iframe[data-thumbnail]'
+      string.replace: {attribute: data-thumbnail, old: '%2F', new: '/'}
+    - target: descendants
+      selector: 'figure iframe[data-thumbnail]'
+      regex.capture:
+        attribute: data-thumbnail
+        pattern: 'https://i\.embed\.ly/.+url=https://i\.ytimg\.com/vi/([A-Za-z0-9_-]+)/'
+        group: 1
+    - target: descendants
+      selector: 'figure iframe[data-thumbnail]'
+      when:
+        - text: {attribute: data-thumbnail, comparison: prefix, value: 'https'}
+      attribute.remove: {name: data-thumbnail}
+    - target: descendants
+      selector: 'figure iframe[data-thumbnail]'
+      when:
+        - exists: {attribute: data-thumbnail}
+      url.build:
+        attribute: src
+        base: https://www.youtube.com
+        path:
+          - literal: embed
+          - attribute: data-thumbnail
+            required: true
+    - target: descendants
+      selector: 'figure iframe[data-thumbnail]'
+      when:
+        - exists: {attribute: src}
+      element.create:
+        target: {self: true}
+        position: replace
+        node:
+          tag: a
+          text: Watch video
+          attributes:
+            href: {attribute: src, required: true}
+    - target: descendants
+      selector: figure
+      when:
+        - descendant: {selector: a}
+      element.retain:
+        selector: 'a, figcaption'
+        required: true
+    - target: descendants
+      selector: figure
+      when:
+        - descendant: {selector: iframe}
+      element.retain:
+        selector: 'iframe, figcaption'
+        required: true
+    - target: descendants
+      selector: figure
+      when:
+        - descendant: {selector: iframe, present: false}
+        - descendant: {selector: img}
+      element.retain:
+        selector: 'img:last-of-type, figcaption'
+        select: all
+        required: true
+    - target: descendants
+      selector: 'img[width]'
+      when:
+        - number: {attribute: width, comparison: lt, value: 100}
+      element.remove: {}

@@ -1,0 +1,21 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/biorxiv_org.go",
+  "cases": [
+    {
+      "file": "BiorxivOrgExtractor-synthetic-article.html",
+      "seed": "issue40 BiorxivOrgExtractor selector-string-3 synthetic article boundary",
+      "url": "https://biorxiv.org/issue40/synthetic-article",
+      "title": "Synthetic BiorxivOrgExtractor headline",
+      "exactly_once": [
+        "Main article paragraph one.",
+        "Main article paragraph two."
+      ],
+      "exclude": [
+        "Noise marker outside article"
+      ],
+      "author": "Ada Reporter"
+    }
+  ]
+}

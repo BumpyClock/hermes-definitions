@@ -1,0 +1,35 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_wired_com.go",
+  "cases": [
+    {
+      "file": "positive.html",
+      "seed": "issue38 WwwWiredComExtractor positive",
+      "url": "https://www.wired.com/cohort-b/positive",
+      "exactly_once": [
+        "Positive WwwWiredComExtractor body paragraph one."
+      ],
+      "exclude": [
+        "REMOVED_WwwWiredComExtractor",
+        "SHOULD_NOT_SURVIVE_WwwWiredComExtractor"
+      ],
+      "title": "wired-com cohort B article",
+      "author": "wired-com reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.wired.com/assets/cohort-b.jpg"
+    },
+    {
+      "file": "missing-metadata.html",
+      "seed": "issue38 WwwWiredComExtractor missing-metadata",
+      "url": "https://www.wired.com/cohort-b/missing-metadata",
+      "exactly_once": [
+        "Positive WwwWiredComExtractor body paragraph one."
+      ],
+      "exclude": [
+        "REMOVED_WwwWiredComExtractor",
+        "SHOULD_NOT_SURVIVE_WwwWiredComExtractor"
+      ]
+    }
+  ]
+}

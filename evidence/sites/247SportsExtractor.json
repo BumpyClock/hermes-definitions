@@ -1,0 +1,209 @@
+{
+  "protocol": 1,
+  "registry_id": "247SportsExtractor",
+  "cohort": "selector-string-3",
+  "definition": "definitions/247sports.com.yaml",
+  "fresh": {
+    "authoritative_evidence": "final_acceptance",
+    "url": "https://247sports.com/Article/houston-cougars-hire-major-applewhite-as-head-coach-49676932/",
+    "raw_sha256": "bd90302ca0f9c41f53673b4f1c2c1831006203bdf2003f15daaa8c1cf90921a7",
+    "decoded_input_sha256": "bd90302ca0f9c41f53673b4f1c2c1831006203bdf2003f15daaa8c1cf90921a7",
+    "definition_sha256": "b9ba02e9ecdebf8d323bfe6ecdadf9014c117ef4babe8dc9d8c337597d6d10ed",
+    "probe_build": "fc9a29d2f3dbc140ddc8a72d2fd87e4828362cd25f03a3b9c2a97da8a231588d",
+    "source_metadata": {
+      "title": "Breaking: Houston hires Major Applewhite as head coach",
+      "author": "Travis Haney",
+      "date_status": "source time selector unavailable",
+      "lead_image_status": "source og:image"
+    },
+    "probe_metadata": {
+      "title": "Breaking: Houston hires Major Applewhite as head coach",
+      "author": "Travis Haney",
+      "date_published": "2016-12-09T15:13:00Z"
+    },
+    "body": {
+      "source_boundary": ".article-body",
+      "source_paragraph_count": 6,
+      "all_retained": {
+        "html": true,
+        "markdown_goldmark": true,
+        "text_fragment_normalized": true
+      },
+      "output_sha256": {
+        "html": "9cbf1ec77711d979e9dc61a0bc75e14d61314560e455526f97d869cc4293eea8",
+        "markdown": "50f9905954c9704aa43033b4b8954cc03b966436aef5b9ac7796aa92451a1ded",
+        "text": "20fc934463bbf872b6a99e7f8bfac7e9d6d34eea229f298f7b057da50f1376c5"
+      }
+    },
+    "current_proof": {
+      "probe_build": "d533f656",
+      "probe_executable_sha256": "62a56f9f6a122df4ca1f66d457e37eaf80dbb78bc3d627a0b02590a5ca0f0530",
+      "formats": {
+        "html": "9cbf1ec77711d979e9dc61a0bc75e14d61314560e455526f97d869cc4293eea8",
+        "markdown": "63996b81add28c72ef507f77e6b116f9e539c7c55039f4130cd73d8afc94ebdd",
+        "text": "4be5f3e8bda4b1ca3ee117c4ecf812119588d5e1eba46248ff5dd083d4500085"
+      },
+      "full_source_paragraphs_retained": true
+    },
+    "historical_probes": {},
+    "status": "fresh-validated",
+    "validation_note": "Current canonical YAML and an immutable bound-engine probe retain every independently selected article paragraph in HTML, rendered Markdown and text. Actual source headline, byline presence/value, full publication instant and resolved lead image all match; prior formatter and oracle failures are historical."
+  },
+  "historical_probe": {
+    "status": "superseded",
+    "reason": "plain text was previously treated as HTML"
+  },
+  "status": "fresh-validated",
+  "status_reason": "Current canonical YAML and an immutable bound-engine probe retain every independently selected article paragraph in HTML, rendered Markdown and text. Actual source headline, byline presence/value, full publication instant and resolved lead image all match; prior formatter and oracle failures are historical.",
+  "final_acceptance": {
+    "capture": {
+      "status": 200,
+      "url": "https://247sports.com/Article/houston-cougars-hire-major-applewhite-as-head-coach-49676932/",
+      "content_type": "text/html; charset=utf-8",
+      "raw_sha256": "bd90302ca0f9c41f53673b4f1c2c1831006203bdf2003f15daaa8c1cf90921a7",
+      "final_url": "https://247sports.com/Article/houston-cougars-hire-major-applewhite-as-head-coach-49676932/",
+      "encoding": {
+        "decoded_utf8_sha256": "bd90302ca0f9c41f53673b4f1c2c1831006203bdf2003f15daaa8c1cf90921a7",
+        "strict_decode": true
+      },
+      "retained_outside_repository": true
+    },
+    "definition": "definitions/247sports.com.yaml",
+    "definition_sha256": "b9ba02e9ecdebf8d323bfe6ecdadf9014c117ef4babe8dc9d8c337597d6d10ed",
+    "source": {
+      "root": ".article-body",
+      "exclusions_by_role": [
+        "page navigation and related content outside the independently selected article root"
+      ],
+      "title": {
+        "length": 54,
+        "sha256": "30c0dc28d936c625da60e594bb0052052ff4da55e99a6f6689a18f6b282f8162"
+      },
+      "author": {
+        "length": 12,
+        "sha256": "8422091908f5595db28e11f5e1a7c29ff25c9caeee8f57183dc3793478d13e95"
+      },
+      "date_published": "2016-12-09T15:13:00Z",
+      "lead_image_url": "https://s3media.247sports.com/Uploads/Assets/149/971/4971149.jpg?width=1200&height=628&crop=1.91:1&fit=cover",
+      "segments": [
+        {
+          "length": 136,
+          "sha256": "80426f404c22983648f89b263dceba53fe882e0194c800475ea68901a35a96e8"
+        },
+        {
+          "length": 130,
+          "sha256": "749e77c029c95b975fe9b59804f42023ed1147e8c5aeb57216c595a97ea543c9"
+        },
+        {
+          "length": 259,
+          "sha256": "c8ba84a1d6c07cec8ac696a887ec1833eff44418a74bf735f99d3e943403c1fa"
+        },
+        {
+          "length": 248,
+          "sha256": "c0cdac77b234ad6b904f167e0b255f2bb80a52245f64490ab00b2e804117498d"
+        },
+        {
+          "length": 224,
+          "sha256": "06787501a92d98e3b1806a0887b85f3d8fda51d42ecbe387431ee043a1d8de59"
+        },
+        {
+          "length": 159,
+          "sha256": "6ffe65ac8c3c61ad9dc581a7a49310459ac5d1f83770e3c4367a2bd5244dad01"
+        }
+      ],
+      "lead_image_source": "https://s3media.247sports.com/Uploads/Assets/149/971/4971149.jpg?width=1200&height=628&crop=1.91:1&fit=cover",
+      "clutter_markers": []
+    },
+    "formats": {
+      "html": {
+        "checks": {
+          "definition_bound": true,
+          "title": true,
+          "author": true,
+          "date_published": true,
+          "lead_image_url": true,
+          "body_segments": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "clutter_absent": [],
+          "cover": true
+        },
+        "content_sha256": "9cbf1ec77711d979e9dc61a0bc75e14d61314560e455526f97d869cc4293eea8",
+        "visible_text": {
+          "length": 1200,
+          "sha256": "4be5f3e8bda4b1ca3ee117c4ecf812119588d5e1eba46248ff5dd083d4500085"
+        },
+        "matched_segments": 6,
+        "segment_count": 6
+      },
+      "markdown": {
+        "checks": {
+          "definition_bound": true,
+          "title": true,
+          "author": true,
+          "date_published": true,
+          "lead_image_url": true,
+          "body_segments": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "clutter_absent": [],
+          "cover": true
+        },
+        "content_sha256": "63996b81add28c72ef507f77e6b116f9e539c7c55039f4130cd73d8afc94ebdd",
+        "visible_text": {
+          "length": 1200,
+          "sha256": "4be5f3e8bda4b1ca3ee117c4ecf812119588d5e1eba46248ff5dd083d4500085"
+        },
+        "matched_segments": 6,
+        "segment_count": 6
+      },
+      "text": {
+        "checks": {
+          "definition_bound": true,
+          "title": true,
+          "author": true,
+          "date_published": true,
+          "lead_image_url": true,
+          "body_segments": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "clutter_absent": [],
+          "cover": true
+        },
+        "content_sha256": "4be5f3e8bda4b1ca3ee117c4ecf812119588d5e1eba46248ff5dd083d4500085",
+        "visible_text": {
+          "length": 1200,
+          "sha256": "4be5f3e8bda4b1ca3ee117c4ecf812119588d5e1eba46248ff5dd083d4500085"
+        },
+        "matched_segments": 6,
+        "segment_count": 6
+      }
+    },
+    "status": "fresh-validated",
+    "artifact": "../hermes/bin/cohort40-parent-three-v5/proof.json",
+    "artifact_sha256": "4c7ad1958d36cf0fa8ecae0e07aa7b7663da087657c052992121f0a668d1cd00",
+    "probe_sha256": "fabd50b34eeafbc80ca661b84a07264fc380336857ba577ed37a4184ab42354f",
+    "normalizer_sha256": "9ae1c43595f9593fd8f547173cdc062d15b01d2c8bb268e42d8dbf6b3e146287",
+    "markdown_renderer_sha256": "280987c220bc8a3cbe788a1c634d2d31926ad78114e27d506d8429375b11c7e0",
+    "all_checks_passed": true
+  },
+  "offline_cases": [
+    "247SportsExtractor-synthetic-article",
+    "247SportsExtractor-fallback-selector"
+  ]
+}

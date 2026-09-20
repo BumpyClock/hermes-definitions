@@ -1,0 +1,382 @@
+{
+  "JapanCnetComExtractor": {
+    "source": {
+      "normalized_chars": 2537,
+      "normalized_sha256": "2b78bbe28d503b7b8bcb6fb5b559c2ed10dd9b572715352d6b84ed1894e7a3f4",
+      "metadata": {
+        "title": {
+          "value": "セキュリティとAI進化の両立なるか?--Appleニュース一気読み",
+          "sha256": "4fb37a9e4f6ee29778c4db67184dca1e1c56530b3367ceb12fce27d0c3f35f5d"
+        },
+        "author": {
+          "value": "松村太郎",
+          "sha256": "4c36e8aeb2a0117f99b7c98c04eab7db1403b8c6821e64b4059bda4177b9a85d"
+        },
+        "date_published": {
+          "value": "2019年04月13日 09時00分",
+          "sha256": "1f5ca2e1c9a15eca170ccf147cbd73317ab86520550244a877d5d5c7be494bb0"
+        },
+        "lead_image_url": {
+          "value": "https://japan.cnet.com/media/c/2012/images/logo/logo_ogp_1200.png",
+          "sha256": "d8606f06492b7128c8874b548e2cb22e7881c3e2834206e26d98e48688c3761f"
+        }
+      }
+    },
+    "formats": {
+      "html": {
+        "normalized_chars": 2537,
+        "normalized_sha256": "2b78bbe28d503b7b8bcb6fb5b559c2ed10dd9b572715352d6b84ed1894e7a3f4",
+        "strict_equal": true,
+        "metadata": {
+          "title": {
+            "value": "セキュリティとAI進化の両立なるか？--Appleニュース一気読み",
+            "sha256": "cd0df9c88f1c789b29e2b61fdaef31408af7a88edbfbd7eb3da478961baa217b"
+          },
+          "author": {
+            "value": "松村太郎",
+            "sha256": "4c36e8aeb2a0117f99b7c98c04eab7db1403b8c6821e64b4059bda4177b9a85d"
+          },
+          "date_published": {
+            "value": "2019-04-13T00:00:00Z",
+            "sha256": "d85519cd62490a042cef12597203f6528daa23dd4a04ecbdf3f37659e1ec04e7"
+          },
+          "lead_image_url": {
+            "value": "https://japan.cnet.com/media/c/2012/images/logo/logo_ogp_1200.png",
+            "sha256": "d8606f06492b7128c8874b548e2cb22e7881c3e2834206e26d98e48688c3761f"
+          }
+        }
+      },
+      "markdown": {
+        "normalized_chars": 2537,
+        "normalized_sha256": "2b78bbe28d503b7b8bcb6fb5b559c2ed10dd9b572715352d6b84ed1894e7a3f4",
+        "strict_equal": true,
+        "metadata": {
+          "title": {
+            "value": "セキュリティとAI進化の両立なるか？--Appleニュース一気読み",
+            "sha256": "cd0df9c88f1c789b29e2b61fdaef31408af7a88edbfbd7eb3da478961baa217b"
+          },
+          "author": {
+            "value": "松村太郎",
+            "sha256": "4c36e8aeb2a0117f99b7c98c04eab7db1403b8c6821e64b4059bda4177b9a85d"
+          },
+          "date_published": {
+            "value": "2019-04-13T00:00:00Z",
+            "sha256": "d85519cd62490a042cef12597203f6528daa23dd4a04ecbdf3f37659e1ec04e7"
+          },
+          "lead_image_url": {
+            "value": "https://japan.cnet.com/media/c/2012/images/logo/logo_ogp_1200.png",
+            "sha256": "d8606f06492b7128c8874b548e2cb22e7881c3e2834206e26d98e48688c3761f"
+          }
+        }
+      },
+      "text": {
+        "normalized_chars": 2537,
+        "normalized_sha256": "2b78bbe28d503b7b8bcb6fb5b559c2ed10dd9b572715352d6b84ed1894e7a3f4",
+        "strict_equal": true,
+        "metadata": {
+          "title": {
+            "value": "セキュリティとAI進化の両立なるか？--Appleニュース一気読み",
+            "sha256": "cd0df9c88f1c789b29e2b61fdaef31408af7a88edbfbd7eb3da478961baa217b"
+          },
+          "author": {
+            "value": "松村太郎",
+            "sha256": "4c36e8aeb2a0117f99b7c98c04eab7db1403b8c6821e64b4059bda4177b9a85d"
+          },
+          "date_published": {
+            "value": "2019-04-13T00:00:00Z",
+            "sha256": "d85519cd62490a042cef12597203f6528daa23dd4a04ecbdf3f37659e1ec04e7"
+          },
+          "lead_image_url": {
+            "value": "https://japan.cnet.com/media/c/2012/images/logo/logo_ogp_1200.png",
+            "sha256": "d8606f06492b7128c8874b548e2cb22e7881c3e2834206e26d98e48688c3761f"
+          }
+        }
+      }
+    }
+  },
+  "Publickey1JpExtractor": {
+    "source": {
+      "normalized_chars": 953,
+      "normalized_sha256": "49b0be21c0c3df0f448f6ec54997e8c97dfd6ae66579ffc26a8421a90d60275b",
+      "metadata": {
+        "title": {
+          "value": "インテル、1Uで容量1ペタバイトのSSD「Intel SSD D5-P4326」発売。QLC(1セルあたり4ビット)と64層の3D NAND技術を用いて大容量SSDを実現",
+          "sha256": "b3b022d7e89bad5be41950137baf983062156e61a32065d3d8802fbe36ec895d"
+        },
+        "author": {
+          "value": "Junichi Niino(jniino) IT系の雑誌編集者、オンラインメディア発行人を経て独立。2009年にPublickeyを開始しました。 (詳しいプロフィール)",
+          "sha256": "95bfc6b54efb26a9f9393c7d9e5e35c710a53100d86728cddd3dcece4feb0ae8"
+        },
+        "date_published": {
+          "value": "2019年4月4日",
+          "sha256": "5fce7d1c584d6cb2ee9dd158fb3a692f0b56b032a673febe5dd025e92dee996e"
+        },
+        "lead_image_url": {
+          "value": "https://www.publickey1.jp/2019/p4236ga01.gif",
+          "sha256": "5a3bd87ac52c29183a4b09c033ba7a8cf7e91690a908af5bb32e23330bb2de8a"
+        }
+      }
+    },
+    "formats": {
+      "html": {
+        "normalized_chars": 953,
+        "normalized_sha256": "49b0be21c0c3df0f448f6ec54997e8c97dfd6ae66579ffc26a8421a90d60275b",
+        "strict_equal": true,
+        "metadata": {
+          "title": {
+            "value": "インテル、1Uで容量1ペタバイトのSSD「Intel SSD D5-P4326」発売。QLC（1セルあたり4ビット）と64層の3D NAND技術を用いて大容量SSDを実現",
+            "sha256": "bd928f212ceba1ef1abe7e9f202acbab78146e817521bf4aa005cd1d15f792ef"
+          },
+          "author": {
+            "value": "Junichi Niino（jniino）\nIT系の雑誌編集者、オンラインメディア発行人を経て独立。2009年にPublickeyを開始しました。\n（詳しいプロフィール）",
+            "sha256": "1655c78689f09e11eadb76ebd6d01ae49f3bb7304b9658ef079cf0786fb0d624"
+          },
+          "date_published": {
+            "value": "2019-04-04T00:00:00Z",
+            "sha256": "25969dad71761e691d8f741ddf06205bbc869344de13292634e003f9d74e1957"
+          },
+          "lead_image_url": {
+            "value": "https://www.publickey1.jp/2019/p4236ga01.gif",
+            "sha256": "5a3bd87ac52c29183a4b09c033ba7a8cf7e91690a908af5bb32e23330bb2de8a"
+          }
+        }
+      },
+      "markdown": {
+        "normalized_chars": 953,
+        "normalized_sha256": "49b0be21c0c3df0f448f6ec54997e8c97dfd6ae66579ffc26a8421a90d60275b",
+        "strict_equal": true,
+        "metadata": {
+          "title": {
+            "value": "インテル、1Uで容量1ペタバイトのSSD「Intel SSD D5-P4326」発売。QLC（1セルあたり4ビット）と64層の3D NAND技術を用いて大容量SSDを実現",
+            "sha256": "bd928f212ceba1ef1abe7e9f202acbab78146e817521bf4aa005cd1d15f792ef"
+          },
+          "author": {
+            "value": "Junichi Niino（jniino）\nIT系の雑誌編集者、オンラインメディア発行人を経て独立。2009年にPublickeyを開始しました。\n（詳しいプロフィール）",
+            "sha256": "1655c78689f09e11eadb76ebd6d01ae49f3bb7304b9658ef079cf0786fb0d624"
+          },
+          "date_published": {
+            "value": "2019-04-04T00:00:00Z",
+            "sha256": "25969dad71761e691d8f741ddf06205bbc869344de13292634e003f9d74e1957"
+          },
+          "lead_image_url": {
+            "value": "https://www.publickey1.jp/2019/p4236ga01.gif",
+            "sha256": "5a3bd87ac52c29183a4b09c033ba7a8cf7e91690a908af5bb32e23330bb2de8a"
+          }
+        }
+      },
+      "text": {
+        "normalized_chars": 953,
+        "normalized_sha256": "49b0be21c0c3df0f448f6ec54997e8c97dfd6ae66579ffc26a8421a90d60275b",
+        "strict_equal": true,
+        "metadata": {
+          "title": {
+            "value": "インテル、1Uで容量1ペタバイトのSSD「Intel SSD D5-P4326」発売。QLC（1セルあたり4ビット）と64層の3D NAND技術を用いて大容量SSDを実現",
+            "sha256": "bd928f212ceba1ef1abe7e9f202acbab78146e817521bf4aa005cd1d15f792ef"
+          },
+          "author": {
+            "value": "Junichi Niino（jniino）\nIT系の雑誌編集者、オンラインメディア発行人を経て独立。2009年にPublickeyを開始しました。\n（詳しいプロフィール）",
+            "sha256": "1655c78689f09e11eadb76ebd6d01ae49f3bb7304b9658ef079cf0786fb0d624"
+          },
+          "date_published": {
+            "value": "2019-04-04T00:00:00Z",
+            "sha256": "25969dad71761e691d8f741ddf06205bbc869344de13292634e003f9d74e1957"
+          },
+          "lead_image_url": {
+            "value": "https://www.publickey1.jp/2019/p4236ga01.gif",
+            "sha256": "5a3bd87ac52c29183a4b09c033ba7a8cf7e91690a908af5bb32e23330bb2de8a"
+          }
+        }
+      }
+    }
+  },
+  "SectIijAdJpExtractor": {
+    "source": {
+      "normalized_chars": 4805,
+      "normalized_sha256": "a9b59e1b94346431fbf9a8d234e15d0717aac32e144f7128a9bacaa259f88df2",
+      "metadata": {
+        "title": {
+          "value": "Masscan と ZMap によるスキャンの違い",
+          "sha256": "68433014e44d5d48ae3f48187bedae274afa15b3b7566e33acc242e54ee06443"
+        },
+        "author": {
+          "value": "Masafumi Negishi",
+          "sha256": "295c8fa793950f5bab00630f8390b66b86a38c472c196e882ba7f6667acefbf5"
+        },
+        "date_published": {
+          "value": "2019-02-13T12:00:00+09:00",
+          "sha256": "c40bd819ba06e507bbb99224fc731583ed6f36f24fbce8e0996880fdba236a6d"
+        },
+        "lead_image_url": {
+          "value": "https://sect.iij.ad.jp/wp-content/uploads/2021/03/20190213_fig1-500x250.png",
+          "sha256": "6c32b6a2f9ea64d8a306d5fe7a31253a81832d7c9ba10f4a6bdcc3510969f7ff"
+        }
+      }
+    },
+    "formats": {
+      "html": {
+        "normalized_chars": 4805,
+        "normalized_sha256": "a9b59e1b94346431fbf9a8d234e15d0717aac32e144f7128a9bacaa259f88df2",
+        "strict_equal": true,
+        "metadata": {
+          "title": {
+            "value": "Masscan と ZMap によるスキャンの違い",
+            "sha256": "68433014e44d5d48ae3f48187bedae274afa15b3b7566e33acc242e54ee06443"
+          },
+          "author": {
+            "value": "Masafumi Negishi",
+            "sha256": "295c8fa793950f5bab00630f8390b66b86a38c472c196e882ba7f6667acefbf5"
+          },
+          "date_published": {
+            "value": "2019-02-13T00:00:00Z",
+            "sha256": "68c2318ff18cdf97447d7c1d7ee9fe6b11c18c35750c62efa23cfa862c6e1839"
+          },
+          "lead_image_url": {
+            "value": "https://sect.iij.ad.jp/wp-content/uploads/2021/03/20190213_fig1-500x250.png",
+            "sha256": "6c32b6a2f9ea64d8a306d5fe7a31253a81832d7c9ba10f4a6bdcc3510969f7ff"
+          }
+        }
+      },
+      "markdown": {
+        "normalized_chars": 4805,
+        "normalized_sha256": "a9b59e1b94346431fbf9a8d234e15d0717aac32e144f7128a9bacaa259f88df2",
+        "strict_equal": true,
+        "metadata": {
+          "title": {
+            "value": "Masscan と ZMap によるスキャンの違い",
+            "sha256": "68433014e44d5d48ae3f48187bedae274afa15b3b7566e33acc242e54ee06443"
+          },
+          "author": {
+            "value": "Masafumi Negishi",
+            "sha256": "295c8fa793950f5bab00630f8390b66b86a38c472c196e882ba7f6667acefbf5"
+          },
+          "date_published": {
+            "value": "2019-02-13T00:00:00Z",
+            "sha256": "68c2318ff18cdf97447d7c1d7ee9fe6b11c18c35750c62efa23cfa862c6e1839"
+          },
+          "lead_image_url": {
+            "value": "https://sect.iij.ad.jp/wp-content/uploads/2021/03/20190213_fig1-500x250.png",
+            "sha256": "6c32b6a2f9ea64d8a306d5fe7a31253a81832d7c9ba10f4a6bdcc3510969f7ff"
+          }
+        }
+      },
+      "text": {
+        "normalized_chars": 4805,
+        "normalized_sha256": "a9b59e1b94346431fbf9a8d234e15d0717aac32e144f7128a9bacaa259f88df2",
+        "strict_equal": true,
+        "metadata": {
+          "title": {
+            "value": "Masscan と ZMap によるスキャンの違い",
+            "sha256": "68433014e44d5d48ae3f48187bedae274afa15b3b7566e33acc242e54ee06443"
+          },
+          "author": {
+            "value": "Masafumi Negishi",
+            "sha256": "295c8fa793950f5bab00630f8390b66b86a38c472c196e882ba7f6667acefbf5"
+          },
+          "date_published": {
+            "value": "2019-02-13T00:00:00Z",
+            "sha256": "68c2318ff18cdf97447d7c1d7ee9fe6b11c18c35750c62efa23cfa862c6e1839"
+          },
+          "lead_image_url": {
+            "value": "https://sect.iij.ad.jp/wp-content/uploads/2021/03/20190213_fig1-500x250.png",
+            "sha256": "6c32b6a2f9ea64d8a306d5fe7a31253a81832d7c9ba10f4a6bdcc3510969f7ff"
+          }
+        }
+      }
+    }
+  },
+  "TakagihiromitsuJpExtractor": {
+    "source": {
+      "normalized_chars": 22314,
+      "normalized_sha256": "dcfbf2fba9804edaa669d190a730efe056af3b30fba7239e6a67d62a00cd5004",
+      "metadata": {
+        "title": {
+          "value": "■ 改正NICT法がプチ炎上、工場出荷時共通初期パスワードが識別符号に当たらないことが理解されていない",
+          "sha256": "7f49f63652b98067062bc48b0d640bd62de439281ddf6f7359a20e88eb8dc62d"
+        },
+        "author": {
+          "value": "高木浩光",
+          "sha256": "972cd86355ce4cd12a12e8a86b0139697d8e913709ee8818c6b02d2b2499a4c4"
+        },
+        "date_published": {
+          "value": "2019年02月11日",
+          "sha256": "048c04b4f9855ce80af9d4d06e4d6393f69c216c2b498a16a054eb8682cb6021"
+        },
+        "lead_image_url": {
+          "value": null,
+          "sha256": null
+        }
+      }
+    },
+    "formats": {
+      "html": {
+        "normalized_chars": 22314,
+        "normalized_sha256": "dcfbf2fba9804edaa669d190a730efe056af3b30fba7239e6a67d62a00cd5004",
+        "strict_equal": true,
+        "metadata": {
+          "title": {
+            "value": "■ 改正NICT法がプチ炎上、工場出荷時共通初期パスワードが識別符号に当たらないことが理解されていない",
+            "sha256": "7f49f63652b98067062bc48b0d640bd62de439281ddf6f7359a20e88eb8dc62d"
+          },
+          "author": {
+            "value": "高木浩光",
+            "sha256": "972cd86355ce4cd12a12e8a86b0139697d8e913709ee8818c6b02d2b2499a4c4"
+          },
+          "date_published": {
+            "value": "2019-02-11T00:00:00Z",
+            "sha256": "b95e4c7a24a209c9d428ead498be29167aa087f448f73ad945ac8e2313822ea3"
+          },
+          "lead_image_url": {
+            "value": null,
+            "sha256": null
+          }
+        }
+      },
+      "markdown": {
+        "normalized_chars": 22318,
+        "normalized_sha256": "3ef9024b5529d1ab6db2ac2662e6207efb10112e32076458c156eac0d598a0bf",
+        "strict_equal": false,
+        "metadata": {
+          "title": {
+            "value": "■ 改正NICT法がプチ炎上、工場出荷時共通初期パスワードが識別符号に当たらないことが理解されていない",
+            "sha256": "7f49f63652b98067062bc48b0d640bd62de439281ddf6f7359a20e88eb8dc62d"
+          },
+          "author": {
+            "value": "高木浩光",
+            "sha256": "972cd86355ce4cd12a12e8a86b0139697d8e913709ee8818c6b02d2b2499a4c4"
+          },
+          "date_published": {
+            "value": "2019-02-11T00:00:00Z",
+            "sha256": "b95e4c7a24a209c9d428ead498be29167aa087f448f73ad945ac8e2313822ea3"
+          },
+          "lead_image_url": {
+            "value": null,
+            "sha256": null
+          }
+        }
+      },
+      "text": {
+        "normalized_chars": 22314,
+        "normalized_sha256": "dcfbf2fba9804edaa669d190a730efe056af3b30fba7239e6a67d62a00cd5004",
+        "strict_equal": true,
+        "metadata": {
+          "title": {
+            "value": "■ 改正NICT法がプチ炎上、工場出荷時共通初期パスワードが識別符号に当たらないことが理解されていない",
+            "sha256": "7f49f63652b98067062bc48b0d640bd62de439281ddf6f7359a20e88eb8dc62d"
+          },
+          "author": {
+            "value": "高木浩光",
+            "sha256": "972cd86355ce4cd12a12e8a86b0139697d8e913709ee8818c6b02d2b2499a4c4"
+          },
+          "date_published": {
+            "value": "2019-02-11T00:00:00Z",
+            "sha256": "b95e4c7a24a209c9d428ead498be29167aa087f448f73ad945ac8e2313822ea3"
+          },
+          "lead_image_url": {
+            "value": null,
+            "sha256": null
+          }
+        }
+      }
+    }
+  }
+}

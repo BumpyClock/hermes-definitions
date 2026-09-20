@@ -1,0 +1,22 @@
+schema: 1
+site: www.ndtv.com
+hosts: [www.ndtv.com]
+metadata:
+  title: [{attribute: {selector: 'meta[name="og:title"]', name: value}}, {text: h1.entry-title}]
+  author: [{text: 'span[itemprop="author"] span[itemprop="name"]'}]
+  date_published: [{attribute: {selector: 'span[itemprop="dateModified"]', name: content}}]
+  lead_image_url: [{attribute: {selector: 'meta[name="og:image"]', name: value}}]
+content:
+  groups: [['div[itemprop="articleBody"]']]
+  transforms:
+    - target: descendants
+      selector: .place_cont
+      element.move:
+        source: {selector: .place_cont, select: all}
+        target: {selector: p, select: first}
+        position: prepend
+    - target: descendants
+      selector: .place_cont
+      element.unwrap: {}
+  remove: [.highlghts_Wdgt, .ins_instory_dv_caption, input, '._world-wrapper .mt20']
+  default_cleaner: true

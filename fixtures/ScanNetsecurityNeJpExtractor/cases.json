@@ -1,0 +1,52 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/scan_netsecurity_ne_jp.go",
+  "cases": [
+    {
+      "file": "current-horizontal.html",
+      "seed": "issue37 ScanNetsecurityNeJpExtractor current horizontal article boundary",
+      "url": "https://scan.netsecurity.ne.jp/issue37/current-horizontal",
+      "title": "Synthetic ScanNetsecurityNeJpExtractor headline",
+      "exactly_once": [
+        "ScanNetsecurityNeJpExtractor primary paragraph.",
+        "ScanNetsecurityNeJpExtractor closing paragraph."
+      ],
+      "exclude": [
+        "SCAN_CURRENT_ASIDE_NOISE",
+        "OUTSIDE_NAV_ScanNetsecurityNeJpExtractor",
+        "OUTSIDE_RELATED_ScanNetsecurityNeJpExtractor"
+      ]
+    },
+    {
+      "file": "ScanNetsecurityNeJpExtractor-missing-optional.html",
+      "seed": "issue37 ScanNetsecurityNeJpExtractor missing optional metadata edge case",
+      "url": "https://scan.netsecurity.ne.jp/issue37/missing-optional",
+      "title": "Synthetic ScanNetsecurityNeJpExtractor headline",
+      "exactly_once": [
+        "ScanNetsecurityNeJpExtractor primary paragraph.",
+        "ScanNetsecurityNeJpExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_ScanNetsecurityNeJpExtractor",
+        "OUTSIDE_RELATED_ScanNetsecurityNeJpExtractor"
+      ]
+    },
+    {
+      "file": "ScanNetsecurityNeJpExtractor-synthetic-article.html",
+      "seed": "issue37 ScanNetsecurityNeJpExtractor synthetic article boundary",
+      "url": "https://scan.netsecurity.ne.jp/issue37/synthetic-article",
+      "title": "Synthetic ScanNetsecurityNeJpExtractor headline",
+      "exactly_once": [
+        "ScanNetsecurityNeJpExtractor primary paragraph.",
+        "ScanNetsecurityNeJpExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_ScanNetsecurityNeJpExtractor",
+        "OUTSIDE_RELATED_ScanNetsecurityNeJpExtractor"
+      ],
+      "lead_image_url": "https://scan.netsecurity.ne.jp/assets/ScanNetsecurityNeJpExtractor.jpg",
+      "date_published": "2024-03-04"
+    }
+  ]
+}

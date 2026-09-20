@@ -1,0 +1,153 @@
+{
+  "protocol": 1,
+  "definitions": "/tmp/hermes40-four-review-20260919-parent-review/definitions",
+  "cases": [
+    {
+      "id": "RollingStoneExtractor",
+      "fixture": "fixtures/RollingStoneExtractor/RollingStoneExtractor-synthetic-article.html",
+      "format": "html",
+      "content_sha256": "fac62254d3505f794a4e41aefd41d56487a26346f7259e4849e9110c7145f1e1",
+      "passed": true
+    },
+    {
+      "id": "RollingStoneExtractor",
+      "fixture": "fixtures/RollingStoneExtractor/RollingStoneExtractor-synthetic-article.html",
+      "format": "markdown",
+      "content_sha256": "0f3c4db16467c15980e8ace86f7c08be291bd270ee38629353300adecce51aed",
+      "passed": true
+    },
+    {
+      "id": "RollingStoneExtractor",
+      "fixture": "fixtures/RollingStoneExtractor/RollingStoneExtractor-synthetic-article.html",
+      "format": "text",
+      "content_sha256": "e757e61fe965815365c573a6adac0856dcb75fe9f5b91fb9cdbfdb77a16d7841",
+      "passed": true
+    },
+    {
+      "id": "RollingStoneExtractor",
+      "fixture": "fixtures/RollingStoneExtractor/RollingStoneExtractor-fallback-selector.html",
+      "format": "html",
+      "content_sha256": "371822853ec9c196225810858129555ca360355d416a7b03bcd820ceda014bcf",
+      "passed": true
+    },
+    {
+      "id": "RollingStoneExtractor",
+      "fixture": "fixtures/RollingStoneExtractor/RollingStoneExtractor-fallback-selector.html",
+      "format": "markdown",
+      "content_sha256": "3e5e7615efc114ab8494ad0b864e120e56b5bdac6da50b3e57e0706b33e4e69b",
+      "passed": true
+    },
+    {
+      "id": "RollingStoneExtractor",
+      "fixture": "fixtures/RollingStoneExtractor/RollingStoneExtractor-fallback-selector.html",
+      "format": "text",
+      "content_sha256": "b9c9f0930837a701356d82a5fbc4c38d95ec4ed172f600e19e91cb95c839f74b",
+      "passed": true
+    },
+    {
+      "id": "RollingStoneExtractor",
+      "fixture": "fixtures/RollingStoneExtractor/RollingStoneExtractor-current-shape.html",
+      "format": "html",
+      "content_sha256": "8e72bb0927fe87a105871e7a6f31301fe396065a359fb2ff712ad3da7bd6d578",
+      "passed": true
+    },
+    {
+      "id": "RollingStoneExtractor",
+      "fixture": "fixtures/RollingStoneExtractor/RollingStoneExtractor-current-shape.html",
+      "format": "markdown",
+      "content_sha256": "ce31f80e7b29c5b979186de69198aba51ac1d9750d44a3fddecb7dc3243e4518",
+      "passed": true
+    },
+    {
+      "id": "RollingStoneExtractor",
+      "fixture": "fixtures/RollingStoneExtractor/RollingStoneExtractor-current-shape.html",
+      "format": "text",
+      "content_sha256": "3fbb5801e5626040c7d4f4c29d462258fedb4d83ff96720b9271f7bdf620da35",
+      "passed": true
+    },
+    {
+      "id": "TheGuardianExtractor",
+      "fixture": "fixtures/TheGuardianExtractor/TheGuardianExtractor-synthetic-article.html",
+      "format": "html",
+      "content_sha256": "fac62254d3505f794a4e41aefd41d56487a26346f7259e4849e9110c7145f1e1",
+      "passed": true
+    },
+    {
+      "id": "TheGuardianExtractor",
+      "fixture": "fixtures/TheGuardianExtractor/TheGuardianExtractor-synthetic-article.html",
+      "format": "markdown",
+      "content_sha256": "0f3c4db16467c15980e8ace86f7c08be291bd270ee38629353300adecce51aed",
+      "passed": true
+    },
+    {
+      "id": "TheGuardianExtractor",
+      "fixture": "fixtures/TheGuardianExtractor/TheGuardianExtractor-synthetic-article.html",
+      "format": "text",
+      "content_sha256": "e757e61fe965815365c573a6adac0856dcb75fe9f5b91fb9cdbfdb77a16d7841",
+      "passed": true
+    },
+    {
+      "id": "WwwEngadgetComExtractor",
+      "fixture": "fixtures/WwwEngadgetComExtractor/WwwEngadgetComExtractor-synthetic-article.html",
+      "format": "html",
+      "content_sha256": "fac62254d3505f794a4e41aefd41d56487a26346f7259e4849e9110c7145f1e1",
+      "passed": true
+    },
+    {
+      "id": "WwwEngadgetComExtractor",
+      "fixture": "fixtures/WwwEngadgetComExtractor/WwwEngadgetComExtractor-synthetic-article.html",
+      "format": "markdown",
+      "content_sha256": "0f3c4db16467c15980e8ace86f7c08be291bd270ee38629353300adecce51aed",
+      "passed": true
+    },
+    {
+      "id": "WwwEngadgetComExtractor",
+      "fixture": "fixtures/WwwEngadgetComExtractor/WwwEngadgetComExtractor-synthetic-article.html",
+      "format": "text",
+      "content_sha256": "e757e61fe965815365c573a6adac0856dcb75fe9f5b91fb9cdbfdb77a16d7841",
+      "passed": true
+    },
+    {
+      "id": "WwwEngadgetComExtractor",
+      "fixture": "fixtures/WwwEngadgetComExtractor/WwwEngadgetComExtractor-fallback-selector.html",
+      "format": "html",
+      "content_sha256": "32ae89307a04e504515a93319a5f4f48fb735a6a06b01167be03aa76f6dcebf1",
+      "passed": true
+    },
+    {
+      "id": "WwwEngadgetComExtractor",
+      "fixture": "fixtures/WwwEngadgetComExtractor/WwwEngadgetComExtractor-fallback-selector.html",
+      "format": "markdown",
+      "content_sha256": "22ef6fd907a233eebd5aac4a3c06f3df64e4324c135ca67ffb2777dee366bb88",
+      "passed": true
+    },
+    {
+      "id": "WwwEngadgetComExtractor",
+      "fixture": "fixtures/WwwEngadgetComExtractor/WwwEngadgetComExtractor-fallback-selector.html",
+      "format": "text",
+      "content_sha256": "946d377f8d75119c01759e2ea5d8aca533300bfbf50ac459b04317902044462d",
+      "passed": true
+    },
+    {
+      "id": "WwwMacrumorsComExtractor",
+      "fixture": "fixtures/WwwMacrumorsComExtractor/WwwMacrumorsComExtractor-synthetic-article.html",
+      "format": "html",
+      "content_sha256": "30e5e96b224684048f213a77873fd5ac9cfa36ff24e3655a4f39f99b0c7ce790",
+      "passed": true
+    },
+    {
+      "id": "WwwMacrumorsComExtractor",
+      "fixture": "fixtures/WwwMacrumorsComExtractor/WwwMacrumorsComExtractor-synthetic-article.html",
+      "format": "markdown",
+      "content_sha256": "96f69399483a255a2ec720ddafc2e6fdaa983c9dc8ee930648360898561921a9",
+      "passed": true
+    },
+    {
+      "id": "WwwMacrumorsComExtractor",
+      "fixture": "fixtures/WwwMacrumorsComExtractor/WwwMacrumorsComExtractor-synthetic-article.html",
+      "format": "text",
+      "content_sha256": "05065531e25e43a39582cb119a0f93db3a30ade0cd78fab6ad0cbfdb61a42ff2",
+      "passed": true
+    }
+  ]
+}

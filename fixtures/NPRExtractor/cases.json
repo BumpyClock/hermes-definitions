@@ -1,0 +1,38 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_npr_org.go",
+  "cases": [
+    {
+      "file": "positive.html",
+      "seed": "issue38 NPRExtractor positive",
+      "url": "https://www.npr.org/cohort-b/positive",
+      "exactly_once": [
+        "Positive NPRExtractor body paragraph one."
+      ],
+      "exclude": [
+        "REMOVED_NPRExtractor",
+        "SHOULD_NOT_SURVIVE_NPRExtractor"
+      ],
+      "title": "npr-org cohort B article",
+      "author": "npr-org reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.npr.org/assets/cohort-b.jpg",
+      "contains": [
+        "inline credit"
+      ]
+    },
+    {
+      "file": "missing-metadata.html",
+      "seed": "issue38 NPRExtractor missing-metadata",
+      "url": "https://www.npr.org/cohort-b/missing-metadata",
+      "exactly_once": [
+        "Positive NPRExtractor body paragraph one."
+      ],
+      "exclude": [
+        "REMOVED_NPRExtractor",
+        "SHOULD_NOT_SURVIVE_NPRExtractor"
+      ]
+    }
+  ]
+}

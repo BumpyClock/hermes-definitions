@@ -1,0 +1,22 @@
+schema: 1
+site: "www.wired.com"
+hosts: ["www.wired.com"]
+metadata:
+  title:
+    - text: "h1[data-testId=\"ContentHeaderHed\"]"
+  author:
+    - attribute: {selector: "meta[name=\"article:author\"]", name: "value"}
+    - text: "a[rel=\"author\"]"
+  date_published:
+    - attribute: {selector: "meta[name=\"article:published_time\"]", name: "value"}
+  lead_image_url:
+    - attribute: {selector: "meta[name=\"og:image\"]", name: "value"}
+content:
+  groups:
+    - ["article.article.main-content"]
+    - ["article.content"]
+  remove:
+    - ".visually-hidden"
+    - "figcaption img.photo"
+    - ".alert-message"
+  default_cleaner: true

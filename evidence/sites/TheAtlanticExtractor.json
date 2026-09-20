@@ -1,0 +1,435 @@
+{
+  "id": "TheAtlanticExtractor",
+  "cohort": "selector-string-2",
+  "definition": "definitions/www.theatlantic.com.yaml",
+  "cases": [
+    "fixtures/TheAtlanticExtractor/positive.html",
+    "fixtures/TheAtlanticExtractor/missing-metadata.html"
+  ],
+  "sourcepin": {
+    "inventory_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+    "source_file": "internal/extractors/custom/www_theatlantic_com.go",
+    "source_sha256": "fbdb96fc4235125bbf43b8865b4bfcd912496939992dc53eed504adf62ebea9b"
+  },
+  "freshattempts": [
+    {
+      "source_url": "https://www.theatlantic.com/technology/archive/2016/09/why-new-yorkers-got-a-push-alert-about-a-manhunt/500591/",
+      "attempted_at": "2026-09-19",
+      "http_status": 200,
+      "final_url": "https://www.theatlantic.com/technology/archive/2016/09/why-new-yorkers-got-a-push-alert-about-a-manhunt/500591/",
+      "bytes": 132461,
+      "html_sha256": "a7bd3cda2e9ce6f61d83d9dbf7db2476540e06802af1a9ce2b0086d55e2cdd93",
+      "response_body_retained": false,
+      "title_seen": "Why New Yorkers Received an Alert About a Manhunt - The Atlantic"
+    }
+  ],
+  "status": "fresh-capture-only",
+  "actualoutcome": {
+    "review": "Fresh article HTML was reviewed in memory for title, substantive body, media/noise signals and the listed selector anchors; upstream HTML was not retained and this is not a production compatibility claim.",
+    "selector_signals": [
+      "article",
+      "h1",
+      "meta[name=\"author\"]"
+    ],
+    "title_seen": "Why New Yorkers Received an Alert About a Manhunt - The Atlantic",
+    "parser_evaluation": {
+      "entrypoint": "ParseHTML",
+      "formats": {
+        "html": {
+          "author_present": true,
+          "content_bytes": 8329,
+          "date_present": true,
+          "lead_image_present": true,
+          "nonempty": true,
+          "paragraphs": {
+            "count": 18,
+            "first": {
+              "sha256": "e3ced107ef7971107b9b9ed5f2bd5867b710a7e72be8dc3b4d4b088166559811",
+              "length": 82,
+              "present": true
+            },
+            "middle": {
+              "sha256": "e6fc28b2d33988b2ede91701dbf3fab1d7c048514a36d559609d6f8b139e8888",
+              "length": 511,
+              "present": true
+            },
+            "last": {
+              "sha256": "01f0b9e4d5c67ed9ece349f871778633fb465909a28c41c32c26310e6beb48e8",
+              "length": 385,
+              "present": true
+            },
+            "parser_matches": {
+              "first": true,
+              "last": true,
+              "middle": true
+            },
+            "parser_contains": {
+              "first": true,
+              "last": true,
+              "middle": true
+            }
+          },
+          "title": "Why New Yorkers Received a Push Alert About a Manhunt",
+          "word_count": 941
+        },
+        "markdown": {
+          "author_present": true,
+          "content_bytes": 6528,
+          "date_present": true,
+          "lead_image_present": true,
+          "nonempty": true,
+          "paragraphs": {
+            "count": 0,
+            "first": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "middle": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "last": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "parser_matches": {},
+            "parser_contains": {}
+          },
+          "title": "Why New Yorkers Received a Push Alert About a Manhunt",
+          "word_count": 961
+        },
+        "text": {
+          "author_present": true,
+          "content_bytes": 5958,
+          "date_present": true,
+          "lead_image_present": true,
+          "nonempty": true,
+          "paragraphs": {
+            "count": 0,
+            "first": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "middle": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "last": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "parser_matches": {},
+            "parser_contains": {}
+          },
+          "title": "Why New Yorkers Received a Push Alert About a Manhunt",
+          "word_count": 941
+        }
+      },
+      "substantive_body_observed": true,
+      "upstream_body_retained": false
+    },
+    "noise_review": {
+      ".c-article-writer__content": {
+        "absence_proven": false,
+        "parser_html_matches": 0,
+        "source_matches": 0,
+        "source_observed": false
+      },
+      ".c-article-writer__image": {
+        "absence_proven": false,
+        "parser_html_matches": 0,
+        "source_matches": 0,
+        "source_observed": false
+      },
+      ".c-footer__logo": {
+        "absence_proven": false,
+        "parser_html_matches": 0,
+        "source_matches": 0,
+        "source_observed": false
+      },
+      ".c-letters-cta__text": {
+        "absence_proven": false,
+        "parser_html_matches": 0,
+        "source_matches": 0,
+        "source_observed": false
+      },
+      ".c-recirculation-link": {
+        "absence_proven": false,
+        "parser_html_matches": 0,
+        "source_matches": 0,
+        "source_observed": false
+      },
+      ".callout": {
+        "absence_proven": false,
+        "parser_html_matches": 0,
+        "source_matches": 0,
+        "source_observed": false
+      },
+      ".partner-box": {
+        "absence_proven": false,
+        "parser_html_matches": 0,
+        "source_matches": 0,
+        "source_observed": false
+      },
+      ".twitter-tweet": {
+        "absence_proven": true,
+        "parser_html_matches": 0,
+        "source_matches": 3,
+        "source_observed": true
+      }
+    },
+    "paragraph_retention": {
+      "first_middle_last": {
+        "first": true,
+        "last": true,
+        "middle": true
+      },
+      "source_paragraph_count": 21,
+      "evidence": "SHA-256/length/presence flags only; no paragraph quotations retained."
+    }
+  },
+  "known_changes": [
+    "Typed schema migration of effective selectors, ordered content groups, removals and default-cleaner state."
+  ],
+  "droppedsettings": [
+    "allowMultiple",
+    "format",
+    "timezone",
+    "Extend",
+    "NextPageURL",
+    "unsupported Dek/Excerpt outputs"
+  ],
+  "testedengine": {
+    "build_id": "f727851a7ca4123d73ce939f2830f2d9b35f8a8cc2293a94b6547b4b8d4f03b2",
+    "source_revision": "d1db16178411f5a7f3b508047e37a2a216acb709",
+    "executable_sha256": "9245d570c9396867228f4e68e5f54c6e3e58610f947fa2027b683c40ada6d91c",
+    "parser_eval": "Hermes ParseHTML via current worktree LoadDefinitions; three output formats, no network during parser evaluation."
+  },
+  "bundledigests": {
+    "base_revision": "8a2c997db78011cd41be6cae0fe4334b5a6f4119",
+    "manifest_sha256": "d71e87b9d9aa381e96867e22a43a51051a3d59c5fe80cf11d95e20993627af0c",
+    "archive_sha256": "5a0734a0db330b81ff8dfb26dc1696364447ef30e5502aaf384b96ada98e6869",
+    "version": "cohort-b-38"
+  },
+  "canonical_domain": "www.theatlantic.com",
+  "hosts": [
+    "www.theatlantic.com"
+  ],
+  "declared_aliases": [],
+  "alias_semantics": "Exact source-declared hosts with engine exact/www normalization; no aliases beyond frozen configuration.",
+  "source_vs_parser": {
+    "expected_source": {
+      "metadata": {
+        "author": {
+          "source": "Kaveh Waddell",
+          "actual": "Kaveh Waddell",
+          "match": true,
+          "present": true
+        },
+        "date": {
+          "source": "",
+          "actual": "2016-09-19",
+          "match": true,
+          "present": true
+        },
+        "lead_image_url": {
+          "source": "https://cdn.theatlantic.com/thumbor/wSPiU9kRoAfi5S26nCy3rw5-P78=/0x102:4246x2313/1200x625/media/img/mt/2016/09/RTSO9RP/original.jpg",
+          "actual": "https://cdn.theatlantic.com/thumbor/wSPiU9kRoAfi5S26nCy3rw5-P78=/0x102:4246x2313/1200x625/media/img/mt/2016/09/RTSO9RP/original.jpg",
+          "match": true,
+          "present": true
+        },
+        "title": {
+          "source": "Why New Yorkers Received a Push Alert About a Manhunt",
+          "actual": "Why New Yorkers Received a Push Alert About a Manhunt",
+          "match": true,
+          "present": true
+        }
+      },
+      "paragraphs": {
+        "count": 21,
+        "first": {
+          "sha256": "e3ced107ef7971107b9b9ed5f2bd5867b710a7e72be8dc3b4d4b088166559811",
+          "length": 82,
+          "present": true
+        },
+        "middle": {
+          "sha256": "e6fc28b2d33988b2ede91701dbf3fab1d7c048514a36d559609d6f8b139e8888",
+          "length": 511,
+          "present": true
+        },
+        "last": {
+          "sha256": "01f0b9e4d5c67ed9ece349f871778633fb465909a28c41c32c26310e6beb48e8",
+          "length": 385,
+          "present": true
+        },
+        "parser_matches": {},
+        "parser_contains": {}
+      },
+      "root": "article"
+    },
+    "actual_parser": {
+      "html": {
+        "author_present": true,
+        "content_bytes": 8329,
+        "date_present": true,
+        "lead_image_present": true,
+        "nonempty": true,
+        "paragraphs": {
+          "count": 18,
+          "first": {
+            "sha256": "e3ced107ef7971107b9b9ed5f2bd5867b710a7e72be8dc3b4d4b088166559811",
+            "length": 82,
+            "present": true
+          },
+          "middle": {
+            "sha256": "e6fc28b2d33988b2ede91701dbf3fab1d7c048514a36d559609d6f8b139e8888",
+            "length": 511,
+            "present": true
+          },
+          "last": {
+            "sha256": "01f0b9e4d5c67ed9ece349f871778633fb465909a28c41c32c26310e6beb48e8",
+            "length": 385,
+            "present": true
+          },
+          "parser_matches": {
+            "first": true,
+            "last": true,
+            "middle": true
+          },
+          "parser_contains": {
+            "first": true,
+            "last": true,
+            "middle": true
+          }
+        },
+        "title": "Why New Yorkers Received a Push Alert About a Manhunt",
+        "word_count": 941
+      },
+      "markdown": {
+        "author_present": true,
+        "content_bytes": 6528,
+        "date_present": true,
+        "lead_image_present": true,
+        "nonempty": true,
+        "paragraphs": {
+          "count": 0,
+          "first": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "middle": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "last": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "parser_matches": {},
+          "parser_contains": {}
+        },
+        "title": "Why New Yorkers Received a Push Alert About a Manhunt",
+        "word_count": 961
+      },
+      "text": {
+        "author_present": true,
+        "content_bytes": 5958,
+        "date_present": true,
+        "lead_image_present": true,
+        "nonempty": true,
+        "paragraphs": {
+          "count": 0,
+          "first": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "middle": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "last": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "parser_matches": {},
+          "parser_contains": {}
+        },
+        "title": "Why New Yorkers Received a Push Alert About a Manhunt",
+        "word_count": 941
+      }
+    },
+    "actual_clutter_absence": {
+      ".c-article-writer__content": {
+        "absence_proven": false,
+        "parser_html_matches": 0,
+        "source_matches": 0,
+        "source_observed": false
+      },
+      ".c-article-writer__image": {
+        "absence_proven": false,
+        "parser_html_matches": 0,
+        "source_matches": 0,
+        "source_observed": false
+      },
+      ".c-footer__logo": {
+        "absence_proven": false,
+        "parser_html_matches": 0,
+        "source_matches": 0,
+        "source_observed": false
+      },
+      ".c-letters-cta__text": {
+        "absence_proven": false,
+        "parser_html_matches": 0,
+        "source_matches": 0,
+        "source_observed": false
+      },
+      ".c-recirculation-link": {
+        "absence_proven": false,
+        "parser_html_matches": 0,
+        "source_matches": 0,
+        "source_observed": false
+      },
+      ".callout": {
+        "absence_proven": false,
+        "parser_html_matches": 0,
+        "source_matches": 0,
+        "source_observed": false
+      },
+      ".partner-box": {
+        "absence_proven": false,
+        "parser_html_matches": 0,
+        "source_matches": 0,
+        "source_observed": false
+      },
+      ".twitter-tweet": {
+        "absence_proven": true,
+        "parser_html_matches": 0,
+        "source_matches": 3,
+        "source_observed": true
+      }
+    },
+    "retained_prose": false
+  },
+  "droppedsettings_evidence": {
+    "source": "inventory/settings-audit.md",
+    "facts": {
+      "AllowMultiple": "No active true values; customFieldValue/custom field extraction takes the first result.",
+      "Format/Timezone": "No member reads; configured hints are ineffective and fixed date parsing remains the consumer.",
+      "Extend": "No consumer; public Result has no extension map.",
+      "NextPageURL": "No active configuration/traversal consumer and no public pagination field.",
+      "Dek/Excerpt": "Not read by tryCustomExtractor as site-specific outputs; generic fallback/result-derived behavior is separate."
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "site": "mashable.com",
+  "hosts": [
+    "mashable.com"
+  ],
+  "metadata": {
+    "title": [
+      {
+        "text": "header h1"
+      },
+      {
+        "text": "h1.title"
+      }
+    ],
+    "author": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"article:author\"]",
+          "name": "value"
+        }
+      },
+      {
+        "text": "span.author_name a"
+      }
+    ],
+    "date_published": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"article:published_time\"]",
+          "name": "value"
+        }
+      }
+    ],
+    "lead_image_url": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"og:image\"]",
+          "name": "value"
+        }
+      }
+    ]
+  },
+  "content": {
+    "groups": [
+      [
+        "#article"
+      ],
+      [
+        "section.article-content.blueprint"
+      ]
+    ],
+    "transforms": [
+      {
+        "target": "descendants",
+        "selector": ".image-credit",
+        "element.rename": {
+          "tag": "figcaption"
+        }
+      }
+    ]
+  }
+}

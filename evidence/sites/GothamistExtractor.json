@@ -1,0 +1,463 @@
+{
+  "protocol": 1,
+  "id": "GothamistExtractor",
+  "cohort": "selector-string-4",
+  "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "definition": "definitions/gothamist.com.yaml",
+  "live_capture": {
+    "attempted_at": "2026-09-19T12:07:35.807028+00:00",
+    "homepage_url": "https://gothamist.com/",
+    "article_url": "https://gothamist.com/news/nyc-jail-reform-seemed-on-track-then-the-monitor-accused-officials-of-dodging-oversight",
+    "homepage": {
+      "status": 200,
+      "final_url": "https://gothamist.com/",
+      "bytes": 815599,
+      "sha256": "873922b873d227d7ca4b55ca1e98d9a98bcdb3a9723087f5fc3899600c0dcae7",
+      "content_type": "text/html;charset=utf-8"
+    },
+    "article": {
+      "status": 200,
+      "final_url": "https://gothamist.com/news/nyc-jail-reform-seemed-on-track-then-the-monitor-accused-officials-of-dodging-oversight",
+      "content_type": "text/html;charset=utf-8",
+      "sha256": "a57b429d7abb45fe4135e9721c0ce1e08fc684d921de7cf53e9380881867e2ce",
+      "bytes": 723232
+    },
+    "status": "fresh-validated",
+    "observations": {
+      "content_score": 20,
+      "title_or_h1_present": true,
+      "substantive_paragraph_count": 48,
+      "media_element_count": 9
+    },
+    "errors": [],
+    "candidate_links": [
+      "https://gothamist.com/news/nyc-jail-reform-seemed-on-track-then-the-monitor-accused-officials-of-dodging-oversight",
+      "https://gothamist.com/news/data-center-company-that-spilled-fuel-into-the-meadowlands-plans-another-center-next-door",
+      "https://gothamist.com/news/nyc-has-already-seen-more-west-nile-virus-human-cases-this-year-than-in-all-of-2025"
+    ],
+    "discovery_method": "homepage anchor scoring with article/card text, dated/permalink paths, and content-shape validation; max 3 candidates",
+    "candidate_attempts": [
+      {
+        "url": "https://gothamist.com/news/nyc-jail-reform-seemed-on-track-then-the-monitor-accused-officials-of-dodging-oversight",
+        "status": 200,
+        "final_url": "https://gothamist.com/news/nyc-jail-reform-seemed-on-track-then-the-monitor-accused-officials-of-dodging-oversight",
+        "content_type": "text/html;charset=utf-8",
+        "content_score": 20
+      },
+      {
+        "url": "https://gothamist.com/news/data-center-company-that-spilled-fuel-into-the-meadowlands-plans-another-center-next-door",
+        "status": 200,
+        "final_url": "https://gothamist.com/news/data-center-company-that-spilled-fuel-into-the-meadowlands-plans-another-center-next-door",
+        "content_type": "text/html;charset=utf-8",
+        "content_score": 20
+      },
+      {
+        "url": "https://gothamist.com/news/nyc-has-already-seen-more-west-nile-virus-human-cases-this-year-than-in-all-of-2025",
+        "status": 200,
+        "final_url": "https://gothamist.com/news/nyc-has-already-seen-more-west-nile-virus-human-cases-this-year-than-in-all-of-2025",
+        "content_type": "text/html;charset=utf-8",
+        "content_score": 20
+      }
+    ],
+    "representative_candidate_shape": true,
+    "parser_probe": {
+      "url": "https://gothamist.com/news/nyc-jail-reform-seemed-on-track-then-the-monitor-accused-officials-of-dodging-oversight",
+      "title": "NYC jail reform seemed on track. Then the monitor accused officials of dodging oversight.",
+      "author": "Ryan KostPublished Sep 18, 2026Modified Sep 18, 2026",
+      "date": "2026-09-18",
+      "lead_image_url": "https://api-prod.gothamist.com/images/359258/fill-1200x650|format-webp|webpquality-85/",
+      "content_nonempty": true,
+      "content_length": 11593,
+      "content_marker_observations": []
+    }
+  },
+  "offline_cases": [
+    "GothamistExtractor-synthetic-article"
+  ],
+  "source_inventory": "inventory/sites/GothamistExtractor.json",
+  "legacy_audit": {
+    "omitted_or_unsupported": [
+      "Extend=null (no active behavior)",
+      "NextPageURL=null (no active behavior)"
+    ],
+    "evidence_source": "inventory/settings-audit.md and inventory/settings.json; isolated baseline differential probe recorded at inventory/settings-audit.md:16-21",
+    "effectiveness_evidence": {
+      "allowMultiple": "inventory/settings-audit.md: active definitions never set it true; customFieldValue always selects First and firstCustomField returns the first nonempty selector.",
+      "format_timezone": "inventory/settings-audit.md: no FieldExtractor.Format or timezone member reads; the isolated baseline probe found unchanged results and Japanese custom dates fail the fixed parser.",
+      "Extend": "inventory/settings-audit.md: no consumer; extraction constructs fixed results and public Result exposes no extension map.",
+      "NextPageURL": "inventory/settings-audit.md: no consumer; extraction does not set it and public Result does not expose pagination."
+    }
+  },
+  "representative_sample": {
+    "url": "https://gothamist.com/news/nyc-jail-reform-seemed-on-track-then-the-monitor-accused-officials-of-dodging-oversight",
+    "sha256": "a57b429d7abb45fe4135e9721c0ce1e08fc684d921de7cf53e9380881867e2ce",
+    "bytes": 723232,
+    "storage": "platform session-state capture area"
+  },
+  "fresh_validation": {
+    "source": {
+      "url": "https://gothamist.com/news/nyc-jail-reform-seemed-on-track-then-the-monitor-accused-officials-of-dodging-oversight",
+      "sha256": "a57b429d7abb45fe4135e9721c0ce1e08fc684d921de7cf53e9380881867e2ce",
+      "bytes": 723232,
+      "headline": "NYC jail reform seemed on track. Then the monitor accused officials of dodging oversight.",
+      "metadata_keys": [
+        "apple-itunes-app",
+        "article:author",
+        "article:modified_time",
+        "article:published_time",
+        "article:section",
+        "article:tag",
+        "description",
+        "fb:app_id",
+        "msapplication-tilecolor",
+        "og:description",
+        "og:image",
+        "og:image:alt",
+        "og:image:height",
+        "og:image:width",
+        "og:locale",
+        "og:site_name",
+        "og:title",
+        "og:type",
+        "og:url",
+        "robots",
+        "theme-color",
+        "twitter:card",
+        "twitter:site",
+        "viewport"
+      ],
+      "paragraph_boundaries": {
+        "count": 46,
+        "first": {
+          "present": true,
+          "sha256": "b20ff1a5a77598194d5903b65526220b86b102b46615142254c917eee9b6b574",
+          "length": 74
+        },
+        "middle": {
+          "present": true,
+          "sha256": "bb2b026328dae78b6576e8dc8ae9f06c90616734532f3deaa097b249f9ff7585",
+          "length": 98
+        },
+        "last": {
+          "present": true,
+          "sha256": "c09c42e02f362b0f4c3d118c2417e9d73aa72375064f005a1c140004bcca4a0d",
+          "length": 112
+        }
+      },
+      "clutter_markers_observed": [
+        "class=\"ad-wrapper leaderboard\"",
+        "class=\"ad-wrapper rectangle\"",
+        "class=\"article-metadata v-card-metadata alt-design mt-0 md:mt-2\"",
+        "class=\"article-metadata v-card-metadata stack\"",
+        "class=\"article-metadata v-card-metadata\"",
+        "class=\"gothamist-header\"",
+        "class=\"gothamist-header-donate-button mod-button p-component p-button-rounded p-button\"",
+        "class=\"gothamist-header-left\"",
+        "class=\"gothamist-header-right align-items-center gap-2\"",
+        "class=\"gothamist-header-tagline\"",
+        "class=\"gothamist-header-tagline-holder hidden sm:block\"",
+        "class=\"gothamist-logo gothamist-header-center-logo\""
+      ],
+      "retained_outside_repository": true
+    },
+    "parser": {
+      "headline": "NYC jail reform seemed on track. Then the monitor accused officials of dodging oversight.",
+      "author_present": true,
+      "date_present": true,
+      "lead_image_present": true,
+      "paragraph_boundaries": {
+        "count": 40,
+        "first": {
+          "present": true,
+          "sha256": "41e1a4cb041bbb3cd87ed0e13d38dc61fca4086a4b19ec91fc04a3fc3d560b02",
+          "length": 105
+        },
+        "middle": {
+          "present": true,
+          "sha256": "41158d41c7919bcb765b8df76cdaae4cda344675554510ead3e241f0f29daea5",
+          "length": 593
+        },
+        "last": {
+          "present": true,
+          "sha256": "d196ee46e59119543eb7d4484fc4458f0dcfdcad3841dab0b27c772080f42877",
+          "length": 165
+        }
+      },
+      "content_length": 11593,
+      "clutter_absent": true
+    },
+    "comparison": {
+      "headline_normalized_match": true,
+      "source_has_first_middle_last": true,
+      "parser_has_first_middle_last": true,
+      "actual_clutter_absent": true
+    }
+  },
+  "encoding_contract": {
+    "original_raw_sha256": "a57b429d7abb45fe4135e9721c0ce1e08fc684d921de7cf53e9380881867e2ce",
+    "original_bytes": 723232,
+    "declared_encoding": "utf-8",
+    "used_encoding": "utf-8",
+    "decoded_input_sha256": "a57b429d7abb45fe4135e9721c0ce1e08fc684d921de7cf53e9380881867e2ce",
+    "transcoded": false,
+    "replacement_errors": false,
+    "probe_input_contract": "migration-probe received the strict UTF-8 decoded string"
+  },
+  "independent_capture_2026_09_19": {
+    "capture": {
+      "attempted_at": "2026-09-19T13:19:32.147485+00:00",
+      "http_status": 200,
+      "final_url": "https://gothamist.com/news/nyc-jail-reform-seemed-on-track-then-the-monitor-accused-officials-of-dodging-oversight",
+      "content_type": "text/html;charset=utf-8",
+      "encoding": "utf-8",
+      "raw_sha256": "6c5f189b9668b1c682b2a088ac1923eca43796919c2caaae847c46ef8119991a",
+      "decoded_utf8_sha256": "6c5f189b9668b1c682b2a088ac1923eca43796919c2caaae847c46ef8119991a"
+    },
+    "source": {
+      "headline": "NYC jail reform seemed on track. Then the monitor accused officials of dodging oversight.",
+      "headline_sha256": "a6e993c96f3de7934211ffb810feb8a12c157606d11ec56d48c135e7fe8b9143",
+      "headline_selector": "h1",
+      "body_selector": ".article-body",
+      "body_selector_reason": "article-body contains publisher article paragraphs; gallery and navigation are excluded structurally.",
+      "body_kind": "paragraphs",
+      "paragraph_count": 40,
+      "paragraph_sha256": [
+        "41e1a4cb041bbb3cd87ed0e13d38dc61fca4086a4b19ec91fc04a3fc3d560b02",
+        "27d6064e523f4bd3fa951cc5d332b696f624c512027e6f92f7e3532aadf1f6c3",
+        "2edd079522bd2b7ea72b1d618f03f957a30ceb5b72c89d1c7a9a513e656a4b86",
+        "18dd319ca0d01097d4f9511ccc4325c83f532175f92965806f6395eee1be6800",
+        "22b79d954c92fe6e7787bb1db93236bb348198d7c1b19b5d81869b9e17b1c114",
+        "8d81970acce0a107900826602a3d77489477ed8b65939eac9c1207487f3035a6",
+        "fe75f4588559d0bc4e9f9de8e7bc83f736024ef21c6a00945eae32a4a84ff11e",
+        "3443a72e702301c7097d7c8b8fa029cfb0f7b9cef15b035fbac500940d1b6cf0",
+        "5bc4c75304ebfe59b8728fea9dbcc212433d41aff629d29cdb3d9eac7541e4a3",
+        "144b7bf2eae747f1f523a578efe6aca57a2f160fe0d2048a5297cabdc1835383",
+        "f34e50a8ce54d876c2508f5f08c21e4a6e02f761d5e01484dff9df5c3121a462",
+        "983987033f0e117011e531dc33ad9bb15290bba41a414d830fb5cbdbcda2ff17",
+        "32a03dcdbb4bad64bca16b695a0df9dd68ce794a015e160afc50b1ecf73cc162",
+        "13e853eaa3fbc3ccaf531112a57ce3c9ce068e0dd8e0290d3a64729e8ef5e12f",
+        "6f2990464a6b30463d8ee802b760c5d1c538eea9110c19596c8333039bdeafdb",
+        "dbba7fa987f28d3136d45bf04a6515384c75be69889f74dc78ebacdf79f63601",
+        "3d982dccce799537c17bed40c94256702000fbdea99f9ed5dcc4288b6eb50475",
+        "f83dfe68930e40ea31a09f5be77612125c82a60d47ae47107c00a98c350f55c4",
+        "a4dfac672bbcf78459a40b8302e89eecb4cbbad420d252a54b7cede76a5ff038",
+        "983987033f0e117011e531dc33ad9bb15290bba41a414d830fb5cbdbcda2ff17",
+        "3ff0a2d49fb682430719458762594e1a45c79ab8542a924f2d18117bb8f81612",
+        "41158d41c7919bcb765b8df76cdaae4cda344675554510ead3e241f0f29daea5",
+        "bb2b026328dae78b6576e8dc8ae9f06c90616734532f3deaa097b249f9ff7585",
+        "1d7fbe150130d7c3b03ba492c41f5926e276824ab0dec6b2e829ae0e4fc3c35e",
+        "986775741484eaa21be206eebe1651866fc382fed2bdef76bbfb83e9b8ede1be",
+        "1c1db3b7551bf1e3c94d42f1146e64703119edf971acf89d3baad3509c7deb41",
+        "20ec8ef0d472914e31e55cc07a9824802980ceb5830d21847aedd0349f07d009",
+        "77009c0b79c1423a79e14bbe226956fb6edbac905cfcebf88ab7049d274b9b3f",
+        "983987033f0e117011e531dc33ad9bb15290bba41a414d830fb5cbdbcda2ff17",
+        "f7718d6015d2735a7dc9b79cced3d8219d22a760a94eceaf0b0a2db88b2c3598",
+        "d4d73a4732925a6ed212c9e643cd7c1723844150de402b085545a6c22755a0b0",
+        "f3e383105ffd42b68759b06f322668c3fecb568603c8a92db03e0a46454c1898",
+        "7e2750e2637c9a8cbb8ba6be24d9b4168d3a6bf789dd636271da7e707d2a98bd",
+        "7684d48570b5009752bf0cd8111660432919ecba7b7c35dbc156d84e8a15c966",
+        "6cb68248bc17c43089b0e40185e492032a6956a315d2e1344186717943cb0ed2",
+        "7575ab1b71dd0fc10906de5a6cdfdd2e72618180cdaa7a2b19bcb525b6c8271a",
+        "958c1766c46a185e6c40f2285845746f8afc2ed891098a91db880d41930de84a",
+        "90f60f204bdc8ea13691d8452b856ec18cee017c6c336c8a0901f92cd08da2a8",
+        "bc4cb175f9a7508d2b6678365e6007c9079354185515b00927c261e2ab4f6b1e",
+        "d196ee46e59119543eb7d4484fc4458f0dcfdcad3841dab0b27c772080f42877"
+      ],
+      "paragraph_lengths": [
+        105,
+        450,
+        243,
+        230,
+        249,
+        403,
+        491,
+        321,
+        252,
+        203,
+        117,
+        2,
+        170,
+        370,
+        346,
+        314,
+        305,
+        101,
+        271,
+        2,
+        127,
+        593,
+        98,
+        287,
+        304,
+        201,
+        437,
+        185,
+        2,
+        391,
+        501,
+        168,
+        178,
+        68,
+        337,
+        188,
+        495,
+        178,
+        191,
+        165
+      ]
+    },
+    "parser": {
+      "formats": {
+        "html": {
+          "headline": "NYC jail reform seemed on track. Then the monitor accused officials of dodging oversight.",
+          "headline_matches_source": true,
+          "content_sha256": "7d333f08f0752a952bbaf2a22d72f27cf2ebdb4d4fbe5c228a6aa3acf42f97ab",
+          "content_length": 10306,
+          "source_parts_present_anywhere": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "markdown": {
+          "headline": "NYC jail reform seemed on track. Then the monitor accused officials of dodging oversight.",
+          "headline_matches_source": true,
+          "content_sha256": "0ead1d1355d44fbb465ab947774f5999e0e5e8b3cb968d0553cac1ef1d0d3ee7",
+          "content_length": 10355,
+          "source_parts_present_anywhere": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "text": {
+          "headline": "NYC jail reform seemed on track. Then the monitor accused officials of dodging oversight.",
+          "headline_matches_source": true,
+          "content_sha256": "7d333f08f0752a952bbaf2a22d72f27cf2ebdb4d4fbe5c228a6aa3acf42f97ab",
+          "content_length": 10306,
+          "source_parts_present_anywhere": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    }
+  },
+  "fresh_validation_superseded": {
+    "replaced_by": "independent_capture_2026_09_19",
+    "reason": "The prior comparison recorded only source/parser field-presence booleans. It did not establish independently selected source-body retention in parser output.",
+    "historical_capture_preserved": true
+  }
+}

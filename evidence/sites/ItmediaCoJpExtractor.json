@@ -1,0 +1,358 @@
+{
+  "id": "ItmediaCoJpExtractor",
+  "cohort": "selector-string-2",
+  "definition": "definitions/www.itmedia.co.jp.yaml",
+  "cases": [
+    "fixtures/ItmediaCoJpExtractor/positive.html",
+    "fixtures/ItmediaCoJpExtractor/missing-metadata.html"
+  ],
+  "sourcepin": {
+    "inventory_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+    "source_file": "internal/extractors/custom/www_itmedia_co_jp.go",
+    "source_sha256": "a544932f0a150deee0fa323fd7b041f163a04bacfa111da4d18b2491b0912e67"
+  },
+  "freshattempts": [
+    {
+      "source_url": "https://www.itmedia.co.jp/pcuser/articles/1902/22/news089.html",
+      "attempted_at": "2026-09-19",
+      "http_status": 200,
+      "final_url": "https://www.itmedia.co.jp/pcuser/articles/1902/22/news089.html",
+      "bytes": 87984,
+      "html_sha256": "171e05005e6dc697fb0c16ee3fe576baef1dc9ae84c29541d420a3c2db2b7163",
+      "response_body_retained": false,
+      "title_seen": "Intel NUC�ōŐVSSD���r���Ă݂��F����Ε����A����ΐ���A������NUC�i1/2 �y�[�W�j - ITmedia PC USER"
+    }
+  ],
+  "status": "fresh-capture-only",
+  "actualoutcome": {
+    "review": "Fresh article HTML was reviewed in memory for title, substantive body, media/noise signals and the listed selector anchors; upstream HTML was not retained and this is not a production compatibility claim.",
+    "selector_signals": [
+      "#cmsBody",
+      "#cmsTitle h1",
+      "#byline"
+    ],
+    "title_seen": "Intel NUC�ōŐVSSD���r���Ă݂��F����Ε����A����ΐ���A������NUC�i1/2 �y�[�W�j - ITmedia PC USER",
+    "parser_evaluation": {
+      "entrypoint": "ParseHTML",
+      "formats": {
+        "html": {
+          "author_present": true,
+          "content_bytes": 7092,
+          "date_present": true,
+          "lead_image_present": true,
+          "nonempty": true,
+          "paragraphs": {
+            "count": 11,
+            "first": {
+              "sha256": "c686af9683ddd9987370189e51cf127b0bcc7b66b048062d51bddfdc59867a92",
+              "length": 255,
+              "present": true
+            },
+            "middle": {
+              "sha256": "3487725c6945bce36383bb088e19950bd81abdab955ed912a5244cff1f68eac9",
+              "length": 343,
+              "present": true
+            },
+            "last": {
+              "sha256": "bc7aaf4e2801b12aa7761c380ab59a1026d539875f7d7512fbeee735e74de86e",
+              "length": 47,
+              "present": true
+            },
+            "parser_matches": {
+              "first": true,
+              "last": true,
+              "middle": true
+            },
+            "parser_contains": {
+              "first": true,
+              "last": true,
+              "middle": true
+            }
+          },
+          "title": "Intel NUC�ōŐVSSD�����r���Ă݂��F�����Ε����A�����ΐ����A������NUC�i1/2 �y�[�W�j",
+          "word_count": 76
+        },
+        "markdown": {
+          "author_present": true,
+          "content_bytes": 8471,
+          "date_present": true,
+          "lead_image_present": true,
+          "nonempty": true,
+          "paragraphs": {
+            "count": 0,
+            "first": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "middle": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "last": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "parser_matches": {},
+            "parser_contains": {}
+          },
+          "title": "Intel NUC�ōŐVSSD�����r���Ă݂��F�����Ε����A�����ΐ����A������NUC�i1/2 �y�[�W�j",
+          "word_count": 92
+        },
+        "text": {
+          "author_present": true,
+          "content_bytes": 3305,
+          "date_present": true,
+          "lead_image_present": true,
+          "nonempty": true,
+          "paragraphs": {
+            "count": 0,
+            "first": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "middle": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "last": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "parser_matches": {},
+            "parser_contains": {}
+          },
+          "title": "Intel NUC�ōŐVSSD�����r���Ă݂��F�����Ε����A�����ΐ����A������NUC�i1/2 �y�[�W�j",
+          "word_count": 76
+        }
+      },
+      "substantive_body_observed": true,
+      "upstream_body_retained": false
+    },
+    "noise_review": {
+      "#snsSharebox": {
+        "absence_proven": false,
+        "parser_html_matches": 0,
+        "source_matches": 0,
+        "source_observed": false
+      }
+    },
+    "paragraph_retention": {
+      "first_middle_last": {
+        "first": true,
+        "last": true,
+        "middle": true
+      },
+      "source_paragraph_count": 11,
+      "evidence": "SHA-256/length/presence flags only; no paragraph quotations retained."
+    }
+  },
+  "known_changes": [
+    "Typed schema migration of effective selectors, ordered content groups, removals and default-cleaner state."
+  ],
+  "droppedsettings": [
+    "allowMultiple",
+    "format",
+    "timezone",
+    "Extend",
+    "NextPageURL",
+    "unsupported Dek/Excerpt outputs"
+  ],
+  "testedengine": {
+    "build_id": "f727851a7ca4123d73ce939f2830f2d9b35f8a8cc2293a94b6547b4b8d4f03b2",
+    "source_revision": "d1db16178411f5a7f3b508047e37a2a216acb709",
+    "executable_sha256": "9245d570c9396867228f4e68e5f54c6e3e58610f947fa2027b683c40ada6d91c",
+    "parser_eval": "Hermes ParseHTML via current worktree LoadDefinitions; three output formats, no network during parser evaluation."
+  },
+  "bundledigests": {
+    "base_revision": "8a2c997db78011cd41be6cae0fe4334b5a6f4119",
+    "manifest_sha256": "d71e87b9d9aa381e96867e22a43a51051a3d59c5fe80cf11d95e20993627af0c",
+    "archive_sha256": "5a0734a0db330b81ff8dfb26dc1696364447ef30e5502aaf384b96ada98e6869",
+    "version": "cohort-b-38"
+  },
+  "canonical_domain": "www.itmedia.co.jp",
+  "hosts": [
+    "www.itmedia.co.jp",
+    "www.atmarkit.co.jp",
+    "techtarget.itmedia.co.jp",
+    "nlab.itmedia.co.jp"
+  ],
+  "declared_aliases": [
+    "www.atmarkit.co.jp",
+    "techtarget.itmedia.co.jp",
+    "nlab.itmedia.co.jp"
+  ],
+  "alias_semantics": "Exact source-declared hosts with engine exact/www normalization; no aliases beyond frozen configuration.",
+  "source_vs_parser": {
+    "expected_source": {
+      "metadata": {
+        "author": {
+          "source": "[�c���G���CITmedia]",
+          "actual": "[�c���G���CITmedia]",
+          "match": true,
+          "present": true
+        },
+        "date": {
+          "source": "",
+          "actual": "2019-02-22",
+          "match": true,
+          "present": true
+        },
+        "lead_image_url": {
+          "source": "https://image.itmedia.co.jp/pcuser/articles/1902/22/cover_news089.jpg",
+          "actual": "https://image.itmedia.co.jp/pcuser/articles/1902/22/cover_news089.jpg",
+          "match": true,
+          "present": true
+        },
+        "title": {
+          "source": "Intel NUC�ōŐVSSD�����r���Ă݂��F�����Ε����A�����ΐ����A������NUC�i1/2 �y�[�W�j",
+          "actual": "Intel NUC�ōŐVSSD�����r���Ă݂��F�����Ε����A�����ΐ����A������NUC�i1/2 �y�[�W�j",
+          "match": true,
+          "present": true
+        }
+      },
+      "paragraphs": {
+        "count": 11,
+        "first": {
+          "sha256": "c686af9683ddd9987370189e51cf127b0bcc7b66b048062d51bddfdc59867a92",
+          "length": 255,
+          "present": true
+        },
+        "middle": {
+          "sha256": "3487725c6945bce36383bb088e19950bd81abdab955ed912a5244cff1f68eac9",
+          "length": 343,
+          "present": true
+        },
+        "last": {
+          "sha256": "bc7aaf4e2801b12aa7761c380ab59a1026d539875f7d7512fbeee735e74de86e",
+          "length": 47,
+          "present": true
+        },
+        "parser_matches": {},
+        "parser_contains": {}
+      },
+      "root": "#cmsBody"
+    },
+    "actual_parser": {
+      "html": {
+        "author_present": true,
+        "content_bytes": 7092,
+        "date_present": true,
+        "lead_image_present": true,
+        "nonempty": true,
+        "paragraphs": {
+          "count": 11,
+          "first": {
+            "sha256": "c686af9683ddd9987370189e51cf127b0bcc7b66b048062d51bddfdc59867a92",
+            "length": 255,
+            "present": true
+          },
+          "middle": {
+            "sha256": "3487725c6945bce36383bb088e19950bd81abdab955ed912a5244cff1f68eac9",
+            "length": 343,
+            "present": true
+          },
+          "last": {
+            "sha256": "bc7aaf4e2801b12aa7761c380ab59a1026d539875f7d7512fbeee735e74de86e",
+            "length": 47,
+            "present": true
+          },
+          "parser_matches": {
+            "first": true,
+            "last": true,
+            "middle": true
+          },
+          "parser_contains": {
+            "first": true,
+            "last": true,
+            "middle": true
+          }
+        },
+        "title": "Intel NUC�ōŐVSSD�����r���Ă݂��F�����Ε����A�����ΐ����A������NUC�i1/2 �y�[�W�j",
+        "word_count": 76
+      },
+      "markdown": {
+        "author_present": true,
+        "content_bytes": 8471,
+        "date_present": true,
+        "lead_image_present": true,
+        "nonempty": true,
+        "paragraphs": {
+          "count": 0,
+          "first": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "middle": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "last": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "parser_matches": {},
+          "parser_contains": {}
+        },
+        "title": "Intel NUC�ōŐVSSD�����r���Ă݂��F�����Ε����A�����ΐ����A������NUC�i1/2 �y�[�W�j",
+        "word_count": 92
+      },
+      "text": {
+        "author_present": true,
+        "content_bytes": 3305,
+        "date_present": true,
+        "lead_image_present": true,
+        "nonempty": true,
+        "paragraphs": {
+          "count": 0,
+          "first": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "middle": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "last": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "parser_matches": {},
+          "parser_contains": {}
+        },
+        "title": "Intel NUC�ōŐVSSD�����r���Ă݂��F�����Ε����A�����ΐ����A������NUC�i1/2 �y�[�W�j",
+        "word_count": 76
+      }
+    },
+    "actual_clutter_absence": {
+      "#snsSharebox": {
+        "absence_proven": false,
+        "parser_html_matches": 0,
+        "source_matches": 0,
+        "source_observed": false
+      }
+    },
+    "retained_prose": false
+  },
+  "droppedsettings_evidence": {
+    "source": "inventory/settings-audit.md",
+    "facts": {
+      "AllowMultiple": "No active true values; customFieldValue/custom field extraction takes the first result.",
+      "Format/Timezone": "No member reads; configured hints are ineffective and fixed date parsing remains the consumer.",
+      "Extend": "No consumer; public Result has no extension map.",
+      "NextPageURL": "No active configuration/traversal consumer and no public pagination field.",
+      "Dek/Excerpt": "Not read by tryCustomExtractor as site-specific outputs; generic fallback/result-derived behavior is separate."
+    }
+  }
+}

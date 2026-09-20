@@ -1,0 +1,661 @@
+{
+  "protocol": 1,
+  "registry_id": "WwwMacrumorsComExtractor",
+  "cohort": "selector-string-3",
+  "cohort_issue": 40,
+  "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "definition": "definitions/www.macrumors.com.yaml",
+  "source_file": "internal/extractors/custom/www_macrumors_com.go",
+  "canonical_domain": "www.macrumors.com",
+  "hosts": [
+    "www.macrumors.com"
+  ],
+  "declared_aliases": [],
+  "alias_semantics": "exact canonical host with reviewed www normalization; no additional aliases declared in frozen inventory",
+  "migrated": {
+    "metadata": [
+      "title",
+      "author",
+      "date_published",
+      "lead_image_url"
+    ],
+    "content_groups": [
+      [
+        "article"
+      ],
+      [
+        ".article"
+      ]
+    ],
+    "remove": [],
+    "default_cleaner": true,
+    "tag_renames": {}
+  },
+  "omitted_or_unsupported": [
+    {
+      "setting": "Dek",
+      "value": {
+        "allowMultiple": false,
+        "format": "",
+        "selectors": [
+          {
+            "Attribute": "value",
+            "Selector": "meta[name=\"description\"]"
+          }
+        ],
+        "timezone": ""
+      },
+      "reason": "Frozen CustomExtractor.Dek is populated in the registry but the custom execution path does not read it; current output uses GenericDekExtractor instead. No site-specific declarative equivalent is claimed; the runtime consumer gap is recorded.",
+      "status": "site-selector-unused-by-current-parser"
+    }
+  ],
+  "offline_cases": [
+    "WwwMacrumorsComExtractor-synthetic-article"
+  ],
+  "fresh": {
+    "attempts": [
+      {
+        "requested_at_utc": "2026-09-19T12:10:20.207230+00:00",
+        "status": 200,
+        "final_url": "https://www.macrumors.com/2017/01/18/apple-pencil-2-march-2017/",
+        "redirects": [],
+        "bytes": 125059,
+        "html_sha256": "ecd900c8cd3bb2ba72e28e5b08f188b595181b7a6b933d8f43f22191bb9297ea",
+        "content_type": "text/html; charset=UTF-8",
+        "error": null
+      }
+    ],
+    "observations": {
+      "titles": [
+        "Second-Generation Apple Pencil Rumored for March of 2017 - MacRumors",
+        "Open Menu",
+        "Show Roundups",
+        "Show Forums menu",
+        "Visit Forums",
+        "Open Sidebar"
+      ],
+      "media_element_count": 44,
+      "metadata_names": [
+        "EMAIL",
+        "ahrefs-site-verification",
+        "apple-mobile-web-app-capable",
+        "apple-mobile-web-app-status-bar-style",
+        "article:published_time",
+        "article:publisher",
+        "b_7d0106b433773bd0aef5828e0_3989954cde",
+        "description",
+        "fb:pages",
+        "fediverse:creator",
+        "keywords",
+        "mc-embedded-subscribe-form",
+        "og:description",
+        "og:image",
+        "og:image:height",
+        "og:image:width",
+        "og:locale",
+        "og:site_name",
+        "og:title",
+        "og:type",
+        "og:url",
+        "robots",
+        "s",
+        "subscribe",
+        "theme-color",
+        "twitter:card",
+        "twitter:creator",
+        "twitter:description",
+        "twitter:image",
+        "twitter:site",
+        "twitter:title",
+        "viewport"
+      ],
+      "noise_class_observations": [
+        "class=\"avatar--WA6DREC_ avatar--3abGqbpp badgeMobileAvatar\"",
+        "class=\"badgeMobile\"",
+        "class=\"comment--2g6iCC-R\"",
+        "class=\"comment-avatar comment-avatar--default\"",
+        "class=\"comments--LTB1t961\"",
+        "class=\"footer--1BHfS7Ad\"",
+        "class=\"footer--2v61-WeP front---xGV7W2m noskim\"",
+        "class=\"footerBottom--H-xNVWfy\"",
+        "class=\"footerInner--U2z8mpf2\"",
+        "class=\"footerRow--1v7dvMKX\"",
+        "class=\"header-user-avatar-img\"",
+        "class=\"header-user-avatar-letter\"",
+        "class=\"heading--1cooZo6n heading--h3--23mHEuMI inline--Nnb-B96C\"",
+        "class=\"heading--1cooZo6n heading--h3--23mHEuMI\"",
+        "class=\"heading--1cooZo6n heading--h4--3n5gZUlc heading--noMargin--mnRHPAnD\"",
+        "class=\"heading--1cooZo6n heading--h4--3n5gZUlc heading--white--2vAPsAl1 heading--noMargin--mnRHPAnD\"",
+        "class=\"heading--1cooZo6n heading--h4--3n5gZUlc title--3FvxcRdi\"",
+        "class=\"heading--1cooZo6n heading--h4--3n5gZUlc\"",
+        "class=\"heading--1cooZo6n heading--h5--3l5xQ3lN title--8CfkFC7z\"",
+        "class=\"heading--1cooZo6n heading--h5--3l5xQ3lN ytHeading--1pLaoaPG\""
+      ],
+      "selector_marker_checks": [],
+      "substantive_paragraphs_summary": [
+        {
+          "sha256": "2808117edf6457b369edeecc4bfc0125d75bf532de90880d197246d3b1234fcb",
+          "chars": 240,
+          "words": 43
+        },
+        {
+          "sha256": "35d0eca9f3b25ead3a1cb95dde6d34c4936d3a5a8a1269f1c3e641885251efe3",
+          "chars": 240,
+          "words": 39
+        },
+        {
+          "sha256": "b18733acd1febd26dd17a90d9320c2b3062eff801a88d9e305d8ab08da675930",
+          "chars": 229,
+          "words": 39
+        },
+        {
+          "sha256": "4c44af569670f83bd19b18082b01e3e6c860677e01f4dcf5b1ce83df12d8e719",
+          "chars": 240,
+          "words": 42
+        },
+        {
+          "sha256": "e845a96e049ec6a7d8caac64750befa911f7a8e7f7bde960e8ca0456b0ef8fd2",
+          "chars": 240,
+          "words": 42
+        },
+        {
+          "sha256": "3e7b7ee096d61575055413cc27b77adb901bcbf6daeeae09eeaf2d90ec1ec710",
+          "chars": 47,
+          "words": 8
+        },
+        {
+          "sha256": "945517b6bdf0b872b944b9964bf2e2b26a2bfe390b060032e5747a0b4662a952",
+          "chars": 131,
+          "words": 21
+        },
+        {
+          "sha256": "320dc2a1ed6012393fc3699b9cba9ea8d7710fe8fe55a423035080e30047588a",
+          "chars": 83,
+          "words": 12
+        }
+      ]
+    },
+    "reviewed_expectations": {
+      "metadata": [
+        "title",
+        "author",
+        "date_published",
+        "lead_image_url"
+      ],
+      "body": [
+        "substantive article paragraphs"
+      ],
+      "media": "lead image URL selector where declared",
+      "noise": []
+    },
+    "status": "fresh-validated",
+    "validation_note": "Real Hermes parser evaluated the obtained public article using the issue40 candidate definitions; metadata and body hashes/counts are recorded without retaining publisher HTML.",
+    "yaml_repairs": [],
+    "repair_status": "no selector repair accepted; no safe failing-before/passing-after evidence",
+    "article_link_discovery": {
+      "source": "frozen fixture articleURL/og:url hint or site permalink",
+      "filtering": "article/content permalink only; feeds, static assets, fonts, manifests, navigation, privacy, index and listing URLs excluded",
+      "sample_kind": "representative public article"
+    },
+    "historical_probes": {
+      "pre_final_review_assertions": {
+        "reviewed_expected": {
+          "headline": "Second-Generation Apple Pencil Rumored for March of 2017",
+          "source_metadata": {
+            "source_author_candidates": [
+              "Juli Clover",
+              "Wednesday January 18, 2017 11:44 am PST by",
+              "Joe Rossignol",
+              "Tim Hardwick"
+            ],
+            "source_date_candidates": [
+              "2017-01-18T19:44:11+00:00"
+            ],
+            "parser_author": "Juli Clover",
+            "parser_date_published": "2017-01-18T19:44:11Z",
+            "author_matches_source": true,
+            "date_matches_source": true
+          },
+          "body_assertions": {
+            "source_edges": {
+              "first": {
+                "sha256": "5af6cc2d502620558a4b869d89d9c1856b4dfc4216c8188200c5fcbfc6d75d35",
+                "chars": 281,
+                "words": 49
+              },
+              "middle": {
+                "sha256": "320dc2a1ed6012393fc3699b9cba9ea8d7710fe8fe55a423035080e30047588a",
+                "chars": 83,
+                "words": 12
+              },
+              "last": {
+                "sha256": "0b42df3abdd8c19a62ed688f17ea3eae01c1ec7c4596aa9a8ca46e95cc69aade",
+                "chars": 264,
+                "words": 39
+              }
+            },
+            "output_presence": {
+              "first": {
+                "source": {
+                  "sha256": "5af6cc2d502620558a4b869d89d9c1856b4dfc4216c8188200c5fcbfc6d75d35",
+                  "chars": 281,
+                  "words": 49
+                },
+                "present_in_output": false
+              },
+              "middle": {
+                "source": {
+                  "sha256": "320dc2a1ed6012393fc3699b9cba9ea8d7710fe8fe55a423035080e30047588a",
+                  "chars": 83,
+                  "words": 12
+                },
+                "present_in_output": false
+              },
+              "last": {
+                "source": {
+                  "sha256": "0b42df3abdd8c19a62ed688f17ea3eae01c1ec7c4596aa9a8ca46e95cc69aade",
+                  "chars": 264,
+                  "words": 39
+                },
+                "present_in_output": false
+              }
+            },
+            "substantive_output_count": 5
+          },
+          "noise_assertions": [],
+          "finding": "independent source-markup versus parser-output comparison; publisher body prose retained only as hashes/lengths"
+        },
+        "source_output_comparison": {
+          "source_html_sha256": "ecd900c8cd3bb2ba72e28e5b08f188b595181b7a6b933d8f43f22191bb9297ea",
+          "source_html_bytes": 125059,
+          "headline": {
+            "source_markup": {
+              "sha256": "8bfcaa58e14fa02b2b482d9bb4615da1e53fea1657a0e1f81fefb0465ab7bc8a",
+              "chars": 56,
+              "value": "Second-Generation Apple Pencil Rumored for March of 2017"
+            },
+            "parser_output": {
+              "sha256": "8bfcaa58e14fa02b2b482d9bb4615da1e53fea1657a0e1f81fefb0465ab7bc8a",
+              "chars": 56,
+              "value": "Second-Generation Apple Pencil Rumored for March of 2017"
+            },
+            "output_matches_source": true
+          },
+          "body": {
+            "source_substantive_count": 15,
+            "source_edges": {
+              "first": {
+                "sha256": "5af6cc2d502620558a4b869d89d9c1856b4dfc4216c8188200c5fcbfc6d75d35",
+                "chars": 281,
+                "words": 49
+              },
+              "middle": {
+                "sha256": "320dc2a1ed6012393fc3699b9cba9ea8d7710fe8fe55a423035080e30047588a",
+                "chars": 83,
+                "words": 12
+              },
+              "last": {
+                "sha256": "0b42df3abdd8c19a62ed688f17ea3eae01c1ec7c4596aa9a8ca46e95cc69aade",
+                "chars": 264,
+                "words": 39
+              }
+            },
+            "output_substantive_count": 5,
+            "output_edges": {
+              "first": {
+                "sha256": "5af6cc2d502620558a4b869d89d9c1856b4dfc4216c8188200c5fcbfc6d75d35",
+                "chars": 281,
+                "words": 49
+              },
+              "middle": {
+                "sha256": "b18733acd1febd26dd17a90d9320c2b3062eff801a88d9e305d8ab08da675930",
+                "chars": 229,
+                "words": 39
+              },
+              "last": {
+                "sha256": "cab00ad1a438b7c33d890b33480df684ee6787926ad6f475a8d3702c129475f6",
+                "chars": 431,
+                "words": 73
+              }
+            },
+            "source_edge_presence_in_output": {
+              "first": {
+                "source": {
+                  "sha256": "5af6cc2d502620558a4b869d89d9c1856b4dfc4216c8188200c5fcbfc6d75d35",
+                  "chars": 281,
+                  "words": 49
+                },
+                "present_in_output": false
+              },
+              "middle": {
+                "source": {
+                  "sha256": "320dc2a1ed6012393fc3699b9cba9ea8d7710fe8fe55a423035080e30047588a",
+                  "chars": 83,
+                  "words": 12
+                },
+                "present_in_output": false
+              },
+              "last": {
+                "source": {
+                  "sha256": "0b42df3abdd8c19a62ed688f17ea3eae01c1ec7c4596aa9a8ca46e95cc69aade",
+                  "chars": 264,
+                  "words": 39
+                },
+                "present_in_output": false
+              }
+            }
+          },
+          "noise": {
+            "configured_removals": [],
+            "generic_clutter_class_count": {
+              "source": 148,
+              "output": 0
+            }
+          },
+          "findings": {
+            "headline_present": true,
+            "substantive_body_present": true,
+            "known_configured_noise_absent": true
+          },
+          "metadata": {
+            "source_author_candidates": [
+              "Juli Clover",
+              "Wednesday January 18, 2017 11:44 am PST by",
+              "Joe Rossignol",
+              "Tim Hardwick"
+            ],
+            "source_date_candidates": [
+              "2017-01-18T19:44:11+00:00"
+            ],
+            "parser_author": "Juli Clover",
+            "parser_date_published": "2017-01-18T19:44:11Z",
+            "author_matches_source": true,
+            "date_matches_source": true
+          }
+        },
+        "parser_evaluation": {
+          "parser": "bin/hermes",
+          "definitions": "bin/issue40-cohortC-candidate/loaded-definitions",
+          "url": "https://www.macrumors.com/2017/01/18/apple-pencil-2-march-2017/",
+          "validation_scope": "real parser evaluation of obtained public article; content retained only as hashes/counts",
+          "exit_code": 0,
+          "stderr": "",
+          "parsed": true,
+          "result": {
+            "url": "https://www.macrumors.com/2017/01/18/apple-pencil-2-march-2017/",
+            "title": "Second-Generation Apple Pencil Rumored for March of 2017",
+            "author": "Juli Clover",
+            "date_published": "2017-01-18T19:44:11Z",
+            "lead_image_url": "https://images.macrumors.com/t/EN8cNLYLkjyiQXEOq65hBnAVS6k=/1600x/article-new/2014/11/applepencil2.jpg",
+            "word_count": 262
+          },
+          "content_observation": {
+            "html_sha256": "460a74aa968e042c2efc8cf1cf34ccba04b2d4e8f313eb2dc4a0f9e1da7bff56",
+            "text_sha256": "318951a77b15c8d7325ffdca4e455372870c784e905b78a9264f0b428ea74553",
+            "html_chars": 2762,
+            "text_chars": 1574,
+            "word_count": 264
+          },
+          "final_candidate": {
+            "exit_code": 0,
+            "parsed": true,
+            "result": {
+              "title": "Second-Generation Apple Pencil Rumored for March of 2017",
+              "author": "Juli Clover",
+              "date_published": "2017-01-18T19:44:11Z",
+              "lead_image_url": "https://images.macrumors.com/t/EN8cNLYLkjyiQXEOq65hBnAVS6k=/1600x/article-new/2014/11/applepencil2.jpg"
+            },
+            "content": {
+              "html_sha256": "460a74aa968e042c2efc8cf1cf34ccba04b2d4e8f313eb2dc4a0f9e1da7bff56",
+              "text_sha256": "318951a77b15c8d7325ffdca4e455372870c784e905b78a9264f0b428ea74553",
+              "html_chars": 2762,
+              "text_chars": 1574,
+              "word_count": 264
+            },
+            "archive_sha256": "8da04b8731d5ded52d56246712f6ebfa8c1b271cc3341e2548b345749597fc12"
+          }
+        }
+      }
+    },
+    "authoritative_evidence": "source_output_reconciliation_2026_09_19"
+  },
+  "consumer_audit": {
+    "CustomExtractor.Dek": "not consumed by custom path; generic GenericDekExtractor supplies current Dek behavior",
+    "CustomExtractor.Excerpt": "not consumed by custom path; Excerpt is derived from content",
+    "CustomExtractor.Extend": "no current consumer or public Result field; known unused"
+  },
+  "source_output_reconciliation_2026_09_19": {
+    "captured_article_reconciliation": {
+      "capture": {
+        "captured_at": "2026-09-19T15:51:33.144039+00:00",
+        "requested_url": "https://www.macrumors.com/2017/01/18/apple-pencil-2-march-2017/",
+        "final_url": "https://www.macrumors.com/2017/01/18/apple-pencil-2-march-2017/",
+        "status": 200,
+        "content_type": "text/html; charset=UTF-8",
+        "encoding": "UTF-8",
+        "raw_sha256": "ecd900c8cd3bb2ba72e28e5b08f188b595181b7a6b933d8f43f22191bb9297ea",
+        "decoded_utf8_sha256": "ecd900c8cd3bb2ba72e28e5b08f188b595181b7a6b933d8f43f22191bb9297ea",
+        "raw_bytes": 125059,
+        "decoded_utf8_bytes": 125059
+      },
+      "source": {
+        "editorial_root": "article.js-article",
+        "role_exclusions": [
+          "aside",
+          "nav",
+          "footer"
+        ],
+        "paragraph_count": 5,
+        "paragraph_sha256": [
+          "5af6cc2d502620558a4b869d89d9c1856b4dfc4216c8188200c5fcbfc6d75d35",
+          "fcea0fabec650924beb9aa130ec0d3d66304708ec17328eea01c40717cab47f9",
+          "ddc4ed5025783b6c5b7ece5138818fe96c52233ff9d1acd07ea5140415ad0fff",
+          "a0a1cbf27c3a0dd8a986c6bc7e71143f4cc74f395e7b842dac89f7c879a54175",
+          "cab00ad1a438b7c33d890b33480df684ee6787926ad6f475a8d3702c129475f6"
+        ],
+        "heading_count": 0,
+        "heading_sha256": [],
+        "inline_image_count": 1,
+        "metadata": {
+          "title": {
+            "selector": "h1",
+            "sha256": "8bfcaa58e14fa02b2b482d9bb4615da1e53fea1657a0e1f81fefb0465ab7bc8a",
+            "length": 56,
+            "present": true
+          },
+          "author": {
+            "selector": "article a[rel=\"author\"]",
+            "sha256": "2a2603d747c500e19afed57070c7d5fef8f68425c16e7708d82b7b8d48654507",
+            "length": 11,
+            "present": true
+          },
+          "date": {
+            "selector": "meta[property=\"article:published_time\"]",
+            "sha256": "b936b9e368ca05db226082b1bc8c2652bd27f5258ffe069d4d00edd9ba20a453",
+            "length": 25,
+            "present": true
+          },
+          "image": {
+            "selector": "meta[property=\"og:image\"]",
+            "sha256": "3e1943dbbc9f2b4c14d1c1a0bb41797267f8f777af5319073ea5912896900ce9",
+            "length": 102,
+            "present": true
+          }
+        }
+      },
+      "formats": {
+        "html": {
+          "content_sha256": "34257b5cc1d7821b1386c60f5939b91eb56a11ad7e9f256eaf2c358f9b4f858e",
+          "content_length": 1573,
+          "source_paragraphs_matched": 5,
+          "source_paragraphs_total": 5,
+          "source_paragraph_sha256": [
+            "5af6cc2d502620558a4b869d89d9c1856b4dfc4216c8188200c5fcbfc6d75d35",
+            "fcea0fabec650924beb9aa130ec0d3d66304708ec17328eea01c40717cab47f9",
+            "ddc4ed5025783b6c5b7ece5138818fe96c52233ff9d1acd07ea5140415ad0fff",
+            "a0a1cbf27c3a0dd8a986c6bc7e71143f4cc74f395e7b842dac89f7c879a54175",
+            "cab00ad1a438b7c33d890b33480df684ee6787926ad6f475a8d3702c129475f6"
+          ],
+          "source_headings_matched": 0,
+          "source_headings_total": 0,
+          "source_image_count": 1,
+          "rendered_image_count": 1,
+          "metadata": {
+            "title": {
+              "sha256": "8bfcaa58e14fa02b2b482d9bb4615da1e53fea1657a0e1f81fefb0465ab7bc8a",
+              "length": 56,
+              "present": true,
+              "matches_source": true
+            },
+            "author": {
+              "sha256": "2a2603d747c500e19afed57070c7d5fef8f68425c16e7708d82b7b8d48654507",
+              "length": 11,
+              "present": true,
+              "matches_source": true
+            },
+            "date": {
+              "sha256": "b936b9e368ca05db226082b1bc8c2652bd27f5258ffe069d4d00edd9ba20a453",
+              "length": 25,
+              "present": true,
+              "matches_source": true
+            },
+            "image": {
+              "sha256": "3e1943dbbc9f2b4c14d1c1a0bb41797267f8f777af5319073ea5912896900ce9",
+              "length": 102,
+              "present": true,
+              "matches_source": true
+            }
+          }
+        },
+        "markdown": {
+          "content_sha256": "34257b5cc1d7821b1386c60f5939b91eb56a11ad7e9f256eaf2c358f9b4f858e",
+          "content_length": 1573,
+          "source_paragraphs_matched": 5,
+          "source_paragraphs_total": 5,
+          "source_paragraph_sha256": [
+            "5af6cc2d502620558a4b869d89d9c1856b4dfc4216c8188200c5fcbfc6d75d35",
+            "fcea0fabec650924beb9aa130ec0d3d66304708ec17328eea01c40717cab47f9",
+            "ddc4ed5025783b6c5b7ece5138818fe96c52233ff9d1acd07ea5140415ad0fff",
+            "a0a1cbf27c3a0dd8a986c6bc7e71143f4cc74f395e7b842dac89f7c879a54175",
+            "cab00ad1a438b7c33d890b33480df684ee6787926ad6f475a8d3702c129475f6"
+          ],
+          "source_headings_matched": 0,
+          "source_headings_total": 0,
+          "source_image_count": 1,
+          "rendered_image_count": 1,
+          "metadata": {
+            "title": {
+              "sha256": "8bfcaa58e14fa02b2b482d9bb4615da1e53fea1657a0e1f81fefb0465ab7bc8a",
+              "length": 56,
+              "present": true,
+              "matches_source": true
+            },
+            "author": {
+              "sha256": "2a2603d747c500e19afed57070c7d5fef8f68425c16e7708d82b7b8d48654507",
+              "length": 11,
+              "present": true,
+              "matches_source": true
+            },
+            "date": {
+              "sha256": "b936b9e368ca05db226082b1bc8c2652bd27f5258ffe069d4d00edd9ba20a453",
+              "length": 25,
+              "present": true,
+              "matches_source": true
+            },
+            "image": {
+              "sha256": "3e1943dbbc9f2b4c14d1c1a0bb41797267f8f777af5319073ea5912896900ce9",
+              "length": 102,
+              "present": true,
+              "matches_source": true
+            }
+          }
+        },
+        "text": {
+          "content_sha256": "fcfa3db43c690753e2166ba9f86250504caf348c721b2249df78b52a5227075a",
+          "content_length": 1572,
+          "source_paragraphs_matched": 5,
+          "source_paragraphs_total": 5,
+          "source_paragraph_sha256": [
+            "5af6cc2d502620558a4b869d89d9c1856b4dfc4216c8188200c5fcbfc6d75d35",
+            "fcea0fabec650924beb9aa130ec0d3d66304708ec17328eea01c40717cab47f9",
+            "ddc4ed5025783b6c5b7ece5138818fe96c52233ff9d1acd07ea5140415ad0fff",
+            "a0a1cbf27c3a0dd8a986c6bc7e71143f4cc74f395e7b842dac89f7c879a54175",
+            "cab00ad1a438b7c33d890b33480df684ee6787926ad6f475a8d3702c129475f6"
+          ],
+          "source_headings_matched": 0,
+          "source_headings_total": 0,
+          "source_image_count": 1,
+          "rendered_image_count": 0,
+          "metadata": {
+            "title": {
+              "sha256": "8bfcaa58e14fa02b2b482d9bb4615da1e53fea1657a0e1f81fefb0465ab7bc8a",
+              "length": 56,
+              "present": true,
+              "matches_source": true
+            },
+            "author": {
+              "sha256": "2a2603d747c500e19afed57070c7d5fef8f68425c16e7708d82b7b8d48654507",
+              "length": 11,
+              "present": true,
+              "matches_source": true
+            },
+            "date": {
+              "sha256": "b936b9e368ca05db226082b1bc8c2652bd27f5258ffe069d4d00edd9ba20a453",
+              "length": 25,
+              "present": true,
+              "matches_source": true
+            },
+            "image": {
+              "sha256": "3e1943dbbc9f2b4c14d1c1a0bb41797267f8f777af5319073ea5912896900ce9",
+              "length": 102,
+              "present": true,
+              "matches_source": true
+            }
+          }
+        }
+      }
+    },
+    "custom_body_no_fallback": {
+      "artifact": "bin/issue40-four-custom-body-proof-v2/current-no-fallback.json",
+      "artifact_sha256": "07c2bc39b20598c18b238874234f1c56b4548ffa0d32cef445b44cb63053389d",
+      "result": {
+        "definitions_configured": true,
+        "fallback": false,
+        "content_type": "html",
+        "extractor_used": "custom:www.macrumors.com",
+        "content_sha256": "34257b5cc1d7821b1386c60f5939b91eb56a11ad7e9f256eaf2c358f9b4f858e",
+        "content_length": 1573,
+        "source_paragraphs_total": 5,
+        "source_paragraphs_matched": 5,
+        "source_paragraph_sha256": [
+          "5af6cc2d502620558a4b869d89d9c1856b4dfc4216c8188200c5fcbfc6d75d35",
+          "fcea0fabec650924beb9aa130ec0d3d66304708ec17328eea01c40717cab47f9",
+          "ddc4ed5025783b6c5b7ece5138818fe96c52233ff9d1acd07ea5140415ad0fff",
+          "a0a1cbf27c3a0dd8a986c6bc7e71143f4cc74f395e7b842dac89f7c879a54175",
+          "cab00ad1a438b7c33d890b33480df684ee6787926ad6f475a8d3702c129475f6"
+        ]
+      },
+      "definitions_configured": true,
+      "fallback": false,
+      "source_copy": "bin/issue40-rolling-paired-proof-v1-source",
+      "engine_source": "../hermes/bin/full-transition-acceptance-candidate-v1/source"
+    },
+    "disposition": "fresh-validated",
+    "historical_probe_note": "fresh.source_output_comparison remains an unmodified historical edge-only probe. Its false edge flags are not accepted as source-to-output proof.",
+    "fixture_bound_assertions": {
+      "artifact": "bin/issue40-four-fixture-bound-v2.json",
+      "artifact_sha256": "b27b8023af4add9737913578c959884f023ea9b28049af8a6e9c59e1b6681a14",
+      "passed_case_format_runs": 3,
+      "fallback": "bound probe only; custom-root proof is recorded separately with Fallback=false"
+    },
+    "pinned_engine": {
+      "candidate": "../hermes/bin/full-transition-acceptance-candidate-v1/definition-conformance",
+      "build_id": "fc9a29d2f3dbc140ddc8a72d2fd87e4828362cd25f03a3b9c2a97da8a231588d",
+      "executable_sha256": "353fe469e7789bd0bbb7e6edcde2fe2c1919de4f3afb9334c289c7fb5780782e",
+      "source_sha256": "b27deacf1455712b793b7d37a11f909779c60f88ee8a43703df44f04b1ea648d",
+      "bound_probe": "../hermes/bin/full-transition-acceptance-bound-probe-v1/migration-probe",
+      "bound_probe_sha256": "8ee29a6b877eed208cdb608d041bdc40bdbacba0f57455d4083bb38514aab1e2"
+    }
+  },
+  "status": "fresh-validated"
+}

@@ -1,0 +1,48 @@
+{
+  "current_definition_sha256": "ee0e7693eda51cbda09cb55fc7fb3ad2fbfb49b24e5dd9424ba004c7ef955a12",
+  "engine_source": "hermes/bin/full-transition-structured41-candidate/source",
+  "engine_source_sha256": "76bfdba293f00e98b4046f1dacf856c51309cc2c4236da801634e227486f593a",
+  "fixture": "fixtures/WwwRockpapershotgunComExtractor/rps-prepared-meta.html",
+  "fixture_sha256": "18a9f09bad7a172f463b7302fe8cf8264c5d772f4d1b5844a4818eb7a13742ba",
+  "generic_fallback": false,
+  "legacy_definition_sha256": "88949cfe0cc7fef72e3dbad5df0b7a7a34fbc950032eb2822b1c620f230dc36e",
+  "protocol": 1,
+  "results": {
+    "current": {
+      "definitions_configured": true,
+      "fallback": false,
+      "formats": {
+        "html": {
+          "content_empty": false,
+          "lead_image_url": "https://www.rockpapershotgun.com/assets/WwwRockpapershotgunComExtractor.jpg"
+        },
+        "markdown": {
+          "content_empty": false,
+          "lead_image_url": "https://www.rockpapershotgun.com/assets/WwwRockpapershotgunComExtractor.jpg"
+        },
+        "text": {
+          "content_empty": false,
+          "lead_image_url": "https://www.rockpapershotgun.com/assets/WwwRockpapershotgunComExtractor.jpg"
+        }
+      }
+    },
+    "legacy": {
+      "definitions_configured": true,
+      "fallback": false,
+      "formats": {
+        "html": {
+          "content_empty": false,
+          "lead_image_url": ""
+        },
+        "markdown": {
+          "content_empty": false,
+          "lead_image_url": ""
+        },
+        "text": {
+          "content_empty": false,
+          "lead_image_url": ""
+        }
+      }
+    }
+  }
+}

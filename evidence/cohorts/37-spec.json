@@ -1,0 +1,289 @@
+{
+  "protocol": 1,
+  "definitions": [
+    "definitions/blogspot.com.yaml",
+    "definitions/bookwalker.jp.yaml",
+    "definitions/getnews.jp.yaml",
+    "definitions/mashable.com.yaml",
+    "definitions/people.com.yaml",
+    "definitions/scan.netsecurity.ne.jp.yaml",
+    "definitions/techlog.iij.ad.jp.yaml",
+    "definitions/timesofindia.indiatimes.com.yaml",
+    "definitions/www.aol.com.yaml",
+    "definitions/www.asahi.com.yaml",
+    "definitions/www.cbssports.com.yaml",
+    "definitions/www.dmagazine.com.yaml",
+    "definitions/www.inquisitr.com.yaml",
+    "definitions/www.ipa.go.jp.yaml",
+    "definitions/www.ladbible.com.yaml",
+    "definitions/www.msn.com.yaml",
+    "definitions/www.nbcnews.com.yaml",
+    "definitions/www.popsugar.com.yaml",
+    "definitions/www.rawstory.com.yaml",
+    "definitions/www.reuters.com.yaml",
+    "definitions/www.rockpapershotgun.com.yaml",
+    "definitions/www.spektrum.de.yaml",
+    "definitions/www.westernjournalism.com.yaml"
+  ],
+  "case_sources": [
+    {
+      "definition": "definitions/blogspot.com.yaml",
+      "path": "fixtures/BloggerExtractor/cases.json",
+      "prefix": "BloggerExtractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ]
+    },
+    {
+      "definition": "definitions/bookwalker.jp.yaml",
+      "path": "fixtures/BookwalkerJpExtractor/cases.json",
+      "prefix": "BookwalkerJpExtractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/getnews.jp.yaml",
+      "path": "fixtures/GetnewsJpExtractor/cases.json",
+      "prefix": "GetnewsJpExtractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ]
+    },
+    {
+      "definition": "definitions/mashable.com.yaml",
+      "path": "fixtures/MashableComExtractor/cases.json",
+      "prefix": "MashableComExtractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/people.com.yaml",
+      "path": "fixtures/PeopleExtractor/cases.json",
+      "prefix": "PeopleExtractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ]
+    },
+    {
+      "definition": "definitions/scan.netsecurity.ne.jp.yaml",
+      "path": "fixtures/ScanNetsecurityNeJpExtractor/cases.json",
+      "prefix": "ScanNetsecurityNeJpExtractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ]
+    },
+    {
+      "definition": "definitions/techlog.iij.ad.jp.yaml",
+      "path": "fixtures/TechlogIijAdJpExtractor/cases.json",
+      "prefix": "TechlogIijAdJpExtractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ]
+    },
+    {
+      "definition": "definitions/timesofindia.indiatimes.com.yaml",
+      "path": "fixtures/TimesofindiaExtractor/cases.json",
+      "prefix": "TimesofindiaExtractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ]
+    },
+    {
+      "definition": "definitions/www.aol.com.yaml",
+      "path": "fixtures/AOLExtractor/cases.json",
+      "prefix": "AOLExtractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ]
+    },
+    {
+      "definition": "definitions/www.asahi.com.yaml",
+      "path": "fixtures/AsahiComExtractor/cases.json",
+      "prefix": "AsahiComExtractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ]
+    },
+    {
+      "definition": "definitions/www.cbssports.com.yaml",
+      "path": "fixtures/CBSSportsExtractor/cases.json",
+      "prefix": "CBSSportsExtractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ]
+    },
+    {
+      "definition": "definitions/www.dmagazine.com.yaml",
+      "path": "fixtures/DMagazineExtractor/cases.json",
+      "prefix": "DMagazineExtractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ]
+    },
+    {
+      "definition": "definitions/www.inquisitr.com.yaml",
+      "path": "fixtures/InquisitrExtractor/cases.json",
+      "prefix": "InquisitrExtractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ]
+    },
+    {
+      "definition": "definitions/www.ipa.go.jp.yaml",
+      "path": "fixtures/WwwIpaGoJpExtractor/cases.json",
+      "prefix": "WwwIpaGoJpExtractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ]
+    },
+    {
+      "definition": "definitions/www.ladbible.com.yaml",
+      "path": "fixtures/LadBibleExtractor/cases.json",
+      "prefix": "LadBibleExtractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ]
+    },
+    {
+      "definition": "definitions/www.msn.com.yaml",
+      "path": "fixtures/MSNExtractor/cases.json",
+      "prefix": "MSNExtractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ]
+    },
+    {
+      "definition": "definitions/www.nbcnews.com.yaml",
+      "path": "fixtures/NBCNewsExtractor/cases.json",
+      "prefix": "NBCNewsExtractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ]
+    },
+    {
+      "definition": "definitions/www.popsugar.com.yaml",
+      "path": "fixtures/PopSugarExtractor/cases.json",
+      "prefix": "PopSugarExtractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ]
+    },
+    {
+      "definition": "definitions/www.rawstory.com.yaml",
+      "path": "fixtures/RawStoryExtractor/cases.json",
+      "prefix": "RawStoryExtractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ]
+    },
+    {
+      "definition": "definitions/www.reuters.com.yaml",
+      "path": "fixtures/ReutersExtractor/cases.json",
+      "prefix": "ReutersExtractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/www.rockpapershotgun.com.yaml",
+      "path": "fixtures/WwwRockpapershotgunComExtractor/cases.json",
+      "prefix": "WwwRockpapershotgunComExtractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown",
+        "text"
+      ]
+    },
+    {
+      "definition": "definitions/www.spektrum.de.yaml",
+      "path": "fixtures/SpektrumDeExtractor/cases.json",
+      "prefix": "SpektrumDeExtractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ]
+    },
+    {
+      "definition": "definitions/www.westernjournalism.com.yaml",
+      "path": "fixtures/WesternJournalismExtractor/cases.json",
+      "prefix": "WesternJournalismExtractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ]
+    }
+  ],
+  "operations": [
+    "content.default_cleaner",
+    "content.groups",
+    "content.remove",
+    "hosts.exact-www",
+    "hosts.wildcard",
+    "metadata.attribute",
+    "metadata.text",
+    "transform.attribute.copy",
+    "transform.element.rename"
+  ],
+  "algorithms": []
+}

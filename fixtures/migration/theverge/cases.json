@@ -1,0 +1,19 @@
+{
+  "synthetic": true,
+  "source_commit": "d1db16178411f5a7f3b508047e37a2a216acb709",
+  "source_file": "BumpyClock/hermes/internal/extractors/custom/www_theverge_com.go",
+  "cases": [
+    {
+      "file": "grouped-noscript.html",
+      "seed": "Original synthetic Verge grouped-content and text-encoded noscript media pilot",
+      "url": "https://www.theverge.com/synthetic/grouped-noscript",
+      "title": "Synthetic Verge grouped report",
+      "author": "Bea Reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.theverge.com/images/lead.jpg",
+      "exactly_once": ["Synthetic Verge hero.", "Synthetic Verge introduction.", "Synthetic Verge body report."],
+      "contains": ["https://www.theverge.com/images/recovered.jpg"],
+      "exclude": ["Placeholder image", "Related synthetic story", "<noscript"]
+    }
+  ]
+}

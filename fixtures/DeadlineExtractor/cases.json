@@ -1,0 +1,35 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/deadline_com.go",
+  "cases": [
+    {
+      "file": "DeadlineExtractor-synthetic.html",
+      "seed": "issue44 DeadlineExtractor synthetic DOM/noscript migration regression; original synthetic article content",
+      "url": "https://deadline.com/issue44/deadlineextractor-synthetic",
+      "title": "Deadline migrated headline",
+      "author": "Ada Deadline",
+      "exactly_once": [
+        "DeadlineExtractor opening article paragraph.",
+        "DeadlineExtractor closing article paragraph."
+      ],
+      "exclude": [
+        "Placeholder image",
+        "Comments noise.",
+        "Advertisement noise",
+        "Related noise",
+        "Footer noise",
+        "Button noise",
+        "Share noise",
+        "Newsletter noise",
+        "Pitch noise",
+        "Description noise"
+      ],
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://deadline.com/assets/lead.jpg",
+      "contains": [
+        "Deadline embedded report."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/timesofindia_indiatimes_com.go",
+  "cases": [
+    {
+      "file": "current-article-br.html",
+      "seed": "issue37 TimesofindiaExtractor current direct-text article boundary",
+      "url": "https://timesofindia.indiatimes.com/issue37/current-article-br",
+      "title": "Synthetic TimesofindiaExtractor headline",
+      "exactly_once": [
+        "TimesofindiaExtractor primary text.",
+        "TimesofindiaExtractor closing text."
+      ],
+      "exclude": [
+        "TOI_POLL_NOISE",
+        "OUTSIDE_NAV_TimesofindiaExtractor",
+        "OUTSIDE_RELATED_TimesofindiaExtractor"
+      ]
+    },
+    {
+      "file": "TimesofindiaExtractor-missing-optional.html",
+      "seed": "issue37 TimesofindiaExtractor missing optional metadata edge case",
+      "url": "https://timesofindia.indiatimes.com/issue37/missing-optional",
+      "title": "Synthetic TimesofindiaExtractor headline",
+      "exactly_once": [
+        "TimesofindiaExtractor primary paragraph.",
+        "TimesofindiaExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_TimesofindiaExtractor",
+        "OUTSIDE_RELATED_TimesofindiaExtractor"
+      ]
+    },
+    {
+      "file": "TimesofindiaExtractor-synthetic-article.html",
+      "seed": "issue37 TimesofindiaExtractor synthetic article boundary",
+      "url": "https://timesofindia.indiatimes.com/issue37/synthetic-article",
+      "title": "Synthetic TimesofindiaExtractor headline",
+      "exactly_once": [
+        "TimesofindiaExtractor primary paragraph.",
+        "TimesofindiaExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_TimesofindiaExtractor",
+        "OUTSIDE_RELATED_TimesofindiaExtractor"
+      ],
+      "lead_image_url": "https://timesofindia.indiatimes.com/assets/TimesofindiaExtractor.jpg"
+    }
+  ]
+}

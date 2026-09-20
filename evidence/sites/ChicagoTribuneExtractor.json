@@ -1,0 +1,312 @@
+{
+  "protocol": 1,
+  "registry_id": "ChicagoTribuneExtractor",
+  "cohort": "selector-string-3",
+  "definition": "definitions/www.chicagotribune.com.yaml",
+  "fresh": {
+    "authoritative_evidence": "final_acceptance",
+    "url": "https://www.chicagotribune.com/2016/12/13/energy-department-rejects-trumps-request-to-name-climate-change-workers-who-remain-worried/",
+    "raw_sha256": "339f121257948d1365469ed7e5cc306016096e4dd4e379a38a1b22e32acd2350",
+    "decoded_input_sha256": "339f121257948d1365469ed7e5cc306016096e4dd4e379a38a1b22e32acd2350",
+    "definition_sha256": "2ebe946810cc6cc6e8c9c21dab348fd4280bb0b0f8b25d1b6083bf06faa0b0a5",
+    "probe_build": "fc9a29d2f3dbc140ddc8a72d2fd87e4828362cd25f03a3b9c2a97da8a231588d",
+    "source_metadata": {
+      "title": "Energy Department rejects Trump\u2019s request to name climate change workers, who remain worried",
+      "author": "Washington Post",
+      "date_published": "2016-12-13T16:45:00+00:00",
+      "lead_image_status": "source og:image"
+    },
+    "probe_metadata": {
+      "title": "Energy Department rejects Trump\u2019s request to name climate change workers, who remain worried",
+      "author": "Washington Post",
+      "date_published": "2016-12-13T16:45:00Z",
+      "metadata_match": {
+        "title": true,
+        "author": true,
+        "date_same_instant": true
+      }
+    },
+    "body": {
+      "source_boundary": "article#post-4198062",
+      "source_paragraph_count": 19,
+      "all_retained": {
+        "html": true,
+        "markdown_goldmark": true,
+        "text_fragment_normalized": true
+      },
+      "output_sha256": {
+        "html": "950d38d6f99d3010c9e70a6a91704959a596261ed9c86c18acb945c0f1bb0edb",
+        "markdown": "274df4b1642691f889c307558fbe1da6a4eee1f9060b17148c32b5930967e9a8",
+        "text": "b329a84ab73a4df6609711b48cee66a016c57ea65d6f2991ad04d3c478f3f7fd"
+      }
+    },
+    "current_proof": {
+      "probe_build": "d533f656",
+      "probe_executable_sha256": "62a56f9f6a122df4ca1f66d457e37eaf80dbb78bc3d627a0b02590a5ca0f0530",
+      "formats": {
+        "html": "950d38d6f99d3010c9e70a6a91704959a596261ed9c86c18acb945c0f1bb0edb",
+        "markdown": "274df4b1642691f889c307558fbe1da6a4eee1f9060b17148c32b5930967e9a8",
+        "text": "2da39822f0d22176696e90d7c8c92f9aeabf9acccc88c5b725c356f8c1797f54"
+      },
+      "full_source_paragraphs_retained": true
+    },
+    "historical_probes": {},
+    "status": "fresh-validated",
+    "validation_note": "Current canonical YAML and an immutable bound-engine probe retain every independently selected article paragraph in HTML, rendered Markdown and text. Actual source headline, byline presence/value, full publication instant and resolved lead image all match; prior formatter and oracle failures are historical."
+  },
+  "historical_probe": {
+    "status": "superseded",
+    "reason": "earlier raw-HTML substring flags were not rendered-format comparisons"
+  },
+  "status": "fresh-validated",
+  "status_reason": "Current canonical YAML and an immutable bound-engine probe retain every independently selected article paragraph in HTML, rendered Markdown and text. Actual source headline, byline presence/value, full publication instant and resolved lead image all match; prior formatter and oracle failures are historical.",
+  "final_acceptance": {
+    "capture": {
+      "status": 200,
+      "url": "https://www.chicagotribune.com/2016/12/13/energy-department-rejects-trumps-request-to-name-climate-change-workers-who-remain-worried/",
+      "content_type": "text/html; charset=utf-8",
+      "raw_sha256": "339f121257948d1365469ed7e5cc306016096e4dd4e379a38a1b22e32acd2350",
+      "final_url": "https://www.chicagotribune.com/2016/12/13/energy-department-rejects-trumps-request-to-name-climate-change-workers-who-remain-worried/",
+      "encoding": {
+        "decoded_utf8_sha256": "339f121257948d1365469ed7e5cc306016096e4dd4e379a38a1b22e32acd2350",
+        "strict_decode": true
+      },
+      "retained_outside_repository": true
+    },
+    "definition": "definitions/www.chicagotribune.com.yaml",
+    "definition_sha256": "2ebe946810cc6cc6e8c9c21dab348fd4280bb0b0f8b25d1b6083bf06faa0b0a5",
+    "source": {
+      "root": "article#post-4198062",
+      "exclusions_by_role": [
+        "page navigation and related content outside the independently selected article root"
+      ],
+      "title": {
+        "length": 92,
+        "sha256": "25a93bce2abd8dc20bd2305fc0b00bb684bee798f92ce09400d5707b98cc5fd2"
+      },
+      "author": {
+        "length": 15,
+        "sha256": "56f3c772d27955bec66ac9374275b83baf17ae8f3d0521407343da08de37685b"
+      },
+      "date_published": "2016-12-13T16:45:00+00:00",
+      "lead_image_url": "https://www.chicagotribune.com/wp-content/uploads/migration/2016/12/13/LNQKCWO2SFHNLEVJV7AIVSBPWA.jpg?w=1200&h=785",
+      "segments": [
+        {
+          "length": 31,
+          "sha256": "2cd15138b5ce695aa03c0003fb4aa6b019e258d9bee57a2fc74ff77799be96ee"
+        },
+        {
+          "length": 42,
+          "sha256": "7fc7c8f606f31f87bb5709328b1980429a9d4aaf775b85cc9cb10aa3cb0b2602"
+        },
+        {
+          "length": 226,
+          "sha256": "617022c1f5f8da126e1ea822590ed16c269c08f00ffeaddc31de89ca8f67aaa4"
+        },
+        {
+          "length": 333,
+          "sha256": "e6d1130af67008713cf626f3725727ac8890aff35e3f5e99d10915c78bb65080"
+        },
+        {
+          "length": 269,
+          "sha256": "331a46985b452ad1d147b0a0fd61c98dc34bfc84a91c5f45c2522e7d83823560"
+        },
+        {
+          "length": 441,
+          "sha256": "09ee044b638925faa635e916084ce9429e0f2e24f2d2664828a44c70dca2ce49"
+        },
+        {
+          "length": 373,
+          "sha256": "a7b8f47c955f5ee229f3c9cdfbe800df33a335f18d9c9ccd7e3369adff82864c"
+        },
+        {
+          "length": 473,
+          "sha256": "d37b7d867c4141bf03be92e377486f53a80193e45737fa923babbe9765b0e1fb"
+        },
+        {
+          "length": 111,
+          "sha256": "6032191636460f9f37e2a04771f8fd8d2023237a9278fe4407150eef7136060f"
+        },
+        {
+          "length": 647,
+          "sha256": "81a6b7846d7b56c2ebc6ffae4591ca7297bc044696d28c936ba65c7ef3783ffb"
+        },
+        {
+          "length": 233,
+          "sha256": "dc571ea806f4badc5dd85dcfc4666b470854f7ab885bb0b00606da1a193eb8f1"
+        },
+        {
+          "length": 86,
+          "sha256": "10c8d50ddf6d3afc1e46df8ec2426d76ef58989217fbed04315907c475b0af66"
+        },
+        {
+          "length": 412,
+          "sha256": "28964812d1e09b1304aae4473291198bf4ba4ab0393f9db4c07a7bd89ceb0b5c"
+        },
+        {
+          "length": 492,
+          "sha256": "b69221bbe5a1409206afa2ce3188cd365c666ce2dcfc490badc32a37e6cb1408"
+        },
+        {
+          "length": 43,
+          "sha256": "754310a4549865d61766784955be24f971fec314b692c3fb5ebf9930e1dfd5ae"
+        },
+        {
+          "length": 109,
+          "sha256": "80e813110ced9b79a6fcec0ee22d51b9491dc175f19f8c2a01da3b5914572381"
+        },
+        {
+          "length": 297,
+          "sha256": "f8eaa238493a8abe7d101b73eaba308421c7359800c1094aa209d911d5784e4d"
+        },
+        {
+          "length": 169,
+          "sha256": "b4fa936079f9c90bf07e5051ec1978590ac2b1f11565030092f7ea3b4f759cdc"
+        },
+        {
+          "length": 152,
+          "sha256": "9da465bf4edaf4e2588b512f4e2d544380c448298f5b32c885659be1e73857b5"
+        },
+        {
+          "length": 26,
+          "sha256": "da8ac2d489323b6e32af07c1e20c29c88b7ee443e89e54ba6f3805b48715ba51"
+        }
+      ],
+      "lead_image_source": "https://www.chicagotribune.com/wp-content/uploads/migration/2016/12/13/LNQKCWO2SFHNLEVJV7AIVSBPWA.jpg?w=1200&h=785",
+      "clutter_markers": []
+    },
+    "formats": {
+      "html": {
+        "checks": {
+          "definition_bound": true,
+          "title": true,
+          "author": true,
+          "date_published": true,
+          "lead_image_url": true,
+          "body_segments": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "clutter_absent": [],
+          "cover": true
+        },
+        "content_sha256": "950d38d6f99d3010c9e70a6a91704959a596261ed9c86c18acb945c0f1bb0edb",
+        "visible_text": {
+          "length": 5231,
+          "sha256": "ca87508ca701f5d09bc5cf9534b1a26771e1be697db79895a00ad6660f518a6d"
+        },
+        "matched_segments": 20,
+        "segment_count": 20
+      },
+      "markdown": {
+        "checks": {
+          "definition_bound": true,
+          "title": true,
+          "author": true,
+          "date_published": true,
+          "lead_image_url": true,
+          "body_segments": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "clutter_absent": [],
+          "cover": true
+        },
+        "content_sha256": "274df4b1642691f889c307558fbe1da6a4eee1f9060b17148c32b5930967e9a8",
+        "visible_text": {
+          "length": 5231,
+          "sha256": "ca87508ca701f5d09bc5cf9534b1a26771e1be697db79895a00ad6660f518a6d"
+        },
+        "matched_segments": 20,
+        "segment_count": 20
+      },
+      "text": {
+        "checks": {
+          "definition_bound": true,
+          "title": true,
+          "author": true,
+          "date_published": true,
+          "lead_image_url": true,
+          "body_segments": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "clutter_absent": [],
+          "cover": true
+        },
+        "content_sha256": "2da39822f0d22176696e90d7c8c92f9aeabf9acccc88c5b725c356f8c1797f54",
+        "visible_text": {
+          "length": 5231,
+          "sha256": "ca87508ca701f5d09bc5cf9534b1a26771e1be697db79895a00ad6660f518a6d"
+        },
+        "matched_segments": 20,
+        "segment_count": 20
+      }
+    },
+    "status": "fresh-validated",
+    "artifact": "../hermes/bin/cohort40-parent-three-v5/proof.json",
+    "artifact_sha256": "4c7ad1958d36cf0fa8ecae0e07aa7b7663da087657c052992121f0a668d1cd00",
+    "probe_sha256": "fabd50b34eeafbc80ca661b84a07264fc380336857ba577ed37a4184ab42354f",
+    "normalizer_sha256": "9ae1c43595f9593fd8f547173cdc062d15b01d2c8bb268e42d8dbf6b3e146287",
+    "markdown_renderer_sha256": "280987c220bc8a3cbe788a1c634d2d31926ad78114e27d506d8429375b11c7e0",
+    "all_checks_passed": true
+  },
+  "offline_cases": [
+    "ChicagoTribuneExtractor-synthetic-article",
+    "ChicagoTribuneExtractor-fallback-selector"
+  ]
+}

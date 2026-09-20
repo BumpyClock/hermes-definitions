@@ -1,0 +1,32 @@
+schema: 1
+site: 'www.rollingstone.com'
+hosts: ['www.rollingstone.com']
+metadata:
+  title:
+    - text: 'h1.article-title'
+    - text: 'h1.l-article-header__row--title'
+    - text: 'h1.content-title'
+  author:
+    - text: 'p.author-name'
+    - text: 'a.c-byline__link'
+    - text: 'a.content-author.tracked-offpage'
+    - attribute: {selector: 'meta[name="author"]', name: value}
+  date_published:
+    - attribute: {selector: 'meta[property="article:published_time"]', name: value}
+    - attribute: {selector: 'meta[name="article:published_time"]', name: value}
+    - text: 'time.content-published-date'
+  lead_image_url:
+    - attribute: {selector: 'meta[property="og:image"]', name: value}
+    - attribute: {selector: 'meta[name="og:image"]', name: value}
+content:
+  groups:
+    - ['.a-content']
+    - ['.l-article-content']
+    - ['.lead-container', '.article-content']
+    - ['.article-content']
+  remove:
+    - '.c-related-links-wrapper'
+    - '.module-related'
+    - '.a-content .admz'
+    - '.a-content .brands-most-popular'
+  default_cleaner: true

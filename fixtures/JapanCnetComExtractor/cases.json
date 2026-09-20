@@ -1,0 +1,23 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/japan_cnet_com.go",
+  "cases": [
+    {
+      "file": "JapanCnetComExtractor-synthetic-article.html",
+      "seed": "issue40 JapanCnetComExtractor selector-string-3 synthetic article boundary",
+      "url": "https://japan.cnet.com/issue40/synthetic-article",
+      "title": "Synthetic JapanCnetComExtractor headline",
+      "exactly_once": [
+        "Main article paragraph one.",
+        "Main article paragraph two."
+      ],
+      "exclude": [
+        "Noise marker outside article"
+      ],
+      "author": "Ada Reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://japan.cnet.com/assets/JapanCnetComExtractor.jpg"
+    }
+  ]
+}

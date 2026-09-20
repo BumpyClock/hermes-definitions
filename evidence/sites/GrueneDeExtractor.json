@@ -1,0 +1,394 @@
+{
+  "id": "GrueneDeExtractor",
+  "cohort": "selector-string-2",
+  "definition": "definitions/www.gruene.de.yaml",
+  "cases": [
+    "fixtures/GrueneDeExtractor/positive.html",
+    "fixtures/GrueneDeExtractor/missing-metadata.html"
+  ],
+  "sourcepin": {
+    "inventory_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+    "source_file": "internal/extractors/custom/www_gruene_de.go",
+    "source_sha256": "fbf03542caf57f5153157483d53bef255fce4331eb2d686a3e315c898b2c1ffc"
+  },
+  "freshattempts": [
+    {
+      "source_url": "https://www.gruene.de/artikel/wohnen-darf-kein-luxus-sein-wir-fordern-staerkeren-mieter-innenschutz",
+      "final_url": "https://www.gruene.de/artikel/wohnen-darf-kein-luxus-sein-wir-fordern-staerkeren-mieter-innenschutz",
+      "http_status": 200,
+      "bytes": 198138,
+      "html_sha256": "d26fe0b3c642c3159592365a5368e986c9f4d375d12794f65e40be8a8cf486ee",
+      "attempted_at": "2026-09-19",
+      "response_body_retained": false,
+      "title_seen": "Faire Mieten: Wir brauchen stärkeren Mieter*innenschutz - BÜNDNIS 90/DIE GRÜNEN"
+    }
+  ],
+  "status": "fresh-capture-only",
+  "actualoutcome": {
+    "review": "Representative public article parsed through the explicit retained YAML definition. The frozen header title selector produced the parser headline; the proposed main roots were not needed and were removed rather than claimed as a repair. The selected four-paragraph body baseline matches the parser; the separately recorded article-header deck is intentionally removed by the inherited p[class] cleaner.",
+    "selector_signals": {
+      "header h1": 1,
+      "section p": 0
+    },
+    "parser_evaluation": {
+      "entrypoint": "ParseHTML",
+      "formats": {
+        "html": {
+          "title": "Faire Mieten: Wir brauchen stärkeren Mieter*innenschutz",
+          "author_present": false,
+          "date_present": false,
+          "lead_image_present": true,
+          "content_bytes": 2775,
+          "content_sha256": "23e6418c748b316924efca04e185c69d295b19fa6e98ab351c9612884f47d3c2",
+          "word_count": 352,
+          "nonempty": true,
+          "paragraphs": {
+            "count": 4,
+            "first": {
+              "sha256": "ac6ccd96527228e4fe1bbb8d0e66241e10f9706540f63fb37fbd9a6f0fed2788",
+              "length": 444,
+              "present": true
+            },
+            "middle": {
+              "sha256": "62629e3073848295ed560d87c61ebe15529b303091e5508ca8e44560dcbba1cf",
+              "length": 1054,
+              "present": true
+            },
+            "last": {
+              "sha256": "b080c88c2624a5b5974a839e80a3f4f29e794c0d24ff96aba1ccc7b08f8ee6a8",
+              "length": 188,
+              "present": true
+            }
+          }
+        },
+        "markdown": {
+          "title": "Faire Mieten: Wir brauchen stärkeren Mieter*innenschutz",
+          "author_present": false,
+          "date_present": false,
+          "lead_image_present": true,
+          "content_bytes": 2747,
+          "content_sha256": "72632f8fa2175c069580cc0fc5fdc3aaff6129c817c172c96a20845ab5db4adf",
+          "word_count": 358,
+          "nonempty": true,
+          "paragraphs": {
+            "count": 0,
+            "first": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "middle": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "last": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            }
+          }
+        },
+        "text": {
+          "title": "Faire Mieten: Wir brauchen stärkeren Mieter*innenschutz",
+          "author_present": false,
+          "date_present": false,
+          "lead_image_present": true,
+          "content_bytes": 2727,
+          "content_sha256": "18512e33c6d6812d2a54a442b85fc37c76636f927695b5891b6955359c814947",
+          "word_count": 352,
+          "nonempty": true,
+          "paragraphs": {
+            "count": 0,
+            "first": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "middle": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "last": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            }
+          }
+        }
+      },
+      "substantive_body_observed": true,
+      "upstream_body_retained": false,
+      "engine": "full-transition-rich35-probe/migration-probe"
+    },
+    "noise_review": {
+      "figcaption": {
+        "source_matches": 0,
+        "source_observed": false,
+        "parser_html_evaluated": false,
+        "absence_proven": false
+      },
+      "p[class]": {
+        "source_matches": 1,
+        "source_observed": true,
+        "parser_html_evaluated": false,
+        "absence_proven": false
+      }
+    },
+    "paragraph_retention": {
+      "first_middle_last": {
+        "first": true,
+        "middle": true,
+        "last": true
+      },
+      "source_paragraph_count": 4,
+      "evidence": "Selected article-body SHA-256/length/presence flags only; the excluded header deck is recorded separately without publisher prose."
+    },
+    "proposed_selector_signals": {
+      "main#main h1": 1,
+      "main#main section": 0
+    },
+    "source_selection": {
+      "body_selector": "article body paragraphs, excluding article header p[class]",
+      "excluded_header_deck": {
+        "selector": "article header p[class]",
+        "sha256": "c0b2b886e8b73f533eef2ee0902c7e546f30911af99e1d901b1bf9232bdae8a2",
+        "length": 452,
+        "reason": "The inherited legacy p[class] cleaner intentionally removes the article-header deck; it is not part of the selected body baseline."
+      }
+    }
+  },
+  "known_changes": [
+    "Typed schema migration of effective legacy selectors, ordered content group, and removals.",
+    "Removed unproven main#main title/content additions after the representative article comparison; retained the frozen selector behavior."
+  ],
+  "droppedsettings": [
+    "allowMultiple",
+    "format",
+    "timezone",
+    "Extend",
+    "NextPageURL",
+    "unsupported Dek/Excerpt outputs"
+  ],
+  "testedengine": {
+    "probe_path": "../hermes/bin/full-transition-rich35-probe/migration-probe",
+    "isolated_probe_sha256": "09386c379f2dac6d3d68f3827a22f2da330077fdd576859831274ae4901fc717",
+    "base_candidate": {
+      "algorithms": [],
+      "boundary": "fixture-resolver-v1",
+      "build_id": "a8c7ade4b6a6fd23a34e9c7a8f7592521fe45bc6c63fb30e4dc3c97f6c0c40e7",
+      "executable_sha256": "b42da73a8d10a3ca3971c407a237b1e5038b79c12bcaca994868cca382341348",
+      "operations": [
+        "condition.descendant",
+        "condition.exists",
+        "condition.number",
+        "condition.text",
+        "content.default_cleaner",
+        "content.groups",
+        "content.preserve",
+        "content.remove",
+        "hosts.exact-www",
+        "hosts.wildcard",
+        "metadata.attribute",
+        "metadata.text",
+        "transform.attribute.copy",
+        "transform.attribute.remove",
+        "transform.attribute.set",
+        "transform.element.create",
+        "transform.element.move",
+        "transform.element.remove",
+        "transform.element.rename",
+        "transform.element.retain",
+        "transform.element.unwrap",
+        "transform.noscript.recover",
+        "transform.regex.capture",
+        "transform.string.replace",
+        "transform.url.build",
+        "transform.url.resolve"
+      ],
+      "protocol": 1,
+      "schema": 1,
+      "source_revision": "d1db16178411f5a7f3b508047e37a2a216acb709",
+      "source_sha256": "c4fea7538aa21b2808e978b607b0066a116b013662ca1fe879df621114491df5"
+    },
+    "probe_source_sha256": "59a66f3b9648ebdf97d997d9110453d6bfa5ca069a0cc29a581d111a62da0040",
+    "parser_eval": "Stable rich35 migration-probe ParseHTML with explicit one-definition YAML sets, caller-supplied public HTML, and no probe HTTP or DNS."
+  },
+  "bundledigests": {
+    "base_revision": "8a2c997db78011cd41be6cae0fe4334b5a6f4119",
+    "manifest_sha256": "c64bdf82cdeb3a95a3c19286e39919bfe637e39ffdf027c03f0a445a946c3758",
+    "archive_sha256": "e6d9bf0f86446ede95283e0edeb61ee2e2c486a722209580ee15828b0897c225",
+    "version": "cohort-b-38-correction"
+  },
+  "canonical_domain": "www.gruene.de",
+  "hosts": [
+    "www.gruene.de"
+  ],
+  "declared_aliases": [],
+  "alias_semantics": "Exact source-declared hosts with engine exact/www normalization; no aliases beyond frozen configuration.",
+  "source_vs_parser": {
+    "expected_source": {
+      "headline": {
+        "source_document_title": "Faire Mieten: Wir brauchen stärkeren Mieter*innenschutz - BÜNDNIS 90/DIE GRÜNEN",
+        "present": true
+      },
+      "paragraphs": {
+        "count": 4,
+        "first": {
+          "sha256": "ac6ccd96527228e4fe1bbb8d0e66241e10f9706540f63fb37fbd9a6f0fed2788",
+          "length": 444,
+          "present": true
+        },
+        "middle": {
+          "sha256": "62629e3073848295ed560d87c61ebe15529b303091e5508ca8e44560dcbba1cf",
+          "length": 1054,
+          "present": true
+        },
+        "last": {
+          "sha256": "b080c88c2624a5b5974a839e80a3f4f29e794c0d24ff96aba1ccc7b08f8ee6a8",
+          "length": 188,
+          "present": true
+        },
+        "parser_matches": {
+          "first": true,
+          "middle": true,
+          "last": true
+        },
+        "parser_contains": {
+          "first": true,
+          "middle": true,
+          "last": true
+        }
+      },
+      "selector_signals": {
+        "header h1": 1,
+        "section p": 0
+      },
+      "proposed_selector_signals": {
+        "main#main h1": 1,
+        "main#main section": 0
+      },
+      "source_selection": {
+        "body_selector": "article body paragraphs, excluding article header p[class]",
+        "excluded_header_deck": {
+          "selector": "article header p[class]",
+          "sha256": "c0b2b886e8b73f533eef2ee0902c7e546f30911af99e1d901b1bf9232bdae8a2",
+          "length": 452,
+          "reason": "The inherited legacy p[class] cleaner intentionally removes the article-header deck; it is not part of the selected body baseline."
+        }
+      }
+    },
+    "actual_parser": {
+      "html": {
+        "title": "Faire Mieten: Wir brauchen stärkeren Mieter*innenschutz",
+        "author_present": false,
+        "date_present": false,
+        "lead_image_present": true,
+        "content_bytes": 2775,
+        "content_sha256": "23e6418c748b316924efca04e185c69d295b19fa6e98ab351c9612884f47d3c2",
+        "word_count": 352,
+        "nonempty": true,
+        "paragraphs": {
+          "count": 4,
+          "first": {
+            "sha256": "ac6ccd96527228e4fe1bbb8d0e66241e10f9706540f63fb37fbd9a6f0fed2788",
+            "length": 444,
+            "present": true
+          },
+          "middle": {
+            "sha256": "62629e3073848295ed560d87c61ebe15529b303091e5508ca8e44560dcbba1cf",
+            "length": 1054,
+            "present": true
+          },
+          "last": {
+            "sha256": "b080c88c2624a5b5974a839e80a3f4f29e794c0d24ff96aba1ccc7b08f8ee6a8",
+            "length": 188,
+            "present": true
+          }
+        }
+      },
+      "markdown": {
+        "title": "Faire Mieten: Wir brauchen stärkeren Mieter*innenschutz",
+        "author_present": false,
+        "date_present": false,
+        "lead_image_present": true,
+        "content_bytes": 2747,
+        "content_sha256": "72632f8fa2175c069580cc0fc5fdc3aaff6129c817c172c96a20845ab5db4adf",
+        "word_count": 358,
+        "nonempty": true,
+        "paragraphs": {
+          "count": 0,
+          "first": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "middle": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "last": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          }
+        }
+      },
+      "text": {
+        "title": "Faire Mieten: Wir brauchen stärkeren Mieter*innenschutz",
+        "author_present": false,
+        "date_present": false,
+        "lead_image_present": true,
+        "content_bytes": 2727,
+        "content_sha256": "18512e33c6d6812d2a54a442b85fc37c76636f927695b5891b6955359c814947",
+        "word_count": 352,
+        "nonempty": true,
+        "paragraphs": {
+          "count": 0,
+          "first": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "middle": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "last": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          }
+        }
+      }
+    },
+    "actual_clutter_meta": {
+      "figcaption": {
+        "source_matches": 0,
+        "source_observed": false,
+        "parser_html_evaluated": false,
+        "absence_proven": false
+      },
+      "p[class]": {
+        "source_matches": 1,
+        "source_observed": true,
+        "parser_html_evaluated": false,
+        "absence_proven": false
+      }
+    },
+    "retained_prose": false
+  },
+  "droppedsettings_evidence": {
+    "source": "inventory/settings-audit.md",
+    "facts": {
+      "AllowMultiple": "No active true values; customFieldValue/custom field extraction takes the first result.",
+      "Format/Timezone": "No member reads; configured hints are ineffective and fixed date parsing remains the consumer.",
+      "Extend": "No consumer; public Result has no extension map.",
+      "NextPageURL": "No active configuration/traversal consumer and no public pagination field.",
+      "Dek/Excerpt": "Not read by tryCustomExtractor as site-specific outputs; generic fallback/result-derived behavior is separate."
+    }
+  }
+}

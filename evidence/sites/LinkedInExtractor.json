@@ -1,0 +1,718 @@
+{
+  "protocol": 1,
+  "registry_id": "LinkedInExtractor",
+  "paired_legacy_current_repair": {
+    "artifact": "../hermes/bin/parent-linkedin-paired-v2/proof.json",
+    "sha256": "3b6228c9e914003c7ed042b2b29c1924a9708302d4cd6d3be5ec73b300ee0f85",
+    "engine_build_id": "fc9a29d2f3dbc140ddc8a72d2fd87e4828362cd25f03a3b9c2a97da8a231588d",
+    "fixture": "fixtures/LinkedInExtractor/LinkedInExtractor-current-article-main.html",
+    "fallback": false,
+    "legacy_content_empty": true,
+    "current_content_empty": false,
+    "current_paragraphs_retained": 3,
+    "outside_noise_markers_excluded": 2
+  },
+  "cohort": "selector-string-3",
+  "cohort_issue": 40,
+  "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "definition": "definitions/www.linkedin.com.yaml",
+  "source_file": "internal/extractors/custom/www_linkedin_com.go",
+  "canonical_domain": "www.linkedin.com",
+  "hosts": [
+    "www.linkedin.com"
+  ],
+  "declared_aliases": [],
+  "alias_semantics": "exact canonical host with reviewed www normalization; no additional aliases declared in frozen inventory",
+  "migrated": {
+    "metadata": [
+      "title",
+      "author",
+      "date_published",
+      "lead_image_url"
+    ],
+    "content_groups": [
+      [
+        ".article-content__body"
+      ],
+      [
+        "header figure",
+        ".prose"
+      ],
+      [
+        ".prose"
+      ]
+    ],
+    "remove": [
+      ".entity-image"
+    ],
+    "default_cleaner": true,
+    "tag_renames": {}
+  },
+  "omitted_or_unsupported": [],
+  "offline_cases": [
+    "LinkedInExtractor-synthetic-article",
+    "LinkedInExtractor-fallback-selector"
+  ],
+  "fresh": {
+    "attempts": [
+      {
+        "requested_at_utc": "2026-09-19T12:09:46.220888+00:00",
+        "status": 200,
+        "final_url": "https://www.linkedin.com/pulse/what-set-your-soul-fire-2017-ellyn-shook",
+        "redirects": [],
+        "bytes": 228862,
+        "html_sha256": "055c1df4089afe20f69b85f88fa677d9c175b182d22cffbc50b0afd08cac1094",
+        "content_type": "text/html; charset=utf-8",
+        "error": null
+      }
+    ],
+    "observations": {
+      "titles": [
+        "What will set your soul on fire in 2017"
+      ],
+      "media_element_count": 67,
+      "metadata_names": [
+        "al:android:app_name",
+        "al:android:package",
+        "al:android:url",
+        "al:ios:app_name",
+        "al:ios:app_store_id",
+        "al:ios:url",
+        "appId",
+        "bingbot",
+        "clientSideIngraphs",
+        "description",
+        "locale",
+        "loginCsrfParam",
+        "og:description",
+        "og:image",
+        "og:title",
+        "og:type",
+        "og:url",
+        "pageKey",
+        "robots",
+        "session_key",
+        "session_password",
+        "session_redirect",
+        "trk",
+        "twitter:card",
+        "twitter:data1",
+        "twitter:data2",
+        "twitter:description",
+        "twitter:image",
+        "twitter:label1",
+        "twitter:label2",
+        "twitter:site",
+        "twitter:title"
+      ],
+      "noise_class_observations": [
+        "class=\"attributed-text-segment-list__content text-color-text !text-sm whitespace-pre-wrap break-words\n         comment__text babybear:mt-0.5\"",
+        "class=\"base-aside-card__metadata font-sans text-sm leading-open font-regular text-color-text-low-emphasis\"",
+        "class=\"base-aside-card__metadata-item\"",
+        "class=\"body-text text-color-text-low-emphasis base-main-card__metadata mb-0 babybear:mb-0 babybear:-mt-0.5\"",
+        "class=\"body-text text-color-text-low-emphasis base-main-card__metadata\"",
+        "class=\"body-text text-color-text-low-emphasis base-main-card__metadata-item babybear:text-xs\"",
+        "class=\"collapsible-dropdown collapsible-dropdown--footer collapsible-dropdown--up flex items-center relative hyphens-auto language-selector z-2\"",
+        "class=\"comment flex grow-1 items-stretch leading-[16px] comment-with-action my-1.5\"",
+        "class=\"comment__action inline-block font-sans text-xs text-color-text-low-emphasis cursor-pointer comment__reply\"",
+        "class=\"comment__action inline-block font-sans text-xs text-color-text-low-emphasis cursor-pointer\"",
+        "class=\"comment__actions flex flex-row flex-wrap items-center ml-2\"",
+        "class=\"comment__body ml-0.5 mb-1 pt-1 pr-1.5 pb-1 pl-1.5 rounded-[8px] rounded-tl-none relative\"",
+        "class=\"comment__header flex flex-col\"",
+        "class=\"comment__reactions-count font-sans text-xs text-color-text-low-emphasis border-l-1 border-solid border-color-border-low-emphasis pl-1 mx-1 hidden\"",
+        "class=\"comment__reactions-count font-sans text-xs text-color-text-low-emphasis border-l-1 border-solid border-color-border-low-emphasis pl-1 mx-1\"",
+        "class=\"comments\"",
+        "class=\"comments__container\"",
+        "class=\"comments__see-more\"",
+        "class=\"comments__see-more-wrapper\"",
+        "class=\"details mx-details-container-padding\""
+      ],
+      "selector_marker_checks": [],
+      "substantive_paragraphs_summary": [
+        {
+          "sha256": "c16468c1e3768f54c84241126514e52d7583813e06636f4afdc274b1a957c440",
+          "chars": 118,
+          "words": 22
+        },
+        {
+          "sha256": "666668fb13c4995f63fed158fec1fc835803dac7dba5cecf23d7fdf6e0f86a64",
+          "chars": 59,
+          "words": 11
+        },
+        {
+          "sha256": "c16468c1e3768f54c84241126514e52d7583813e06636f4afdc274b1a957c440",
+          "chars": 118,
+          "words": 22
+        },
+        {
+          "sha256": "e560a5bd678c8b1f3c4afc5fe0ca82b591639d52f93568e3c7c477dee2f28f35",
+          "chars": 82,
+          "words": 14
+        },
+        {
+          "sha256": "73852f8f40abd0b0b33fe0d98627f0048db7e9b55c6dca547f11dca20c9ad529",
+          "chars": 215,
+          "words": 39
+        },
+        {
+          "sha256": "028774d4d79306cae221602a4d60641b2581b3f85b980a421d3459dc70bb1a2c",
+          "chars": 144,
+          "words": 27
+        },
+        {
+          "sha256": "c402465ecc6e0dae910cd7f0ff227fa86b91b6a8e6690c3866bc902f0b0b7bcc",
+          "chars": 114,
+          "words": 23
+        },
+        {
+          "sha256": "c4582bab245bec5ed388f98b693c33c87e53b40d86589c2dd09f1910f4400c19",
+          "chars": 237,
+          "words": 44
+        }
+      ]
+    },
+    "reviewed_expectations": {
+      "metadata": [
+        "title",
+        "author",
+        "date_published",
+        "lead_image_url"
+      ],
+      "body": [
+        "substantive article paragraphs"
+      ],
+      "media": "lead image URL selector where declared",
+      "noise": [
+        ".entity-image"
+      ]
+    },
+    "status": "repaired",
+    "validation_note": "Bounded scoped proof: body all formats, independent metadata nodes, and text_capture date result match.",
+    "yaml_repairs": [
+      {
+        "field": "author",
+        "selector": ".publisher-author-card .sr-only",
+        "reason": "fresh article publisher-author card selector was absent from frozen rule; parser comparison passed with fallback regression"
+      }
+    ],
+    "repair_status": "fresh-parser-driven selector addition with a dedicated fallback regression",
+    "article_link_discovery": {
+      "source": "frozen fixture articleURL/og:url hint or site permalink",
+      "filtering": "article/content permalink only; feeds, static assets, fonts, manifests, navigation, privacy, index and listing URLs excluded",
+      "sample_kind": "representative public article"
+    },
+    "fallback_regression": {
+      "fixture": "fixtures/LinkedInExtractor/LinkedInExtractor-fallback-selector.html",
+      "new_selectors_exercised": [
+        ".publisher-author-card .sr-only"
+      ],
+      "expected_metadata": {
+        "author": "Fallback Reporter"
+      },
+      "expected_body": [
+        "fallback substantive paragraph one",
+        "fallback substantive paragraph two"
+      ],
+      "negative_noise": [
+        "Fallback noise 0"
+      ],
+      "before": {
+        "actual_parser_result": {
+          "author": "",
+          "content": true,
+          "date": null,
+          "title": "Fallback LinkedIn headline",
+          "word_count": 7
+        },
+        "frozen_only_missing_repaired_fields": true,
+        "definitions": "synthetic before copy with only the frozen selectors"
+      },
+      "after": {
+        "actual_parser_result": {
+          "author": "Fallback Reporter",
+          "content": true,
+          "date": null,
+          "title": "Fallback LinkedIn headline",
+          "word_count": 7
+        },
+        "candidate_conformance": "passed",
+        "definitions": "final issue40 candidate"
+      }
+    },
+    "reconciliation": {
+      "manifest": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/files/issue40-four-reconciliation/repro-manifest.json",
+      "probe": {
+        "path": "/Users/adityasharma/Projects/hermes/bin/full-transition-acceptance-bound-probe-v1/migration-probe",
+        "sha256": "8ee29a6b877eed208cdb608d041bdc40bdbacba0f57455d4083bb38514aab1e2",
+        "build_id": "fc9a29d2f3dbc140ddc8a72d2fd87e4828362cd25f03a3b9c2a97da8a231588d",
+        "definitions_dir": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/files/issue40-four-reconciliation/defs"
+      },
+      "actual_url": "https://www.linkedin.com/pulse/what-set-your-soul-fire-2017-ellyn-shook",
+      "source_group_selector": ".article-main__content",
+      "selected_root_count": 1,
+      "editorial_paragraph_count": 6,
+      "raw_sha256": "0adf022ced531e792db04582c0af640806070790ff9ea0a03b6b39469ebfe8d7",
+      "decoded_input_sha256": "0adf022ced531e792db04582c0af640806070790ff9ea0a03b6b39469ebfe8d7",
+      "declared_encoding": "utf-8",
+      "yaml_sha256": "39a5b5f638875f9de18fd7b85facf251ec830cf232f170b603d54ee30935ee09",
+      "formats": {
+        "html": [
+          true,
+          true,
+          true
+        ],
+        "markdown": [
+          true,
+          true,
+          true
+        ],
+        "text": [
+          true,
+          true,
+          true
+        ]
+      },
+      "source_edge_sha256": [
+        "e560a5bd678c8b1f3c4afc5fe0ca82b591639d52f93568e3c7c477dee2f28f35",
+        "c402465ecc6e0dae910cd7f0ff227fa86b91b6a8e6690c3866bc902f0b0b7bcc",
+        "f790dbf2b304a3a0715963a36ea72cc234775473f908eb7b8f8609ecdfec9777"
+      ],
+      "text_normalizer": "scripts/migration/text_evidence.py",
+      "current_selector_fixture": {
+        "path": "fixtures/LinkedInExtractor/LinkedInExtractor-current-article-main.html",
+        "site": "www.linkedin.com",
+        "fallback": false,
+        "formats": [
+          "html",
+          "markdown",
+          "text"
+        ],
+        "result": "all three current-selector paragraphs present in every format"
+      }
+    },
+    "historical_probes": {
+      "previously_recorded": [
+        {
+          "superseded": true,
+          "reason": "Previous source_edge_presence_in_output used a stale candidate/capture or generic fallback and is contradicted by the bounded scoped-copy proof."
+        }
+      ],
+      "pre_final_review_assertions": {
+        "reviewed_expected": {
+          "headline": "What will set your soul on fire in 2017",
+          "source_metadata": {
+            "source_author_candidates": [
+              "Ellyn Shook Ellyn Shook Published Dec 19, 2016",
+              "Zo\u00eb Kibbey",
+              "Candida Mottershead",
+              "Supriya Bahri",
+              "Nancy Varela",
+              "CHANNAIAH Rakesh"
+            ],
+            "source_date_candidates": [
+              "This article was originally published on The Huffington Post and can be read here. I couldn\u2019t resist the \u201cWhat quote will define your life in 2017?\u201d challenge on Facebook last week."
+            ],
+            "parser_author": "Ellyn Shook",
+            "parser_date_published": null,
+            "author_matches_source": true,
+            "date_matches_source": false
+          },
+          "body_assertions": {
+            "source_edges": {
+              "first": {
+                "sha256": "c16468c1e3768f54c84241126514e52d7583813e06636f4afdc274b1a957c440",
+                "chars": 118,
+                "words": 22
+              },
+              "middle": {
+                "sha256": "b1aad3270eac79c1a0aab769fcce4b051b4d66d26a6c5c68e323efe6da7624ee",
+                "chars": 148,
+                "words": 23
+              },
+              "last": {
+                "sha256": "d045a8b2c3651ea284e5a80935ebf81a265d9df75b67ea2302bc12d515a27e5c",
+                "chars": 115,
+                "words": 21
+              }
+            },
+            "output_presence": {
+              "first": {
+                "source": {
+                  "sha256": "c16468c1e3768f54c84241126514e52d7583813e06636f4afdc274b1a957c440",
+                  "chars": 118,
+                  "words": 22
+                },
+                "present_in_output": false
+              },
+              "middle": {
+                "source": {
+                  "sha256": "b1aad3270eac79c1a0aab769fcce4b051b4d66d26a6c5c68e323efe6da7624ee",
+                  "chars": 148,
+                  "words": 23
+                },
+                "present_in_output": false
+              },
+              "last": {
+                "source": {
+                  "sha256": "d045a8b2c3651ea284e5a80935ebf81a265d9df75b67ea2302bc12d515a27e5c",
+                  "chars": 115,
+                  "words": 21
+                },
+                "present_in_output": false
+              }
+            },
+            "substantive_output_count": 6
+          },
+          "noise_assertions": [
+            {
+              "selector": ".entity-image",
+              "source_present": false,
+              "output_present": false,
+              "expected_absent": false
+            }
+          ],
+          "finding": "independent source-markup versus parser-output comparison; publisher body prose retained only as hashes/lengths"
+        },
+        "source_output_comparison": {
+          "source_html_sha256": "cb350cbfd494beb697d22f926fc54cba2e3bbd05ec18f096731a22e141ec03f4",
+          "source_html_bytes": 228862,
+          "headline": {
+            "source_markup": {
+              "sha256": "c2f917968e818464fc806fe33a06047d806bbd3c8f913597444b7279dd8f88ce",
+              "chars": 39,
+              "value": "What will set your soul on fire in 2017"
+            },
+            "parser_output": {
+              "sha256": "c2f917968e818464fc806fe33a06047d806bbd3c8f913597444b7279dd8f88ce",
+              "chars": 39,
+              "value": "What will set your soul on fire in 2017"
+            },
+            "output_matches_source": true
+          },
+          "body": {
+            "source_substantive_count": 25,
+            "source_edges": {
+              "first": {
+                "sha256": "c16468c1e3768f54c84241126514e52d7583813e06636f4afdc274b1a957c440",
+                "chars": 118,
+                "words": 22
+              },
+              "middle": {
+                "sha256": "b1aad3270eac79c1a0aab769fcce4b051b4d66d26a6c5c68e323efe6da7624ee",
+                "chars": 148,
+                "words": 23
+              },
+              "last": {
+                "sha256": "d045a8b2c3651ea284e5a80935ebf81a265d9df75b67ea2302bc12d515a27e5c",
+                "chars": 115,
+                "words": 21
+              }
+            },
+            "output_substantive_count": 6,
+            "output_edges": {
+              "first": {
+                "sha256": "e560a5bd678c8b1f3c4afc5fe0ca82b591639d52f93568e3c7c477dee2f28f35",
+                "chars": 82,
+                "words": 14
+              },
+              "middle": {
+                "sha256": "c402465ecc6e0dae910cd7f0ff227fa86b91b6a8e6690c3866bc902f0b0b7bcc",
+                "chars": 114,
+                "words": 23
+              },
+              "last": {
+                "sha256": "f790dbf2b304a3a0715963a36ea72cc234775473f908eb7b8f8609ecdfec9777",
+                "chars": 150,
+                "words": 28
+              }
+            },
+            "source_edge_presence_in_output": {
+              "first": {
+                "source": {
+                  "sha256": "c16468c1e3768f54c84241126514e52d7583813e06636f4afdc274b1a957c440",
+                  "chars": 118,
+                  "words": 22
+                },
+                "present_in_output": false
+              },
+              "middle": {
+                "source": {
+                  "sha256": "b1aad3270eac79c1a0aab769fcce4b051b4d66d26a6c5c68e323efe6da7624ee",
+                  "chars": 148,
+                  "words": 23
+                },
+                "present_in_output": false
+              },
+              "last": {
+                "source": {
+                  "sha256": "d045a8b2c3651ea284e5a80935ebf81a265d9df75b67ea2302bc12d515a27e5c",
+                  "chars": 115,
+                  "words": 21
+                },
+                "present_in_output": false
+              }
+            }
+          },
+          "noise": {
+            "configured_removals": [
+              {
+                "selector": ".entity-image",
+                "source_present": false,
+                "output_present": false,
+                "expected_absent": false
+              }
+            ],
+            "generic_clutter_class_count": {
+              "source": 180,
+              "output": 0
+            }
+          },
+          "findings": {
+            "headline_present": true,
+            "substantive_body_present": true,
+            "known_configured_noise_absent": true
+          },
+          "metadata": {
+            "source_author_candidates": [
+              "Ellyn Shook Ellyn Shook Published Dec 19, 2016",
+              "Zo\u00eb Kibbey",
+              "Candida Mottershead",
+              "Supriya Bahri",
+              "Nancy Varela",
+              "CHANNAIAH Rakesh"
+            ],
+            "source_date_candidates": [
+              "This article was originally published on The Huffington Post and can be read here. I couldn\u2019t resist the \u201cWhat quote will define your life in 2017?\u201d challenge on Facebook last week."
+            ],
+            "parser_author": "Ellyn Shook",
+            "parser_date_published": null,
+            "author_matches_source": true,
+            "date_matches_source": false
+          }
+        },
+        "parser_evaluation": {
+          "parser": "bin/hermes",
+          "definitions": "bin/issue40-cohortC-candidate/loaded-definitions",
+          "url": "https://www.linkedin.com/pulse/what-set-your-soul-fire-2017-ellyn-shook",
+          "validation_scope": "real parser evaluation of obtained public article; content retained only as hashes/counts",
+          "exit_code": 0,
+          "stderr": "",
+          "parsed": true,
+          "result": {
+            "url": "https://www.linkedin.com/pulse/what-set-your-soul-fire-2017-ellyn-shook",
+            "title": "What will set your soul on fire in 2017",
+            "author": "Ellyn Shook",
+            "lead_image_url": "https://media.licdn.com/dms/image/v2/C5612AQEEVERUGM2hvQ/article-cover_image-shrink_600_2000/article-cover_image-shrink_600_2000/0/1520123289137?e=2147483647&v=beta&t=5wqq11XyEyLVK46GkFRzmOheLpzvdkkCFiPzXn8VKJw",
+            "word_count": 437
+          },
+          "content_observation": {
+            "html_sha256": "9cbf9310b87434f039ef35a5b60e7262a9bf93b591d79e79cfdea44ab544f32d",
+            "text_sha256": "507f97b0e9645a8756e072f058f073331931001ee4763904d45ba9b890a5810c",
+            "html_chars": 3199,
+            "text_chars": 2510,
+            "word_count": 437
+          },
+          "final_candidate": {
+            "exit_code": 0,
+            "parsed": true,
+            "result": {
+              "title": "What will set your soul on fire in 2017",
+              "author": "Ellyn Shook",
+              "date_published": null,
+              "lead_image_url": "https://media.licdn.com/dms/image/v2/C5612AQEEVERUGM2hvQ/article-cover_image-shrink_600_2000/article-cover_image-shrink_600_2000/0/1520123289137?e=2147483647&v=beta&t=5wqq11XyEyLVK46GkFRzmOheLpzvdkkCFiPzXn8VKJw"
+            },
+            "content": {
+              "html_sha256": "9cbf9310b87434f039ef35a5b60e7262a9bf93b591d79e79cfdea44ab544f32d",
+              "text_sha256": "507f97b0e9645a8756e072f058f073331931001ee4763904d45ba9b890a5810c",
+              "html_chars": 3199,
+              "text_chars": 2510,
+              "word_count": 437
+            },
+            "archive_sha256": "8da04b8731d5ded52d56246712f6ebfa8c1b271cc3341e2548b345749597fc12"
+          }
+        }
+      },
+      "metadata_before_active_date_capture": {
+        "path": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/files/issue40-four-reconciliation/metadata-proof-corrected.json",
+        "source": {
+          "title": "What will set your soul on fire in 2017",
+          "author": "Ellyn Shook",
+          "date_raw": "Published Dec 19, 2016",
+          "date_iso": "2016-12-19",
+          "image": "https://media.licdn.com/dms/image/v2/C5612AQEEVERUGM2hvQ/article-cover_image-shrink_600_2000/article-cover_image-shrink_600_2000/0/1520123289137?e=2147483647&v=beta&t=5wqq11XyEyLVK46GkFRzmOheLpzvdkkCFiPzXn8VKJw",
+          "selectors": {
+            "title": "h1.pulse-title",
+            "author": ".publisher-author-card .sr-only",
+            "date": ".base-main-card__metadata",
+            "image": "meta[property=\"og:image\"]"
+          },
+          "value_sha256": {
+            "title": "c2f917968e818464fc806fe33a06047d806bbd3c8f913597444b7279dd8f88ce",
+            "author": "15e5c4f7f012f019d72bfba1fbd40f88e59a74b1389a61c055207b35d53eb96e",
+            "date_raw": "356f962f2a6e63469ecb0ce7bd66cc775307cd2c010d5c17bbe5a811b93bdddf",
+            "date_iso": "caa71afaa69fd86e23e7d747ed52b950940fb77c7746e54b0cea8639a73314ee",
+            "image": "051daa509076d5085e8163592b640606f2d4f0f8539303eedfe321d43bf45f63"
+          }
+        },
+        "result": {
+          "title": "What will set your soul on fire in 2017",
+          "author": "Ellyn Shook",
+          "date_published": null,
+          "lead_image_url": "https://media.licdn.com/dms/image/v2/C5612AQEEVERUGM2hvQ/article-cover_image-shrink_600_2000/article-cover_image-shrink_600_2000/0/1520123289137?e=2147483647&v=beta&t=5wqq11XyEyLVK46GkFRzmOheLpzvdkkCFiPzXn8VKJw",
+          "value_sha256": {
+            "title": "c2f917968e818464fc806fe33a06047d806bbd3c8f913597444b7279dd8f88ce",
+            "author": "15e5c4f7f012f019d72bfba1fbd40f88e59a74b1389a61c055207b35d53eb96e",
+            "date_published": null,
+            "lead_image_url": "051daa509076d5085e8163592b640606f2d4f0f8539303eedfe321d43bf45f63"
+          }
+        },
+        "comparison": {
+          "title_equal": true,
+          "author_equal": true,
+          "date_equal": false,
+          "image_equal": true
+        },
+        "input": {
+          "actual_url": "https://www.linkedin.com/pulse/what-set-your-soul-fire-2017-ellyn-shook",
+          "site_id": "www.linkedin.com",
+          "source_group_selector": ".article-main__content",
+          "selected_root_count": 1,
+          "editorial_paragraph_count": 6,
+          "raw_html": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/files/issue40-four-reconciliation/captures/LinkedInExtractor.raw.html",
+          "decoded_html": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/files/issue40-four-reconciliation/captures/LinkedInExtractor.decoded-utf8.html",
+          "raw_sha256": "0adf022ced531e792db04582c0af640806070790ff9ea0a03b6b39469ebfe8d7",
+          "decoded_input_sha256": "0adf022ced531e792db04582c0af640806070790ff9ea0a03b6b39469ebfe8d7",
+          "declared_encoding": "utf-8",
+          "source_edge_sha256": [
+            "e560a5bd678c8b1f3c4afc5fe0ca82b591639d52f93568e3c7c477dee2f28f35",
+            "c402465ecc6e0dae910cd7f0ff227fa86b91b6a8e6690c3866bc902f0b0b7bcc",
+            "f790dbf2b304a3a0715963a36ea72cc234775473f908eb7b8f8609ecdfec9777"
+          ],
+          "formats": {
+            "html": [
+              true,
+              true,
+              true
+            ],
+            "markdown": [
+              true,
+              true,
+              true
+            ],
+            "text": [
+              true,
+              true,
+              true
+            ]
+          },
+          "outputs": {
+            "html": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/files/issue40-four-reconciliation/outputs/LinkedInExtractor.html",
+            "markdown": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/files/issue40-four-reconciliation/outputs/LinkedInExtractor.markdown",
+            "text": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/files/issue40-four-reconciliation/outputs/LinkedInExtractor.text"
+          },
+          "goldmark_html": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/files/issue40-four-reconciliation/outputs/LinkedInExtractor.markdown.goldmark.html",
+          "yaml_sha256": "39a5b5f638875f9de18fd7b85facf251ec830cf232f170b603d54ee30935ee09"
+        },
+        "date_capture": {
+          "selector": ".base-main-card__metadata",
+          "raw_source_value": "Published Dec 19, 2016",
+          "raw_sha256": "356f962f2a6e63469ecb0ce7bd66cc775307cd2c010d5c17bbe5a811b93bdddf",
+          "captured_group1": "2016-12-19",
+          "expected_iso": "2016-12-19",
+          "result_iso": "2016-12-19T00:00:00Z",
+          "result_sha256": "5c03666da36cc4f146483b5993be92c6da36e6b62b1bcc55f67340aa67c2eea9",
+          "equal": true,
+          "capability": "metadata.text_capture"
+        }
+      }
+    },
+    "authoritative_evidence": "fresh.reconciliation",
+    "required_capabilities": [
+      "metadata.text_capture"
+    ],
+    "metadata_proof": {
+      "artifact": "../hermes/bin/parent-cohort40-metadata-v4/proof.json",
+      "artifact_sha256": "5b2820fed3e02efa2a3d68e5d8d6c7761311f1283d8e2c20e3d79a282887813a",
+      "probe_sha256": "62a56f9f6a122df4ca1f66d457e37eaf80dbb78bc3d627a0b02590a5ca0f0530",
+      "definition_sha256": "a8089cb992cfd9d3eac6589c2d339339c0aba02210578299560dbea324ac23ac",
+      "decoded_input_sha256": "0adf022ced531e792db04582c0af640806070790ff9ea0a03b6b39469ebfe8d7",
+      "actual_url": "https://www.linkedin.com/pulse/what-set-your-soul-fire-2017-ellyn-shook",
+      "source": {
+        "title_selector": "h1.pulse-title",
+        "title_sha256": "c2f917968e818464fc806fe33a06047d806bbd3c8f913597444b7279dd8f88ce",
+        "author_selector": ".publisher-author-card .sr-only",
+        "author_sha256": "15e5c4f7f012f019d72bfba1fbd40f88e59a74b1389a61c055207b35d53eb96e",
+        "image_selector": "meta[property=\"og:image\"]",
+        "resolved_image": "https://media.licdn.com/dms/image/v2/C5612AQEEVERUGM2hvQ/article-cover_image-shrink_600_2000/article-cover_image-shrink_600_2000/0/1520123289137?e=2147483647&v=beta&t=5wqq11XyEyLVK46GkFRzmOheLpzvdkkCFiPzXn8VKJw",
+        "date_selector": ".base-main-card__metadata",
+        "date_raw": "Published Dec 19, 2016",
+        "date_iso": "2016-12-19T00:00:00+00:00",
+        "date_note": {
+          "precision": "source calendar day; no source time or timezone is inferred"
+        },
+        "paragraph_sha256": [
+          "e560a5bd678c8b1f3c4afc5fe0ca82b591639d52f93568e3c7c477dee2f28f35",
+          "73852f8f40abd0b0b33fe0d98627f0048db7e9b55c6dca547f11dca20c9ad529",
+          "028774d4d79306cae221602a4d60641b2581b3f85b980a421d3459dc70bb1a2c",
+          "c402465ecc6e0dae910cd7f0ff227fa86b91b6a8e6690c3866bc902f0b0b7bcc",
+          "c4582bab245bec5ed388f98b693c33c87e53b40d86589c2dd09f1910f4400c19",
+          "f790dbf2b304a3a0715963a36ea72cc234775473f908eb7b8f8609ecdfec9777",
+          "0d5a57604d0a3598795848a7f19d661fc92435b4c27ab976bdb3ecac2d258855"
+        ]
+      },
+      "formats": {
+        "html": {
+          "checks": {
+            "definition_bound": true,
+            "title": true,
+            "author": true,
+            "date": true,
+            "image": true,
+            "all_paragraphs": true
+          },
+          "date_published": "2016-12-19T00:00:00Z",
+          "title_sha256": "c2f917968e818464fc806fe33a06047d806bbd3c8f913597444b7279dd8f88ce",
+          "author_sha256": "15e5c4f7f012f019d72bfba1fbd40f88e59a74b1389a61c055207b35d53eb96e",
+          "content_sha256": "34c1a9d512741abeb141e785f02027ec25aae500bbe45153cb50b8668c7f5c54",
+          "paragraphs_retained": 7
+        },
+        "markdown": {
+          "checks": {
+            "definition_bound": true,
+            "title": true,
+            "author": true,
+            "date": true,
+            "image": true,
+            "all_paragraphs": true
+          },
+          "date_published": "2016-12-19T00:00:00Z",
+          "title_sha256": "c2f917968e818464fc806fe33a06047d806bbd3c8f913597444b7279dd8f88ce",
+          "author_sha256": "15e5c4f7f012f019d72bfba1fbd40f88e59a74b1389a61c055207b35d53eb96e",
+          "content_sha256": "5bf7ca093f1a0169e586aa53888a6418d163aa0fea7a902c38f1cece50d81a18",
+          "paragraphs_retained": 7
+        },
+        "text": {
+          "checks": {
+            "definition_bound": true,
+            "title": true,
+            "author": true,
+            "date": true,
+            "image": true,
+            "all_paragraphs": true
+          },
+          "date_published": "2016-12-19T00:00:00Z",
+          "title_sha256": "c2f917968e818464fc806fe33a06047d806bbd3c8f913597444b7279dd8f88ce",
+          "author_sha256": "15e5c4f7f012f019d72bfba1fbd40f88e59a74b1389a61c055207b35d53eb96e",
+          "content_sha256": "507f97b0e9645a8756e072f058f073331931001ee4763904d45ba9b890a5810c",
+          "paragraphs_retained": 7
+        }
+      }
+    }
+  },
+  "consumer_audit": {
+    "CustomExtractor.Dek": "not consumed by custom path; generic GenericDekExtractor supplies current Dek behavior",
+    "CustomExtractor.Excerpt": "not consumed by custom path; Excerpt is derived from content",
+    "CustomExtractor.Extend": "no current consumer or public Result field; known unused"
+  },
+  "status": "repaired"
+}

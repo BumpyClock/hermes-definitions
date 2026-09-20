@@ -1,0 +1,38 @@
+schema: 1
+site: "www.npr.org"
+hosts: ["www.npr.org"]
+metadata:
+  title:
+    - text: "h1"
+    - text: ".storytitle"
+  author:
+    - text: "p.byline__name.byline__name--block"
+  date_published:
+    - attribute: {selector: ".dateblock time[datetime]", name: "datetime"}
+    - attribute: {selector: "meta[name=\"date\"]", name: "value"}
+  lead_image_url:
+    - attribute: {selector: "meta[name=\"og:image\"]", name: "value"}
+    - attribute: {selector: "meta[name=\"twitter:image:src\"]", name: "value"}
+content:
+  groups:
+    - [".storytext"]
+  transforms:
+    - target: descendants
+      selector: ".bucketwrap.image .credit-caption"
+      element.rename:
+        tag: "figcaption"
+    - target: descendants
+      selector: ".bucketwrap.image"
+      element.rename:
+        tag: "figure"
+  remove:
+    - "div.enlarge_measure"
+    - "b.toggle-caption"
+    - "b.hide-caption"
+    - ".ad-header"
+    - ".ad-wrap"
+    - "aside.ad-wrap"
+    - "aside[id*='ad-']"
+    - "button"
+    - ".bucketwrap .toggle-caption"
+    - ".bucketwrap .hide-caption"

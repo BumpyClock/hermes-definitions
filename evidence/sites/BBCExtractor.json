@@ -1,0 +1,386 @@
+{
+  "id": "BBCExtractor",
+  "cohort": "selector-string-2",
+  "definition": "definitions/bbc.yaml",
+  "cases": [
+    "fixtures/bbc/semantic-article.html",
+    "fixtures/bbc/nested-recommendation.html"
+  ],
+  "sourcepin": {
+    "inventory_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+    "source_file": "internal/extractors/custom/www_bbc_com.go",
+    "source_sha256": "f1d1e11d7aae618a3f175b99eff267b1de848d721be79e90fb6a260929eaaa28"
+  },
+  "freshattempts": [
+    {
+      "source_url": "https://www.bbc.com/news/articles/c63d7lexyym1o",
+      "final_url": "https://www.bbc.com/news/articles/c63d7lexyym1o",
+      "http_status": 200,
+      "bytes": 317528,
+      "html_sha256": "7100a89e23dcc0e56023b5fc3521a5cf91c80390d8d4567073d3a9473e383c32",
+      "attempted_at": "2026-09-19",
+      "response_body_retained": false,
+      "title_seen": "US and Denmark reach deal over Greenland's security after Trump threatsBritish Broadcasting CorporationBritish Broadcasting Corporation"
+    }
+  ],
+  "status": "fresh-capture-only",
+  "actualoutcome": {
+    "review": "Representative public BBC article was discovered from the news index and parsed through the reused pilot YAML. This replaces the earlier bad-URL claim; no selector repair is asserted.",
+    "selector_signals": {
+      "[data-component=\"headline-block\"] h1": 1,
+      "article": 1,
+      "article h1": 1
+    },
+    "parser_evaluation": {
+      "entrypoint": "ParseHTML",
+      "formats": {
+        "html": {
+          "title": "US and Denmark reach deal over Greenland after Trump annexation threats",
+          "author_present": true,
+          "date_present": true,
+          "lead_image_present": true,
+          "content_bytes": 17499,
+          "content_sha256": "1893de46aded151fa2431071d5571c22226414b6f01f7ae025489250507a32fc",
+          "word_count": 889,
+          "nonempty": true,
+          "paragraphs": {
+            "count": 32,
+            "first": {
+              "sha256": "205782610869ce6134b5b84aeccb9c7372e009ba342e995dc94d12513581d85a",
+              "length": 162,
+              "present": true
+            },
+            "middle": {
+              "sha256": "3bd8f2763adad79ea41d9c1d0b4fe5b30c4271d096000c3f341a6b16bc3cf280",
+              "length": 265,
+              "present": true
+            },
+            "last": {
+              "sha256": "f530f8c52498323a9040ee810b5a98f2c76f839b151d492a9c08c392ff5c29aa",
+              "length": 167,
+              "present": true
+            }
+          }
+        },
+        "markdown": {
+          "title": "US and Denmark reach deal over Greenland after Trump annexation threats",
+          "author_present": true,
+          "date_present": true,
+          "lead_image_present": true,
+          "content_bytes": 6654,
+          "content_sha256": "56e4425b9ffd589cfca8763be82f59dc30c365de79c16a0765f4bacf02ec3c88",
+          "word_count": 983,
+          "nonempty": true,
+          "paragraphs": {
+            "count": 0,
+            "first": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "middle": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "last": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            }
+          }
+        },
+        "text": {
+          "title": "US and Denmark reach deal over Greenland after Trump annexation threats",
+          "author_present": true,
+          "date_present": true,
+          "lead_image_present": true,
+          "content_bytes": 5773,
+          "content_sha256": "039c4f01913692fd8f770ba68245fda6b72a017d26e4782f7d394eb64b3a39cf",
+          "word_count": 889,
+          "nonempty": true,
+          "paragraphs": {
+            "count": 0,
+            "first": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "middle": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "last": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            }
+          }
+        }
+      },
+      "substantive_body_observed": true,
+      "upstream_body_retained": false,
+      "engine": "full-transition-rich35-probe/migration-probe"
+    },
+    "noise_review": {
+      "h1": {
+        "source_matches": 1,
+        "source_observed": true,
+        "parser_html_evaluated": false,
+        "absence_proven": false
+      },
+      "[data-testid=\"byline\"]": {
+        "source_matches": 1,
+        "source_observed": true,
+        "parser_html_evaluated": false,
+        "absence_proven": false
+      },
+      "[data-testid=\"share-tools\"]": {
+        "source_matches": 0,
+        "source_observed": false,
+        "parser_html_evaluated": false,
+        "absence_proven": false
+      },
+      "[data-component=\"recommendations\"]": {
+        "source_matches": 0,
+        "source_observed": false,
+        "parser_html_evaluated": false,
+        "absence_proven": false
+      }
+    },
+    "paragraph_retention": {
+      "first_middle_last": {
+        "first": true,
+        "middle": true,
+        "last": true
+      },
+      "source_paragraph_count": 32,
+      "evidence": "SHA-256/length/presence flags only; no publisher paragraph quotations or raw HTML retained."
+    }
+  },
+  "known_changes": [
+    "Typed schema migration of effective selectors, ordered content groups, removals and default-cleaner state.",
+    "Reused the existing BBC pilot definition and fixtures without duplication; no aliases were changed."
+  ],
+  "droppedsettings": [
+    "legacy-only settings not represented in the canonical BBC pilot YAML"
+  ],
+  "testedengine": {
+    "probe_path": "../hermes/bin/full-transition-rich35-probe/migration-probe",
+    "isolated_probe_sha256": "09386c379f2dac6d3d68f3827a22f2da330077fdd576859831274ae4901fc717",
+    "base_candidate": {
+      "algorithms": [],
+      "boundary": "fixture-resolver-v1",
+      "build_id": "a8c7ade4b6a6fd23a34e9c7a8f7592521fe45bc6c63fb30e4dc3c97f6c0c40e7",
+      "executable_sha256": "b42da73a8d10a3ca3971c407a237b1e5038b79c12bcaca994868cca382341348",
+      "operations": [
+        "condition.descendant",
+        "condition.exists",
+        "condition.number",
+        "condition.text",
+        "content.default_cleaner",
+        "content.groups",
+        "content.preserve",
+        "content.remove",
+        "hosts.exact-www",
+        "hosts.wildcard",
+        "metadata.attribute",
+        "metadata.text",
+        "transform.attribute.copy",
+        "transform.attribute.remove",
+        "transform.attribute.set",
+        "transform.element.create",
+        "transform.element.move",
+        "transform.element.remove",
+        "transform.element.rename",
+        "transform.element.retain",
+        "transform.element.unwrap",
+        "transform.noscript.recover",
+        "transform.regex.capture",
+        "transform.string.replace",
+        "transform.url.build",
+        "transform.url.resolve"
+      ],
+      "protocol": 1,
+      "schema": 1,
+      "source_revision": "d1db16178411f5a7f3b508047e37a2a216acb709",
+      "source_sha256": "c4fea7538aa21b2808e978b607b0066a116b013662ca1fe879df621114491df5"
+    },
+    "probe_source_sha256": "59a66f3b9648ebdf97d997d9110453d6bfa5ca069a0cc29a581d111a62da0040",
+    "parser_eval": "Stable rich35 migration-probe ParseHTML with explicit one-definition YAML sets, caller-supplied public HTML, and no probe HTTP or DNS."
+  },
+  "bundledigests": {
+    "base_revision": "8a2c997db78011cd41be6cae0fe4334b5a6f4119",
+    "manifest_sha256": "c64bdf82cdeb3a95a3c19286e39919bfe637e39ffdf027c03f0a445a946c3758",
+    "archive_sha256": "e6d9bf0f86446ede95283e0edeb61ee2e2c486a722209580ee15828b0897c225",
+    "version": "cohort-b-38-correction"
+  },
+  "declared_aliases": [
+    "bbc.com"
+  ],
+  "pilot_extra_aliases": [
+    "bbc.co.uk"
+  ],
+  "alias_reconciliation": "The existing BBC pilot retains bbc.co.uk; frozen inventory declares bbc.com only. No new alias or duplicate definition was added in cohort B.",
+  "canonical_domain": "www.bbc.com",
+  "hosts": [
+    "www.bbc.com",
+    "bbc.com"
+  ],
+  "alias_semantics": "Frozen configuration declares bbc.com; existing pilot YAML also contains bbc.co.uk, recorded as pilot_extra_aliases and not expanded here.",
+  "source_vs_parser": {
+    "expected_source": {
+      "headline": {
+        "source_document_title": "US and Denmark reach deal over Greenland's security after Trump threatsBritish Broadcasting CorporationBritish Broadcasting Corporation",
+        "present": true
+      },
+      "paragraphs": {
+        "count": 32,
+        "first": {
+          "sha256": "205782610869ce6134b5b84aeccb9c7372e009ba342e995dc94d12513581d85a",
+          "length": 162,
+          "present": true
+        },
+        "middle": {
+          "sha256": "3bd8f2763adad79ea41d9c1d0b4fe5b30c4271d096000c3f341a6b16bc3cf280",
+          "length": 265,
+          "present": true
+        },
+        "last": {
+          "sha256": "f530f8c52498323a9040ee810b5a98f2c76f839b151d492a9c08c392ff5c29aa",
+          "length": 167,
+          "present": true
+        }
+      },
+      "selector_signals": {
+        "[data-component=\"headline-block\"] h1": 1,
+        "article": 1,
+        "article h1": 1
+      }
+    },
+    "actual_parser": {
+      "html": {
+        "title": "US and Denmark reach deal over Greenland after Trump annexation threats",
+        "author_present": true,
+        "date_present": true,
+        "lead_image_present": true,
+        "content_bytes": 17499,
+        "content_sha256": "1893de46aded151fa2431071d5571c22226414b6f01f7ae025489250507a32fc",
+        "word_count": 889,
+        "nonempty": true,
+        "paragraphs": {
+          "count": 32,
+          "first": {
+            "sha256": "205782610869ce6134b5b84aeccb9c7372e009ba342e995dc94d12513581d85a",
+            "length": 162,
+            "present": true
+          },
+          "middle": {
+            "sha256": "3bd8f2763adad79ea41d9c1d0b4fe5b30c4271d096000c3f341a6b16bc3cf280",
+            "length": 265,
+            "present": true
+          },
+          "last": {
+            "sha256": "f530f8c52498323a9040ee810b5a98f2c76f839b151d492a9c08c392ff5c29aa",
+            "length": 167,
+            "present": true
+          }
+        }
+      },
+      "markdown": {
+        "title": "US and Denmark reach deal over Greenland after Trump annexation threats",
+        "author_present": true,
+        "date_present": true,
+        "lead_image_present": true,
+        "content_bytes": 6654,
+        "content_sha256": "56e4425b9ffd589cfca8763be82f59dc30c365de79c16a0765f4bacf02ec3c88",
+        "word_count": 983,
+        "nonempty": true,
+        "paragraphs": {
+          "count": 0,
+          "first": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "middle": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "last": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          }
+        }
+      },
+      "text": {
+        "title": "US and Denmark reach deal over Greenland after Trump annexation threats",
+        "author_present": true,
+        "date_present": true,
+        "lead_image_present": true,
+        "content_bytes": 5773,
+        "content_sha256": "039c4f01913692fd8f770ba68245fda6b72a017d26e4782f7d394eb64b3a39cf",
+        "word_count": 889,
+        "nonempty": true,
+        "paragraphs": {
+          "count": 0,
+          "first": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "middle": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "last": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          }
+        }
+      }
+    },
+    "actual_clutter_meta": {
+      "h1": {
+        "source_matches": 1,
+        "source_observed": true,
+        "parser_html_evaluated": false,
+        "absence_proven": false
+      },
+      "[data-testid=\"byline\"]": {
+        "source_matches": 1,
+        "source_observed": true,
+        "parser_html_evaluated": false,
+        "absence_proven": false
+      },
+      "[data-testid=\"share-tools\"]": {
+        "source_matches": 0,
+        "source_observed": false,
+        "parser_html_evaluated": false,
+        "absence_proven": false
+      },
+      "[data-component=\"recommendations\"]": {
+        "source_matches": 0,
+        "source_observed": false,
+        "parser_html_evaluated": false,
+        "absence_proven": false
+      }
+    },
+    "retained_prose": false
+  },
+  "droppedsettings_evidence": {
+    "source": "inventory/settings-audit.md",
+    "facts": {
+      "AllowMultiple": "No active true values; customFieldValue/custom field extraction takes the first result.",
+      "Format/Timezone": "No member reads; configured hints are ineffective and fixed date parsing remains the consumer.",
+      "Extend": "No consumer; public Result has no extension map.",
+      "NextPageURL": "No active configuration/traversal consumer and no public pagination field.",
+      "Dek/Excerpt": "Not read by tryCustomExtractor as site-specific outputs; generic fallback/result-derived behavior is separate."
+    }
+  }
+}

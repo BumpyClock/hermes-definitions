@@ -1,10 +1,13 @@
 # Hermes definitions
 
-Canonical site rules will live in `definitions/`. Inventory and conformance inputs
+Canonical site rules live in `definitions/`. Inventory and conformance inputs
 live outside that directory so a definitions loader does not see bookkeeping as
-site configuration. This bootstrap implements engine issue
-[#31](https://github.com/BumpyClock/hermes/issues/31); it is not a migrated bundle
-or a release.
+site configuration. The local migration candidate contains all **125 frozen
+definitions**, with 229 synthetic regression cases in HTML, Markdown and text.
+See [full-corpus qualification](docs/full-corpus-qualification.md) for the
+immutable engine/definitions pair, host reconciliation, retained evidence,
+exceptions and reproducible candidate commands. This is not a published release
+or production-release approval.
 
 ## Frozen baseline
 
@@ -127,7 +130,8 @@ captured page is republished. Existing fixture names and SHA-256 values preserve
 provenance without asserting rights to redistribute those pages. No repository
 license or capture permission policy is invented here.
 
-This is offline baseline evidence, **not fresh-site validation**. All sites
+This section describes offline baseline evidence, **not fresh-site validation**. All frozen sites
 remain `current-layout-unverified`; no live crawl or access attempt was made.
-Future cohorts own current samples, selector repairs, media repairs, missing
-input/edge cases and final qualification. No performance claim is made.
+Separate cohort records under `evidence/` own current samples, selector repairs,
+media repairs and exceptions. The frozen baseline is never rewritten to claim
+fresh validation. No performance claim is made by this baseline.

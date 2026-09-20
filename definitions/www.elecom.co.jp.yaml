@@ -1,0 +1,13 @@
+schema: 1
+site: www.elecom.co.jp
+hosts: [www.elecom.co.jp]
+metadata:
+  title: [{text: title}]
+  date_published: [{text: 'p.section-last'}]
+content:
+  groups: [['td.TableMain2']]
+  default_cleaner: false
+  transforms:
+    - target: descendants
+      selector: table
+      attribute.set: {name: width, value: auto}

@@ -1,0 +1,35 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_lemonde_fr.go",
+  "cases": [
+    {
+      "file": "positive.html",
+      "seed": "issue38 LemondeFrExtractor positive",
+      "url": "https://www.lemonde.fr/cohort-b/positive",
+      "exactly_once": [
+        "Positive LemondeFrExtractor body paragraph one."
+      ],
+      "exclude": [
+        "REMOVED_LemondeFrExtractor",
+        "SHOULD_NOT_SURVIVE_LemondeFrExtractor"
+      ],
+      "title": "lemonde-fr cohort B article",
+      "author": "lemonde-fr reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.lemonde.fr/assets/cohort-b.jpg"
+    },
+    {
+      "file": "missing-metadata.html",
+      "seed": "issue38 LemondeFrExtractor missing-metadata",
+      "url": "https://www.lemonde.fr/cohort-b/missing-metadata",
+      "exactly_once": [
+        "Positive LemondeFrExtractor body paragraph one."
+      ],
+      "exclude": [
+        "REMOVED_LemondeFrExtractor",
+        "SHOULD_NOT_SURVIVE_LemondeFrExtractor"
+      ]
+    }
+  ]
+}

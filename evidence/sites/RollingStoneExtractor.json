@@ -1,0 +1,831 @@
+{
+  "protocol": 1,
+  "registry_id": "RollingStoneExtractor",
+  "cohort": "selector-string-3",
+  "cohort_issue": 40,
+  "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "definition": "definitions/www.rollingstone.com.yaml",
+  "source_file": "internal/extractors/custom/www_rollingstone_com.go",
+  "canonical_domain": "www.rollingstone.com",
+  "hosts": [
+    "www.rollingstone.com"
+  ],
+  "declared_aliases": [],
+  "alias_semantics": "exact canonical host with reviewed www normalization; no additional aliases declared in frozen inventory",
+  "migrated": {
+    "metadata": [
+      "title",
+      "author",
+      "date_published",
+      "lead_image_url"
+    ],
+    "content_groups": [
+      [
+        ".l-article-content"
+      ],
+      [
+        ".lead-container",
+        ".article-content"
+      ],
+      [
+        ".article-content"
+      ]
+    ],
+    "remove": [
+      ".c-related-links-wrapper",
+      ".module-related"
+    ],
+    "default_cleaner": true,
+    "tag_renames": {}
+  },
+  "omitted_or_unsupported": [
+    {
+      "setting": "Dek",
+      "value": {
+        "allowMultiple": false,
+        "format": "",
+        "selectors": [
+          {
+            "Attribute": "",
+            "Selector": "h2.l-article-header__row--lead"
+          },
+          {
+            "Attribute": "",
+            "Selector": ".content-description"
+          }
+        ],
+        "timezone": ""
+      },
+      "reason": "Frozen CustomExtractor.Dek is populated in the registry but the custom execution path does not read it; current output uses GenericDekExtractor instead. No site-specific declarative equivalent is claimed; the runtime consumer gap is recorded.",
+      "status": "site-selector-unused-by-current-parser"
+    }
+  ],
+  "offline_cases": [
+    "RollingStoneExtractor-synthetic-article",
+    "RollingStoneExtractor-fallback-selector"
+  ],
+  "fresh": {
+    "attempts": [
+      {
+        "requested_at_utc": "2026-09-19T12:10:11.548688+00:00",
+        "status": 200,
+        "final_url": "https://www.rollingstone.com/tv-movies/tv-movie-features/la-la-land-how-a-young-filmmaker-resurrected-the-hollywood-musical-125146/",
+        "redirects": [],
+        "bytes": 575937,
+        "html_sha256": "205b433f3f33ac49e3c8fbbd09f7179543d837305fcadf648ecac6e245bea091",
+        "content_type": "text/html; charset=UTF-8",
+        "error": null
+      }
+    ],
+    "observations": {
+      "titles": [
+        "How 'La La Land' Resurrected the Hollywood Musical"
+      ],
+      "media_element_count": 22,
+      "metadata_names": [
+        "Editorial_Breaking_News_Opt_In_Date",
+        "Editorial_Breaking_News_Opted_In",
+        "Editorial_RollingStone_Opt_In_Date",
+        "Editorial_RollingStone_Opted_In",
+        "EmailAddress",
+        "Source",
+        "__contextName",
+        "__executionContext",
+        "__successPage",
+        "article:modified_time",
+        "article:published_time",
+        "author",
+        "description",
+        "email-capture-form",
+        "generator",
+        "msapplication-TileImage",
+        "og:description",
+        "og:image",
+        "og:image:alt",
+        "og:image:height",
+        "og:image:width",
+        "og:locale",
+        "og:site_name",
+        "og:title",
+        "og:type",
+        "og:url",
+        "pagetop",
+        "robots",
+        "tags",
+        "theme-color",
+        "twitter:card",
+        "twitter:creator",
+        "twitter:description",
+        "twitter:image",
+        "twitter:site",
+        "twitter:title",
+        "viewport"
+      ],
+      "noise_class_observations": [
+        "class=\" adw-1 adh-1\"",
+        "class=\" adw-140 adh-40\"",
+        "class=\" adw-300 adh-250 slot-rotate-rail-bottom\"",
+        "class=\" adw-300 adh-250\"",
+        "class=\" adw-728 adh-90\"",
+        "class=\"a-article-grid lrv-a-wrapper u-overflow-hidden u-padding-t-250@desktop u-margin-t-n1@mobile-max u-margin-b-3 u-margin-b-425@tablet u-margin-b-450@desktop-xl a-article-author-ruler post-125146 post type-post status-publish format-standard has-post-thumbnail hentry category-tv-movies category-tv-movie-features tag-emma-stone tag-musical tag-ryan-gosling tag-toronto-international-film-festival\"",
+        "class=\"a-article-grid__header lrv-u-text-align-center\"",
+        "class=\"a-article-grid__header_top lrv-u-flex lrv-u-align-items-center lrv-u-justify-content-center lrv-u-flex-direction-column@mobile-max \"",
+        "class=\"a-double-underline a-double-underline-color-grey a-double-underline-top@mobile-max lrv-a-grid-item lrv-u-border-color-grey lrv-u-margin-t-150@tablet lrv-u-margin-t-1@mobile-max lrv-u-padding-r-00@mobile-max lrv-u-padding-r-150 lrv-u-padding-r-3@desktop lrv-u-text-align-center@tablet lrv-u-width-100p@mobile-max\"",
+        "class=\"a-screen-reader-shortcut\"",
+        "class=\"above-header-ad // a-prepare-for-header-leaderboard-ad\"",
+        "class=\"adma boomerang \"",
+        "class=\"admz \"",
+        "class=\"article-excerpt larva // lrv-a-font-secondary-s lrv-u-margin-b-1 u-width-90p@tablet u-width-81p@desktop lrv-u-margin-lr-auto u-padding-lr-175@mobile-max\"",
+        "class=\"article-kicker larva // lrv-u-background-color-brand-primary lrv-u-color-white lrv-a-font-basic-xl lrv-u-text-transform-uppercase lrv-u-display-inline-block lrv-u-padding-tb-025 u-padding-lr-0375 lrv-u-margin-b-1 prototype\"",
+        "class=\"article-tags // lrv-u-color-brand-black lrv-a-font-basic-xxs lrv-u-border-color-black u-border-tb-2 u-padding-tb-137\"",
+        "class=\"author-details //  lrv-a-glue-parent lrv-a-icon-after-arrow-top-left lrv-u-background-color-white lrv-u-border-a-2 lrv-u-flex lrv-u-flex-wrap-wrap lrv-u-margin-t-1 lrv-u-padding-lr-125 lrv-u-padding-tb-125 lrv-u-width-215 \"",
+        "class=\"brands-most-popular // editors-pick-module lrv-u-margin-tb-2 lrv-u-border-a-2 u-box-shadow-5-5 lrv-u-padding-lr-1 a-span1 u-padding-b-1@tablet u-overflow-hidden\"",
+        "class=\"brands-most-popular // lrv-u-padding-b-2 a-span1\"",
+        "class=\"brands-most-popular // recirculation-modules lrv-u-margin-tb-2 lrv-u-border-a-2 u-box-shadow-5-5 lrv-u-padding-lr-1 a-span1 u-padding-b-1@tablet u-overflow-hidden\""
+      ],
+      "selector_marker_checks": [],
+      "substantive_paragraphs_summary": [
+        {
+          "sha256": "2b5ea23347858ef67792032daa582ed59682ffe15bf1e75ab35e03917187e2e6",
+          "chars": 240,
+          "words": 39
+        },
+        {
+          "sha256": "63cbac65220a31242dc95ad16d4d4a2d392c81f2e9a78f7318269c5d50c289d5",
+          "chars": 240,
+          "words": 45
+        },
+        {
+          "sha256": "ce7823ebbcade8dd9876b0500245699e4392977e0785b284cd5210b034b32fee",
+          "chars": 219,
+          "words": 14
+        },
+        {
+          "sha256": "b15eaef2e17d97070863ca7380f4c0ea2ae9e1862dcca996d7837f3f6c2002ca",
+          "chars": 240,
+          "words": 41
+        },
+        {
+          "sha256": "0d1721695f48745c988a4150010008f447227d1a466b73b3da3a59254865c0a2",
+          "chars": 219,
+          "words": 14
+        },
+        {
+          "sha256": "d33175e8594dfd8ca20a1a62bfdcf04c083ae71247883f68baa90da4b8e84eae",
+          "chars": 240,
+          "words": 44
+        },
+        {
+          "sha256": "495ffa3f33f3708b8bb71585dbd4a1cf8ec60bff54661a5363c54a393c7dc978",
+          "chars": 239,
+          "words": 41
+        },
+        {
+          "sha256": "706f42be0fab732556cb0f825a5962d1bc308edd00c184bc62c806f417ac6a9c",
+          "chars": 240,
+          "words": 43
+        }
+      ]
+    },
+    "reviewed_expectations": {
+      "metadata": [
+        "title",
+        "author",
+        "date_published",
+        "lead_image_url"
+      ],
+      "body": [
+        "substantive article paragraphs"
+      ],
+      "media": "lead image URL selector where declared",
+      "noise": [
+        ".c-related-links-wrapper",
+        ".module-related"
+      ]
+    },
+    "status": "repaired",
+    "validation_note": "Real Hermes parser evaluated the obtained public article using the issue40 candidate definitions; metadata and body hashes/counts are recorded without retaining publisher HTML.",
+    "yaml_repairs": [
+      {
+        "field": "author",
+        "selector": "meta[name=\"author\"]",
+        "attribute": "value",
+        "reason": "fresh article exposed a clean author metadata selector; parser comparison passed with fallback regression"
+      }
+    ],
+    "repair_status": "repaired: current .a-content custom root plus publisher-role removals and actual metadata selectors",
+    "article_link_discovery": {
+      "source": "frozen fixture articleURL/og:url hint or site permalink",
+      "filtering": "article/content permalink only; feeds, static assets, fonts, manifests, navigation, privacy, index and listing URLs excluded",
+      "sample_kind": "representative public article"
+    },
+    "fallback_regression": {
+      "fixture": "fixtures/RollingStoneExtractor/RollingStoneExtractor-fallback-selector.html",
+      "new_selectors_exercised": [
+        "meta[name=\"author\"]"
+      ],
+      "expected_metadata": {
+        "author": "Fallback Reporter",
+        "date_published": "2026-09-19"
+      },
+      "expected_body": [
+        "fallback substantive paragraph one",
+        "fallback substantive paragraph two"
+      ],
+      "negative_noise": [
+        "Fallback noise 0",
+        "Fallback noise 1"
+      ],
+      "before": {
+        "actual_parser_result": {
+          "author": "",
+          "content": true,
+          "date": "2026-09-19T12:00:00Z",
+          "title": "Fallback Rolling Stone headline",
+          "word_count": 7
+        },
+        "frozen_only_missing_repaired_fields": true,
+        "definitions": "synthetic before copy with only the frozen selectors"
+      },
+      "after": {
+        "actual_parser_result": {
+          "author": "Fallback Reporter",
+          "content": true,
+          "date": "2026-09-19T12:00:00Z",
+          "title": "Fallback Rolling Stone headline",
+          "word_count": 7
+        },
+        "candidate_conformance": "passed",
+        "definitions": "final issue40 candidate"
+      }
+    },
+    "historical_probes": {
+      "pre_final_review_assertions": {
+        "reviewed_expected": {
+          "headline": "\u2018La La Land\u2019: How a Young Filmmaker Resurrected the Hollywood Musical",
+          "source_metadata": {
+            "source_author_candidates": [
+              "TV & Movies",
+              "By David Fear",
+              "Contact David Fear on X",
+              "View all posts by David Fear",
+              "David Fear \u2018Resident Evil\u2019 Is the Horror Reboot of the Year New Rush Doc Says Proper Farewell to a King \u2014 And a Friend \u2018The Weight\u2019 Isn\u2019t a Perfect Homage to 1970s Tough-Guy Movies. But It\u2019s Close",
+              "December 9, 2016",
+              "Add us as a Google Preferred Source",
+              "David Fear"
+            ],
+            "source_date_candidates": [
+              "2016-12-09T14:50:00+00:00",
+              "2016-12-09 14:50:00.000000-0500",
+              "2026-09-18 19:38:47.000000-0400",
+              "2026-09-18 19:22:51.000000-0400",
+              "2026-09-18 16:50:34.000000-0400",
+              "2026-09-18 16:31:21.000000-0400",
+              "00:00-YY-DD-MM"
+            ],
+            "parser_author": "David Fear David Fear Contact David Fear on X \u2018Resident Evil\u2019 Is the Horror Reboot of the Year New Rush Doc Says Proper Farewell to a King \u2014 And a Friend \u2018The Weight\u2019 Isn\u2019t a Perfect Homage to 1970s Tough-Guy Movies. But It\u2019s Close View all posts by David Fear December 9, 2016",
+            "parser_date_published": "2016-12-09T14:50:00Z",
+            "author_matches_source": true,
+            "date_matches_source": true
+          },
+          "body_assertions": {
+            "source_edges": {
+              "first": {
+                "sha256": "fdc5cd2658b819d0d18673ebfd1d435ac7f006fcb897efbb3939fda288ad3796",
+                "chars": 930,
+                "words": 163
+              },
+              "middle": {
+                "sha256": "8e392faed81394f6691ff09f70f638b950e1f3988a5b32b6e5e7e5c11761450a",
+                "chars": 366,
+                "words": 18
+              },
+              "last": {
+                "sha256": "8f01c78a6cfa069ebbce42b4d9e4539d496c9b488054f82081f76dec3443dc2e",
+                "chars": 133,
+                "words": 23
+              }
+            },
+            "output_presence": {
+              "first": {
+                "source": {
+                  "sha256": "fdc5cd2658b819d0d18673ebfd1d435ac7f006fcb897efbb3939fda288ad3796",
+                  "chars": 930,
+                  "words": 163
+                },
+                "present_in_output": false
+              },
+              "middle": {
+                "source": {
+                  "sha256": "8e392faed81394f6691ff09f70f638b950e1f3988a5b32b6e5e7e5c11761450a",
+                  "chars": 366,
+                  "words": 18
+                },
+                "present_in_output": false
+              },
+              "last": {
+                "source": {
+                  "sha256": "8f01c78a6cfa069ebbce42b4d9e4539d496c9b488054f82081f76dec3443dc2e",
+                  "chars": 133,
+                  "words": 23
+                },
+                "present_in_output": false
+              }
+            },
+            "substantive_output_count": 10
+          },
+          "noise_assertions": [
+            {
+              "selector": ".c-related-links-wrapper",
+              "source_present": false,
+              "output_present": false,
+              "expected_absent": false
+            },
+            {
+              "selector": ".module-related",
+              "source_present": false,
+              "output_present": false,
+              "expected_absent": false
+            }
+          ],
+          "finding": "independent source-markup versus parser-output comparison; publisher body prose retained only as hashes/lengths"
+        },
+        "source_output_comparison": {
+          "source_html_sha256": "205b433f3f33ac49e3c8fbbd09f7179543d837305fcadf648ecac6e245bea091",
+          "source_html_bytes": 575937,
+          "headline": {
+            "source_markup": {
+              "sha256": "68b94e4ecd57fd423efe64d7a87d406dd398f285a9517a1733695073f45f0eb2",
+              "chars": 69,
+              "value": "\u2018La La Land\u2019: How a Young Filmmaker Resurrected the Hollywood Musical"
+            },
+            "parser_output": {
+              "sha256": "3e85c2cce4d5016c085794589fbbbfce1256f45331ca239337c36042dc3cf472",
+              "chars": 69,
+              "value": "'La La Land': How a Young Filmmaker Resurrected the Hollywood Musical"
+            },
+            "output_matches_source": false
+          },
+          "body": {
+            "source_substantive_count": 16,
+            "source_edges": {
+              "first": {
+                "sha256": "fdc5cd2658b819d0d18673ebfd1d435ac7f006fcb897efbb3939fda288ad3796",
+                "chars": 930,
+                "words": 163
+              },
+              "middle": {
+                "sha256": "8e392faed81394f6691ff09f70f638b950e1f3988a5b32b6e5e7e5c11761450a",
+                "chars": 366,
+                "words": 18
+              },
+              "last": {
+                "sha256": "8f01c78a6cfa069ebbce42b4d9e4539d496c9b488054f82081f76dec3443dc2e",
+                "chars": 133,
+                "words": 23
+              }
+            },
+            "output_substantive_count": 10,
+            "output_edges": {
+              "first": {
+                "sha256": "fdc5cd2658b819d0d18673ebfd1d435ac7f006fcb897efbb3939fda288ad3796",
+                "chars": 930,
+                "words": 163
+              },
+              "middle": {
+                "sha256": "5effaad5401abfb11696d7c5d59ee7010a1abb4eab942cff4da72a09ed546b04",
+                "chars": 474,
+                "words": 83
+              },
+              "last": {
+                "sha256": "3bb783c85d123cf3a7271d762ae6e7f99c025428c572f50cd720c8e8b00dab48",
+                "chars": 887,
+                "words": 156
+              }
+            },
+            "source_edge_presence_in_output": {
+              "first": {
+                "source": {
+                  "sha256": "fdc5cd2658b819d0d18673ebfd1d435ac7f006fcb897efbb3939fda288ad3796",
+                  "chars": 930,
+                  "words": 163
+                },
+                "present_in_output": false
+              },
+              "middle": {
+                "source": {
+                  "sha256": "8e392faed81394f6691ff09f70f638b950e1f3988a5b32b6e5e7e5c11761450a",
+                  "chars": 366,
+                  "words": 18
+                },
+                "present_in_output": false
+              },
+              "last": {
+                "source": {
+                  "sha256": "8f01c78a6cfa069ebbce42b4d9e4539d496c9b488054f82081f76dec3443dc2e",
+                  "chars": 133,
+                  "words": 23
+                },
+                "present_in_output": false
+              }
+            }
+          },
+          "noise": {
+            "configured_removals": [
+              {
+                "selector": ".c-related-links-wrapper",
+                "source_present": false,
+                "output_present": false,
+                "expected_absent": false
+              },
+              {
+                "selector": ".module-related",
+                "source_present": false,
+                "output_present": false,
+                "expected_absent": false
+              }
+            ],
+            "generic_clutter_class_count": {
+              "source": 443,
+              "output": 0
+            }
+          },
+          "findings": {
+            "headline_present": true,
+            "substantive_body_present": true,
+            "known_configured_noise_absent": true
+          },
+          "metadata": {
+            "source_author_candidates": [
+              "TV & Movies",
+              "By David Fear",
+              "Contact David Fear on X",
+              "View all posts by David Fear",
+              "David Fear \u2018Resident Evil\u2019 Is the Horror Reboot of the Year New Rush Doc Says Proper Farewell to a King \u2014 And a Friend \u2018The Weight\u2019 Isn\u2019t a Perfect Homage to 1970s Tough-Guy Movies. But It\u2019s Close",
+              "December 9, 2016",
+              "Add us as a Google Preferred Source",
+              "David Fear"
+            ],
+            "source_date_candidates": [
+              "2016-12-09T14:50:00+00:00",
+              "2016-12-09 14:50:00.000000-0500",
+              "2026-09-18 19:38:47.000000-0400",
+              "2026-09-18 19:22:51.000000-0400",
+              "2026-09-18 16:50:34.000000-0400",
+              "2026-09-18 16:31:21.000000-0400",
+              "00:00-YY-DD-MM"
+            ],
+            "parser_author": "David Fear David Fear Contact David Fear on X \u2018Resident Evil\u2019 Is the Horror Reboot of the Year New Rush Doc Says Proper Farewell to a King \u2014 And a Friend \u2018The Weight\u2019 Isn\u2019t a Perfect Homage to 1970s Tough-Guy Movies. But It\u2019s Close View all posts by David Fear December 9, 2016",
+            "parser_date_published": "2016-12-09T14:50:00Z",
+            "author_matches_source": true,
+            "date_matches_source": true
+          }
+        },
+        "parser_evaluation": {
+          "parser": "bin/hermes",
+          "definitions": "bin/issue40-cohortC-candidate/loaded-definitions",
+          "url": "https://www.rollingstone.com/tv-movies/tv-movie-features/la-la-land-how-a-young-filmmaker-resurrected-the-hollywood-musical-125146/",
+          "validation_scope": "real parser evaluation of obtained public article; content retained only as hashes/counts",
+          "exit_code": 0,
+          "stderr": "",
+          "parsed": true,
+          "result": {
+            "url": "https://www.rollingstone.com/tv-movies/tv-movie-features/la-la-land-how-a-young-filmmaker-resurrected-the-hollywood-musical-125146/",
+            "title": "'La La Land': How a Young Filmmaker Resurrected the Hollywood Musical",
+            "author": "David Fear David Fear Contact David Fear on X \u2018Resident Evil\u2019 Is the Horror Reboot of the Year New Rush Doc Says Proper Farewell to a King \u2014 And a Friend \u2018The Weight\u2019 Isn\u2019t a Perfect Homage to 1970s Tough-Guy Movies. But It\u2019s Close View all posts by David Fear December 9, 2016",
+            "date_published": "2016-12-09T14:50:00Z",
+            "lead_image_url": "https://www.rollingstone.com/wp-content/uploads/2018/06/rs-la-la-land-3d3a431a-8329-4539-b953-51e2d61a396c.jpg?w=1500&h=900&crop=1",
+            "word_count": 1416
+          },
+          "content_observation": {
+            "html_sha256": "0293adddbf85e5d85aab5d96127f6445d00bec43197477e602eaff479c097c94",
+            "text_sha256": "d1ae3e49791d2feb87d0002d40a3dfaee210462df19783c398d64345945ca9e5",
+            "html_chars": 9614,
+            "text_chars": 8185,
+            "word_count": 1425
+          },
+          "final_candidate": {
+            "exit_code": 0,
+            "parsed": true,
+            "result": {
+              "title": "'La La Land': How a Young Filmmaker Resurrected the Hollywood Musical",
+              "author": "David Fear",
+              "date_published": "2016-12-09T14:50:00Z",
+              "lead_image_url": "https://www.rollingstone.com/wp-content/uploads/2018/06/rs-la-la-land-3d3a431a-8329-4539-b953-51e2d61a396c.jpg?w=1500&h=900&crop=1"
+            },
+            "content": {
+              "html_sha256": "0293adddbf85e5d85aab5d96127f6445d00bec43197477e602eaff479c097c94",
+              "text_sha256": "d1ae3e49791d2feb87d0002d40a3dfaee210462df19783c398d64345945ca9e5",
+              "html_chars": 9614,
+              "text_chars": 8185,
+              "word_count": 1425
+            },
+            "archive_sha256": "8da04b8731d5ded52d56246712f6ebfa8c1b271cc3341e2548b345749597fc12"
+          }
+        }
+      }
+    },
+    "authoritative_evidence": "source_output_reconciliation_2026_09_19"
+  },
+  "consumer_audit": {
+    "CustomExtractor.Dek": "not consumed by custom path; generic GenericDekExtractor supplies current Dek behavior",
+    "CustomExtractor.Excerpt": "not consumed by custom path; Excerpt is derived from content",
+    "CustomExtractor.Extend": "no current consumer or public Result field; known unused"
+  },
+  "source_output_reconciliation_2026_09_19": {
+    "captured_article_reconciliation": {
+      "capture": {
+        "captured_at": "2026-09-19T15:51:32.618810+00:00",
+        "requested_url": "https://www.rollingstone.com/tv-movies/tv-movie-features/la-la-land-how-a-young-filmmaker-resurrected-the-hollywood-musical-125146/",
+        "final_url": "https://www.rollingstone.com/tv-movies/tv-movie-features/la-la-land-how-a-young-filmmaker-resurrected-the-hollywood-musical-125146/",
+        "status": 200,
+        "content_type": "text/html; charset=UTF-8",
+        "encoding": "UTF-8",
+        "raw_sha256": "d0d1961d200d16a0b36a80a9050d688457358b7ecf0d59791eed55942a9c70ed",
+        "decoded_utf8_sha256": "d0d1961d200d16a0b36a80a9050d688457358b7ecf0d59791eed55942a9c70ed",
+        "raw_bytes": 544052,
+        "decoded_utf8_bytes": 544052
+      },
+      "source": {
+        "editorial_root": ".a-content",
+        "role_exclusions": [
+          ".admz",
+          ".brands-most-popular"
+        ],
+        "paragraph_count": 10,
+        "paragraph_sha256": [
+          "123d459add4724a3f70f36550a1b796c1bcbe9826db2c8201a9feff879a18f45",
+          "990d33559fea0aa5512f2ec7f846c1275e832a3bd5301ef05f9518704feb6653",
+          "bc3de7bd39dcfa96929c96d80f2a0f9898d6da8a222e6b7acc3e5a69eec7db33",
+          "589c096a88168ad88197ae6ad72d544f1c5ea147a676e5b808824229913bf3a6",
+          "7b0c8470fff8ee4edfbe22662319d68748b019fd4fac8601ab676a30d2f38022",
+          "04478fd9b03f90b30d5f54f09a3784bb9f88ed884d31d29cda2088503fa104a8",
+          "cfb9e0ee295b5132c230a2eec9da0cf339b6b16b0caeee1cd401e9fedd2d2bf8",
+          "ef4531fe1f999706efb9af9ab39f630d1800e55029fd3850cbfe25d1c2dc382d",
+          "99d5a669d7635c1370f0219dc97418405044dfe69b898f76c7a6942e9b851eea",
+          "3bb783c85d123cf3a7271d762ae6e7f99c025428c572f50cd720c8e8b00dab48"
+        ],
+        "heading_count": 0,
+        "heading_sha256": [],
+        "inline_image_count": 1,
+        "metadata": {
+          "title": {
+            "selector": "h1.article-title",
+            "sha256": "68b94e4ecd57fd423efe64d7a87d406dd398f285a9517a1733695073f45f0eb2",
+            "length": 69,
+            "present": true
+          },
+          "author": {
+            "selector": "p.author-name",
+            "sha256": "194f69b6ad7ec7b5a1e61643080b9206dbb680ba0a56c3ef3ac5b6c467510a2e",
+            "length": 10,
+            "present": true
+          },
+          "date": {
+            "selector": "meta[property=\"article:published_time\"]",
+            "sha256": "f623969168df60a00ad2dd2dfffd4817f837904be69284c6eb15cc93476e85ca",
+            "length": 25,
+            "present": true
+          },
+          "image": {
+            "selector": "meta[property=\"og:image\"]",
+            "sha256": "3d78275d6147f874cefaa93c8a6dec6c733ffc4d4e421373476b21c994b3dbc1",
+            "length": 130,
+            "present": true
+          }
+        }
+      },
+      "formats": {
+        "html": {
+          "content_sha256": "02778642c8ec44fcccc60d3fd004204b26cb3a5cc82eebfb4bb5ec560e2cd60d",
+          "content_length": 8182,
+          "source_paragraphs_matched": 10,
+          "source_paragraphs_total": 10,
+          "source_paragraph_sha256": [
+            "123d459add4724a3f70f36550a1b796c1bcbe9826db2c8201a9feff879a18f45",
+            "990d33559fea0aa5512f2ec7f846c1275e832a3bd5301ef05f9518704feb6653",
+            "bc3de7bd39dcfa96929c96d80f2a0f9898d6da8a222e6b7acc3e5a69eec7db33",
+            "589c096a88168ad88197ae6ad72d544f1c5ea147a676e5b808824229913bf3a6",
+            "7b0c8470fff8ee4edfbe22662319d68748b019fd4fac8601ab676a30d2f38022",
+            "04478fd9b03f90b30d5f54f09a3784bb9f88ed884d31d29cda2088503fa104a8",
+            "cfb9e0ee295b5132c230a2eec9da0cf339b6b16b0caeee1cd401e9fedd2d2bf8",
+            "ef4531fe1f999706efb9af9ab39f630d1800e55029fd3850cbfe25d1c2dc382d",
+            "99d5a669d7635c1370f0219dc97418405044dfe69b898f76c7a6942e9b851eea",
+            "3bb783c85d123cf3a7271d762ae6e7f99c025428c572f50cd720c8e8b00dab48"
+          ],
+          "source_headings_matched": 0,
+          "source_headings_total": 0,
+          "source_image_count": 1,
+          "rendered_image_count": 1,
+          "metadata": {
+            "title": {
+              "sha256": "68b94e4ecd57fd423efe64d7a87d406dd398f285a9517a1733695073f45f0eb2",
+              "length": 69,
+              "present": true,
+              "matches_source": true
+            },
+            "author": {
+              "sha256": "194f69b6ad7ec7b5a1e61643080b9206dbb680ba0a56c3ef3ac5b6c467510a2e",
+              "length": 10,
+              "present": true,
+              "matches_source": true
+            },
+            "date": {
+              "sha256": "f623969168df60a00ad2dd2dfffd4817f837904be69284c6eb15cc93476e85ca",
+              "length": 25,
+              "present": true,
+              "matches_source": true
+            },
+            "image": {
+              "sha256": "3d78275d6147f874cefaa93c8a6dec6c733ffc4d4e421373476b21c994b3dbc1",
+              "length": 130,
+              "present": true,
+              "matches_source": true
+            }
+          }
+        },
+        "markdown": {
+          "content_sha256": "02778642c8ec44fcccc60d3fd004204b26cb3a5cc82eebfb4bb5ec560e2cd60d",
+          "content_length": 8182,
+          "source_paragraphs_matched": 10,
+          "source_paragraphs_total": 10,
+          "source_paragraph_sha256": [
+            "123d459add4724a3f70f36550a1b796c1bcbe9826db2c8201a9feff879a18f45",
+            "990d33559fea0aa5512f2ec7f846c1275e832a3bd5301ef05f9518704feb6653",
+            "bc3de7bd39dcfa96929c96d80f2a0f9898d6da8a222e6b7acc3e5a69eec7db33",
+            "589c096a88168ad88197ae6ad72d544f1c5ea147a676e5b808824229913bf3a6",
+            "7b0c8470fff8ee4edfbe22662319d68748b019fd4fac8601ab676a30d2f38022",
+            "04478fd9b03f90b30d5f54f09a3784bb9f88ed884d31d29cda2088503fa104a8",
+            "cfb9e0ee295b5132c230a2eec9da0cf339b6b16b0caeee1cd401e9fedd2d2bf8",
+            "ef4531fe1f999706efb9af9ab39f630d1800e55029fd3850cbfe25d1c2dc382d",
+            "99d5a669d7635c1370f0219dc97418405044dfe69b898f76c7a6942e9b851eea",
+            "3bb783c85d123cf3a7271d762ae6e7f99c025428c572f50cd720c8e8b00dab48"
+          ],
+          "source_headings_matched": 0,
+          "source_headings_total": 0,
+          "source_image_count": 1,
+          "rendered_image_count": 1,
+          "metadata": {
+            "title": {
+              "sha256": "68b94e4ecd57fd423efe64d7a87d406dd398f285a9517a1733695073f45f0eb2",
+              "length": 69,
+              "present": true,
+              "matches_source": true
+            },
+            "author": {
+              "sha256": "194f69b6ad7ec7b5a1e61643080b9206dbb680ba0a56c3ef3ac5b6c467510a2e",
+              "length": 10,
+              "present": true,
+              "matches_source": true
+            },
+            "date": {
+              "sha256": "f623969168df60a00ad2dd2dfffd4817f837904be69284c6eb15cc93476e85ca",
+              "length": 25,
+              "present": true,
+              "matches_source": true
+            },
+            "image": {
+              "sha256": "3d78275d6147f874cefaa93c8a6dec6c733ffc4d4e421373476b21c994b3dbc1",
+              "length": 130,
+              "present": true,
+              "matches_source": true
+            }
+          }
+        },
+        "text": {
+          "content_sha256": "02778642c8ec44fcccc60d3fd004204b26cb3a5cc82eebfb4bb5ec560e2cd60d",
+          "content_length": 8182,
+          "source_paragraphs_matched": 10,
+          "source_paragraphs_total": 10,
+          "source_paragraph_sha256": [
+            "123d459add4724a3f70f36550a1b796c1bcbe9826db2c8201a9feff879a18f45",
+            "990d33559fea0aa5512f2ec7f846c1275e832a3bd5301ef05f9518704feb6653",
+            "bc3de7bd39dcfa96929c96d80f2a0f9898d6da8a222e6b7acc3e5a69eec7db33",
+            "589c096a88168ad88197ae6ad72d544f1c5ea147a676e5b808824229913bf3a6",
+            "7b0c8470fff8ee4edfbe22662319d68748b019fd4fac8601ab676a30d2f38022",
+            "04478fd9b03f90b30d5f54f09a3784bb9f88ed884d31d29cda2088503fa104a8",
+            "cfb9e0ee295b5132c230a2eec9da0cf339b6b16b0caeee1cd401e9fedd2d2bf8",
+            "ef4531fe1f999706efb9af9ab39f630d1800e55029fd3850cbfe25d1c2dc382d",
+            "99d5a669d7635c1370f0219dc97418405044dfe69b898f76c7a6942e9b851eea",
+            "3bb783c85d123cf3a7271d762ae6e7f99c025428c572f50cd720c8e8b00dab48"
+          ],
+          "source_headings_matched": 0,
+          "source_headings_total": 0,
+          "source_image_count": 1,
+          "rendered_image_count": 0,
+          "metadata": {
+            "title": {
+              "sha256": "68b94e4ecd57fd423efe64d7a87d406dd398f285a9517a1733695073f45f0eb2",
+              "length": 69,
+              "present": true,
+              "matches_source": true
+            },
+            "author": {
+              "sha256": "194f69b6ad7ec7b5a1e61643080b9206dbb680ba0a56c3ef3ac5b6c467510a2e",
+              "length": 10,
+              "present": true,
+              "matches_source": true
+            },
+            "date": {
+              "sha256": "f623969168df60a00ad2dd2dfffd4817f837904be69284c6eb15cc93476e85ca",
+              "length": 25,
+              "present": true,
+              "matches_source": true
+            },
+            "image": {
+              "sha256": "3d78275d6147f874cefaa93c8a6dec6c733ffc4d4e421373476b21c994b3dbc1",
+              "length": 130,
+              "present": true,
+              "matches_source": true
+            }
+          }
+        }
+      }
+    },
+    "custom_body_no_fallback": {
+      "artifact": "bin/issue40-four-custom-body-proof-v2/current-no-fallback.json",
+      "artifact_sha256": "07c2bc39b20598c18b238874234f1c56b4548ffa0d32cef445b44cb63053389d",
+      "result": {
+        "definitions_configured": true,
+        "fallback": false,
+        "content_type": "html",
+        "extractor_used": "custom:www.rollingstone.com",
+        "content_sha256": "02778642c8ec44fcccc60d3fd004204b26cb3a5cc82eebfb4bb5ec560e2cd60d",
+        "content_length": 8182,
+        "source_paragraphs_total": 10,
+        "source_paragraphs_matched": 10,
+        "source_paragraph_sha256": [
+          "123d459add4724a3f70f36550a1b796c1bcbe9826db2c8201a9feff879a18f45",
+          "990d33559fea0aa5512f2ec7f846c1275e832a3bd5301ef05f9518704feb6653",
+          "bc3de7bd39dcfa96929c96d80f2a0f9898d6da8a222e6b7acc3e5a69eec7db33",
+          "589c096a88168ad88197ae6ad72d544f1c5ea147a676e5b808824229913bf3a6",
+          "7b0c8470fff8ee4edfbe22662319d68748b019fd4fac8601ab676a30d2f38022",
+          "04478fd9b03f90b30d5f54f09a3784bb9f88ed884d31d29cda2088503fa104a8",
+          "cfb9e0ee295b5132c230a2eec9da0cf339b6b16b0caeee1cd401e9fedd2d2bf8",
+          "ef4531fe1f999706efb9af9ab39f630d1800e55029fd3850cbfe25d1c2dc382d",
+          "99d5a669d7635c1370f0219dc97418405044dfe69b898f76c7a6942e9b851eea",
+          "3bb783c85d123cf3a7271d762ae6e7f99c025428c572f50cd720c8e8b00dab48"
+        ]
+      },
+      "definitions_configured": true,
+      "fallback": false,
+      "source_copy": "bin/issue40-rolling-paired-proof-v1-source",
+      "engine_source": "../hermes/bin/full-transition-acceptance-candidate-v1/source"
+    },
+    "disposition": "repaired",
+    "historical_probe_note": "fresh.source_output_comparison remains an unmodified historical edge-only probe. Its false edge flags are not accepted as source-to-output proof.",
+    "paired_legacy_current_repair": {
+      "artifact": "bin/issue40-rolling-paired-proof-v1/paired-result.json",
+      "artifact_sha256": "6040a374832a9d0d56387f3e2065a26032f242c2522951878d2a466918d47cf9",
+      "result": {
+        "definitions_configured": true,
+        "fallback": false,
+        "content_type": "html",
+        "legacy": {
+          "content_empty": true,
+          "content_length": 0,
+          "extractor_used": "custom:www.rollingstone.com",
+          "contains": [
+            false,
+            false
+          ],
+          "excludes": [
+            true,
+            true
+          ]
+        },
+        "current": {
+          "content_empty": false,
+          "content_length": 108,
+          "extractor_used": "custom:www.rollingstone.com",
+          "contains": [
+            true,
+            true
+          ],
+          "excludes": [
+            true,
+            true
+          ]
+        }
+      },
+      "legacy_definition": "../hermes/bin/issue40-cohortC-candidate/loaded-definitions/www.rollingstone.com.yaml",
+      "current_fixture": "fixtures/RollingStoneExtractor/RollingStoneExtractor-current-shape.html",
+      "scope_note": "Legacy/current custom extraction used DefinitionsConfigured=true and Fallback=false. It proves the new root/removals, not generic fallback behavior on the public capture."
+    },
+    "fixture_bound_assertions": {
+      "artifact": "bin/issue40-four-fixture-bound-v2.json",
+      "artifact_sha256": "b27b8023af4add9737913578c959884f023ea9b28049af8a6e9c59e1b6681a14",
+      "passed_case_format_runs": 9,
+      "fallback": "bound probe only; custom-root proof is recorded separately with Fallback=false"
+    },
+    "pinned_engine": {
+      "candidate": "../hermes/bin/full-transition-acceptance-candidate-v1/definition-conformance",
+      "build_id": "fc9a29d2f3dbc140ddc8a72d2fd87e4828362cd25f03a3b9c2a97da8a231588d",
+      "executable_sha256": "353fe469e7789bd0bbb7e6edcde2fe2c1919de4f3afb9334c289c7fb5780782e",
+      "source_sha256": "b27deacf1455712b793b7d37a11f909779c60f88ee8a43703df44f04b1ea648d",
+      "bound_probe": "../hermes/bin/full-transition-acceptance-bound-probe-v1/migration-probe",
+      "bound_probe_sha256": "8ee29a6b877eed208cdb608d041bdc40bdbacba0f57455d4083bb38514aab1e2"
+    }
+  },
+  "status": "repaired"
+}

@@ -1,0 +1,24 @@
+schema: 1
+site: 'www.usmagazine.com'
+hosts: ['www.usmagazine.com']
+metadata:
+  title:
+    - text: 'header h1'
+  author:
+    - text: 'a.author'
+    - text: 'a.article-byline.tracked-offpage'
+  date_published:
+    - attribute: {selector: 'meta[name="article:published_time"]', name: value}
+  lead_image_url:
+    - attribute: {selector: 'meta[name="og:image"]', name: value}
+content:
+  groups:
+    - ['div.article-content']
+  remove:
+    - '.module-related'
+    - '.newsletter-form'
+    - '.news-widget'
+    - '.just-from-us-widget'
+  preserve:
+    - 'blockquote.instagram-media'
+  default_cleaner: true

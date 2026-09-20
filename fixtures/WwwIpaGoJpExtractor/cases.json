@@ -1,0 +1,50 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_ipa_go_jp.go",
+  "cases": [
+    {
+      "file": "current-main-content.html",
+      "seed": "issue37 WwwIpaGoJpExtractor current main content boundary",
+      "url": "https://www.ipa.go.jp/issue37/current-main-content",
+      "title": "Synthetic WwwIpaGoJpExtractor headline",
+      "exactly_once": [
+        "WwwIpaGoJpExtractor primary paragraph.",
+        "WwwIpaGoJpExtractor closing paragraph."
+      ],
+      "exclude": [
+        "IPA_CURRENT_DATE_NOISE",
+        "OUTSIDE_NAV_WwwIpaGoJpExtractor",
+        "OUTSIDE_RELATED_WwwIpaGoJpExtractor"
+      ]
+    },
+    {
+      "file": "WwwIpaGoJpExtractor-missing-optional.html",
+      "seed": "issue37 WwwIpaGoJpExtractor missing optional metadata edge case",
+      "url": "https://www.ipa.go.jp/issue37/missing-optional",
+      "title": "Synthetic WwwIpaGoJpExtractor headline",
+      "exactly_once": [
+        "WwwIpaGoJpExtractor primary paragraph.",
+        "WwwIpaGoJpExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_WwwIpaGoJpExtractor",
+        "OUTSIDE_RELATED_WwwIpaGoJpExtractor"
+      ]
+    },
+    {
+      "file": "WwwIpaGoJpExtractor-synthetic-article.html",
+      "seed": "issue37 WwwIpaGoJpExtractor synthetic article boundary",
+      "url": "https://www.ipa.go.jp/issue37/synthetic-article",
+      "title": "Synthetic WwwIpaGoJpExtractor headline",
+      "exactly_once": [
+        "WwwIpaGoJpExtractor primary paragraph.",
+        "WwwIpaGoJpExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_WwwIpaGoJpExtractor",
+        "OUTSIDE_RELATED_WwwIpaGoJpExtractor"
+      ]
+    }
+  ]
+}

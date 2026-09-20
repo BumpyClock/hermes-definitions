@@ -1,0 +1,100 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_rockpapershotgun_com.go",
+  "cases": [
+    {
+      "file": "WwwRockpapershotgunComExtractor-current-property-meta.html",
+      "seed": "issue37 WwwRockpapershotgunComExtractor current article property/content meta normalization regression",
+      "url": "https://www.rockpapershotgun.com/issue37/current-property-meta",
+      "title": "Synthetic WwwRockpapershotgunComExtractor headline",
+      "exactly_once": [
+        "WwwRockpapershotgunComExtractor primary paragraph.",
+        "WwwRockpapershotgunComExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_WwwRockpapershotgunComExtractor",
+        "OUTSIDE_RELATED_WwwRockpapershotgunComExtractor"
+      ],
+      "author": "Synthetic WwwRockpapershotgunComExtractor author",
+      "date_published": "2024-03-04",
+      "lead_image_url": "https://www.rockpapershotgun.com/assets/WwwRockpapershotgunComExtractor.jpg"
+    },
+    {
+      "file": "rps-current-noise.html",
+      "seed": "issue37 WwwRockpapershotgunComExtractor current article clutter and rich-content boundary",
+      "url": "https://www.rockpapershotgun.com/issue37/current-layout-noise",
+      "title": "Synthetic WwwRockpapershotgunComExtractor headline",
+      "exactly_once": [
+        "WwwRockpapershotgunComExtractor primary paragraph.",
+        "WwwRockpapershotgunComExtractor closing paragraph."
+      ],
+      "contains": [
+        "WwwRockpapershotgunComExtractor retained heading",
+        "WwwRockpapershotgunComExtractor retained list item",
+        "WwwRockpapershotgunComExtractor retained link",
+        "WwwRockpapershotgunComExtractor retained media caption",
+        "WwwRockpapershotgunComExtractor retained table value"
+      ],
+      "exclude": [
+        "RPS_ADVERT_CONTAINER_NOISE",
+        "RPS_LEADERBOARD_CONTAINER_NOISE",
+        "RPS_COMMENTS_LINK_NOISE",
+        "RPS_METADATA_NOISE",
+        "RPS_BUTTON_NOISE",
+        "RPS_COMMENTS_BUBBLE_NOISE",
+        "OUTSIDE_NAV_WwwRockpapershotgunComExtractor",
+        "OUTSIDE_RELATED_WwwRockpapershotgunComExtractor"
+      ],
+      "author": "Synthetic WwwRockpapershotgunComExtractor author",
+      "date_published": "2024-03-04",
+      "lead_image_url": "https://www.rockpapershotgun.com/assets/WwwRockpapershotgunComExtractor.jpg"
+    },
+    {
+      "file": "WwwRockpapershotgunComExtractor-missing-optional.html",
+      "seed": "issue37 WwwRockpapershotgunComExtractor missing optional metadata edge case",
+      "url": "https://www.rockpapershotgun.com/issue37/missing-optional",
+      "title": "Synthetic WwwRockpapershotgunComExtractor headline",
+      "exactly_once": [
+        "WwwRockpapershotgunComExtractor primary paragraph.",
+        "WwwRockpapershotgunComExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_WwwRockpapershotgunComExtractor",
+        "OUTSIDE_RELATED_WwwRockpapershotgunComExtractor"
+      ]
+    },
+    {
+      "file": "WwwRockpapershotgunComExtractor-synthetic-article.html",
+      "seed": "issue37 WwwRockpapershotgunComExtractor synthetic article boundary",
+      "url": "https://www.rockpapershotgun.com/issue37/synthetic-article",
+      "title": "Synthetic WwwRockpapershotgunComExtractor headline",
+      "exactly_once": [
+        "WwwRockpapershotgunComExtractor primary paragraph.",
+        "WwwRockpapershotgunComExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_WwwRockpapershotgunComExtractor",
+        "OUTSIDE_RELATED_WwwRockpapershotgunComExtractor"
+      ],
+      "author": "Synthetic WwwRockpapershotgunComExtractor author",
+      "date_published": "2024-03-04",
+      "lead_image_url": "https://www.rockpapershotgun.com/assets/WwwRockpapershotgunComExtractor.jpg"
+    },
+    {
+      "file": "rps-prepared-meta.html",
+      "seed": "issue37 WwwRockpapershotgunComExtractor prepared metadata image boundary",
+      "url": "https://www.rockpapershotgun.com/issue37/prepared-meta-boundary",
+      "title": "Synthetic WwwRockpapershotgunComExtractor headline",
+      "exactly_once": [
+        "WwwRockpapershotgunComExtractor primary paragraph.",
+        "WwwRockpapershotgunComExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_WwwRockpapershotgunComExtractor",
+        "OUTSIDE_RELATED_WwwRockpapershotgunComExtractor"
+      ],
+      "lead_image_url": "https://www.rockpapershotgun.com/assets/WwwRockpapershotgunComExtractor.jpg"
+    }
+  ]
+}

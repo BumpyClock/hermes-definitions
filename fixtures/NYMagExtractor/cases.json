@@ -1,0 +1,34 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/nymag_com.go",
+  "cases": [
+    {
+      "file": "NYMagExtractor-synthetic.html",
+      "seed": "issue44 NYMagExtractor synthetic DOM/noscript migration regression; original synthetic article content",
+      "url": "https://nymag.com/issue44/nymagextractor-synthetic",
+      "title": "NYMag migrated headline",
+      "author": "Ira NYMag",
+      "exactly_once": [
+        "NYMagExtractor opening article paragraph.",
+        "NYMagExtractor closing article paragraph."
+      ],
+      "exclude": [
+        "Placeholder image",
+        "Advertisement noise",
+        "Related noise",
+        "Footer noise",
+        "Button noise",
+        "Share noise",
+        "Newsletter noise",
+        "Pitch noise",
+        "Description noise",
+        "<noscript"
+      ],
+      "date_published": "2026-09-19",
+      "contains": [
+        "https://nymag.com/assets/recovered.jpg"
+      ]
+    }
+  ]
+}

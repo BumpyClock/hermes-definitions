@@ -1,0 +1,17 @@
+schema: 1
+site: 'www.chicagotribune.com'
+hosts: ['www.chicagotribune.com']
+metadata:
+  title:
+    - attribute: {selector: 'meta[name="og:title"]', name: value}
+  author:
+    - text: 'div.article_byline span:first-of-type'
+    - text: '.author-name'
+  date_published:
+    - text: 'time'
+  lead_image_url:
+    - attribute: {selector: 'meta[name="og:image"]', name: value}
+content:
+  groups:
+    - ['article']
+  default_cleaner: true

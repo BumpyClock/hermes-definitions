@@ -1,0 +1,16 @@
+schema: 1
+site: 'www.fastcompany.com'
+hosts: ['www.fastcompany.com']
+metadata:
+  title:
+    - text: 'h1'
+  author:
+    - attribute: {selector: 'meta[name="author"]', name: value}
+  date_published:
+    - attribute: {selector: 'meta[name="article:published_time"]', name: value}
+  lead_image_url:
+    - attribute: {selector: 'meta[name="og:image"]', name: value}
+content:
+  groups:
+    - ['.post__article']
+  default_cleaner: true

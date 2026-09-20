@@ -1,0 +1,25 @@
+schema: 1
+site: theverge
+hosts: [theverge.com]
+metadata:
+  title: [{text: h1}]
+  author:
+    - attribute: {selector: 'meta[name="author"]', name: value}
+  date_published:
+    - attribute: {selector: 'meta[name="article:published_time"]', name: value}
+  lead_image_url:
+    - attribute: {selector: 'meta[name="og:image"]', name: value}
+content:
+  groups:
+    - [.duet--article--article-body-component]
+    - [.c-entry-hero, .c-entry-intro, .c-entry-content]
+  transforms:
+    - target: descendants
+      selector: noscript
+      noscript.recover:
+        source: {self: true}
+        target: {self: true}
+        position: replace
+  remove: [.c-related-list, button, '[class*="follow"]']
+  preserve: [.c-entry-hero, .duet--article--article-body-component]
+  default_cleaner: true

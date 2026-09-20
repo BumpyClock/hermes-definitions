@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "site": "www.ladbible.com",
+  "hosts": [
+    "www.ladbible.com"
+  ],
+  "metadata": {
+    "title": [
+      {
+        "text": "h1"
+      }
+    ],
+    "author": [
+      {
+        "text": "[class*=Byline]"
+      }
+    ],
+    "date_published": [
+      {
+        "text": "time"
+      }
+    ],
+    "lead_image_url": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"og:image\"]",
+          "name": "value"
+        }
+      }
+    ]
+  },
+  "content": {
+    "groups": [
+      [
+        "[class*=ArticleContainer]"
+      ]
+    ],
+    "remove": [
+      "time",
+      "source",
+      "a[href^=\"https://www.ladbible.com/\"]",
+      "picture",
+      "[class*=StyledCardBlock]"
+    ]
+  }
+}

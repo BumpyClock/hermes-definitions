@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "site": "pastebin.com",
+  "hosts": [
+    "pastebin.com"
+  ],
+  "metadata": {
+    "title": [
+      {
+        "text": "h1"
+      }
+    ],
+    "author": [
+      {
+        "text": ".username"
+      },
+      {
+        "text": ".paste_box_line2 .t_us + a"
+      }
+    ],
+    "date_published": [
+      {
+        "text": ".date"
+      },
+      {
+        "text": ".paste_box_line2 .t_da + span"
+      }
+    ],
+    "lead_image_url": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"og:image\"]",
+          "name": "value"
+        }
+      }
+    ]
+  },
+  "content": {
+    "groups": [
+      [
+        ".source"
+      ],
+      [
+        "#selectable .text"
+      ]
+    ],
+    "transforms": [
+      {
+        "target": "descendants",
+        "selector": "li",
+        "element.rename": {
+          "tag": "p"
+        }
+      },
+      {
+        "target": "descendants",
+        "selector": "ol",
+        "element.rename": {
+          "tag": "div"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "site": "techlog.iij.ad.jp",
+  "hosts": [
+    "techlog.iij.ad.jp"
+  ],
+  "metadata": {
+    "title": [
+      {
+        "text": "h1.entry-title"
+      }
+    ],
+    "author": [
+      {
+        "text": "a[rel=\"author\"]"
+      }
+    ],
+    "date_published": [
+      {
+        "attribute": {
+          "selector": "time.entry-date",
+          "name": "datetime"
+        }
+      }
+    ],
+    "lead_image_url": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"og:image\"]",
+          "name": "value"
+        }
+      }
+    ]
+  },
+  "content": {
+    "groups": [
+      [
+        "div.entry-content"
+      ]
+    ],
+    "remove": [
+      ".wp_social_bookmarking_light"
+    ],
+    "default_cleaner": false
+  }
+}

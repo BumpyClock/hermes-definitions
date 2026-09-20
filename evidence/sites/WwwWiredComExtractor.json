@@ -1,0 +1,375 @@
+{
+  "id": "WwwWiredComExtractor",
+  "cohort": "selector-string-2",
+  "definition": "definitions/www.wired.com.yaml",
+  "cases": [
+    "fixtures/WwwWiredComExtractor/positive.html",
+    "fixtures/WwwWiredComExtractor/missing-metadata.html"
+  ],
+  "sourcepin": {
+    "inventory_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+    "source_file": "internal/extractors/custom/www_wired_com.go",
+    "source_sha256": "b8dffbec820495476a5f5c85d59a6f69062792351e26b96347a6829db5b1fbdd"
+  },
+  "freshattempts": [
+    {
+      "source_url": "https://www.wired.com/2016/09/ode-rosetta-spacecraft-going-die-comet/",
+      "attempted_at": "2026-09-19",
+      "http_status": 200,
+      "final_url": "https://www.wired.com/2016/09/ode-rosetta-spacecraft-going-die-comet/",
+      "bytes": 1387356,
+      "html_sha256": "df04016ebc55cb6398a2a3567e4d2bf0c849b4aac90bd6db22d4b7ffe139f9bb",
+      "response_body_retained": false,
+      "title_seen": "The Rosetta Spacecraft Ends Its Mission as It Flings Itself Into a Comet | WIRED"
+    }
+  ],
+  "status": "fresh-capture-only",
+  "actualoutcome": {
+    "review": "Fresh article HTML was reviewed in memory for title, substantive body, media/noise signals and the listed selector anchors; upstream HTML was not retained and this is not a production compatibility claim.",
+    "selector_signals": [
+      "article.article.main-content",
+      "h1[data-testId=\"ContentHeaderHed\"]",
+      "meta[name=\"article:published_time\"]"
+    ],
+    "title_seen": "The Rosetta Spacecraft Ends Its Mission as It Flings Itself Into a Comet | WIRED",
+    "parser_evaluation": {
+      "entrypoint": "ParseHTML",
+      "formats": {
+        "html": {
+          "author_present": true,
+          "content_bytes": 10186,
+          "date_present": true,
+          "lead_image_present": true,
+          "nonempty": true,
+          "paragraphs": {
+            "count": 14,
+            "first": {
+              "sha256": "ddde771428c7590431cf04eea34f329abbeac1f1dd574686d3db20c80500dd19",
+              "length": 514,
+              "present": true
+            },
+            "middle": {
+              "sha256": "86d970980c26e36fd1209c67d1ecd6139bc68242f8fd820901436d219bb52f41",
+              "length": 367,
+              "present": true
+            },
+            "last": {
+              "sha256": "ba28621ae35abf3760984373b47cc37dd39be257faa8c47b06fa9cd96147062f",
+              "length": 353,
+              "present": true
+            },
+            "parser_matches": {
+              "first": true,
+              "last": true,
+              "middle": true
+            },
+            "parser_contains": {
+              "first": true,
+              "last": true,
+              "middle": true
+            }
+          },
+          "title": "An Ode to the Rosetta Spacecraft as It Flings Itself Into a Comet",
+          "word_count": 977
+        },
+        "markdown": {
+          "author_present": true,
+          "content_bytes": 6601,
+          "date_present": true,
+          "lead_image_present": true,
+          "nonempty": true,
+          "paragraphs": {
+            "count": 0,
+            "first": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "middle": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "last": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "parser_matches": {},
+            "parser_contains": {}
+          },
+          "title": "An Ode to the Rosetta Spacecraft as It Flings Itself Into a Comet",
+          "word_count": 996
+        },
+        "text": {
+          "author_present": true,
+          "content_bytes": 6120,
+          "date_present": true,
+          "lead_image_present": true,
+          "nonempty": true,
+          "paragraphs": {
+            "count": 0,
+            "first": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "middle": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "last": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "parser_matches": {},
+            "parser_contains": {}
+          },
+          "title": "An Ode to the Rosetta Spacecraft as It Flings Itself Into a Comet",
+          "word_count": 977
+        }
+      },
+      "substantive_body_observed": true,
+      "upstream_body_retained": false
+    },
+    "noise_review": {
+      ".alert-message": {
+        "absence_proven": false,
+        "parser_html_matches": 0,
+        "source_matches": 0,
+        "source_observed": false
+      },
+      ".visually-hidden": {
+        "absence_proven": false,
+        "parser_html_matches": 0,
+        "source_matches": 0,
+        "source_observed": false
+      },
+      "figcaption img.photo": {
+        "absence_proven": false,
+        "parser_html_matches": 0,
+        "source_matches": 0,
+        "source_observed": false
+      }
+    },
+    "paragraph_retention": {
+      "first_middle_last": {
+        "first": true,
+        "last": true,
+        "middle": true
+      },
+      "source_paragraph_count": 14,
+      "evidence": "SHA-256/length/presence flags only; no paragraph quotations retained."
+    }
+  },
+  "known_changes": [
+    "Typed schema migration of effective selectors, ordered content groups, removals and default-cleaner state."
+  ],
+  "droppedsettings": [
+    "allowMultiple",
+    "format",
+    "timezone",
+    "Extend",
+    "NextPageURL",
+    "unsupported Dek/Excerpt outputs"
+  ],
+  "testedengine": {
+    "build_id": "f727851a7ca4123d73ce939f2830f2d9b35f8a8cc2293a94b6547b4b8d4f03b2",
+    "source_revision": "d1db16178411f5a7f3b508047e37a2a216acb709",
+    "executable_sha256": "9245d570c9396867228f4e68e5f54c6e3e58610f947fa2027b683c40ada6d91c",
+    "parser_eval": "Hermes ParseHTML via current worktree LoadDefinitions; three output formats, no network during parser evaluation."
+  },
+  "bundledigests": {
+    "base_revision": "8a2c997db78011cd41be6cae0fe4334b5a6f4119",
+    "manifest_sha256": "d71e87b9d9aa381e96867e22a43a51051a3d59c5fe80cf11d95e20993627af0c",
+    "archive_sha256": "5a0734a0db330b81ff8dfb26dc1696364447ef30e5502aaf384b96ada98e6869",
+    "version": "cohort-b-38"
+  },
+  "canonical_domain": "www.wired.com",
+  "hosts": [
+    "www.wired.com"
+  ],
+  "declared_aliases": [],
+  "alias_semantics": "Exact source-declared hosts with engine exact/www normalization; no aliases beyond frozen configuration.",
+  "source_vs_parser": {
+    "expected_source": {
+      "metadata": {
+        "author": {
+          "source": "Emma Grey Ellis",
+          "actual": "Emma Grey Ellis",
+          "match": true,
+          "present": true
+        },
+        "date": {
+          "source": "2016-09-30T11:00:12.000Z",
+          "actual": "2016-09-30",
+          "match": true,
+          "present": true
+        },
+        "lead_image_url": {
+          "source": "https://media.wired.com/photos/5926b676af95806129f50602/191:100/w_1280,c_limit/Rosetta_impact-1.jpg",
+          "actual": "https://media.wired.com/photos/5926b676af95806129f50602/191:100/w_1280,c_limit/Rosetta_impact-1.jpg",
+          "match": true,
+          "present": true
+        },
+        "title": {
+          "source": "An Ode to the Rosetta Spacecraft as It Flings Itself Into a Comet",
+          "actual": "An Ode to the Rosetta Spacecraft as It Flings Itself Into a Comet",
+          "match": true,
+          "present": true
+        }
+      },
+      "paragraphs": {
+        "count": 14,
+        "first": {
+          "sha256": "ddde771428c7590431cf04eea34f329abbeac1f1dd574686d3db20c80500dd19",
+          "length": 514,
+          "present": true
+        },
+        "middle": {
+          "sha256": "86d970980c26e36fd1209c67d1ecd6139bc68242f8fd820901436d219bb52f41",
+          "length": 367,
+          "present": true
+        },
+        "last": {
+          "sha256": "ba28621ae35abf3760984373b47cc37dd39be257faa8c47b06fa9cd96147062f",
+          "length": 353,
+          "present": true
+        },
+        "parser_matches": {},
+        "parser_contains": {}
+      },
+      "root": "article.article.main-content"
+    },
+    "actual_parser": {
+      "html": {
+        "author_present": true,
+        "content_bytes": 10186,
+        "date_present": true,
+        "lead_image_present": true,
+        "nonempty": true,
+        "paragraphs": {
+          "count": 14,
+          "first": {
+            "sha256": "ddde771428c7590431cf04eea34f329abbeac1f1dd574686d3db20c80500dd19",
+            "length": 514,
+            "present": true
+          },
+          "middle": {
+            "sha256": "86d970980c26e36fd1209c67d1ecd6139bc68242f8fd820901436d219bb52f41",
+            "length": 367,
+            "present": true
+          },
+          "last": {
+            "sha256": "ba28621ae35abf3760984373b47cc37dd39be257faa8c47b06fa9cd96147062f",
+            "length": 353,
+            "present": true
+          },
+          "parser_matches": {
+            "first": true,
+            "last": true,
+            "middle": true
+          },
+          "parser_contains": {
+            "first": true,
+            "last": true,
+            "middle": true
+          }
+        },
+        "title": "An Ode to the Rosetta Spacecraft as It Flings Itself Into a Comet",
+        "word_count": 977
+      },
+      "markdown": {
+        "author_present": true,
+        "content_bytes": 6601,
+        "date_present": true,
+        "lead_image_present": true,
+        "nonempty": true,
+        "paragraphs": {
+          "count": 0,
+          "first": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "middle": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "last": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "parser_matches": {},
+          "parser_contains": {}
+        },
+        "title": "An Ode to the Rosetta Spacecraft as It Flings Itself Into a Comet",
+        "word_count": 996
+      },
+      "text": {
+        "author_present": true,
+        "content_bytes": 6120,
+        "date_present": true,
+        "lead_image_present": true,
+        "nonempty": true,
+        "paragraphs": {
+          "count": 0,
+          "first": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "middle": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "last": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "parser_matches": {},
+          "parser_contains": {}
+        },
+        "title": "An Ode to the Rosetta Spacecraft as It Flings Itself Into a Comet",
+        "word_count": 977
+      }
+    },
+    "actual_clutter_absence": {
+      ".alert-message": {
+        "absence_proven": false,
+        "parser_html_matches": 0,
+        "source_matches": 0,
+        "source_observed": false
+      },
+      ".visually-hidden": {
+        "absence_proven": false,
+        "parser_html_matches": 0,
+        "source_matches": 0,
+        "source_observed": false
+      },
+      "figcaption img.photo": {
+        "absence_proven": false,
+        "parser_html_matches": 0,
+        "source_matches": 0,
+        "source_observed": false
+      }
+    },
+    "retained_prose": false
+  },
+  "droppedsettings_evidence": {
+    "source": "inventory/settings-audit.md",
+    "facts": {
+      "AllowMultiple": "No active true values; customFieldValue/custom field extraction takes the first result.",
+      "Format/Timezone": "No member reads; configured hints are ineffective and fixed date parsing remains the consumer.",
+      "Extend": "No consumer; public Result has no extension map.",
+      "NextPageURL": "No active configuration/traversal consumer and no public pagination field.",
+      "Dek/Excerpt": "Not read by tryCustomExtractor as site-specific outputs; generic fallback/result-derived behavior is separate."
+    }
+  }
+}

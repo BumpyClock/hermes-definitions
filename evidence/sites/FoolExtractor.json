@@ -1,0 +1,205 @@
+{
+  "id": "FoolExtractor",
+  "cohort": "dom-noscript-44",
+  "definition": "definitions/www.fool.com.yaml",
+  "cases": [
+    "fixtures/FoolExtractor/FoolExtractor-synthetic.html"
+  ],
+  "sourcepin": {
+    "inventory_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+    "source_file": "internal/extractors/custom/www_fool_com.go",
+    "source_sha256": "b6dc327a908f8661a63994545545cffccfead073fcd91c4da5c1b15fb18e788e"
+  },
+  "freshattempts": [
+    {
+      "source_url": "https://www.fool.com/investing/2017/01/09/why-amazon-microsoft-and-activision-blizzard-are-b.aspx",
+      "attempted_at": "2026-09-19",
+      "discovery": "Retained fixture canonical article URL; one bounded direct public request, no crawl.",
+      "response_body_retained": false,
+      "probe": {
+        "executable_sha256": "09386c379f2dac6d3d68f3827a22f2da330077fdd576859831274ae4901fc717",
+        "base_candidate_build_id": "a8c7ade4b6a6fd23a34e9c7a8f7592521fe45bc6c63fb30e4dc3c97f6c0c40e7",
+        "host_binding": "only the actual source hostname was mapped in memory; HTTP is denied by the probe"
+      },
+      "http_status": 200,
+      "final_url": "https://www.fool.com/investing/2017/01/09/why-amazon-microsoft-and-activision-blizzard-are-b.aspx",
+      "bytes": 338991,
+      "html_sha256": "1db5d399108d9bdbe2633290dffcbe7ea57dfbd2fc59399ced2fbc7a1ec3db31",
+      "independent_expected": {
+        "title": "Why Amazon and Activision Blizzard Are Betting on eSports As Gaming's Next Big Thing | The Motley Fool Previous ticker arrow Arrow up Arrow down Arrow up Arrow up Arrow down Arrow down Arrow up Arrow up Arrow down Arrow down Arrow up Arrow down Next ticker arrow",
+        "meta": {
+          "author": "Keith Noonan",
+          "article:published_time": "2017-01-09T15:05:00Z",
+          "og:title": "Why Amazon and Activision Blizzard Are Betting on eSports As Gaming's Next Big Thing | The Motley Fool",
+          "og:image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F420446%2Fgettyimages-502549392-1.jpg&w=1200&op=resize"
+        },
+        "paragraph_normalization": "Source text and every rendered format use HTML entity decoding, Unicode NFKC, typography folding, and whitespace collapse. HTML is parsed by paragraph; Markdown is rendered with Goldmark 1.7.1 and parsed as visible text; text is normalized directly.",
+        "paragraph_sha256": [
+          "da29934ef5b917696ac8d97224dc685b67bd3a4ed3a91b96c20ac721ec01548b",
+          "8d5c92975722562a8db67666d33b9fedf983640cd1d12536e24dd1fff546c49d",
+          "661dcc48b451f78ac84de6e83767f53587543ed9fb46eeefb16b0022a3e19680"
+        ]
+      },
+      "yaml_parser": {
+        "entrypoint": "migration-probe ParseHTML with caller-supplied capture, actual source URL, and per-host in-memory DNS",
+        "formats": {
+          "html": {
+            "exit_code": 0,
+            "title": "Why Amazon and Activision Blizzard Are Betting on eSports As Gaming's Next Big Thing",
+            "author": "Keith Noonan",
+            "date_published": "2017-01-09T15:05:00Z",
+            "lead_image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F420446%2Fgettyimages-502549392-1.jpg&w=1200&op=resize",
+            "content_sha256": "d73bae2f853551533d191d6c306350808f6acfccea1da6c57615a849f326cdae",
+            "paragraph_sha256_match": [
+              true,
+              true,
+              true
+            ],
+            "clutter_markers_absent": true
+          },
+          "markdown": {
+            "exit_code": 0,
+            "title": "Why Amazon and Activision Blizzard Are Betting on eSports As Gaming's Next Big Thing",
+            "author": "Keith Noonan",
+            "date_published": "2017-01-09T15:05:00Z",
+            "lead_image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F420446%2Fgettyimages-502549392-1.jpg&w=1200&op=resize",
+            "content_sha256": "afb6199cff9a1412ff09edec98c3afadc813a27b43feeef4b290461ef32ba33e",
+            "paragraph_sha256_match": [
+              false,
+              true,
+              true
+            ],
+            "clutter_markers_absent": true
+          },
+          "text": {
+            "exit_code": 0,
+            "title": "Why Amazon and Activision Blizzard Are Betting on eSports As Gaming's Next Big Thing",
+            "author": "Keith Noonan",
+            "date_published": "2017-01-09T15:05:00Z",
+            "lead_image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F420446%2Fgettyimages-502549392-1.jpg&w=1200&op=resize",
+            "content_sha256": "e7a44348bc82592c40b69101d0efb558a8d17fd3248a6198efb3f829d8b84185",
+            "paragraph_sha256_match": [
+              true,
+              true,
+              true
+            ],
+            "clutter_markers_absent": true
+          }
+        },
+        "comparison": "Presence, never paragraph index: each source first/middle/last article paragraph must occur in the corresponding parsed rendered output.",
+        "decoded_input": "The probe received the strict decoded UTF-8 capture. No replacement decoding is used.",
+        "corefinal_formats": {
+          "html": [
+            true,
+            true,
+            true
+          ],
+          "markdown": [
+            false,
+            true,
+            true
+          ],
+          "text": [
+            true,
+            true,
+            true
+          ]
+        },
+        "corefinal_semantic_formats": {
+          "html": [
+            true,
+            true,
+            true
+          ],
+          "markdown": [
+            true,
+            true,
+            true
+          ],
+          "text": [
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "capture_encoding": {
+        "declared_encoding": "utf-8",
+        "raw_sha256": "d25e5deee2a6e24c196145db8c60cfce907eba06bbae2e8eb2736c227b39df28",
+        "decoded_input_sha256": "d25e5deee2a6e24c196145db8c60cfce907eba06bbae2e8eb2736c227b39df28",
+        "transcoded": false
+      },
+      "coherent_capture_manifest": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/files/issue44-corefinal-coherent-repro/repro-manifest.json"
+    }
+  ],
+  "status": "fresh-validated",
+  "actualoutcome": {
+    "review": "Independent coherent-capture review confirmed all three semantic body hashes exactly once in rendered HTML, Goldmark-rendered Markdown, and text. No production YAML change was required.",
+    "parser_evaluation": {
+      "entrypoint": "ParseHTML",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "fixture_backed": true,
+      "network": false
+    },
+    "repairs": [
+      "Typed DOM transform retains source nodes and removes only the declared structural noise."
+    ],
+    "semantic_body_proof": {
+      "manifest": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/files/issue44-corefinal-coherent-repro/repro-manifest.json",
+      "source_group_selector": ".article-body",
+      "source_root_count": 3,
+      "source_paragraph_count": 12,
+      "normalizer": "scripts/migration/text_evidence.py::normalized_fragment_text",
+      "node_exclusions": [
+        "source",
+        "script",
+        "style",
+        "template"
+      ],
+      "normalization": "inline adjacency preserved; block and break separators inserted; NFKC plus whitespace collapse",
+      "rendered_format_matches": {
+        "html": [
+          true,
+          true,
+          true
+        ],
+        "markdown": [
+          true,
+          true,
+          true
+        ],
+        "text": [
+          true,
+          true,
+          true
+        ]
+      },
+      "cause_of_previous_mismatch": "The earlier oracle counted non-visible source/style/script/template text rather than only the selected visible article body."
+    }
+  },
+  "known_changes": [
+    "Migrated effective scalar metadata and content selectors into schema-1 YAML.",
+    "Meta property/name lookups use the schema metadata attribute name/value form; legacy Attribute=content was normalized from actual DOM attribute access."
+  ],
+  "droppedsettings": [
+    "Format, timezone, AllowMultiple, Dek, Excerpt, Extend and NextPageURL have no applicable public schema-1 consumer; see inventory/settings-audit.md."
+  ],
+  "declared_aliases": [],
+  "canonical_domain": "www.fool.com",
+  "hosts": [
+    "www.fool.com"
+  ],
+  "testedengine": {
+    "probe": {
+      "path": "/Users/adityasharma/Projects/hermes/bin/full-transition-rich35-probe/migration-probe",
+      "executable_sha256": "09386c379f2dac6d3d68f3827a22f2da330077fdd576859831274ae4901fc717",
+      "base_candidate_build_id": "a8c7ade4b6a6fd23a34e9c7a8f7592521fe45bc6c63fb30e4dc3c97f6c0c40e7",
+      "purpose": "caller-supplied public HTML only; actual hostname mapped in memory; HTTP denied"
+    },
+    "parser_eval": "migration-probe executed ParseHTML against caller-supplied capture and actual source URL."
+  }
+}

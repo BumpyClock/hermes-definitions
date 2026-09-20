@@ -1,0 +1,15 @@
+schema: 1
+site: news.mynavi.jp
+hosts: [news.mynavi.jp]
+metadata:
+  title: [{attribute: {selector: 'meta[name="og:title"]', name: value}}]
+  author: [{text: 'a.articleHeader_name'}, {text: 'main div.article-author a.article-author__name'}]
+  date_published: [{attribute: {selector: 'meta[name="article:published_time"]', name: value}}]
+  lead_image_url: [{attribute: {selector: 'meta[name="og:image"]', name: value}}]
+content:
+  groups: [['div.article-body'], ['main article div']]
+  default_cleaner: true
+  transforms:
+    - target: descendants
+      selector: 'img[data-original]:not([data-original=""])'
+      attribute.copy: {from: data-original, to: src, required: false}

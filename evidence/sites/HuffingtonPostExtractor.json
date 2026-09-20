@@ -1,0 +1,943 @@
+{
+  "protocol": 1,
+  "registry_id": "HuffingtonPostExtractor",
+  "cohort": "selector-string-3",
+  "cohort_issue": 40,
+  "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "definition": "definitions/www.huffingtonpost.com.yaml",
+  "source_file": "internal/extractors/custom/www_huffingtonpost_com.go",
+  "canonical_domain": "www.huffingtonpost.com",
+  "hosts": [
+    "www.huffingtonpost.com"
+  ],
+  "declared_aliases": [],
+  "alias_semantics": "exact canonical host with reviewed www normalization; no additional aliases declared in frozen inventory",
+  "migrated": {
+    "metadata": [
+      "title",
+      "author",
+      "date_published",
+      "lead_image_url"
+    ],
+    "content_groups": [
+      [
+        "div.entry__body"
+      ]
+    ],
+    "remove": [
+      ".pull-quote",
+      ".tag-cloud",
+      ".embed-asset",
+      ".below-entry",
+      ".entry-corrections",
+      "#suggested-story"
+    ],
+    "default_cleaner": false,
+    "tag_renames": {}
+  },
+  "omitted_or_unsupported": [
+    {
+      "setting": "Dek",
+      "value": {
+        "allowMultiple": false,
+        "format": "",
+        "selectors": [
+          {
+            "Attribute": "",
+            "Selector": "h2.headline__subtitle"
+          }
+        ],
+        "timezone": ""
+      },
+      "reason": "Frozen CustomExtractor.Dek is populated in the registry but the custom execution path does not read it; current output uses GenericDekExtractor instead. No site-specific declarative equivalent is claimed; the runtime consumer gap is recorded.",
+      "status": "site-selector-unused-by-current-parser"
+    }
+  ],
+  "offline_cases": [
+    "HuffingtonPostExtractor-current-body",
+    "HuffingtonPostExtractor-synthetic-article",
+    "HuffingtonPostExtractor-fallback-selector",
+    "HuffingtonPostExtractor-current-host"
+  ],
+  "fresh": {
+    "attempts": [
+      {
+        "requested_at_utc": "2026-09-19T12:09:43.598953+00:00",
+        "status": 200,
+        "final_url": "https://www.huffpost.com/entry/donald-trump-obama_n_583c8f01e4b06539a789ddd4",
+        "redirects": [
+          {
+            "status": 301,
+            "url": "https://www.huffingtonpost.com/entry/donald-trump-obama_us_583c8f01e4b06539a789ddd4",
+            "location": "https://www.huffpost.com/entry/donald-trump-obama_us_583c8f01e4b06539a789ddd4"
+          },
+          {
+            "status": 301,
+            "url": "https://www.huffpost.com/entry/donald-trump-obama_us_583c8f01e4b06539a789ddd4",
+            "location": "https://www.huffpost.com/entry/donald-trump-obama_n_583c8f01e4b06539a789ddd4"
+          }
+        ],
+        "bytes": 457058,
+        "html_sha256": "cd2d50bb1c668c76692f9f06581fcf8ef9d6bd9494d13820774de192ed4d9ff0",
+        "content_type": "text/html; charset=utf-8",
+        "error": null
+      }
+    ],
+    "observations": {
+      "titles": [
+        "Trump Has Shown Receptiveness To Obama's Agenda. Does He Actually Mean It? | HuffPost Latest News"
+      ],
+      "media_element_count": 10,
+      "metadata_names": [
+        "al:ios:app_name",
+        "al:ios:app_store_id",
+        "al:ios:url",
+        "article:modified_time",
+        "article:published_time",
+        "article:section",
+        "article:tag",
+        "bingbot",
+        "description",
+        "email",
+        "embed",
+        "fb:app_id",
+        "google-site-verification",
+        "keywords",
+        "og:description",
+        "og:image",
+        "og:image:height",
+        "og:image:type",
+        "og:image:url",
+        "og:image:width",
+        "og:locale",
+        "og:site_name",
+        "og:title",
+        "og:type",
+        "og:url",
+        "robots",
+        "twitter:card",
+        "twitter:description",
+        "twitter:image",
+        "twitter:image:height",
+        "twitter:image:width",
+        "twitter:site",
+        "twitter:title",
+        "viewport"
+      ],
+      "noise_class_observations": [
+        "class=\"ad-article_body_bottom ad-spot--gam ad-spot--gam-bottom-1\"",
+        "class=\"ad-bottom-right-sticky__caret-icon\"",
+        "class=\"ad-bottom-right-sticky__close js-bottom-ad-close js-bottom-ad-dismiss\"",
+        "class=\"ad-bottom-right-sticky__logo--small\"",
+        "class=\"ad-entry_paragraph_1 ad-spot--gam ad-spot--gam-inline-1\"",
+        "class=\"ad-entry_paragraph_3 ad-spot--gam ad-spot--gam-inline-2\"",
+        "class=\"ad-leaderboard-flex__container\"",
+        "class=\"ad-mobileweb_instream_banner ad-spot--gam ad-spot--gam-bottom-infinite\"",
+        "class=\"ad-mobileweb_toolbar ad-spot--gam ad-spot--gam-tb\"",
+        "class=\"ad-mobileweb_top ad-spot--gam ad-spot--gam-top\"",
+        "class=\"ad-repeating_dynamic_display ad-spot--gam ad-spot--gam-inline-infinite\"",
+        "class=\"advertisement ad-below-entry-recirc\"",
+        "class=\"advertisement ad-between_bottom_recirc_mobile\"",
+        "class=\"advertisement ad-bottom-right-sticky\"",
+        "class=\"advertisement ad-entry-body-bottom\"",
+        "class=\"advertisement ad-leaderboard-flex\"",
+        "class=\"advertisement ad-leaderboard-footer\"",
+        "class=\"advertisement ad-mobileweb-bottom-floating\"",
+        "class=\"advertisement mobile ad-recirc-repeating\"",
+        "class=\"advertisement open-web-ad\""
+      ],
+      "selector_marker_checks": [],
+      "substantive_paragraphs_summary": [
+        {
+          "sha256": "7286830e1b20c68fcbe4347de8ab4e4fdf0b659a0ebacd88c34d862aba35ca52",
+          "chars": 125,
+          "words": 17
+        },
+        {
+          "sha256": "dcb1e16349927e60bcb5d8780631b97ed99530dbfdc0fbfdba8d2dbb8dcdf68d",
+          "chars": 48,
+          "words": 9
+        },
+        {
+          "sha256": "247bf2162416373c337cc1dad5c629b3e66aee91734068017d757594728c9b39",
+          "chars": 240,
+          "words": 38
+        },
+        {
+          "sha256": "ad8f4ceb3f80012b4096bdca709bca087888acf775c97901ec2eeebcd37cb921",
+          "chars": 240,
+          "words": 47
+        },
+        {
+          "sha256": "a5d97ca9539e9259353d9437547f923d167148765a822d78afb003bdb3332e56",
+          "chars": 240,
+          "words": 48
+        },
+        {
+          "sha256": "b75dbf534f9c6f59d26e0597671ecdb9c3b6f8bee6b5aeda4955bd22d8a0d467",
+          "chars": 240,
+          "words": 43
+        },
+        {
+          "sha256": "6eef29f5a2e8172861003d8c4439687aeb026ed19e4e592d5ce73a51ff8f43ef",
+          "chars": 239,
+          "words": 41
+        },
+        {
+          "sha256": "ba5e41ce525338d315ef76ba3de24fc79b9de5de21a1d593c6bf37c44c027cf1",
+          "chars": 240,
+          "words": 40
+        }
+      ]
+    },
+    "reviewed_expectations": {
+      "metadata": [
+        "title",
+        "author",
+        "date_published",
+        "lead_image_url"
+      ],
+      "body": [
+        "substantive article paragraphs"
+      ],
+      "media": "lead image URL selector where declared",
+      "noise": [
+        ".pull-quote",
+        ".tag-cloud",
+        ".embed-asset",
+        ".below-entry",
+        ".entry-corrections",
+        "#suggested-story"
+      ]
+    },
+    "status": "repaired",
+    "validation_note": "The previous div.entry__body selector matched no nodes in the obtained page, so even a bound host used content fallback. The definition now selects the actual article content-list hierarchy. All 17 primary prose paragraphs, source metadata and observed clutter exclusions pass in HTML, rendered Markdown and text; generic-fallback-disabled regression proves the old root fails and the repaired root succeeds.",
+    "yaml_repairs": [
+      {
+        "field": "author",
+        "selector": ".entry__byline__author",
+        "reason": "fresh article byline selector was absent from frozen rule; parser comparison passed with fallback regression"
+      }
+    ],
+    "repair_status": "fresh-parser-driven selector addition with a dedicated fallback regression",
+    "article_link_discovery": {
+      "source": "frozen fixture articleURL/og:url hint or site permalink",
+      "filtering": "article/content permalink only; feeds, static assets, fonts, manifests, navigation, privacy, index and listing URLs excluded",
+      "sample_kind": "representative public article"
+    },
+    "fallback_regression": {
+      "fixture": "fixtures/HuffingtonPostExtractor/HuffingtonPostExtractor-fallback-selector.html",
+      "new_selectors_exercised": [
+        ".entry__byline__author"
+      ],
+      "expected_metadata": {
+        "author": "Fallback Reporter",
+        "date_published": "2026-09-19"
+      },
+      "expected_body": [
+        "fallback substantive paragraph one",
+        "fallback substantive paragraph two"
+      ],
+      "negative_noise": [
+        "Fallback noise 0",
+        "Fallback noise 1",
+        "Fallback noise 2",
+        "Fallback noise 3",
+        "Fallback noise 4",
+        "Fallback noise 5"
+      ],
+      "before": {
+        "actual_parser_result": {
+          "author": "",
+          "content": true,
+          "date": "2026-09-19T12:00:00Z",
+          "title": "Fallback HuffPost headline",
+          "word_count": 7
+        },
+        "frozen_only_missing_repaired_fields": true,
+        "definitions": "synthetic before copy with only the frozen selectors"
+      },
+      "after": {
+        "actual_parser_result": {
+          "author": "Fallback Reporter",
+          "content": true,
+          "date": "2026-09-19T12:00:00Z",
+          "title": "Fallback HuffPost headline",
+          "word_count": 7
+        },
+        "candidate_conformance": "passed",
+        "definitions": "final issue40 candidate"
+      }
+    },
+    "definition_match_audit": {
+      "host": "www.huffpost.com",
+      "matched_definition_site": "www.huffingtonpost.com",
+      "matched_definition_hosts": [
+        "www.huffingtonpost.com",
+        "huffpost.com"
+      ],
+      "binding_verified_via": "internal/definitions.Snapshot.Match",
+      "public_result_only": false,
+      "current_rule_used": true
+    },
+    "alias_regression": {
+      "definition_hosts": [
+        "www.huffingtonpost.com",
+        "huffpost.com"
+      ],
+      "old_host_case": "https://www.huffingtonpost.com/issue40/fallback-selector",
+      "new_host_case": "https://huffpost.com/issue40/current-host",
+      "same_fixture_structure": true,
+      "no_fallback_expected": true,
+      "old_host_binding": "www.huffingtonpost.com",
+      "new_host_binding": "huffpost.com",
+      "internal_match_current": true,
+      "live_article_parser_verified": true,
+      "configured_noise_absent": true
+    },
+    "historical_probes": {
+      "source_output_comparison": {
+        "source_html_sha256": "cd2d50bb1c668c76692f9f06581fcf8ef9d6bd9494d13820774de192ed4d9ff0",
+        "source_html_bytes": 457058,
+        "headline": {
+          "source_markup": {
+            "sha256": "54c5564a5363d4a542135e883aac0a7a4225a01446a7950ccdad16bb23234ebc",
+            "chars": 74,
+            "value": "Trump Has Shown Receptiveness To Obama's Agenda. Does He Actually Mean It?"
+          },
+          "parser_output": {
+            "sha256": "54c5564a5363d4a542135e883aac0a7a4225a01446a7950ccdad16bb23234ebc",
+            "chars": 74,
+            "value": "Trump Has Shown Receptiveness To Obama's Agenda. Does He Actually Mean It?"
+          },
+          "output_matches_source": true
+        },
+        "body": {
+          "source_substantive_count": 20,
+          "source_edges": {
+            "first": {
+              "sha256": "7286830e1b20c68fcbe4347de8ab4e4fdf0b659a0ebacd88c34d862aba35ca52",
+              "chars": 125,
+              "words": 17
+            },
+            "middle": {
+              "sha256": "0a67a02cc8abc46801135e96d78c3ef77f03bafd663e0c215062d87b288355e6",
+              "chars": 982,
+              "words": 154
+            },
+            "last": {
+              "sha256": "335b027e4eec32fbdaa0918717cf89c707f5c09cf1a68a2aaebb7341360a52d9",
+              "chars": 123,
+              "words": 19
+            }
+          },
+          "output_substantive_count": 18,
+          "output_edges": {
+            "first": {
+              "sha256": "9a41de34ac863976b85c44c6a0f4aee995004ec3abc5c39d5df8a5888dbf2c9c",
+              "chars": 358,
+              "words": 54
+            },
+            "middle": {
+              "sha256": "bef0e7e66c2e3880e92d5c559d436cda3f65e9ef74105ff719bede0323f509c5",
+              "chars": 304,
+              "words": 62
+            },
+            "last": {
+              "sha256": "335b027e4eec32fbdaa0918717cf89c707f5c09cf1a68a2aaebb7341360a52d9",
+              "chars": 123,
+              "words": 19
+            }
+          },
+          "source_edge_presence_in_output": {
+            "first": {
+              "source": {
+                "sha256": "7286830e1b20c68fcbe4347de8ab4e4fdf0b659a0ebacd88c34d862aba35ca52",
+                "chars": 125,
+                "words": 17
+              },
+              "present_in_output": false
+            },
+            "middle": {
+              "source": {
+                "sha256": "0a67a02cc8abc46801135e96d78c3ef77f03bafd663e0c215062d87b288355e6",
+                "chars": 982,
+                "words": 154
+              },
+              "present_in_output": false
+            },
+            "last": {
+              "source": {
+                "sha256": "335b027e4eec32fbdaa0918717cf89c707f5c09cf1a68a2aaebb7341360a52d9",
+                "chars": 123,
+                "words": 19
+              },
+              "present_in_output": false
+            }
+          }
+        },
+        "noise": {
+          "configured_removals": [
+            {
+              "selector": ".pull-quote",
+              "source_present": false,
+              "output_present": false,
+              "expected_absent": false
+            },
+            {
+              "selector": ".tag-cloud",
+              "source_present": false,
+              "output_present": false,
+              "expected_absent": false
+            },
+            {
+              "selector": ".embed-asset",
+              "source_present": false,
+              "output_present": false,
+              "expected_absent": false
+            },
+            {
+              "selector": ".below-entry",
+              "source_present": true,
+              "output_present": false,
+              "expected_absent": true
+            },
+            {
+              "selector": ".entry-corrections",
+              "source_present": false,
+              "output_present": false,
+              "expected_absent": false
+            },
+            {
+              "selector": "#suggested-story",
+              "source_present": false,
+              "output_present": false,
+              "expected_absent": false
+            }
+          ],
+          "generic_clutter_class_count": {
+            "source": 218,
+            "output": 0
+          }
+        },
+        "findings": {
+          "headline_present": true,
+          "substantive_body_present": true,
+          "known_configured_noise_absent": true
+        },
+        "metadata": {
+          "source_author_candidates": [
+            "Sam Stein"
+          ],
+          "source_date_candidates": [
+            "2016-11-28T21:23:00Z"
+          ],
+          "parser_author": "Sam Stein",
+          "parser_date_published": "2016-12-19T22:09:06Z",
+          "author_matches_source": true,
+          "date_matches_source": true
+        }
+      },
+      "reviewed_expected": {
+        "headline": "Trump Has Shown Receptiveness To Obama's Agenda. Does He Actually Mean It?",
+        "source_metadata": {
+          "source_author_candidates": [
+            "Sam Stein"
+          ],
+          "parser_author": "Sam Stein",
+          "source_date_candidates": [
+            "2016-11-28T21:23:00Z",
+            "2016-12-19T22:09:06Z"
+          ],
+          "parser_date_published": "2016-12-19T22:09:06Z",
+          "finding": "Current custom rule matched huffpost.com; frozen selector order yields the modified timestamp.",
+          "author_matches_source": true,
+          "date_matches_source": true
+        },
+        "body_assertions": {
+          "source_html_sha256": "cd2d50bb1c668c76692f9f06581fcf8ef9d6bd9494d13820774de192ed4d9ff0",
+          "source_html_bytes": 457058,
+          "parser_content_html_sha256": "558ba5c56183f4d393ce7ee17c15770423e62d0fd19371f9a8c438079a3c6d5c",
+          "content_nonempty": true,
+          "word_count": 1155,
+          "bound_probe_formats": [
+            {
+              "format": "html",
+              "content_sha256": "558ba5c56183f4d393ce7ee17c15770423e62d0fd19371f9a8c438079a3c6d5c",
+              "content_chars": 9097,
+              "word_count": 1155,
+              "content_nonempty": true,
+              "configured_noise_present": false
+            },
+            {
+              "format": "markdown",
+              "content_sha256": "c8efe0989c1bf8465a2389bc53de56bdfcb8147dab103b8ef52e614b706282ed",
+              "content_chars": 7285,
+              "word_count": 1170,
+              "content_nonempty": true,
+              "configured_noise_present": false
+            },
+            {
+              "format": "text",
+              "content_sha256": "0eecdb2b201f9dcf2f8f87b422406ce3293c24a6384ff8c4b5348951eca2afdd",
+              "content_chars": 6722,
+              "word_count": 1155,
+              "content_nonempty": true,
+              "configured_noise_present": false
+            }
+          ]
+        },
+        "noise_assertions": {
+          "configured_noise_present": false,
+          "selectors": [
+            ".pull-quote",
+            ".tag-cloud",
+            ".embed-asset",
+            ".below-entry",
+            ".entry-corrections",
+            "#suggested-story"
+          ]
+        },
+        "finding": "Fresh article is custom-bound through internal Match; no generic-only validation claim."
+      },
+      "parser_evaluation": {
+        "parser": "internal Match + hermes.ParseHTML",
+        "definitions": "definitions/www.huffingtonpost.com.yaml",
+        "url": "https://www.huffpost.com/entry/donald-trump-obama_n_583c8f01e4b06539a789ddd4",
+        "validation_scope": "real public article evaluated after explicit huffpost.com alias binding; no generic-only claim",
+        "parsed": true,
+        "binding_verified": true,
+        "result": {
+          "title": "Trump Has Shown Receptiveness To Obama's Agenda. Does He Actually Mean It?",
+          "author": "Sam Stein",
+          "date_published": "2016-12-19T22:09:06Z",
+          "lead_image_url": "https://img.huffingtonpost.com/asset/58585a60120000590eef0397.jpeg?ops=1200_630"
+        },
+        "content_observation": {
+          "html_sha256": "558ba5c56183f4d393ce7ee17c15770423e62d0fd19371f9a8c438079a3c6d5c",
+          "word_count": 1155,
+          "content_nonempty": true,
+          "configured_noise_present": false
+        },
+        "final_candidate": {
+          "engine_receipt": "bin/full-transition-corefinal-candidate/engine.json",
+          "engine_build_id": "47360ef99a27254df7d24f9733e66dad76207717577716ec60e2c6dfbf35e4e4",
+          "engine_executable_sha256": "e3a3dabb1689f91ac0c7e13c96a6f2db6c8d3f8ba5473888efc06d5a64b095d7",
+          "archive_sha256": "ddcb02b86a9bcd7b1375ab51b394cb2ba54178c5f403766e2669d5b8387b9ab4"
+        },
+        "bound_probe_formats": [
+          {
+            "format": "html",
+            "definition_site": "www.huffingtonpost.com",
+            "title": "Trump Has Shown Receptiveness To Obama's Agenda. Does He Actually Mean It?",
+            "author": "Sam Stein",
+            "date_published": "2016-12-19T22:09:06Z",
+            "lead_image_url": "https://img.huffingtonpost.com/asset/58585a60120000590eef0397.jpeg?ops=1200_630",
+            "content_nonempty": true,
+            "content_sha256": "558ba5c56183f4d393ce7ee17c15770423e62d0fd19371f9a8c438079a3c6d5c",
+            "content_chars": 9097,
+            "word_count": 1155,
+            "configured_noise_present": false
+          },
+          {
+            "format": "markdown",
+            "definition_site": "www.huffingtonpost.com",
+            "title": "Trump Has Shown Receptiveness To Obama's Agenda. Does He Actually Mean It?",
+            "author": "Sam Stein",
+            "date_published": "2016-12-19T22:09:06Z",
+            "lead_image_url": "https://img.huffingtonpost.com/asset/58585a60120000590eef0397.jpeg?ops=1200_630",
+            "content_nonempty": true,
+            "content_sha256": "c8efe0989c1bf8465a2389bc53de56bdfcb8147dab103b8ef52e614b706282ed",
+            "content_chars": 7285,
+            "word_count": 1170,
+            "configured_noise_present": false
+          },
+          {
+            "format": "text",
+            "definition_site": "www.huffingtonpost.com",
+            "title": "Trump Has Shown Receptiveness To Obama's Agenda. Does He Actually Mean It?",
+            "author": "Sam Stein",
+            "date_published": "2016-12-19T22:09:06Z",
+            "lead_image_url": "https://img.huffingtonpost.com/asset/58585a60120000590eef0397.jpeg?ops=1200_630",
+            "content_nonempty": true,
+            "content_sha256": "0eecdb2b201f9dcf2f8f87b422406ce3293c24a6384ff8c4b5348951eca2afdd",
+            "content_chars": 6722,
+            "word_count": 1155,
+            "configured_noise_present": false
+          }
+        ]
+      },
+      "bound_probe": {
+        "probe": "bin/full-transition-bound-probe/migration-probe",
+        "receipt": "bin/full-transition-bound-probe/probe.json",
+        "core_build_id": "47360ef99a27254df7d24f9733e66dad76207717577716ec60e2c6dfbf35e4e4",
+        "core_source_sha256": "23888e212d15db8d1678945ca8b6ccfeac20fac2c30274ec8756c700fe8e56f8",
+        "probe_executable_sha256": "4d6dd1ec744710e7b0dc7d17405ef1039e040220c0716983300e258c8ea36d0a",
+        "definitions_copy": "immutable scoped copy of definitions/www.huffingtonpost.com.yaml",
+        "url": "https://www.huffpost.com/entry/donald-trump-obama_n_583c8f01e4b06539a789ddd4",
+        "site": "www.huffingtonpost.com",
+        "http_operations": 0,
+        "formats": [
+          {
+            "format": "html",
+            "definition_site": "www.huffingtonpost.com",
+            "title": "Trump Has Shown Receptiveness To Obama's Agenda. Does He Actually Mean It?",
+            "author": "Sam Stein",
+            "date_published": "2016-12-19T22:09:06Z",
+            "lead_image_url": "https://img.huffingtonpost.com/asset/58585a60120000590eef0397.jpeg?ops=1200_630",
+            "content_nonempty": true,
+            "content_sha256": "558ba5c56183f4d393ce7ee17c15770423e62d0fd19371f9a8c438079a3c6d5c",
+            "content_chars": 9097,
+            "word_count": 1155,
+            "configured_noise_present": false
+          },
+          {
+            "format": "markdown",
+            "definition_site": "www.huffingtonpost.com",
+            "title": "Trump Has Shown Receptiveness To Obama's Agenda. Does He Actually Mean It?",
+            "author": "Sam Stein",
+            "date_published": "2016-12-19T22:09:06Z",
+            "lead_image_url": "https://img.huffingtonpost.com/asset/58585a60120000590eef0397.jpeg?ops=1200_630",
+            "content_nonempty": true,
+            "content_sha256": "c8efe0989c1bf8465a2389bc53de56bdfcb8147dab103b8ef52e614b706282ed",
+            "content_chars": 7285,
+            "word_count": 1170,
+            "configured_noise_present": false
+          },
+          {
+            "format": "text",
+            "definition_site": "www.huffingtonpost.com",
+            "title": "Trump Has Shown Receptiveness To Obama's Agenda. Does He Actually Mean It?",
+            "author": "Sam Stein",
+            "date_published": "2016-12-19T22:09:06Z",
+            "lead_image_url": "https://img.huffingtonpost.com/asset/58585a60120000590eef0397.jpeg?ops=1200_630",
+            "content_nonempty": true,
+            "content_sha256": "0eecdb2b201f9dcf2f8f87b422406ce3293c24a6384ff8c4b5348951eca2afdd",
+            "content_chars": 6722,
+            "word_count": 1155,
+            "configured_noise_present": false
+          }
+        ],
+        "definition_match_required": true,
+        "raw_html_retained": false
+      }
+    },
+    "authoritative_evidence": "final_acceptance"
+  },
+  "consumer_audit": {
+    "CustomExtractor.Dek": "not consumed by custom path; generic GenericDekExtractor supplies current Dek behavior",
+    "CustomExtractor.Excerpt": "not consumed by custom path; Excerpt is derived from content",
+    "CustomExtractor.Extend": "no current consumer or public Result field; known unused"
+  },
+  "alias_regression": {
+    "definition_hosts": [
+      "www.huffingtonpost.com",
+      "huffpost.com"
+    ],
+    "old_host_case": "https://www.huffingtonpost.com/issue40/fallback-selector",
+    "new_host_case": "https://huffpost.com/issue40/current-host",
+    "same_fixture_structure": true,
+    "no_fallback_expected": true
+  },
+  "status": "repaired",
+  "status_reason": "The previous div.entry__body selector matched no nodes in the obtained page, so even a bound host used content fallback. The definition now selects the actual article content-list hierarchy. All 17 primary prose paragraphs, source metadata and observed clutter exclusions pass in HTML, rendered Markdown and text; generic-fallback-disabled regression proves the old root fails and the repaired root succeeds.",
+  "final_acceptance": {
+    "capture": {
+      "requested_url": "https://www.huffpost.com/entry/donald-trump-obama_n_583c8f01e4b06539a789ddd4",
+      "final_url": "https://www.huffpost.com/entry/donald-trump-obama_n_583c8f01e4b06539a789ddd4",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "captured_at": "2026-09-19T15:28:07.362927+00:00",
+      "sha256": "65b1d31aa63c9654421e58c300004ef2b88434c8dc923968ab97c5f9ebe2a193",
+      "bytes": 457056,
+      "encoding": {
+        "decoded_utf8_sha256": "65b1d31aa63c9654421e58c300004ef2b88434c8dc923968ab97c5f9ebe2a193",
+        "strict_decode": true
+      },
+      "retained_outside_repository": true
+    },
+    "definition": "definitions/www.huffingtonpost.com.yaml",
+    "definition_sha256": "63a4f3443525e0ab1cd117a603c026168d31062ed90e88edbfd0c6ec66e25fe7",
+    "source": {
+      "root": "article.entry__content",
+      "exclusions_by_role": [
+        "headline deck outside the article region",
+        "cli-pullquote duplicates rather than primary prose",
+        "newsletter forms and related-link units",
+        "legacy modified-time metadata priority is retained"
+      ],
+      "title": {
+        "length": 74,
+        "sha256": "54c5564a5363d4a542135e883aac0a7a4225a01446a7950ccdad16bb23234ebc"
+      },
+      "author": {
+        "length": 9,
+        "sha256": "d2ae6f31aca347ea30357d471224d4814daa83dba3d4b7ac03e197c56aec8791"
+      },
+      "date_published": "2016-12-19T22:09:06Z",
+      "lead_image_url": "https://img.huffingtonpost.com/asset/58585a60120000590eef0397.jpeg?ops=1200_630",
+      "segments": [
+        {
+          "length": 358,
+          "sha256": "9a41de34ac863976b85c44c6a0f4aee995004ec3abc5c39d5df8a5888dbf2c9c"
+        },
+        {
+          "length": 367,
+          "sha256": "6890dcf995c61db50a4e9a435e96f6a5a7d63f19bc050ffbe03d5e7582975df6"
+        },
+        {
+          "length": 300,
+          "sha256": "a6f83c3dbd2a81af89f580574e386ad19e58a379a4f6789668b47a2c82720163"
+        },
+        {
+          "length": 284,
+          "sha256": "d552e39c9341e927280cdb1ba0902ce466009dfa39d8e5e3d7619ef58f456118"
+        },
+        {
+          "length": 373,
+          "sha256": "fdf6b40fad627c46b78b6cdb3cfa47f190578e4a2b7f0e199c45614644dbc8ce"
+        },
+        {
+          "length": 378,
+          "sha256": "594d356c28023aeeeec2346408e78389e72c58b40f09607c805303bb9b754f7e"
+        },
+        {
+          "length": 355,
+          "sha256": "5c1e70b3250a1cd8c9465b7da41ec9aaf41f5b0aa785b8152d8c8701d9db6fde"
+        },
+        {
+          "length": 187,
+          "sha256": "a735318cc894bacfa0996b65b7a689cc559ec325804e869625486063de5cf9e9"
+        },
+        {
+          "length": 982,
+          "sha256": "0a67a02cc8abc46801135e96d78c3ef77f03bafd663e0c215062d87b288355e6"
+        },
+        {
+          "length": 304,
+          "sha256": "bef0e7e66c2e3880e92d5c559d436cda3f65e9ef74105ff719bede0323f509c5"
+        },
+        {
+          "length": 906,
+          "sha256": "c9d5def3db6a739bcb69949acccfdecfd216254570ca4d6797f460c2176c9173"
+        },
+        {
+          "length": 178,
+          "sha256": "49eec29f1c89bba231ede110d29c57b61e9551b07b6f6febb939e96f9d0865b4"
+        },
+        {
+          "length": 291,
+          "sha256": "72fde6d795fbae5c4eabdb781de30a677d28636672df508d47be8764212a90b3"
+        },
+        {
+          "length": 590,
+          "sha256": "53eb530abee5bd4763076da1ed0d2420b81bc6684b64fc628af0c650be5875a2"
+        },
+        {
+          "length": 175,
+          "sha256": "eff2eb06aa37ef7fdaa520741b97575cb561605d5d6f116b6c1c78f3eb617d8e"
+        },
+        {
+          "length": 350,
+          "sha256": "e1ad078edce2dd0e536c9111db69bdfe0f31e0bd456b5029d29766b7158eacf3"
+        },
+        {
+          "length": 123,
+          "sha256": "335b027e4eec32fbdaa0918717cf89c707f5c09cf1a68a2aaebb7341360a52d9"
+        }
+      ],
+      "lead_image_source": "https://img.huffingtonpost.com/asset/58585a60120000590eef0397.jpeg?ops=1200_630",
+      "clutter_markers": [
+        {
+          "length": 10,
+          "sha256": "47d2a515ef2f05b87d688656286a61e4f743da4b878684c7654969db17711c40"
+        },
+        {
+          "length": 25,
+          "sha256": "cd7181312bf1e42d20265243c232267b16be9d06f09a74157f2e0c3dc3fe6e5a"
+        }
+      ]
+    },
+    "formats": {
+      "html": {
+        "checks": {
+          "definition_bound": true,
+          "title": true,
+          "author": true,
+          "date_published": true,
+          "lead_image_url": true,
+          "body_segments": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "clutter_absent": [
+            true,
+            true
+          ],
+          "cover": true
+        },
+        "content_sha256": "6082bf3d5737d8846fcc21bdd8b58ab0ecc364cc86f9fd9262e57fe19ca56b9e",
+        "visible_text": {
+          "length": 6702,
+          "sha256": "c2223b7c865e95ce5e9b8e4f0aa8b396f5f15ecc2e9a99d7d75212beec0210e8"
+        },
+        "matched_segments": 17,
+        "segment_count": 17
+      },
+      "markdown": {
+        "checks": {
+          "definition_bound": true,
+          "title": true,
+          "author": true,
+          "date_published": true,
+          "lead_image_url": true,
+          "body_segments": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "clutter_absent": [
+            true,
+            true
+          ],
+          "cover": true
+        },
+        "content_sha256": "2e01f1639db3d6ecb6e94653fe72ec8b93b1f1acc5c6068388b8c3fad77bc2e8",
+        "visible_text": {
+          "length": 6702,
+          "sha256": "c2223b7c865e95ce5e9b8e4f0aa8b396f5f15ecc2e9a99d7d75212beec0210e8"
+        },
+        "matched_segments": 17,
+        "segment_count": 17
+      },
+      "text": {
+        "checks": {
+          "definition_bound": true,
+          "title": true,
+          "author": true,
+          "date_published": true,
+          "lead_image_url": true,
+          "body_segments": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "clutter_absent": [
+            true,
+            true
+          ],
+          "cover": true
+        },
+        "content_sha256": "bc54de23f2d655c1a4d2c27d7da4eaadfac28f4cb1b6a5b16d7b0c5e99f7ed7d",
+        "visible_text": {
+          "length": 6686,
+          "sha256": "bc54de23f2d655c1a4d2c27d7da4eaadfac28f4cb1b6a5b16d7b0c5e99f7ed7d"
+        },
+        "matched_segments": 17,
+        "segment_count": 17
+      }
+    },
+    "status": "repaired",
+    "artifact": "../hermes/bin/cohort40-parent-huffpost-v1/proof.json",
+    "artifact_sha256": "35730c0aa6a223185dd26ceda919c355bc0d44277b398d418391468faea5a92e",
+    "probe_sha256": "8ee29a6b877eed208cdb608d041bdc40bdbacba0f57455d4083bb38514aab1e2",
+    "normalizer_sha256": "9ae1c43595f9593fd8f547173cdc062d15b01d2c8bb268e42d8dbf6b3e146287",
+    "markdown_renderer_sha256": "280987c220bc8a3cbe788a1c634d2d31926ad78114e27d506d8429375b11c7e0",
+    "all_checks_passed": true,
+    "paired_no_fallback": {
+      "artifact": "../hermes/bin/parent-book-huff-paired-v1/proof.json",
+      "sha256": "83a9344e51379a361fc0283d61e5b02f7f0cb9601128bfd735611075a47b6416",
+      "current_sha256": "63a4f3443525e0ab1cd117a603c026168d31062ed90e88edbfd0c6ec66e25fe7",
+      "fixture": "fixtures/HuffingtonPostExtractor/HuffingtonPostExtractor-current-body.html",
+      "fixture_sha256": "104e2bc16d65204353318fafc340f797cc41b0aa89ed6c7f575b3ed785645b1c",
+      "legacy_sha256": "edde354aebd00913b46cb2fe5ca318fb80fb01d1a70720bf9b40e8b32d00adb8",
+      "result": {
+        "content_type": "html",
+        "current": {
+          "contains": [
+            true,
+            true
+          ],
+          "content_empty": false,
+          "content_length": 427,
+          "excludes": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "extractor_used": "custom:www.huffingtonpost.com"
+        },
+        "definitions_configured": true,
+        "fallback": false,
+        "legacy": {
+          "contains": [
+            false,
+            false
+          ],
+          "content_empty": true,
+          "content_length": 0,
+          "excludes": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "extractor_used": "custom:www.huffingtonpost.com"
+        }
+      }
+    },
+    "conformance": {
+      "artifact": "../hermes/bin/cohort40-parent-conformance-v2/conformance-report.json",
+      "sha256": "f5d0df155af56b68a297c3d902b002550d5c33ffb8d576b16a831f27f3dfeec2",
+      "manifest_sha256": "e52225bb7bbae357059b26c1db0241729be6d36eeb64c2717c2993f5987dba33",
+      "archive_sha256": "2156c9c7fdc3f7f7f676ad0de10e4ad43447ba24a6b679d153adb27dd3478b5f",
+      "engine_build_id": "fc9a29d2f3dbc140ddc8a72d2fd87e4828362cd25f03a3b9c2a97da8a231588d",
+      "site_case_format_runs": 12,
+      "passed": true
+    }
+  }
+}

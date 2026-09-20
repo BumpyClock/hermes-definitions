@@ -1,0 +1,26 @@
+schema: 1
+site: 'pitchfork.com'
+hosts: ['pitchfork.com']
+metadata:
+  title:
+    - attribute: {selector: 'meta[name="og:title"]', name: value}
+    - text: 'title'
+  author:
+    - attribute: {selector: 'meta[name="article:author"]', name: value}
+    - text: '.authors-detail__display-name'
+  date_published:
+    - text_capture:
+        selector: 'span[class^="ReviewDate-"]'
+        pattern: '([A-Z][a-z]+ [0-9]{1,2}, [0-9]{4})'
+        group: 1
+    - text: 'div[class^="InfoSliceWrapper-"]'
+    - attribute: {selector: '.pub-date', name: datetime}
+    - text: 'span[class^="ReviewDate-"]'
+  lead_image_url:
+    - attribute: {selector: 'meta[name="og:image"]', name: value}
+    - attribute: {selector: '.single-album-tombstone__art img', name: src}
+content:
+  groups:
+    - ['div.body__inner-container']
+    - ['.review-detail__text']
+  default_cleaner: true

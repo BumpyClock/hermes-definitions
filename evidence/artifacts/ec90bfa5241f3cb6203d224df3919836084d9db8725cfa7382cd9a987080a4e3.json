@@ -1,0 +1,401 @@
+{
+  "protocol": 1,
+  "probe": "/Users/adityasharma/Projects/hermes/bin/full-transition-acceptance-bound-probe-v3/migration-probe",
+  "probe_sha256": "1c14ff0821e9feebfffb1d80d8dd4bb8f51235a72994af7a752410e2eeb19279",
+  "normalizer_sha256": "9ae1c43595f9593fd8f547173cdc062d15b01d2c8bb268e42d8dbf6b3e146287",
+  "markdown_renderer_sha256": "280987c220bc8a3cbe788a1c634d2d31926ad78114e27d506d8429375b11c7e0",
+  "sites": {
+    "CBSSportsExtractor": {
+      "capture": {
+        "captured_at": "2026-09-19T15:07:17.075744+00:00",
+        "content_type": "text/html; charset=UTF-8",
+        "encoding": {
+          "declared": "UTF-8",
+          "declared_by": "http-content-type",
+          "decoded_utf8_sha256": "e8f99155d819789dc72e48324a59873253360cf95b29a83b038a4ae9a9ba7f99",
+          "strict_decode": true
+        },
+        "final_url": "https://www.cbssports.com/wwe/news/wwe-smackdown-results-review-grades-september-18-sami-zayn-cm-punk/live/",
+        "http_status": 200,
+        "raw_bytes": 662469,
+        "raw_sha256": "e8f99155d819789dc72e48324a59873253360cf95b29a83b038a4ae9a9ba7f99",
+        "retained_decoded_path": "../hermes/bin/issue37-cohortA-correction/retained-nonmarkdown-v1/CBSSportsExtractor-e8f99155d819789dc72e48324a59873253360cf95b29a83b038a4ae9a9ba7f99.utf8.html"
+      },
+      "definition": "definitions/www.cbssports.com.yaml",
+      "definition_sha256": "9dad358b02e083b77d2a2ad45cf377365b5e35bd0dd0ee17a3c30ec3fb4c3b94",
+      "source": {
+        "root": "div#content.LiveBlogIntro",
+        "exclusions_by_role": [
+          "follow and advertisement controls, not live-blog reporting"
+        ],
+        "title": {
+          "length": 108,
+          "sha256": "e4e7b7b573d8c7c7f4374e25e0adc7cc7ff1de307b810c8f29b71e14feed68f5"
+        },
+        "author": {
+          "length": 16,
+          "sha256": "3cd53f0efd79c57340d656f605d47dc203600703e1142006a28bef2147fc58f8"
+        },
+        "date_published": "2026-09-19T02:21:00+00:00",
+        "lead_image_url": "https://sportshub.cbsistatic.com/i/r/2026/09/19/28205a95-8cb6-4e7b-a16c-8e491d83e845/thumbnail/1200x675/e0f2b90e0bacebf65190b10504303752/cm-punk-street-clothes-zayn-owens.jpg",
+        "segments": [
+          {
+            "length": 88,
+            "sha256": "e0fbdc20acb4d57539a6b6d8a8a4357a7fddf885863f331a6eb39fcce977bd81"
+          },
+          {
+            "length": 256,
+            "sha256": "0d4f088dfe782cb64b8660a2827fbb0236b8d153c772005be2ec52fc91f0f7f0"
+          },
+          {
+            "length": 142,
+            "sha256": "be7f09f88ebee3cbfb236f431f2f3f1ab5f5e938095bd28ffeb395a154f7bb9f"
+          },
+          {
+            "length": 131,
+            "sha256": "9c767687936a857548040c5b00fc6a5f0a74a2caaf1574ecfc01b85001a6343f"
+          },
+          {
+            "length": 612,
+            "sha256": "0899405da69a0b5fe4ad9897a7e7131833a3efd2efefc1a00c798ccf11b9b40e"
+          },
+          {
+            "length": 709,
+            "sha256": "ead18a4d5d5bd92c1b64f14c46ff726d0fa5d0eb7296ce02482008c237eee1dc"
+          },
+          {
+            "length": 124,
+            "sha256": "fa87ab8e146ab5c52f02a3d097899867d2240bd547e628e220f6bd49a21ead6c"
+          },
+          {
+            "length": 300,
+            "sha256": "6804dba8991d7720e54489cb561230fa5068ed336a54fde746073adc5fb689ab"
+          }
+        ],
+        "lead_image_source": "https://sportshub.cbsistatic.com/i/r/2026/09/19/28205a95-8cb6-4e7b-a16c-8e491d83e845/thumbnail/1200x675/e0f2b90e0bacebf65190b10504303752/cm-punk-street-clothes-zayn-owens.jpg",
+        "clutter_markers": [
+          {
+            "length": 55,
+            "sha256": "6517deca9d0fc79fff3bd130dba3fcda374259b288b45f1fa42a7b406a05fabb"
+          }
+        ]
+      },
+      "formats": {
+        "html": {
+          "checks": {
+            "definition_bound": true,
+            "title": true,
+            "author": true,
+            "date_published": true,
+            "lead_image_url": true,
+            "body_segments": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "clutter_absent": [
+              true
+            ],
+            "cover": true
+          },
+          "content_sha256": "cea57fa91b4351fd4c75aa6194826fc2f55e7f1a1e21416b7c555f2ef9994ffb",
+          "visible_text": {
+            "length": 2870,
+            "sha256": "f40979de9a877c9aed51f30f6114895f7bbcf20d9e582c461486a9eaee9d1d50"
+          },
+          "matched_segments": 8,
+          "segment_count": 8,
+          "command": [
+            "/Users/adityasharma/Projects/hermes/bin/full-transition-acceptance-bound-probe-v3/migration-probe",
+            "--definitions",
+            "/Users/adityasharma/Projects/hermes/bin/cohort37-parent-cbs-scan-v4/CBSSportsExtractor/definitions",
+            "--html",
+            "/Users/adityasharma/Projects/hermes/bin/issue37-cohortA-correction/retained-nonmarkdown-v1/CBSSportsExtractor-e8f99155d819789dc72e48324a59873253360cf95b29a83b038a4ae9a9ba7f99.utf8.html",
+            "--url",
+            "https://www.cbssports.com/wwe/news/wwe-smackdown-results-review-grades-september-18-sami-zayn-cm-punk/live/",
+            "--site",
+            "www.cbssports.com",
+            "--format",
+            "html"
+          ]
+        },
+        "markdown": {
+          "checks": {
+            "definition_bound": true,
+            "title": true,
+            "author": true,
+            "date_published": true,
+            "lead_image_url": true,
+            "body_segments": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "clutter_absent": [
+              true
+            ],
+            "cover": true
+          },
+          "content_sha256": "b3e3a181de0620e199b4dd54551c5dab3ecff4cc5caa9bfd644e9a4d33d1e762",
+          "visible_text": {
+            "length": 2870,
+            "sha256": "f40979de9a877c9aed51f30f6114895f7bbcf20d9e582c461486a9eaee9d1d50"
+          },
+          "matched_segments": 8,
+          "segment_count": 8,
+          "command": [
+            "/Users/adityasharma/Projects/hermes/bin/full-transition-acceptance-bound-probe-v3/migration-probe",
+            "--definitions",
+            "/Users/adityasharma/Projects/hermes/bin/cohort37-parent-cbs-scan-v4/CBSSportsExtractor/definitions",
+            "--html",
+            "/Users/adityasharma/Projects/hermes/bin/issue37-cohortA-correction/retained-nonmarkdown-v1/CBSSportsExtractor-e8f99155d819789dc72e48324a59873253360cf95b29a83b038a4ae9a9ba7f99.utf8.html",
+            "--url",
+            "https://www.cbssports.com/wwe/news/wwe-smackdown-results-review-grades-september-18-sami-zayn-cm-punk/live/",
+            "--site",
+            "www.cbssports.com",
+            "--format",
+            "markdown"
+          ]
+        },
+        "text": {
+          "checks": {
+            "definition_bound": true,
+            "title": true,
+            "author": true,
+            "date_published": true,
+            "lead_image_url": true,
+            "body_segments": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "clutter_absent": [
+              true
+            ],
+            "cover": true
+          },
+          "content_sha256": "1db58019975ecf8f27d2b043e2fee2a733e688612402dd108dee7f83a0292faf",
+          "visible_text": {
+            "length": 2870,
+            "sha256": "f40979de9a877c9aed51f30f6114895f7bbcf20d9e582c461486a9eaee9d1d50"
+          },
+          "matched_segments": 8,
+          "segment_count": 8,
+          "command": [
+            "/Users/adityasharma/Projects/hermes/bin/full-transition-acceptance-bound-probe-v3/migration-probe",
+            "--definitions",
+            "/Users/adityasharma/Projects/hermes/bin/cohort37-parent-cbs-scan-v4/CBSSportsExtractor/definitions",
+            "--html",
+            "/Users/adityasharma/Projects/hermes/bin/issue37-cohortA-correction/retained-nonmarkdown-v1/CBSSportsExtractor-e8f99155d819789dc72e48324a59873253360cf95b29a83b038a4ae9a9ba7f99.utf8.html",
+            "--url",
+            "https://www.cbssports.com/wwe/news/wwe-smackdown-results-review-grades-september-18-sami-zayn-cm-punk/live/",
+            "--site",
+            "www.cbssports.com",
+            "--format",
+            "text"
+          ]
+        }
+      }
+    },
+    "ScanNetsecurityNeJpExtractor": {
+      "capture": {
+        "captured_at": "2026-09-19T15:07:22.043484+00:00",
+        "content_type": "text/html; charset=utf-8",
+        "encoding": {
+          "declared": "utf-8",
+          "declared_by": "http-content-type",
+          "decoded_utf8_sha256": "673b30861fd95af0b096ed92dbb8bc5b9e8c036c55c69643a0e8420e07ccce56",
+          "strict_decode": true
+        },
+        "final_url": "https://scan.netsecurity.ne.jp/article/2026/09/18/56275.html",
+        "http_status": 200,
+        "raw_bytes": 48394,
+        "raw_sha256": "673b30861fd95af0b096ed92dbb8bc5b9e8c036c55c69643a0e8420e07ccce56",
+        "retained_decoded_path": "../hermes/bin/issue37-cohortA-correction/retained-nonmarkdown-v1/ScanNetsecurityNeJpExtractor-673b30861fd95af0b096ed92dbb8bc5b9e8c036c55c69643a0e8420e07ccce56.utf8.html"
+      },
+      "definition": "definitions/scan.netsecurity.ne.jp.yaml",
+      "definition_sha256": "68e89bc46bf6490d11ed46cd2be16d7340445031fcd844991639532ba3036ca6",
+      "source": {
+        "root": "article.arti-body",
+        "exclusions_by_role": [
+          "aside.arti-giga promotion",
+          "no article byline present",
+          "legacy modified-time metadata priority retained"
+        ],
+        "title": {
+          "length": 38,
+          "sha256": "877b3620ead19074f9a6fb2f77b90f1aebd4231d27da116529a3e58632d1aa33"
+        },
+        "author": {
+          "length": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "date_published": "2026-09-18T08:05:14+09:00",
+        "lead_image_url": "https://scan.netsecurity.ne.jp/imgs/ogp_f/54859.jpg",
+        "segments": [
+          {
+            "length": 39,
+            "sha256": "f5da38a248787daf9164d29672e8c96c0cef1ec62dab99034c20b6fb229f556b"
+          },
+          {
+            "length": 164,
+            "sha256": "99f0291eb26a10ea090b565ba8d6bae88f91e45387860c54b48dc6ea84d7e10c"
+          },
+          {
+            "length": 97,
+            "sha256": "e0ba562a4e3645f7684527d10573743b106c322f23dbe5f556aa5205ecf8cc15"
+          },
+          {
+            "length": 50,
+            "sha256": "39c4e7a43502f1228ccf130694ee5e0ea9743c563f18e53b41b856f99b70e54b"
+          },
+          {
+            "length": 36,
+            "sha256": "8188785508dbfee4244e1106ad483ac11315401ddb9c910fa9c37780603e163d"
+          },
+          {
+            "length": 55,
+            "sha256": "c060017524b379b707235fcba1c0171feed7ec90a6403804dc9b0fdeaf658600"
+          }
+        ],
+        "lead_image_source": "https://scan.netsecurity.ne.jp/imgs/ogp_f/54859.jpg",
+        "clutter_markers": []
+      },
+      "formats": {
+        "html": {
+          "checks": {
+            "definition_bound": true,
+            "title": true,
+            "author": true,
+            "date_published": true,
+            "lead_image_url": true,
+            "body_segments": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "clutter_absent": [],
+            "cover": true
+          },
+          "content_sha256": "330bdb20924dc89b642ac2d2a0de8825505983f9994b8f9c8dba2d9919545fff",
+          "visible_text": {
+            "length": 446,
+            "sha256": "a330b031719a522dedc0bd8452a5f72f13782f71920b1fc5e5013f34f618652e"
+          },
+          "matched_segments": 6,
+          "segment_count": 6,
+          "command": [
+            "/Users/adityasharma/Projects/hermes/bin/full-transition-acceptance-bound-probe-v3/migration-probe",
+            "--definitions",
+            "/Users/adityasharma/Projects/hermes/bin/cohort37-parent-cbs-scan-v4/ScanNetsecurityNeJpExtractor/definitions",
+            "--html",
+            "/Users/adityasharma/Projects/hermes/bin/issue37-cohortA-correction/retained-nonmarkdown-v1/ScanNetsecurityNeJpExtractor-673b30861fd95af0b096ed92dbb8bc5b9e8c036c55c69643a0e8420e07ccce56.utf8.html",
+            "--url",
+            "https://scan.netsecurity.ne.jp/article/2026/09/18/56275.html",
+            "--site",
+            "scan.netsecurity.ne.jp",
+            "--format",
+            "html"
+          ]
+        },
+        "markdown": {
+          "checks": {
+            "definition_bound": true,
+            "title": true,
+            "author": true,
+            "date_published": true,
+            "lead_image_url": true,
+            "body_segments": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "clutter_absent": [],
+            "cover": true
+          },
+          "content_sha256": "d3462af6ddaae2bd8f160783314248a6cd345dad434cb4a2a9bbba6af31a68f6",
+          "visible_text": {
+            "length": 446,
+            "sha256": "a330b031719a522dedc0bd8452a5f72f13782f71920b1fc5e5013f34f618652e"
+          },
+          "matched_segments": 6,
+          "segment_count": 6,
+          "command": [
+            "/Users/adityasharma/Projects/hermes/bin/full-transition-acceptance-bound-probe-v3/migration-probe",
+            "--definitions",
+            "/Users/adityasharma/Projects/hermes/bin/cohort37-parent-cbs-scan-v4/ScanNetsecurityNeJpExtractor/definitions",
+            "--html",
+            "/Users/adityasharma/Projects/hermes/bin/issue37-cohortA-correction/retained-nonmarkdown-v1/ScanNetsecurityNeJpExtractor-673b30861fd95af0b096ed92dbb8bc5b9e8c036c55c69643a0e8420e07ccce56.utf8.html",
+            "--url",
+            "https://scan.netsecurity.ne.jp/article/2026/09/18/56275.html",
+            "--site",
+            "scan.netsecurity.ne.jp",
+            "--format",
+            "markdown"
+          ]
+        },
+        "text": {
+          "checks": {
+            "definition_bound": true,
+            "title": true,
+            "author": true,
+            "date_published": true,
+            "lead_image_url": true,
+            "body_segments": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "clutter_absent": [],
+            "cover": true
+          },
+          "content_sha256": "572d5651a12400bf62d27013d068f9e126c733ab487f9b84200b33191607bdad",
+          "visible_text": {
+            "length": 446,
+            "sha256": "a330b031719a522dedc0bd8452a5f72f13782f71920b1fc5e5013f34f618652e"
+          },
+          "matched_segments": 6,
+          "segment_count": 6,
+          "command": [
+            "/Users/adityasharma/Projects/hermes/bin/full-transition-acceptance-bound-probe-v3/migration-probe",
+            "--definitions",
+            "/Users/adityasharma/Projects/hermes/bin/cohort37-parent-cbs-scan-v4/ScanNetsecurityNeJpExtractor/definitions",
+            "--html",
+            "/Users/adityasharma/Projects/hermes/bin/issue37-cohortA-correction/retained-nonmarkdown-v1/ScanNetsecurityNeJpExtractor-673b30861fd95af0b096ed92dbb8bc5b9e8c036c55c69643a0e8420e07ccce56.utf8.html",
+            "--url",
+            "https://scan.netsecurity.ne.jp/article/2026/09/18/56275.html",
+            "--site",
+            "scan.netsecurity.ne.jp",
+            "--format",
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "passed": true
+}

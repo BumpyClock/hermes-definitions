@@ -1,0 +1,36 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_vox_com.go",
+  "cases": [
+    {
+      "file": "VoxExtractor-synthetic.html",
+      "seed": "issue44 VoxExtractor synthetic DOM/noscript migration regression; original synthetic article content",
+      "url": "https://www.vox.com/issue44/voxextractor-synthetic",
+      "title": "Vox migrated headline",
+      "author": "Lee Vox",
+      "exactly_once": [
+        "VoxExtractor opening article paragraph.",
+        "VoxExtractor closing article paragraph."
+      ],
+      "exclude": [
+        "Placeholder image",
+        "Advertisement noise",
+        "Related noise",
+        "Footer noise",
+        "Button noise",
+        "Share noise",
+        "Newsletter noise",
+        "Pitch noise",
+        "Description noise",
+        "<noscript"
+      ],
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.vox.com/assets/lead.jpg",
+      "contains": [
+        "https://www.vox.com/assets/recovered.jpg",
+        "Vox caption."
+      ]
+    }
+  ]
+}

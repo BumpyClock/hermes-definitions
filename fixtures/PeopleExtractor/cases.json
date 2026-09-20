@@ -1,0 +1,38 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/people_com.go",
+  "cases": [
+    {
+      "file": "PeopleExtractor-missing-optional.html",
+      "seed": "issue37 PeopleExtractor missing optional metadata edge case",
+      "url": "https://people.com/issue37/missing-optional",
+      "title": "Synthetic PeopleExtractor headline",
+      "exactly_once": [
+        "PeopleExtractor primary paragraph.",
+        "PeopleExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_PeopleExtractor",
+        "OUTSIDE_RELATED_PeopleExtractor"
+      ]
+    },
+    {
+      "file": "PeopleExtractor-synthetic-article.html",
+      "seed": "issue37 PeopleExtractor synthetic article boundary",
+      "url": "https://people.com/issue37/synthetic-article",
+      "title": "Synthetic PeopleExtractor headline",
+      "exactly_once": [
+        "PeopleExtractor primary paragraph.",
+        "PeopleExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_PeopleExtractor",
+        "OUTSIDE_RELATED_PeopleExtractor"
+      ],
+      "author": "Synthetic PeopleExtractor author",
+      "lead_image_url": "https://people.com/assets/PeopleExtractor.jpg",
+      "date_published": "2024-03-04"
+    }
+  ]
+}

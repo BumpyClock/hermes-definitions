@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "site": "www.popsugar.com",
+  "hosts": [
+    "www.popsugar.com"
+  ],
+  "metadata": {
+    "title": [
+      {
+        "text": "h2.post-title"
+      },
+      {
+        "text": "title-text"
+      }
+    ],
+    "author": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"article:author\"]",
+          "name": "value"
+        }
+      }
+    ],
+    "date_published": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"article:published_time\"]",
+          "name": "value"
+        }
+      }
+    ],
+    "lead_image_url": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"og:image\"]",
+          "name": "value"
+        }
+      }
+    ]
+  },
+  "content": {
+    "groups": [
+      [
+        "article"
+      ],
+      [
+        "#content"
+      ]
+    ],
+    "remove": [
+      ".share-copy-title",
+      ".post-tags",
+      ".reactions"
+    ]
+  }
+}

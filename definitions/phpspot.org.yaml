@@ -1,0 +1,12 @@
+schema: 1
+site: "phpspot.org"
+hosts: ["phpspot.org"]
+metadata:
+  title:
+    - text: "h3.hl"
+  date_published:
+    - text: "h4.hl"
+content:
+  groups:
+    - ["div.entrybody"]
+  default_cleaner: false

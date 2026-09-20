@@ -1,0 +1,89 @@
+{
+  "protocol": 1,
+  "issue": 45,
+  "cohort": "complex-exception-45",
+  "scope": "pilot",
+  "members": [
+    "MediumExtractor",
+    "ApartmentTherapyExtractor",
+    "WwwNationalgeographicComExtractor",
+    "NewsNationalgeographicComExtractor",
+    "WikipediaExtractor",
+    "YouTubeExtractor",
+    "AbendblattDeExtractor"
+  ],
+  "member_count": 7,
+  "definitions": [
+    "definitions/medium.yaml",
+    "definitions/apartmenttherapy.yaml",
+    "definitions/natgeo.yaml",
+    "definitions/newsnatgeo.yaml",
+    "definitions/wikipedia.yaml",
+    "definitions/youtube.yaml",
+    "definitions/abendblatt.yaml"
+  ],
+  "case_sources": [
+    "fixtures/medium/cases.json",
+    "fixtures/apartmenttherapy/cases.json",
+    "fixtures/natgeo/cases.json",
+    "fixtures/newsnatgeo/cases.json",
+    "fixtures/wikipedia/cases.json",
+    "fixtures/youtube/cases.json",
+    "fixtures/abendblatt/cases.json"
+  ],
+  "fresh_evidence": "evidence/sites/<RegistryID>.json",
+  "fresh_summary": {
+    "fresh-repaired": 1,
+    "fresh-validated": 1,
+    "current-layout-unverified": 5
+  },
+  "candidate": {
+    "engine_path": "/Users/adityasharma/Projects/hermes/bin/full-transition-corefinal-candidate/definition-conformance",
+    "engine_receipt": "/Users/adityasharma/Projects/hermes/bin/full-transition-corefinal-candidate/engine.json",
+    "engine_build_id": "47360ef99a27254df7d24f9733e66dad76207717577716ec60e2c6dfbf35e4e4",
+    "engine_executable_sha256": "e3a3dabb1689f91ac0c7e13c96a6f2db6c8d3f8ba5473888efc06d5a64b095d7",
+    "probe_path": "/Users/adityasharma/Projects/hermes/bin/full-transition-corefinal-probe/migration-probe",
+    "probe_executable_sha256": "e81510f5819e3786ad3e6423c9b3fe521601e5a7440510ea3ed15b47438cba21",
+    "source_base_revision": "8a2c997db78011cd41be6cae0fe4334b5a6f4119",
+    "command": "python3 scripts/bundle/bundle.py prepare --repository . --revision 8a2c997db78011cd41be6cae0fe4334b5a6f4119 --spec evidence/cohorts/45-spec.json --version cohort45-complex-exception-corefinal-media-pilot --scope pilot --output ../hermes/bin/issue45-corefinal-candidate --engine ../hermes/bin/full-transition-corefinal-candidate/definition-conformance --engine-receipt ../hermes/bin/full-transition-corefinal-candidate/engine.json",
+    "manifest_sha256": "a63e22b5ef9473bb49bbe705842bd21ed9c4fea07a522747164c22d95423c09d",
+    "archive_sha256": "49e44746b77ca2b121953cd99bbd0127d131d80d2d0495f4928470e17ff427b2",
+    "passed": true,
+    "case_format_runs": 54,
+    "offline_lookups": 108,
+    "http_operations": 0,
+    "production_eligible": false
+  },
+  "function_and_dead_code_disposition": [
+    {
+      "site": "MediumExtractor",
+      "status": "figure, full YouTube ID-alphabet URL derivation, safe labeled-link replacement, small-image removal, and the observed drop-cap layout are fixture-covered; optional invalid thumbnails create no media."
+    },
+    {
+      "site": "ApartmentTherapyExtractor",
+      "status": "Optional JSON sources[0].src replaces only the actual LazyPicture wrapper; malformed, empty, and absent data retain no fabricated child."
+    },
+    {
+      "site": "WwwNationalgeographicComExtractor",
+      "status": "One- and two-data-attribute image branches and the observed current Article-container root are covered."
+    },
+    {
+      "site": "NewsNationalgeographicComExtractor",
+      "status": "The legacy platform-src branch is covered; the retired hostname redirects to www and has no current source-host layout."
+    },
+    {
+      "site": "WikipediaExtractor",
+      "status": "The apparent infobox-image no-op is removed. Caption and infobox renames remain fixture-proven; the faithful current root parses with corefinal and retains its rendered-visible normal-section list."
+    },
+    {
+      "site": "YouTubeExtractor",
+      "status": "Placeholder video IDs and fabricated descriptions are removed. Available metadata is extracted; current rendered description DOM is unverified without browser JavaScript."
+    },
+    {
+      "site": "AbendblattDeExtractor",
+      "status": "Only the explicitly named decoder is used. Decoded hostile-looking characters are fixture-proven DOM text, not HTML."
+    }
+  ],
+  "remaining_real_errors": [],
+  "review_state": "parent-review-required; no complete-production approval, publication, commit, push, pull request, release, or issue closure was performed"
+}

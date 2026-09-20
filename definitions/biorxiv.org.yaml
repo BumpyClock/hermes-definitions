@@ -1,0 +1,11 @@
+schema: 1
+site: 'biorxiv.org'
+hosts: ['biorxiv.org']
+metadata:
+  title:
+    - text: 'h1#page-title'
+  author:
+    - text: 'div.highwire-citation-biorxiv-article-top > div.highwire-cite-authors'
+content:
+  groups:
+    - ['div#abstract-1']

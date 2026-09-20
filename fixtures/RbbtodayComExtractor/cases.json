@@ -1,0 +1,35 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_rbbtoday_com.go",
+  "cases": [
+    {
+      "file": "positive.html",
+      "seed": "issue38 RbbtodayComExtractor positive",
+      "url": "https://www.rbbtoday.com/cohort-b/positive",
+      "exactly_once": [
+        "Positive RbbtodayComExtractor body paragraph one."
+      ],
+      "exclude": [
+        "REMOVED_RbbtodayComExtractor",
+        "SHOULD_NOT_SURVIVE_RbbtodayComExtractor"
+      ],
+      "title": "rbbtoday-com cohort B article",
+      "author": "rbbtoday-com reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.rbbtoday.com/assets/cohort-b.jpg"
+    },
+    {
+      "file": "missing-metadata.html",
+      "seed": "issue38 RbbtodayComExtractor missing-metadata",
+      "url": "https://www.rbbtoday.com/cohort-b/missing-metadata",
+      "exactly_once": [
+        "Positive RbbtodayComExtractor body paragraph one."
+      ],
+      "exclude": [
+        "REMOVED_RbbtodayComExtractor",
+        "SHOULD_NOT_SURVIVE_RbbtodayComExtractor"
+      ]
+    }
+  ]
+}

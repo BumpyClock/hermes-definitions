@@ -1,0 +1,16 @@
+schema: 1
+site: "www.al.com"
+hosts: ["www.al.com"]
+metadata:
+  title:
+    - attribute: {selector: "meta[name=\"title\"]", name: "value"}
+  author:
+    - attribute: {selector: "meta[name=\"article_author\"]", name: "value"}
+  date_published:
+    - attribute: {selector: "meta[name=\"article_date_original\"]", name: "value"}
+  lead_image_url:
+    - attribute: {selector: "meta[name=\"og:image\"]", name: "value"}
+content:
+  groups:
+    - [".entry-content"]
+  default_cleaner: true

@@ -1,0 +1,16 @@
+schema: 1
+site: deadline.com
+hosts: [deadline.com]
+metadata:
+  title: [{text: h1}]
+  author: [{text: 'section.author h2'}]
+  date_published: [{attribute: {selector: 'meta[name="article:published_time"]', name: value}}]
+  lead_image_url: [{attribute: {selector: 'meta[name="og:image"]', name: value}}]
+content:
+  groups: [['div.a-article-grid__main article']]
+  transforms:
+    - target: descendants
+      selector: .embed-twitter
+      element.unwrap: {}
+  remove: [figcaption, '#comments', '#comments-title', .commenting, aside.a-article-grid__social, section.toaster]
+  default_cleaner: true

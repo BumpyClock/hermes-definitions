@@ -1,0 +1,146 @@
+{
+  "id": "BuzzFeedExtractor",
+  "cohort": "dom-noscript-44",
+  "definition": "definitions/www.buzzfeed.com.yaml",
+  "cases": [
+    "fixtures/BuzzFeedExtractor/BuzzFeedExtractor-synthetic.html"
+  ],
+  "sourcepin": {
+    "inventory_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+    "source_file": "internal/extractors/custom/www_buzzfeed_com.go",
+    "source_sha256": "8a3ed31cf26f4e0ff80ed6f7c44a438658133dbbdc387b74d3cec4ab5032216b"
+  },
+  "freshattempts": [
+    {
+      "source_url": "https://www.buzzfeed.com/ikrd/people-are-calling-out-this-edited-picture-of-demi-lovato-fo",
+      "attempted_at": "2026-09-19",
+      "discovery": "Retained fixture canonical article URL; one bounded direct public request, no crawl.",
+      "response_body_retained": false,
+      "probe": {
+        "executable_sha256": "09386c379f2dac6d3d68f3827a22f2da330077fdd576859831274ae4901fc717",
+        "base_candidate_build_id": "a8c7ade4b6a6fd23a34e9c7a8f7592521fe45bc6c63fb30e4dc3c97f6c0c40e7",
+        "host_binding": "only the actual source hostname was mapped in memory; HTTP is denied by the probe"
+      },
+      "http_status": 200,
+      "final_url": "https://www.buzzfeed.com/ikrd/people-are-calling-out-this-edited-picture-of-demi-lovato-fo",
+      "bytes": 878428,
+      "html_sha256": "3cee944caa7e9bac8213f0f3c7819b525549e63bbbb0db38e0805b45375b5abb",
+      "independent_expected": {
+        "title": "People Are Calling Out This Edited Picture Of Demi Lovato For Body-Shaming Her BuzzFeed Homepage BuzzFeed BuzzFeed Tasty HuffPost BuzzFeed Facebook Pinterest Link",
+        "meta": {
+          "author": "Ikran Dahir",
+          "og:image": "https://img.buzzfeed.com/buzzfeed-static/static/2016-10/3/10/tmp/buzzfeed-prod-fastlane03/572af3e6e4bdbbf178d12aab0a4be369-0.jpg?crop=625:415;0,0&resize=1250:830",
+          "og:title": "People Are Calling Out This Edited Picture Of Demi Lovato For Body-Shaming Her"
+        },
+        "paragraph_normalization": "Source text and every rendered format use HTML entity decoding, Unicode NFKC, typography folding, and whitespace collapse. HTML is parsed by paragraph; Markdown is rendered with Goldmark 1.7.1 and parsed as visible text; text is normalized directly.",
+        "paragraph_sha256": [
+          "dab46d6f4b43ba0d5c47f485d15956c4d3ce91238066af53c321f809df61034b",
+          "96ba7a6c2c00e93ef79fd193d2f8e5af3ec9f5aaf31ddad4d5b54a19ed69b2ca",
+          "d3564dce7012f082826001bf05715ec4ee89fef52f071bd7ca1210c78d6c5715"
+        ]
+      },
+      "yaml_parser": {
+        "entrypoint": "migration-probe ParseHTML with caller-supplied capture, actual source URL, and per-host in-memory DNS",
+        "formats": {
+          "html": {
+            "exit_code": 0,
+            "title": "People Are Calling Out This Edited Picture Of Demi Lovato For Body-Shaming Her",
+            "author": "Ikran Dahir",
+            "date_published": "2016-10-03T16:35:39Z",
+            "lead_image_url": "https://img.buzzfeed.com/buzzfeed-static/static/2016-10/3/10/tmp/buzzfeed-prod-fastlane03/572af3e6e4bdbbf178d12aab0a4be369-0.jpg?crop=625:415;0,0&resize=1250:830",
+            "content_sha256": "0bc0482ffcb19c086778fce9af9a79c65653113a14d19f6cfa3147678b2e0f69",
+            "paragraph_sha256_match": [
+              true,
+              true,
+              true
+            ],
+            "clutter_structural_matches": [],
+            "clutter_markers_absent": true
+          },
+          "markdown": {
+            "exit_code": 0,
+            "title": "People Are Calling Out This Edited Picture Of Demi Lovato For Body-Shaming Her",
+            "author": "Ikran Dahir",
+            "date_published": "2016-10-03T16:35:39Z",
+            "lead_image_url": "https://img.buzzfeed.com/buzzfeed-static/static/2016-10/3/10/tmp/buzzfeed-prod-fastlane03/572af3e6e4bdbbf178d12aab0a4be369-0.jpg?crop=625:415;0,0&resize=1250:830",
+            "content_sha256": "1e82989ef56d1128c214cdfb4ab3ad82ee0241190c634b4d09825f54ad6aab8f",
+            "paragraph_sha256_match": [
+              true,
+              true,
+              true
+            ]
+          },
+          "text": {
+            "exit_code": 0,
+            "title": "People Are Calling Out This Edited Picture Of Demi Lovato For Body-Shaming Her",
+            "author": "Ikran Dahir",
+            "date_published": "2016-10-03T16:35:39Z",
+            "lead_image_url": "https://img.buzzfeed.com/buzzfeed-static/static/2016-10/3/10/tmp/buzzfeed-prod-fastlane03/572af3e6e4bdbbf178d12aab0a4be369-0.jpg?crop=625:415;0,0&resize=1250:830",
+            "content_sha256": "4ff240f7f059cd935e2b219d073837b222c2e3f4f7837abbdfd3a940c424c750",
+            "paragraph_sha256_match": [
+              true,
+              true,
+              true
+            ]
+          }
+        },
+        "comparison": "Presence, never paragraph index: each source first/middle/last article paragraph must occur in the corresponding parsed rendered output.",
+        "decoded_input": "The probe received the strict decoded UTF-8 capture. No replacement decoding is used."
+      },
+      "capture_encoding": {
+        "content_type": "text/html; charset=utf-8",
+        "http_charset": "utf-8",
+        "meta_charset": "utf-8",
+        "declared_encoding": "utf-8",
+        "decoded_encoding": "utf-8",
+        "encoding_source": "http-content-type",
+        "raw_bytes": 878428,
+        "raw_sha256": "3cee944caa7e9bac8213f0f3c7819b525549e63bbbb0db38e0805b45375b5abb",
+        "decoded_input_bytes": 878428,
+        "decoded_input_sha256": "3cee944caa7e9bac8213f0f3c7819b525549e63bbbb0db38e0805b45375b5abb",
+        "transcoded": false
+      }
+    }
+  ],
+  "status": "fresh-validated",
+  "actualoutcome": {
+    "review": "Bounded public article capture passed HTML, Markdown, and text parsed-rendered paragraph retention checks. Source HTML was temporary and is not retained.",
+    "parser_evaluation": {
+      "entrypoint": "ParseHTML",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "fixture_backed": true,
+      "network": false
+    },
+    "repairs": [
+      "Typed DOM transform retains source nodes and removes only the declared structural noise."
+    ]
+  },
+  "known_changes": [
+    "Migrated effective scalar metadata and content selectors into schema-1 YAML.",
+    "Meta property/name lookups use the schema metadata attribute name/value form; legacy Attribute=content was normalized from actual DOM attribute access."
+  ],
+  "droppedsettings": [
+    "Format, timezone, AllowMultiple, Dek, Excerpt, Extend and NextPageURL have no applicable public schema-1 consumer; see inventory/settings-audit.md."
+  ],
+  "declared_aliases": [
+    "www.buzzfeednews.com"
+  ],
+  "canonical_domain": "www.buzzfeed.com",
+  "hosts": [
+    "www.buzzfeed.com",
+    "www.buzzfeednews.com"
+  ],
+  "testedengine": {
+    "probe": {
+      "path": "/Users/adityasharma/Projects/hermes/bin/full-transition-rich35-probe/migration-probe",
+      "executable_sha256": "09386c379f2dac6d3d68f3827a22f2da330077fdd576859831274ae4901fc717",
+      "base_candidate_build_id": "a8c7ade4b6a6fd23a34e9c7a8f7592521fe45bc6c63fb30e4dc3c97f6c0c40e7",
+      "purpose": "caller-supplied public HTML only; actual hostname mapped in memory; HTTP denied"
+    },
+    "parser_eval": "migration-probe executed ParseHTML against caller-supplied capture and actual source URL."
+  }
+}

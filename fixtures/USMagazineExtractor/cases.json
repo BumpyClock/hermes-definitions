@@ -1,0 +1,45 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_usmagazine_com.go",
+  "cases": [
+    {
+      "file": "USMagazineExtractor-media-and-controls.html",
+      "seed": "Original observed-shape regression preserving embedded photograph context while excluding signup and news-app widgets",
+      "url": "https://www.usmagazine.com/issue40/media-and-controls",
+      "title": "Synthetic observatory photograph report",
+      "author": "Ada Reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.usmagazine.com/images/synthetic.jpg",
+      "exactly_once": [
+        "The opening paragraph describes an original photograph taken at the observatory.",
+        "The observatory team shares a photograph of the telescope before the evening observation begins.",
+        "A synthetic post shared by the observatory on",
+        "The closing paragraph explains what visitors will see during the public event."
+      ],
+      "contains": ["https://www.instagram.com/p/hermes-synthetic/"],
+      "exclude": [
+        "OUTSIDE_MAGAZINE_NAVIGATION",
+        "UNWANTED_NEWSLETTER_CONFIRMATION",
+        "UNWANTED_NEWS_APP_PROMOTION",
+        "UNWANTED_MAGAZINE_SUBSCRIPTION"
+      ]
+    },
+    {
+      "file": "USMagazineExtractor-synthetic-article.html",
+      "seed": "issue40 USMagazineExtractor selector-string-3 synthetic article boundary",
+      "url": "https://www.usmagazine.com/issue40/synthetic-article",
+      "title": "Synthetic USMagazineExtractor headline",
+      "exactly_once": [
+        "Main article paragraph one.",
+        "Main article paragraph two."
+      ],
+      "exclude": [
+        "Noise marker module-related"
+      ],
+      "author": "Ada Reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.usmagazine.com/assets/USMagazineExtractor.jpg"
+    }
+  ]
+}

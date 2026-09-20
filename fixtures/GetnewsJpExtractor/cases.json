@@ -1,0 +1,38 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/getnews_jp.go",
+  "cases": [
+    {
+      "file": "GetnewsJpExtractor-missing-optional.html",
+      "seed": "issue37 GetnewsJpExtractor missing optional metadata edge case",
+      "url": "https://getnews.jp/issue37/missing-optional",
+      "title": "Synthetic GetnewsJpExtractor headline",
+      "exactly_once": [
+        "GetnewsJpExtractor primary paragraph.",
+        "GetnewsJpExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_GetnewsJpExtractor",
+        "OUTSIDE_RELATED_GetnewsJpExtractor"
+      ]
+    },
+    {
+      "file": "GetnewsJpExtractor-synthetic-article.html",
+      "seed": "issue37 GetnewsJpExtractor synthetic article boundary",
+      "url": "https://getnews.jp/issue37/synthetic-article",
+      "title": "Synthetic GetnewsJpExtractor headline",
+      "exactly_once": [
+        "GetnewsJpExtractor primary paragraph.",
+        "GetnewsJpExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_GetnewsJpExtractor",
+        "OUTSIDE_RELATED_GetnewsJpExtractor"
+      ],
+      "author": "Synthetic GetnewsJpExtractor author",
+      "lead_image_url": "https://getnews.jp/assets/GetnewsJpExtractor.jpg",
+      "date_published": "2024-03-04"
+    }
+  ]
+}

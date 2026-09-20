@@ -1,0 +1,47 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_engadget_com.go",
+  "cases": [
+    {
+      "file": "WwwEngadgetComExtractor-synthetic-article.html",
+      "seed": "issue40 WwwEngadgetComExtractor selector-string-3 synthetic article boundary",
+      "url": "https://www.engadget.com/issue40/synthetic-article",
+      "title": "Synthetic WwwEngadgetComExtractor headline",
+      "exactly_once": [
+        "Main article paragraph one.",
+        "Main article paragraph two."
+      ],
+      "exclude": [
+        "Noise marker productmodule",
+        "Noise marker commerce",
+        "Noise marker class-advertisement",
+        "Noise marker nav",
+        "Noise marker footer"
+      ],
+      "author": "Ada Reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.engadget.com/assets/WwwEngadgetComExtractor.jpg"
+    },
+    {
+      "file": "WwwEngadgetComExtractor-fallback-selector.html",
+      "seed": "issue40 WwwEngadgetComExtractor fresh-selector fallback regression",
+      "url": "https://www.engadget.com/issue40/fallback-selector",
+      "title": "Fallback Engadget headline",
+      "exactly_once": [
+        "Fallback WwwEngadgetComExtractor paragraph one.",
+        "Fallback WwwEngadgetComExtractor paragraph two."
+      ],
+      "exclude": [
+        "Fallback noise 0",
+        "Fallback noise 1",
+        "Fallback noise 2",
+        "Fallback noise 3",
+        "Fallback noise 4"
+      ],
+      "author": "Fallback Reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.engadget.com/fallback.jpg"
+    }
+  ]
+}

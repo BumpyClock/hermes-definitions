@@ -1,0 +1,35 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_nydailynews_com.go",
+  "cases": [
+    {
+      "file": "positive.html",
+      "seed": "issue38 NYDailyNewsExtractor positive",
+      "url": "https://www.nydailynews.com/cohort-b/positive",
+      "exactly_once": [
+        "Positive NYDailyNewsExtractor body paragraph one."
+      ],
+      "exclude": [
+        "REMOVED_NYDailyNewsExtractor",
+        "SHOULD_NOT_SURVIVE_NYDailyNewsExtractor"
+      ],
+      "title": "nydailynews-com cohort B article",
+      "author": "nydailynews-com reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.nydailynews.com/assets/cohort-b.jpg"
+    },
+    {
+      "file": "missing-metadata.html",
+      "seed": "issue38 NYDailyNewsExtractor missing-metadata",
+      "url": "https://www.nydailynews.com/cohort-b/missing-metadata",
+      "exactly_once": [
+        "Positive NYDailyNewsExtractor body paragraph one."
+      ],
+      "exclude": [
+        "REMOVED_NYDailyNewsExtractor",
+        "SHOULD_NOT_SURVIVE_NYDailyNewsExtractor"
+      ]
+    }
+  ]
+}

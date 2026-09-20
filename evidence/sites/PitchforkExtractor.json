@@ -1,0 +1,765 @@
+{
+  "protocol": 1,
+  "registry_id": "PitchforkExtractor",
+  "cohort": "selector-string-3",
+  "cohort_issue": 40,
+  "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "definition": "definitions/pitchfork.com.yaml",
+  "source_file": "internal/extractors/custom/pitchfork_com.go",
+  "canonical_domain": "pitchfork.com",
+  "hosts": [
+    "pitchfork.com"
+  ],
+  "declared_aliases": [],
+  "alias_semantics": "exact canonical host with reviewed www normalization; no additional aliases declared in frozen inventory",
+  "migrated": {
+    "metadata": [
+      "title",
+      "author",
+      "date_published",
+      "lead_image_url"
+    ],
+    "content_groups": [
+      [
+        "div.body__inner-container"
+      ],
+      [
+        ".review-detail__text"
+      ]
+    ],
+    "remove": [],
+    "default_cleaner": true,
+    "tag_renames": {}
+  },
+  "omitted_or_unsupported": [
+    {
+      "setting": "Dek",
+      "value": {
+        "allowMultiple": false,
+        "format": "",
+        "selectors": [
+          {
+            "Attribute": "value",
+            "Selector": "meta[name=\"og:description\"]"
+          },
+          {
+            "Attribute": "",
+            "Selector": ".review-detail__abstract"
+          }
+        ],
+        "timezone": ""
+      },
+      "reason": "Frozen CustomExtractor.Dek is populated in the registry but the custom execution path does not read it; current output uses GenericDekExtractor instead. No site-specific declarative equivalent is claimed; the runtime consumer gap is recorded.",
+      "status": "site-selector-unused-by-current-parser"
+    },
+    {
+      "setting": "Extend",
+      "value": {
+        "score": {
+          "allowMultiple": false,
+          "format": "",
+          "selectors": [
+            {
+              "Attribute": "",
+              "Selector": "p[class*=\"Rating\"]"
+            },
+            {
+              "Attribute": "",
+              "Selector": ".score"
+            }
+          ],
+          "timezone": ""
+        }
+      },
+      "reason": "Frozen CustomExtractor.Extend is populated in the registry but no current parser path reads or publishes it; score-like extensions are not exposed by the public Result. This is a verified consumer audit finding, not a silent no-op.",
+      "status": "known-unused-by-current-parser"
+    }
+  ],
+  "offline_cases": [
+    "PitchforkExtractor-synthetic-article",
+    "PitchforkExtractor-fallback-selector"
+  ],
+  "fresh": {
+    "attempts": [
+      {
+        "requested_at_utc": "2026-09-19T12:10:09.843452+00:00",
+        "status": 200,
+        "final_url": "https://pitchfork.com/reviews/albums/lust-for-youth-lust-for-youth/",
+        "redirects": [],
+        "bytes": 953444,
+        "html_sha256": "8184e74420b3ad48749f511245357d491bc4262d380141baf74f5567f3be83ac",
+        "content_type": "text/html; charset=utf-8",
+        "error": null
+      }
+    ],
+    "observations": {
+      "titles": [
+        "Lust for Youth: Lust for Youth Album Review | Pitchfork",
+        "Menu",
+        "Search",
+        "Menu",
+        "Search",
+        "Save Story",
+        "Save Story",
+        "X",
+        "Tumblr",
+        "Triangle",
+        "Instagram",
+        "X",
+        "Facebook",
+        "YouTube",
+        "Tiktok"
+      ],
+      "media_element_count": 31,
+      "metadata_names": [
+        "article:author",
+        "article:content_tier",
+        "author",
+        "content-type",
+        "copyright",
+        "description",
+        "fb:app_id",
+        "fb:pages",
+        "google",
+        "id",
+        "keywords",
+        "msapplication-tap-highlight",
+        "news_keywords",
+        "og:description",
+        "og:image",
+        "og:image:secure_url",
+        "og:locale",
+        "og:site_name",
+        "og:title",
+        "og:type",
+        "og:url",
+        "parsely-metadata",
+        "parsely-post-id",
+        "pinterest:image",
+        "robots",
+        "twitter:card",
+        "twitter:creator",
+        "twitter:description",
+        "twitter:domain",
+        "twitter:image",
+        "twitter:image:src",
+        "twitter:site",
+        "twitter:title",
+        "viewport"
+      ],
+      "noise_class_observations": [
+        "class=\"AdWrapper-fGiLaV iGDxYx BasePageAd-hwVUmA ekbFop ad ad--out-of-page\"",
+        "class=\"AdWrapper-fGiLaV iGDxYx BasePageAd-hwVUmA ekbFop ad ad--outstream\"",
+        "class=\"AdWrapper-fGiLaV iGDxYx BasePageAd-hwVUmA ekbFop ad ad--overlay\"",
+        "class=\"AdWrapper-fGiLaV iGDxYx SummaryCollectionGridSummaryItem-ilztYA duqgJY ad ad--read-more\"",
+        "class=\"AdWrapper-fGiLaV iGDxYx ad ad--footer should-hold-space\"",
+        "class=\"AdWrapper-fGiLaV iGDxYx ad ad--hero should-hold-space\"",
+        "class=\"AdWrapper-fGiLaV iGDxYx ad ad--mid-content should-hold-space\"",
+        "class=\"AdWrapper-fGiLaV iGDxYx ad ad--rail\"",
+        "class=\"AdsSpacer-cDKmWP ljxQEZ\"",
+        "class=\"BaseButton-bcGmUs ButtonWrapper-dPMEWm gDYbFz gsulWp button button--utility StackedNavigationDrawerToggle-cRxXVn kdXxKn\"",
+        "class=\"BaseButton-bcGmUs ButtonWrapper-dPMEWm gDYbFz gsulWp button button--utility StackedNavigationSearch-jDvNPE evQKtu\"",
+        "class=\"BaseLink-haTOKm SplitScreenContentHeaderArtistLink-brlcAa etZRuX hmXFYZ\"",
+        "class=\"BasePageMainFooterFiller-ihhsej jeOdmq page__main-footer-filler\"",
+        "class=\"BasePageNavigationBackgroundFiller-iwwSIR geELrs\"",
+        "class=\"BaseText-fEwdHD SplitScreenContentHeaderArtist-lhmKru hhRWTn kENWLC\"",
+        "class=\"BaseText-fEwdHD SplitScreenContentHeaderDekDown-fmceGz hhRWTn bDwWwD\"",
+        "class=\"BaseText-fEwdHD SplitScreenContentHeaderHed-fzFWyi JNCDn jPOpki\"",
+        "class=\"BaseWrap-sc-SkJtP RowWrapper-efRjVu dZoWtJ dNXSll BasePageSiteFooterRow-efkcBp gnFQp\"",
+        "class=\"BylinesWrapper-hmpxZW fjZjfe bylines SplitScreenContentHeaderByline-iAyoeK jsuPJh\"",
+        "class=\"CircleWrapper-iXrFOy irVPlN icon icon-loader\""
+      ],
+      "selector_marker_checks": [],
+      "substantive_paragraphs_summary": [
+        {
+          "sha256": "fd3779f5d39cac02fadf90235053e8b90ede566dc9b7e75b5bfbf07fdd8bb0fa",
+          "chars": 34,
+          "words": 8
+        },
+        {
+          "sha256": "059ef60f5c86a2b9ad0111732cbe5418865bfa7ee54f35f0844a7b49fe5da5d4",
+          "chars": 240,
+          "words": 36
+        },
+        {
+          "sha256": "8bc93ec9bbad0e305e0cf7be5ef430028ddd883b0ded43373dff41697f5fcc86",
+          "chars": 239,
+          "words": 36
+        },
+        {
+          "sha256": "fd3779f5d39cac02fadf90235053e8b90ede566dc9b7e75b5bfbf07fdd8bb0fa",
+          "chars": 34,
+          "words": 8
+        },
+        {
+          "sha256": "19b73ea692dc2a2de1a41be06126fa375c82db793618777d99e475083f6d8e6c",
+          "chars": 240,
+          "words": 36
+        },
+        {
+          "sha256": "85136d1157072d0606639933adf778a2c9aee28f65dde89cbde4d79f907b9411",
+          "chars": 240,
+          "words": 38
+        },
+        {
+          "sha256": "d4ea82b3d6ceb4131ab19ce94c6f62c5916ab228a7b595bdf369f8943a21cbf2",
+          "chars": 240,
+          "words": 41
+        },
+        {
+          "sha256": "bc6460c8b299351c7d6691472001c026eb12b96d22660806e6617b25d10cba26",
+          "chars": 240,
+          "words": 40
+        }
+      ]
+    },
+    "reviewed_expectations": {
+      "metadata": [
+        "title",
+        "author",
+        "date_published",
+        "lead_image_url"
+      ],
+      "body": [
+        "substantive article paragraphs"
+      ],
+      "media": "lead image URL selector where declared",
+      "noise": []
+    },
+    "status": "repaired",
+    "validation_note": "Bounded scoped proof: body all formats, independent metadata nodes, and text_capture date result match.",
+    "yaml_repairs": [
+      {
+        "field": "date_published",
+        "selector": "span[class^=\"ReviewDate-\"]",
+        "reason": "fresh review date selector was absent from frozen rule; parser comparison passed with fallback regression"
+      }
+    ],
+    "repair_status": "fresh-parser-driven selector addition with a dedicated fallback regression",
+    "article_link_discovery": {
+      "source": "frozen fixture articleURL/og:url hint or site permalink",
+      "filtering": "article/content permalink only; feeds, static assets, fonts, manifests, navigation, privacy, index and listing URLs excluded",
+      "sample_kind": "representative public article"
+    },
+    "fallback_regression": {
+      "fixture": "fixtures/PitchforkExtractor/PitchforkExtractor-fallback-selector.html",
+      "new_selectors_exercised": [
+        "span[class^=\"ReviewDate-\"]"
+      ],
+      "expected_metadata": {
+        "author": "Fallback Reviewer",
+        "date_published": "2019-06-07"
+      },
+      "expected_body": [
+        "fallback substantive paragraph one",
+        "fallback substantive paragraph two"
+      ],
+      "negative_noise": [
+        "Fallback noise outside selected article"
+      ],
+      "before": {
+        "actual_parser_result": {
+          "author": "Fallback Reviewer",
+          "content": true,
+          "date": null,
+          "title": "Fallback Pitchfork review",
+          "word_count": 7
+        },
+        "frozen_only_missing_repaired_fields": true,
+        "definitions": "synthetic before copy with only the frozen selectors"
+      },
+      "after": {
+        "actual_parser_result": {
+          "author": "Fallback Reviewer",
+          "content": true,
+          "date": "2019-06-07T00:00:00Z",
+          "title": "Fallback Pitchfork review",
+          "word_count": 7
+        },
+        "candidate_conformance": "passed",
+        "definitions": "final issue40 candidate"
+      }
+    },
+    "reconciliation": {
+      "manifest": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/files/issue40-four-reconciliation/repro-manifest.json",
+      "corrected_evidence": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/files/issue40-four-reconciliation/corrected-text-evidence.json",
+      "actual_url": "https://pitchfork.com/reviews/albums/lust-for-youth-lust-for-youth/",
+      "source_group_selector": "div.body__inner-container",
+      "unique_editorial_paragraph_count": 8,
+      "source_edge_sha256": [
+        "2fb4badcf3ad88c64e59e727ccd83f906daa9afd51aeaef5199116af95a9bdaa",
+        "da34ffb7eedf627ade3971f40d6d50cc9d76b950ab979dc53bd8508082597079",
+        "fd3779f5d39cac02fadf90235053e8b90ede566dc9b7e75b5bfbf07fdd8bb0fa",
+        "8aed642bf5118b9d3c859bd4be35ecac75b6e873cce34e7b6f554b06f75550d7",
+        "351f6feb62ae450af848f07d8ae2e24bcfe9ec9d465d42d2edb67988ebccf857",
+        "d4c53cde74a797ad23543430355df895d8a540c44ce5063912432a458c32f1f8",
+        "f8f9a9657a4e3d870cf9dd0cd3622bb39b675d273820b9e11e1c82196335733e",
+        "39067d85cb228842c1371b81d6e2818d0a881fafee90b4d8e0a811078f81249b"
+      ],
+      "formats": {
+        "html": {
+          "all_paragraphs_present": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "markdown": {
+          "all_paragraphs_present": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "text": {
+          "all_paragraphs_present": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "metadata": {
+        "html": {
+          "title": "Lust for Youth: Lust for Youth",
+          "author": "Larry Fitzmaurice",
+          "date_published": null,
+          "lead_image_url": "https://media.pitchfork.com/photos/5cefef2693a53659ed1ee6b8/16:9/w_1280,c_limit/LustForYouth_LustForYouth.jpg"
+        },
+        "markdown": {
+          "title": "Lust for Youth: Lust for Youth",
+          "author": "Larry Fitzmaurice",
+          "date_published": null,
+          "lead_image_url": "https://media.pitchfork.com/photos/5cefef2693a53659ed1ee6b8/16:9/w_1280,c_limit/LustForYouth_LustForYouth.jpg"
+        },
+        "text": {
+          "title": "Lust for Youth: Lust for Youth",
+          "author": "Larry Fitzmaurice",
+          "date_published": null,
+          "lead_image_url": "https://media.pitchfork.com/photos/5cefef2693a53659ed1ee6b8/16:9/w_1280,c_limit/LustForYouth_LustForYouth.jpg"
+        }
+      },
+      "normalizer": "scripts/migration/text_evidence.py::normalized_fragment_text; text output HTML-escaped before normalization",
+      "capture": {
+        "raw_sha256": "d988d93c28d919660ffb867320f20720bf8268498c260c552c202fe46de8017a",
+        "decoded_input_sha256": "d988d93c28d919660ffb867320f20720bf8268498c260c552c202fe46de8017a"
+      }
+    },
+    "historical_probes": {
+      "previously_recorded": [
+        {
+          "superseded": true,
+          "reason": "Prior NNY text flags used BeautifulSoup get_text(\" \", strip=True), which inserts inline spaces, and did not HTML-escape plaintext before normalized_fragment_text. Parent verified the retained capture/output files with the corrected API."
+        }
+      ],
+      "pre_final_review_assertions": {
+        "reviewed_expected": {
+          "headline": "Lust for Youth",
+          "source_metadata": {
+            "source_author_candidates": [
+              "By",
+              "Larry Fitzmaurice",
+              "Reviewed June 7, 2019"
+            ],
+            "source_date_candidates": [],
+            "parser_author": "Larry Fitzmaurice",
+            "parser_date_published": null,
+            "author_matches_source": true,
+            "date_matches_source": true
+          },
+          "body_assertions": {
+            "source_edges": {
+              "first": {
+                "sha256": "fd3779f5d39cac02fadf90235053e8b90ede566dc9b7e75b5bfbf07fdd8bb0fa",
+                "chars": 34,
+                "words": 8
+              },
+              "middle": {
+                "sha256": "b8d04cba87445a5e5524a53023ab291f52f2acae3b6759c5a631ec8b2fdf9e50",
+                "chars": 638,
+                "words": 96
+              },
+              "last": {
+                "sha256": "76a41318711a19281c03d80d44f9eb52dc021c25a516378f4a43450f949af8bc",
+                "chars": 349,
+                "words": 56
+              }
+            },
+            "output_presence": {
+              "first": {
+                "source": {
+                  "sha256": "fd3779f5d39cac02fadf90235053e8b90ede566dc9b7e75b5bfbf07fdd8bb0fa",
+                  "chars": 34,
+                  "words": 8
+                },
+                "present_in_output": true
+              },
+              "middle": {
+                "source": {
+                  "sha256": "b8d04cba87445a5e5524a53023ab291f52f2acae3b6759c5a631ec8b2fdf9e50",
+                  "chars": 638,
+                  "words": 96
+                },
+                "present_in_output": false
+              },
+              "last": {
+                "source": {
+                  "sha256": "76a41318711a19281c03d80d44f9eb52dc021c25a516378f4a43450f949af8bc",
+                  "chars": 349,
+                  "words": 56
+                },
+                "present_in_output": false
+              }
+            },
+            "substantive_output_count": 7
+          },
+          "noise_assertions": [],
+          "finding": "independent source-markup versus parser-output comparison; publisher body prose retained only as hashes/lengths"
+        },
+        "source_output_comparison": {
+          "source_html_sha256": "8184e74420b3ad48749f511245357d491bc4262d380141baf74f5567f3be83ac",
+          "source_html_bytes": 953444,
+          "headline": {
+            "source_markup": {
+              "sha256": "4dfd71842bdd0cd3489017059525ee99a84cefa490d4365ccafa474d66a0c118",
+              "chars": 14,
+              "value": "Lust for Youth"
+            },
+            "parser_output": {
+              "sha256": "e965455f221c653a6c92bb9e58d89ca9f5281b016e178b81bb799796ba263219",
+              "chars": 30,
+              "value": "Lust for Youth: Lust for Youth"
+            },
+            "output_matches_source": true
+          },
+          "body": {
+            "source_substantive_count": 9,
+            "source_edges": {
+              "first": {
+                "sha256": "fd3779f5d39cac02fadf90235053e8b90ede566dc9b7e75b5bfbf07fdd8bb0fa",
+                "chars": 34,
+                "words": 8
+              },
+              "middle": {
+                "sha256": "b8d04cba87445a5e5524a53023ab291f52f2acae3b6759c5a631ec8b2fdf9e50",
+                "chars": 638,
+                "words": 96
+              },
+              "last": {
+                "sha256": "76a41318711a19281c03d80d44f9eb52dc021c25a516378f4a43450f949af8bc",
+                "chars": 349,
+                "words": 56
+              }
+            },
+            "output_substantive_count": 7,
+            "output_edges": {
+              "first": {
+                "sha256": "7197e87cffe64af4771350ec9eeddc7c34fabeaa24fb2c0adefc56709511ae4e",
+                "chars": 707,
+                "words": 108
+              },
+              "middle": {
+                "sha256": "b8d04cba87445a5e5524a53023ab291f52f2acae3b6759c5a631ec8b2fdf9e50",
+                "chars": 638,
+                "words": 96
+              },
+              "last": {
+                "sha256": "39067d85cb228842c1371b81d6e2818d0a881fafee90b4d8e0a811078f81249b",
+                "chars": 393,
+                "words": 68
+              }
+            },
+            "source_edge_presence_in_output": {
+              "first": {
+                "source": {
+                  "sha256": "fd3779f5d39cac02fadf90235053e8b90ede566dc9b7e75b5bfbf07fdd8bb0fa",
+                  "chars": 34,
+                  "words": 8
+                },
+                "present_in_output": true
+              },
+              "middle": {
+                "source": {
+                  "sha256": "b8d04cba87445a5e5524a53023ab291f52f2acae3b6759c5a631ec8b2fdf9e50",
+                  "chars": 638,
+                  "words": 96
+                },
+                "present_in_output": false
+              },
+              "last": {
+                "source": {
+                  "sha256": "76a41318711a19281c03d80d44f9eb52dc021c25a516378f4a43450f949af8bc",
+                  "chars": 349,
+                  "words": 56
+                },
+                "present_in_output": false
+              }
+            }
+          },
+          "noise": {
+            "configured_removals": [],
+            "generic_clutter_class_count": {
+              "source": 192,
+              "output": 1
+            }
+          },
+          "findings": {
+            "headline_present": true,
+            "substantive_body_present": true,
+            "known_configured_noise_absent": true
+          },
+          "metadata": {
+            "source_author_candidates": [
+              "By",
+              "Larry Fitzmaurice",
+              "Reviewed June 7, 2019"
+            ],
+            "source_date_candidates": [],
+            "parser_author": "Larry Fitzmaurice",
+            "parser_date_published": null,
+            "author_matches_source": true,
+            "date_matches_source": true
+          }
+        },
+        "parser_evaluation": {
+          "parser": "bin/hermes",
+          "definitions": "bin/issue40-cohortC-candidate/loaded-definitions",
+          "url": "https://pitchfork.com/reviews/albums/lust-for-youth-lust-for-youth/",
+          "validation_scope": "real parser evaluation of obtained public article; content retained only as hashes/counts",
+          "exit_code": 0,
+          "stderr": "",
+          "parsed": true,
+          "result": {
+            "url": "https://pitchfork.com/reviews/albums/lust-for-youth-lust-for-youth/",
+            "title": "Lust for Youth: Lust for Youth",
+            "author": "Larry Fitzmaurice",
+            "lead_image_url": "https://media.pitchfork.com/photos/5cefef2693a53659ed1ee6b8/16:9/w_1280,c_limit/LustForYouth_LustForYouth.jpg",
+            "word_count": 522
+          },
+          "content_observation": {
+            "html_sha256": "7bbb3c81c3cd07f04dc1aefbbb6df002cc92773104668fcc32b62d16113c62cc",
+            "text_sha256": "fdba52f8e9c4b3da45fe1a09808c0442c2f9530100053cabc0238248e897542c",
+            "html_chars": 5348,
+            "text_chars": 3405,
+            "word_count": 539
+          },
+          "final_candidate": {
+            "exit_code": 0,
+            "parsed": true,
+            "result": {
+              "title": "Lust for Youth: Lust for Youth",
+              "author": "Larry Fitzmaurice",
+              "date_published": null,
+              "lead_image_url": "https://media.pitchfork.com/photos/5cefef2693a53659ed1ee6b8/16:9/w_1280,c_limit/LustForYouth_LustForYouth.jpg"
+            },
+            "content": {
+              "html_sha256": "7bbb3c81c3cd07f04dc1aefbbb6df002cc92773104668fcc32b62d16113c62cc",
+              "text_sha256": "fdba52f8e9c4b3da45fe1a09808c0442c2f9530100053cabc0238248e897542c",
+              "html_chars": 5348,
+              "text_chars": 3405,
+              "word_count": 539
+            },
+            "archive_sha256": "8da04b8731d5ded52d56246712f6ebfa8c1b271cc3341e2548b345749597fc12"
+          }
+        }
+      },
+      "metadata_before_active_date_capture": {
+        "path": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/files/issue40-four-reconciliation/metadata-proof-corrected.json",
+        "source": {
+          "title": "Lust for Youth: Lust for Youth",
+          "author": "Larry Fitzmaurice",
+          "date_raw": "Reviewed June 7, 2019",
+          "date_iso": "2019-06-07",
+          "image": "https://media.pitchfork.com/photos/5cefef2693a53659ed1ee6b8/16:9/w_1280,c_limit/LustForYouth_LustForYouth.jpg",
+          "selectors": {
+            "title": "meta[property=\"og:title\"]",
+            "author": "meta[property=\"article:author\"]",
+            "date": "span[class^=\"ReviewDate-\"]",
+            "image": "meta[property=\"og:image\"]"
+          },
+          "value_sha256": {
+            "title": "e965455f221c653a6c92bb9e58d89ca9f5281b016e178b81bb799796ba263219",
+            "author": "9b3c5abd33d7dcddfbd9881725031009cbd95630f2ef184e57661c1330c356c2",
+            "date_raw": "7fe3c258c14a21dec33a1847fa5a53f3e26de7f4dc392d7358d79511662c72ac",
+            "date_iso": "5803f052cd61e5fd585d7934d3a9f8b096a4eacb7e712f35728041417912ce34",
+            "image": "7b04711da12629310beef78e090c9bde42bd33baa0bd4a1ae9d487dc196f4ed3"
+          }
+        },
+        "result": {
+          "title": "Lust for Youth: Lust for Youth",
+          "author": "Larry Fitzmaurice",
+          "date_published": null,
+          "lead_image_url": "https://media.pitchfork.com/photos/5cefef2693a53659ed1ee6b8/16:9/w_1280,c_limit/LustForYouth_LustForYouth.jpg",
+          "value_sha256": {
+            "title": "e965455f221c653a6c92bb9e58d89ca9f5281b016e178b81bb799796ba263219",
+            "author": "9b3c5abd33d7dcddfbd9881725031009cbd95630f2ef184e57661c1330c356c2",
+            "date_published": null,
+            "lead_image_url": "7b04711da12629310beef78e090c9bde42bd33baa0bd4a1ae9d487dc196f4ed3"
+          }
+        },
+        "comparison": {
+          "title_equal": true,
+          "author_equal": true,
+          "date_equal": false,
+          "image_equal": true
+        },
+        "input": {
+          "actual_url": "https://pitchfork.com/reviews/albums/lust-for-youth-lust-for-youth/",
+          "site_id": "pitchfork.com",
+          "source_group_selector": "div.body__inner-container",
+          "selected_root_count": 1,
+          "editorial_paragraph_count": 6,
+          "raw_html": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/files/issue40-four-reconciliation/captures/PitchforkExtractor.raw.html",
+          "decoded_html": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/files/issue40-four-reconciliation/captures/PitchforkExtractor.decoded-utf8.html",
+          "raw_sha256": "d988d93c28d919660ffb867320f20720bf8268498c260c552c202fe46de8017a",
+          "decoded_input_sha256": "d988d93c28d919660ffb867320f20720bf8268498c260c552c202fe46de8017a",
+          "declared_encoding": "utf-8",
+          "source_edge_sha256": [
+            "7197e87cffe64af4771350ec9eeddc7c34fabeaa24fb2c0adefc56709511ae4e",
+            "32ccfe9db52d41c3516452d98d65b5e2c23b2db7bbaaa993ccf30a4a1e0d0dda",
+            "39067d85cb228842c1371b81d6e2818d0a881fafee90b4d8e0a811078f81249b"
+          ],
+          "formats": {
+            "html": [
+              true,
+              true,
+              true
+            ],
+            "markdown": [
+              true,
+              true,
+              true
+            ],
+            "text": [
+              false,
+              false,
+              true
+            ]
+          },
+          "outputs": {
+            "html": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/files/issue40-four-reconciliation/outputs/PitchforkExtractor.html",
+            "markdown": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/files/issue40-four-reconciliation/outputs/PitchforkExtractor.markdown",
+            "text": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/files/issue40-four-reconciliation/outputs/PitchforkExtractor.text"
+          },
+          "goldmark_html": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/files/issue40-four-reconciliation/outputs/PitchforkExtractor.markdown.goldmark.html",
+          "yaml_sha256": "e0165e08536bb28a3f91cd967cbaf05a38a08bcf2c44b60e53fca6229978027d"
+        },
+        "date_capture": {
+          "selector": "span[class^=\"ReviewDate-\"]",
+          "raw_source_value": "Reviewed June 7, 2019",
+          "raw_sha256": "7fe3c258c14a21dec33a1847fa5a53f3e26de7f4dc392d7358d79511662c72ac",
+          "captured_group1": "2019-06-07",
+          "expected_iso": "2019-06-07",
+          "result_iso": "2019-06-07T00:00:00Z",
+          "result_sha256": "e71224e81a1181656483f082e9c33ad486c06a922e6d4d9eaeaf24bbb5e85324",
+          "equal": true,
+          "capability": "metadata.text_capture"
+        }
+      }
+    },
+    "authoritative_evidence": "fresh.reconciliation",
+    "required_capabilities": [
+      "metadata.text_capture"
+    ],
+    "metadata_proof": {
+      "artifact": "../hermes/bin/parent-cohort40-metadata-v4/proof.json",
+      "artifact_sha256": "5b2820fed3e02efa2a3d68e5d8d6c7761311f1283d8e2c20e3d79a282887813a",
+      "probe_sha256": "62a56f9f6a122df4ca1f66d457e37eaf80dbb78bc3d627a0b02590a5ca0f0530",
+      "definition_sha256": "efe4e5ce37a45b619b54795759b2811f54d071b309faca6ea1cfae61a793af94",
+      "decoded_input_sha256": "d988d93c28d919660ffb867320f20720bf8268498c260c552c202fe46de8017a",
+      "actual_url": "https://pitchfork.com/reviews/albums/lust-for-youth-lust-for-youth/",
+      "source": {
+        "title_selector": "meta[property=\"og:title\"]",
+        "title_sha256": "e965455f221c653a6c92bb9e58d89ca9f5281b016e178b81bb799796ba263219",
+        "author_selector": "meta[property=\"article:author\"]",
+        "author_sha256": "9b3c5abd33d7dcddfbd9881725031009cbd95630f2ef184e57661c1330c356c2",
+        "image_selector": "meta[property=\"og:image\"]",
+        "resolved_image": "https://media.pitchfork.com/photos/5cefef2693a53659ed1ee6b8/16:9/w_1280,c_limit/LustForYouth_LustForYouth.jpg",
+        "date_selector": "span[class^=\"ReviewDate-\"]",
+        "date_raw": "Reviewed June 7, 2019",
+        "date_iso": "2019-06-07T00:00:00+00:00",
+        "date_note": {
+          "precision": "source calendar day; no source time or timezone is inferred"
+        },
+        "paragraph_sha256": [
+          "2fb4badcf3ad88c64e59e727ccd83f906daa9afd51aeaef5199116af95a9bdaa",
+          "da34ffb7eedf627ade3971f40d6d50cc9d76b950ab979dc53bd8508082597079",
+          "fd3779f5d39cac02fadf90235053e8b90ede566dc9b7e75b5bfbf07fdd8bb0fa",
+          "8aed642bf5118b9d3c859bd4be35ecac75b6e873cce34e7b6f554b06f75550d7",
+          "351f6feb62ae450af848f07d8ae2e24bcfe9ec9d465d42d2edb67988ebccf857",
+          "d4c53cde74a797ad23543430355df895d8a540c44ce5063912432a458c32f1f8",
+          "f8f9a9657a4e3d870cf9dd0cd3622bb39b675d273820b9e11e1c82196335733e",
+          "39067d85cb228842c1371b81d6e2818d0a881fafee90b4d8e0a811078f81249b"
+        ]
+      },
+      "formats": {
+        "html": {
+          "checks": {
+            "definition_bound": true,
+            "title": true,
+            "author": true,
+            "date": true,
+            "image": true,
+            "all_paragraphs": true
+          },
+          "date_published": "2019-06-07T00:00:00Z",
+          "title_sha256": "e965455f221c653a6c92bb9e58d89ca9f5281b016e178b81bb799796ba263219",
+          "author_sha256": "9b3c5abd33d7dcddfbd9881725031009cbd95630f2ef184e57661c1330c356c2",
+          "content_sha256": "7bbb3c81c3cd07f04dc1aefbbb6df002cc92773104668fcc32b62d16113c62cc",
+          "paragraphs_retained": 8
+        },
+        "markdown": {
+          "checks": {
+            "definition_bound": true,
+            "title": true,
+            "author": true,
+            "date": true,
+            "image": true,
+            "all_paragraphs": true
+          },
+          "date_published": "2019-06-07T00:00:00Z",
+          "title_sha256": "e965455f221c653a6c92bb9e58d89ca9f5281b016e178b81bb799796ba263219",
+          "author_sha256": "9b3c5abd33d7dcddfbd9881725031009cbd95630f2ef184e57661c1330c356c2",
+          "content_sha256": "13597e546274a196ac2f38e344afae24c18da8f5fc50436de2b609bc7feb0e71",
+          "paragraphs_retained": 8
+        },
+        "text": {
+          "checks": {
+            "definition_bound": true,
+            "title": true,
+            "author": true,
+            "date": true,
+            "image": true,
+            "all_paragraphs": true
+          },
+          "date_published": "2019-06-07T00:00:00Z",
+          "title_sha256": "e965455f221c653a6c92bb9e58d89ca9f5281b016e178b81bb799796ba263219",
+          "author_sha256": "9b3c5abd33d7dcddfbd9881725031009cbd95630f2ef184e57661c1330c356c2",
+          "content_sha256": "35e2f0b5f8d273b0d64dfd4b8b5bda96838c5024dd7c233c798e6abd70b9ec97",
+          "paragraphs_retained": 8
+        }
+      }
+    }
+  },
+  "consumer_audit": {
+    "CustomExtractor.Dek": "not consumed by custom path; generic GenericDekExtractor supplies current Dek behavior",
+    "CustomExtractor.Excerpt": "not consumed by custom path; Excerpt is derived from content",
+    "CustomExtractor.Extend": "no current consumer or public Result field; known unused"
+  },
+  "status": "repaired"
+}

@@ -1,0 +1,220 @@
+{
+  "id": "WwwThevergeComExtractor",
+  "cohort": "dom-noscript-44",
+  "definition": "definitions/theverge.yaml",
+  "cases": [
+    "fixtures/theverge/grouped-noscript.html"
+  ],
+  "sourcepin": {
+    "inventory_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+    "source_file": "internal/extractors/custom/www_theverge_com.go",
+    "source_sha256": "33a5b2651a8b10776a82c0a0f75b9d880b6764f67cfa62186e496b3fbd046a26"
+  },
+  "freshattempts": [
+    {
+      "source_url": "https://www.theverge.com/2016/11/29/13774648/fcc-att-zero-rating-directv-net-neutrality-vs-tmobile",
+      "attempted_at": "2026-09-19",
+      "discovery": "Retained fixture canonical article URL; one bounded direct public request, no crawl.",
+      "response_body_retained": false,
+      "probe": {
+        "executable_sha256": "09386c379f2dac6d3d68f3827a22f2da330077fdd576859831274ae4901fc717",
+        "base_candidate_build_id": "a8c7ade4b6a6fd23a34e9c7a8f7592521fe45bc6c63fb30e4dc3c97f6c0c40e7",
+        "host_binding": "only the actual source hostname was mapped in memory; HTTP is denied by the probe"
+      },
+      "http_status": 200,
+      "final_url": "https://www.theverge.com/2016/11/29/13774648/fcc-att-zero-rating-directv-net-neutrality-vs-tmobile",
+      "bytes": 438333,
+      "html_sha256": "ab3074684dc5a9af81280dfaf01708404b303c6a1ab8454c5f3bb702007bc2a3",
+      "independent_expected": {
+        "title": "AT&T just declared war on an open internet (and us) | The Verge The Verge The Verge Notifications Notifications Hamburger Navigation Button The Verge Notifications Notifications Hamburger Navigation Button The Verge Close Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Facebook Threads Instagram Youtube RSS The Verge Notifications Notifications Notifications Close Follow Close Follow Close Follow Close Follow Link Share Gift Close Follow Close Follow Close Follow Close Follow Close Follow Close Follow Close Follow Close Follow Video Video The Verge Facebook Threads Instagram Youtube RSS The Verge",
+        "meta": {
+          "og:title": "AT&T just declared war on an open internet (and us)",
+          "article:published_time": "2016-11-29T15:00:19+00:00",
+          "og:image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/7551619/vrg_tc_attarmy_1024.jpg?quality=90&strip=all&crop=0,5.8380844769142,100,88.323831046172",
+          "author": "TC Sottek"
+        },
+        "paragraph_normalization": "Source text and every rendered format use HTML entity decoding, Unicode NFKC, typography folding, and whitespace collapse. HTML is parsed by paragraph; Markdown is rendered with Goldmark 1.7.1 and parsed as visible text; text is normalized directly.",
+        "paragraph_sha256": [
+          "2254ec25745e3bb12adf87a383e7ec089cca23e482c85f882dd90c89f3db7975",
+          "8a01fccb573b3755097debf2d1a35c90b7da5b008262e25ac48ad1f24ee89099",
+          "7ca60107c36f1353bc858443704d66361829df8eac8368bb7ffdfb22f5326541"
+        ]
+      },
+      "yaml_parser": {
+        "entrypoint": "migration-probe ParseHTML with caller-supplied capture, actual source URL, and per-host in-memory DNS",
+        "formats": {
+          "html": {
+            "exit_code": 0,
+            "title": "AT&T just declared war on an open internet (and us)",
+            "author": "TC Sottek",
+            "date_published": "2016-11-29T15:00:19Z",
+            "lead_image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/7551619/vrg_tc_attarmy_1024.jpg?quality=90&strip=all&crop=0,5.8380844769142,100,88.323831046172",
+            "content_sha256": "a6ff82143d7842437591173a805c876d62def7b88fff8afd909ec05354529b44",
+            "paragraph_sha256_match": [
+              true,
+              true,
+              true
+            ],
+            "clutter_markers_absent": true
+          },
+          "markdown": {
+            "exit_code": 0,
+            "title": "AT&T just declared war on an open internet (and us)",
+            "author": "TC Sottek",
+            "date_published": "2016-11-29T15:00:19Z",
+            "lead_image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/7551619/vrg_tc_attarmy_1024.jpg?quality=90&strip=all&crop=0,5.8380844769142,100,88.323831046172",
+            "content_sha256": "1524b1a3c7bb13f9b7d4cede992c86b235fd235879935a15d0b7fac82b01d724",
+            "paragraph_sha256_match": [
+              false,
+              true,
+              true
+            ],
+            "clutter_markers_absent": true
+          },
+          "text": {
+            "exit_code": 0,
+            "title": "AT&T just declared war on an open internet (and us)",
+            "author": "TC Sottek",
+            "date_published": "2016-11-29T15:00:19Z",
+            "lead_image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/7551619/vrg_tc_attarmy_1024.jpg?quality=90&strip=all&crop=0,5.8380844769142,100,88.323831046172",
+            "content_sha256": "e31b2a784bebddfdc84d649deaaba271ec44c7f73f315d24eff1e5108266aa0e",
+            "paragraph_sha256_match": [
+              true,
+              true,
+              true
+            ],
+            "clutter_markers_absent": true
+          }
+        },
+        "comparison": "Presence, never paragraph index: each source first/middle/last article paragraph must occur in the corresponding parsed rendered output.",
+        "decoded_input": "The probe received the strict decoded UTF-8 capture. No replacement decoding is used.",
+        "corefinal_semantic_formats": {
+          "html": [
+            true,
+            true,
+            true
+          ],
+          "markdown": [
+            true,
+            true,
+            true
+          ],
+          "text": [
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "capture_encoding": {
+        "declared_encoding": "utf-8",
+        "raw_sha256": "0780b885324cc23a83216488de80b9aeb85b8797700447c4e80d98731f0f076d",
+        "decoded_input_sha256": "0780b885324cc23a83216488de80b9aeb85b8797700447c4e80d98731f0f076d",
+        "transcoded": false
+      },
+      "corefinal_semantic_proof": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/files/issue44-verge-final-evidence/proof.json"
+    }
+  ],
+  "status": "fresh-validated",
+  "actualoutcome": {
+    "review": "Corefinal retained capture confirms all semantic first/middle/last body hashes in HTML, Goldmark-rendered Markdown, and text.",
+    "parser_evaluation": {
+      "entrypoint": "ParseHTML",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "fixture_backed": true,
+      "network": false
+    },
+    "noscript_recovery": {
+      "mode": "per-selected-noscript self replacement",
+      "image_url_count": 2,
+      "per_url_counts": {
+        "html": {
+          "https://www.theverge.com/images/one.jpg": 1,
+          "https://www.theverge.com/images/two.jpg": 1
+        },
+        "markdown": {
+          "https://www.theverge.com/images/one.jpg": 1,
+          "https://www.theverge.com/images/two.jpg": 1
+        },
+        "text_alt_labels": {
+          "First Verge photograph": 1,
+          "Second Verge photograph": 1
+        }
+      },
+      "noscript_count": 0,
+      "fixture": "fixtures/theverge/runtime-gap-two-noscript.html",
+      "artifact": "/Users/adityasharma/Projects/hermes/bin/issue44-dom-noscript-corefinal-candidate"
+    },
+    "historical_parser_gap": {
+      "superseded": true,
+      "previous": {
+        "classification": "Markdown rendered-text retention gap with valid inline formatting preserved",
+        "failed_formats": {
+          "markdown": [
+            false,
+            true,
+            true
+          ]
+        },
+        "next_owner": "parent runtime integration",
+        "minimal_reproduction": "No synthetic YAML workaround is retained because stripping links/emphasis would change intended article markup."
+      },
+      "superseded_by": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/files/issue44-verge-final-evidence/proof.json",
+      "reason": "The previous oracle included non-visible text; current capture uses the explicit first matching group and source/style/script/template exclusions."
+    },
+    "semantic_body_proof": {
+      "manifest": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/files/issue44-verge-final-evidence/proof.json",
+      "source_group_selector": ".duet--article--article-body-component",
+      "source_paragraph_count": 20,
+      "node_exclusions": [
+        "source",
+        "script",
+        "style",
+        "template"
+      ],
+      "normalizer": "source/style/script/template excluded; inline adjacency preserved; block separators, NFKC, typography folding, whitespace collapse",
+      "rendered_format_matches": {
+        "html": [
+          true,
+          true,
+          true
+        ],
+        "markdown": [
+          true,
+          true,
+          true
+        ],
+        "text": [
+          true,
+          true,
+          true
+        ]
+      },
+      "probe_sha256": "e81510f5819e3786ad3e6423c9b3fe521601e5a7440510ea3ed15b47438cba21"
+    }
+  },
+  "known_changes": [
+    "Retained the existing pilot definition and grouped noscript fixture."
+  ],
+  "droppedsettings": [
+    "Dek is not a public Result field; no new output was invented."
+  ],
+  "declared_aliases": [],
+  "canonical_domain": "theverge.com",
+  "hosts": [
+    "theverge.com"
+  ],
+  "testedengine": {
+    "probe": {
+      "path": "/Users/adityasharma/Projects/hermes/bin/full-transition-recovery-probe/migration-probe",
+      "executable_sha256": "3a57cdbfacb95d7882bae6ef23b23f2a00563410ac1d303fbca443781e7c2b64",
+      "base_candidate_build_id": "51f96517837f6a21b72936b8a3061f95b06d1fb1e6113ac83f4f4e307aedc754",
+      "purpose": "caller-supplied decoded UTF-8 HTML with actual host-only in-memory DNS and HTTP denial"
+    },
+    "parser_eval": "Recovery candidate ParseHTML source-shaped regression."
+  }
+}

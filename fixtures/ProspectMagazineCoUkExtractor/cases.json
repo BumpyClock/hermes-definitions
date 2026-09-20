@@ -1,0 +1,35 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_prospectmagazine_co_uk.go",
+  "cases": [
+    {
+      "file": "positive.html",
+      "seed": "issue38 ProspectMagazineCoUkExtractor positive",
+      "url": "https://www.prospectmagazine.co.uk/cohort-b/positive",
+      "exactly_once": [
+        "Positive ProspectMagazineCoUkExtractor body paragraph one."
+      ],
+      "exclude": [
+        "REMOVED_ProspectMagazineCoUkExtractor",
+        "SHOULD_NOT_SURVIVE_ProspectMagazineCoUkExtractor"
+      ],
+      "title": "prospectmagazine-co-uk cohort B article",
+      "author": "prospectmagazine-co-uk reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.prospectmagazine.co.uk/assets/cohort-b.jpg"
+    },
+    {
+      "file": "missing-metadata.html",
+      "seed": "issue38 ProspectMagazineCoUkExtractor missing-metadata",
+      "url": "https://www.prospectmagazine.co.uk/cohort-b/missing-metadata",
+      "exactly_once": [
+        "Positive ProspectMagazineCoUkExtractor body paragraph one."
+      ],
+      "exclude": [
+        "REMOVED_ProspectMagazineCoUkExtractor",
+        "SHOULD_NOT_SURVIVE_ProspectMagazineCoUkExtractor"
+      ]
+    }
+  ]
+}

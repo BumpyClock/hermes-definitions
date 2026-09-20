@@ -1,0 +1,25 @@
+schema: 1
+site: "uproxx.com"
+hosts: ["uproxx.com"]
+metadata:
+  title:
+    - text: "div.entry-header h1"
+  author:
+    - attribute: {selector: "meta[name=\"qc:author\"]", name: "value"}
+  date_published:
+    - attribute: {selector: "meta[name=\"article:published_time\"]", name: "value"}
+  lead_image_url:
+    - attribute: {selector: "meta[name=\"og:image\"]", name: "value"}
+content:
+  groups:
+    - [".entry-content"]
+  transforms:
+    - target: descendants
+      selector: "div.image .wp-media-credit"
+      element.rename:
+        tag: "figcaption"
+    - target: descendants
+      selector: "div.image"
+      element.rename:
+        tag: "figure"
+  default_cleaner: true

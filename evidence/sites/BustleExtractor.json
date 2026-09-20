@@ -1,0 +1,329 @@
+{
+  "protocol": 1,
+  "registry_id": "BustleExtractor",
+  "cohort": "selector-string-3",
+  "definition": "definitions/www.bustle.com.yaml",
+  "fresh": {
+    "authoritative_evidence": "final_acceptance",
+    "url": "https://www.bustle.com/articles/194709-13-ways-to-compliment-women-in-the-most-empowering-transformative-way-possible",
+    "raw_sha256": "7f53c77d232bf66da452dd8b1ecf6318d4da927b16a9150ef69e19c2b1655392",
+    "decoded_input_sha256": "7f53c77d232bf66da452dd8b1ecf6318d4da927b16a9150ef69e19c2b1655392",
+    "definition_sha256": "0878e579a837a0fd6f36e9fa4465b8d9470337270fde7837da4f30fa7322f31b",
+    "probe_build": "fc9a29d2f3dbc140ddc8a72d2fd87e4828362cd25f03a3b9c2a97da8a231588d",
+    "source_metadata": {
+      "title": "The Transformative Power Of Feminist Compliments",
+      "author_status": "source author absent",
+      "date_published": "2016-12-02T18:28:24.000Z",
+      "lead_image_status": "source og:image"
+    },
+    "probe_metadata": {
+      "title": "The Transformative Power Of Feminist Compliments",
+      "author": "",
+      "date_published": "2016-12-02T18:28:24Z"
+    },
+    "body": {
+      "source_boundary": "article",
+      "source_paragraph_count": 22,
+      "html_retained_all": true,
+      "text_fragment_normalized_retained_all": true,
+      "markdown_goldmark_retained_all": false,
+      "markdown_missing_sha256": [
+        "8bc24c42872ca42b1cf0325cd538ba4482b3780f94f21f16b72f9e92b70e3bf5",
+        "008152fa6fed4d2a32a66005f349fd80700f78bed167d03413d8ea98e0b61e99"
+      ],
+      "output_sha256": {
+        "html": "dbe8ca5a092f5b7a294725fc8c4d2a8cdf6506a6a12e8e2738f17737cf178455",
+        "markdown": "a7fb43c732f61f0338bfeaa27c7e10fcf9becf8affe30056f6ff585c8f6997b1",
+        "text": "a4cfb2b3a0227d4888d05ffda38eeac05f774c6b71206c8f4d9d95f501d20f0c"
+      }
+    },
+    "current_proof": {
+      "probe_build": "d533f656",
+      "probe_executable_sha256": "62a56f9f6a122df4ca1f66d457e37eaf80dbb78bc3d627a0b02590a5ca0f0530",
+      "formats": {
+        "html": "dbe8ca5a092f5b7a294725fc8c4d2a8cdf6506a6a12e8e2738f17737cf178455",
+        "markdown": "493cd064a71e3563ca97401a06ceccd20b1d1fa8842229c741096dd3f85da46e",
+        "text": "689797c69b0b48dcc9a17be4fc4162c6ec3209bf4b54ad8a53f0bbbbb965524d"
+      },
+      "full_source_paragraphs_retained": true
+    },
+    "historical_probes": {},
+    "status": "fresh-validated",
+    "validation_note": "Current canonical YAML and an immutable bound-engine probe retain every independently selected article paragraph in HTML, rendered Markdown and text. Actual source headline, byline presence/value, full publication instant and resolved lead image all match; prior formatter and oracle failures are historical."
+  },
+  "status": "fresh-validated",
+  "historical_probe": {
+    "status": "superseded",
+    "reason": "plain text was previously treated as HTML"
+  },
+  "status_reason": "Current canonical YAML and an immutable bound-engine probe retain every independently selected article paragraph in HTML, rendered Markdown and text. Actual source headline, byline presence/value, full publication instant and resolved lead image all match; prior formatter and oracle failures are historical.",
+  "final_acceptance": {
+    "capture": {
+      "status": 200,
+      "url": "https://www.bustle.com/articles/194709-13-ways-to-compliment-women-in-the-most-empowering-transformative-way-possible",
+      "content_type": "text/html; charset=utf-8",
+      "raw_sha256": "7f53c77d232bf66da452dd8b1ecf6318d4da927b16a9150ef69e19c2b1655392",
+      "final_url": "https://www.bustle.com/articles/194709-13-ways-to-compliment-women-in-the-most-empowering-transformative-way-possible",
+      "encoding": {
+        "decoded_utf8_sha256": "7f53c77d232bf66da452dd8b1ecf6318d4da927b16a9150ef69e19c2b1655392",
+        "strict_decode": true
+      },
+      "retained_outside_repository": true
+    },
+    "definition": "definitions/www.bustle.com.yaml",
+    "definition_sha256": "0878e579a837a0fd6f36e9fa4465b8d9470337270fde7837da4f30fa7322f31b",
+    "source": {
+      "root": "article",
+      "exclusions_by_role": [
+        "page navigation and related content outside the independently selected article root"
+      ],
+      "title": {
+        "length": 48,
+        "sha256": "219097db3cb5871987ca6beb64ca5154c12419c089196ef8266ffbeb75761885"
+      },
+      "author": {
+        "length": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "date_published": "2016-12-02T18:28:24.000Z",
+      "lead_image_url": "https://imgix.bustle.com/rehost/2016/12/12/e2e85084-7022-487b-87ea-8b4e826e1fb8.jpg?w=1200&h=630&fit=crop&crop=faces&fm=jpg",
+      "segments": [
+        {
+          "length": 7,
+          "sha256": "00d20d0632f5e1ef354e41b97ff4eb34c1db8e987af11dac9408b184f79d1297"
+        },
+        {
+          "length": 508,
+          "sha256": "453ded63b1b4e182d9f4955ab88df47f6b87e374dc148cf9930f3ae135b8cdca"
+        },
+        {
+          "length": 514,
+          "sha256": "623d4a0cafb7ac4174776dca8dc7686ccbf893b543dec9a2c6207391cfc00cd4"
+        },
+        {
+          "length": 787,
+          "sha256": "140dd7975113f845388156b11be687e4f43582c69a94c2a014746448a575685e"
+        },
+        {
+          "length": 389,
+          "sha256": "2148329f2f80bfd2c2150cb21555d9a8aad3bd62ab40c360aead1bc3ba952369"
+        },
+        {
+          "length": 513,
+          "sha256": "0fee953b43fbac760cb47a90df7ec42e587aa1c1cb816fb325a7a619ce62faa3"
+        },
+        {
+          "length": 536,
+          "sha256": "37004e172118cae5da3ac7c0e65821d17e324fa32ce6e48b0a75cf07a6ff6a5f"
+        },
+        {
+          "length": 567,
+          "sha256": "7a9f42f69d0649b39f7db46f35abd28692af1cc0b764e2d17aad8c96588ec426"
+        },
+        {
+          "length": 449,
+          "sha256": "a0c405b676f758281a18d018a4f4039b4b8765d1123cd6fbf4a18df046c5463c"
+        },
+        {
+          "length": 359,
+          "sha256": "de142dfe7ec639f6fccf63eccbfb3ac6ed71d4c1dad913d697083969143c1c35"
+        },
+        {
+          "length": 1143,
+          "sha256": "8bc24c42872ca42b1cf0325cd538ba4482b3780f94f21f16b72f9e92b70e3bf5"
+        },
+        {
+          "length": 762,
+          "sha256": "fe5fddba428668ab7b8acadb7f7e9a1becd118c724e973492666d09991912571"
+        },
+        {
+          "length": 953,
+          "sha256": "32962fb97510653784928725860c6bef75aca6399f1aac35763fc167ea2f7fb4"
+        },
+        {
+          "length": 820,
+          "sha256": "7e83ac67148cd19e4ff8ae8ab8f571df4c0fa729a374985253a3f042b0773890"
+        },
+        {
+          "length": 858,
+          "sha256": "179c9025d97cb0740fe8845e0bfc5ca9f19da61a93e5940340b88cbb0299f3ab"
+        },
+        {
+          "length": 576,
+          "sha256": "a7c09346929d70e964ecf890a80e06d290016634e60678fa08e30e513d5996e2"
+        },
+        {
+          "length": 446,
+          "sha256": "f29923cc883d4f62fb33f3191ffa019c434100165c7ac0ad0a8391d5eb2b2261"
+        },
+        {
+          "length": 707,
+          "sha256": "3ac728b9280d0000526eb717fda6cfa45c5c3613b5d2ce04d19242d73faa84c9"
+        },
+        {
+          "length": 505,
+          "sha256": "56be9fe45bb7c0043d85a4681a15ba27f2778ae5cddd6d91978f057dda320e7f"
+        },
+        {
+          "length": 830,
+          "sha256": "67ba0e8fa55a28616451d192e251832d32cf77917363c95bf99d58cff1de97cc"
+        },
+        {
+          "length": 686,
+          "sha256": "65cfac864b2df4ba97db560ecb68f40f92d38aface7b2087b9c3c8a8b9b67a7b"
+        },
+        {
+          "length": 526,
+          "sha256": "e1f4cccae72b06316b07283ed8405b7c977d43d1a55bbf499e8b2a04014819de"
+        },
+        {
+          "length": 100,
+          "sha256": "008152fa6fed4d2a32a66005f349fd80700f78bed167d03413d8ea98e0b61e99"
+        }
+      ],
+      "lead_image_source": "https://imgix.bustle.com/rehost/2016/12/12/e2e85084-7022-487b-87ea-8b4e826e1fb8.jpg?w=1200&h=630&fit=crop&crop=faces&fm=jpg",
+      "clutter_markers": []
+    },
+    "formats": {
+      "html": {
+        "checks": {
+          "definition_bound": true,
+          "title": true,
+          "author": true,
+          "date_published": true,
+          "lead_image_url": true,
+          "body_segments": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "clutter_absent": [],
+          "cover": true
+        },
+        "content_sha256": "dbe8ca5a092f5b7a294725fc8c4d2a8cdf6506a6a12e8e2738f17737cf178455",
+        "visible_text": {
+          "length": 14604,
+          "sha256": "689797c69b0b48dcc9a17be4fc4162c6ec3209bf4b54ad8a53f0bbbbb965524d"
+        },
+        "matched_segments": 23,
+        "segment_count": 23
+      },
+      "markdown": {
+        "checks": {
+          "definition_bound": true,
+          "title": true,
+          "author": true,
+          "date_published": true,
+          "lead_image_url": true,
+          "body_segments": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "clutter_absent": [],
+          "cover": true
+        },
+        "content_sha256": "493cd064a71e3563ca97401a06ceccd20b1d1fa8842229c741096dd3f85da46e",
+        "visible_text": {
+          "length": 14604,
+          "sha256": "689797c69b0b48dcc9a17be4fc4162c6ec3209bf4b54ad8a53f0bbbbb965524d"
+        },
+        "matched_segments": 23,
+        "segment_count": 23
+      },
+      "text": {
+        "checks": {
+          "definition_bound": true,
+          "title": true,
+          "author": true,
+          "date_published": true,
+          "lead_image_url": true,
+          "body_segments": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "clutter_absent": [],
+          "cover": true
+        },
+        "content_sha256": "689797c69b0b48dcc9a17be4fc4162c6ec3209bf4b54ad8a53f0bbbbb965524d",
+        "visible_text": {
+          "length": 14604,
+          "sha256": "689797c69b0b48dcc9a17be4fc4162c6ec3209bf4b54ad8a53f0bbbbb965524d"
+        },
+        "matched_segments": 23,
+        "segment_count": 23
+      }
+    },
+    "status": "fresh-validated",
+    "artifact": "../hermes/bin/cohort40-parent-three-v5/proof.json",
+    "artifact_sha256": "4c7ad1958d36cf0fa8ecae0e07aa7b7663da087657c052992121f0a668d1cd00",
+    "probe_sha256": "fabd50b34eeafbc80ca661b84a07264fc380336857ba577ed37a4184ab42354f",
+    "normalizer_sha256": "9ae1c43595f9593fd8f547173cdc062d15b01d2c8bb268e42d8dbf6b3e146287",
+    "markdown_renderer_sha256": "280987c220bc8a3cbe788a1c634d2d31926ad78114e27d506d8429375b11c7e0",
+    "all_checks_passed": true
+  },
+  "offline_cases": [
+    "BustleExtractor-synthetic-article"
+  ]
+}

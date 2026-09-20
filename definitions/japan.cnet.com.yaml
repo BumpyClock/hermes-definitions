@@ -1,0 +1,16 @@
+schema: 1
+site: 'japan.cnet.com'
+hosts: ['japan.cnet.com']
+metadata:
+  title:
+    - text: '.leaf-headline-ttl'
+  author:
+    - text: '.writer'
+  date_published:
+    - text: '.date'
+  lead_image_url:
+    - attribute: {selector: 'meta[name="og:image"]', name: value}
+content:
+  groups:
+    - ['div.article_body']
+  default_cleaner: true

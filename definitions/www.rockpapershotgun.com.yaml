@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "site": "www.rockpapershotgun.com",
+  "hosts": [
+    "www.rockpapershotgun.com"
+  ],
+  "metadata": {
+    "title": [
+      {
+        "text": "h1.title"
+      },
+      {
+        "text": "h1"
+      },
+      {
+        "attribute": {
+          "selector": "meta[property=\"og:title\"]",
+          "name": "content"
+        }
+      }
+    ],
+    "author": [
+      {
+        "text": ".byline .author a"
+      },
+      {
+        "text": ".byline .author"
+      },
+      {
+        "attribute": {
+          "selector": "meta[name=\"author\"]",
+          "name": "content"
+        }
+      }
+    ],
+    "date_published": [
+      {
+        "attribute": {
+          "selector": "time",
+          "name": "datetime"
+        }
+      },
+      {
+        "attribute": {
+          "selector": "meta[property=\"article:published_time\"]",
+          "name": "content"
+        }
+      }
+    ],
+    "lead_image_url": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"og:image\"]",
+          "name": "value"
+        }
+      },
+      {
+        "attribute": {
+          "selector": "meta[property=\"og:image\"]",
+          "name": "content"
+        }
+      },
+      {
+        "text": ".headline_image"
+      }
+    ]
+  },
+  "content": {
+    "groups": [
+      [
+        ".article_body_content.article-styling"
+      ],
+      [
+        ".article_body_content"
+      ],
+      [
+        ".article-content"
+      ],
+      [
+        "article .article_body"
+      ]
+    ],
+    "remove": [
+      ".inlinead",
+      ".desktop_mpu",
+      ".mpu_container",
+      ".advert_container",
+      ".leaderboard_container",
+      ".injection_placeholder",
+      "span.injection_placeholder",
+      "[data-position]",
+      ".read-next",
+      ".article_footer",
+      ".comments__link",
+      ".load-comments",
+      ".smart-slot",
+      ".sign-in-buttons",
+      ".byline",
+      ".metadata",
+      ".avatar",
+      ".published_at",
+      ".tagged_with",
+      ".author-inline",
+      "button",
+      "form",
+      ".social-sign-in-button",
+      ".tagged_with_item",
+      ".comments-bubble"
+    ]
+  }
+}

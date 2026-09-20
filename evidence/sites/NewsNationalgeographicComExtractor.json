@@ -1,0 +1,30 @@
+{
+  "protocol": 1,
+  "registry_id": "NewsNationalgeographicComExtractor",
+  "cohort": "complex-exception-45",
+  "cohort_issue": 45,
+  "definition": "definitions/newsnatgeo.yaml",
+  "offline_cases": [
+    "fixtures/newsnatgeo/news-image.html"
+  ],
+  "testedengine": {
+    "candidate_build_id": "da92c850c103263560eb818227225104a8d914b81b584c88539154dbaee86557",
+    "candidate_executable_sha256": "bdbeeb7182f0af5eb1d431f23efbcd6136f28cc0b541a89770e1d58678b269b6",
+    "probe_path": "/Users/adityasharma/Projects/hermes/bin/full-transition-structured41-probe/migration-probe",
+    "probe_executable_sha256": "e64c98838ebfde3e9be59de048eec7e41f19e46406b3e097d3ded964ebb179ac",
+    "host_binding": "only the supplied source hostname is mapped in memory; probe HTTP is denied"
+  },
+  "fresh": {
+    "url": "https://news.nationalgeographic.com/energy/2015/08/150803-gender-bias-affects-office-heating-cooling-temperatures",
+    "attempted_at_utc": "2026-09-19T13:00:00Z",
+    "status": 200,
+    "final_url": "https://www.nationalgeographic.com/",
+    "bytes": 598548,
+    "response_body_retained": false,
+    "declared_encoding": "utf-8",
+    "original_raw_sha256": "7c89a2aa027816ea1f3734867b8f3d29c16c861d9ce07d7a593eb97cafe0bbe0",
+    "reason": "The historical source hostname redirected to a different hostname, so the retired host layout was not evaluated."
+  },
+  "status": "current-layout-unverified",
+  "legacy_function_status": "The supplied legacy hostname has no independently obtainable current article layout; no host alias or fallback dispatch was used."
+}

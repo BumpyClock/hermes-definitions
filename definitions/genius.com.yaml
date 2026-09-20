@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "site": "genius.com",
+  "hosts": [
+    "genius.com"
+  ],
+  "metadata": {
+    "title": [
+      {
+        "text": "h1"
+      }
+    ],
+    "author": [
+      {
+        "text": "h2 a"
+      }
+    ]
+  },
+  "content": {
+    "groups": [
+      [
+        ".article_rich_text_formatting"
+      ],
+      [
+        ".lyrics"
+      ]
+    ]
+  }
+}

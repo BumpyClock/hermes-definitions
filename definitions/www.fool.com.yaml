@@ -1,0 +1,17 @@
+schema: 1
+site: www.fool.com
+hosts: [www.fool.com]
+metadata:
+  title: [{text: h1}]
+  author: [{attribute: {selector: 'meta[name="author"]', name: value}}, {text: '.author-inline .author-name'}]
+  date_published: [{attribute: {selector: 'meta[name="date"]', name: value}}]
+  lead_image_url: [{attribute: {selector: 'meta[name="og:image"]', name: value}}]
+content:
+  groups: [[.article-body], [.tailwind-article-body], [.article-content]]
+  transforms:
+    - target: descendants
+      selector: .caption
+      element.rename: {tag: figure}
+  preserve: [figure, .article-body]
+  remove: ['#pitch']
+  default_cleaner: true

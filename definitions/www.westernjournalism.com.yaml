@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "site": "www.westernjournalism.com",
+  "hosts": [
+    "www.westernjournalism.com",
+    "westernjournal.com",
+    "www.westernjournal.com"
+  ],
+  "metadata": {
+    "title": [
+      {
+        "text": "article.single-post h1.inner-content"
+      },
+      {
+        "text": "title"
+      },
+      {
+        "text": "h1.entry-title"
+      }
+    ],
+    "author": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"author\"]",
+          "name": "value"
+        }
+      }
+    ],
+    "date_published": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"article:published_time\"]",
+          "name": "value"
+        }
+      },
+      {
+        "attribute": {
+          "selector": "meta[name=\"DC.date.issued\"]",
+          "name": "value"
+        }
+      }
+    ],
+    "lead_image_url": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"og:image\"]",
+          "name": "value"
+        }
+      }
+    ]
+  },
+  "content": {
+    "groups": [
+      [
+        "article.single-post"
+      ],
+      [
+        "div.article-sharing.top + div"
+      ]
+    ],
+    "remove": [
+      ".ad-notice-small"
+    ]
+  }
+}

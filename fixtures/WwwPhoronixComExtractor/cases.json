@@ -1,0 +1,67 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_phoronix_com.go",
+  "cases": [
+    {
+      "file": "WwwPhoronixComExtractor-synthetic-article.html",
+      "seed": "issue39 WwwPhoronixComExtractor selector-string-4 synthetic article boundary",
+      "url": "https://www.phoronix.com/issue39/synthetic-article",
+      "title": "Synthetic WwwPhoronixComExtractor headline",
+      "exactly_once": [
+        "WwwPhoronixComExtractor primary paragraph.",
+        "WwwPhoronixComExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_WwwPhoronixComExtractor",
+        "DO_NOT_INCLUDE_WwwPhoronixComExtractor"
+      ],
+      "author": "Ada Reporter",
+      "date_published": "2026-09-19"
+    },
+    {
+      "file": "WwwPhoronixComExtractor-missing-author.html",
+      "seed": "issue39 WwwPhoronixComExtractor missing optional metadata edge case",
+      "url": "https://www.phoronix.com/issue39/missing-metadata",
+      "title": "Synthetic WwwPhoronixComExtractor headline",
+      "exactly_once": [
+        "WwwPhoronixComExtractor primary paragraph.",
+        "WwwPhoronixComExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_WwwPhoronixComExtractor",
+        "DO_NOT_INCLUDE_WwwPhoronixComExtractor"
+      ]
+    },
+    {
+      "file": "WwwPhoronixComExtractor-current-date.html",
+      "seed": "issue39 Phoronix obtained inline date reconstruction",
+      "url": "https://www.phoronix.com/news/libinput-1.32-Released",
+      "title": "Synthetic WwwPhoronixComExtractor headline",
+      "date_published": "2026-09-17",
+      "exactly_once": [
+        "WwwPhoronixComExtractor primary paragraph.",
+        "WwwPhoronixComExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_WwwPhoronixComExtractor",
+        "DO_NOT_INCLUDE_WwwPhoronixComExtractor"
+      ]
+    },
+    {
+      "file": "WwwPhoronixComExtractor-historical-date.html",
+      "seed": "issue39 Phoronix historical inline date capture",
+      "url": "https://www.phoronix.com/issue39/historical-date",
+      "title": "Synthetic WwwPhoronixComExtractor headline",
+      "date_published": "2019-06-01",
+      "exactly_once": [
+        "WwwPhoronixComExtractor primary paragraph.",
+        "WwwPhoronixComExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_WwwPhoronixComExtractor",
+        "DO_NOT_INCLUDE_WwwPhoronixComExtractor"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,339 @@
+{
+  "protocol": 1,
+  "probe": "/Users/adityasharma/Projects/hermes/bin/full-transition-acceptance-bound-probe-v2/migration-probe",
+  "probe_sha256": "95160d3c17744ddc358141f1f68aad3982a57771bfb21355c78746862d8a74c9",
+  "normalizer_sha256": "9ae1c43595f9593fd8f547173cdc062d15b01d2c8bb268e42d8dbf6b3e146287",
+  "markdown_renderer_sha256": "280987c220bc8a3cbe788a1c634d2d31926ad78114e27d506d8429375b11c7e0",
+  "sites": {
+    "GetnewsJpExtractor": {
+      "capture": {
+        "captured_at": "2026-09-19T15:07:21.051297+00:00",
+        "content_type": "text/html; charset=UTF-8",
+        "encoding": {
+          "declared": "UTF-8",
+          "declared_by": "http-content-type",
+          "decoded_utf8_sha256": "b3cf9173e06470ebc48b7899795292da1dca93dc6a2f71ec5d70cb7995f05fb0",
+          "strict_decode": true
+        },
+        "final_url": "https://getnews.jp/archives/3744571",
+        "http_status": 200,
+        "raw_bytes": 203889,
+        "raw_sha256": "b3cf9173e06470ebc48b7899795292da1dca93dc6a2f71ec5d70cb7995f05fb0",
+        "retained_decoded_path": "../hermes/bin/issue37-cohortA-correction/retained-nonmarkdown-v1/GetnewsJpExtractor-b3cf9173e06470ebc48b7899795292da1dca93dc6a2f71ec5d70cb7995f05fb0.utf8.html"
+      },
+      "definition": "definitions/getnews.jp.yaml",
+      "definition_sha256": "92636c2fb278dcb735c3fac7d383c76c7598cfdbc1016ff90ae7dd39b546756e",
+      "source": {
+        "root": "div.post-bodycopy",
+        "exclusions_by_role": [
+          "div.kakomi (introductory contributor biography)",
+          "aside.araklet (affiliate shopping widgets)",
+          "final direct paragraph (price/availability legal notice)",
+          "site contributor profile outside the article body"
+        ],
+        "title": {
+          "length": 49,
+          "sha256": "e53077eb4ded3ba6c97a71ba760c019bbdbde91963b939ac6bb54b28ecc39f21"
+        },
+        "author": {
+          "length": 6,
+          "sha256": "67031bb8d1f2905ed505532911476a9216947b4a81c5f9e5732c93a5e77efedb"
+        },
+        "date_published": "2026-09-19T21:30:10+09:00",
+        "lead_image_url": "https://media.loom-app.com/roomie/dist/images/2026/09/DSCF6191-1.jpg?w=1200",
+        "segments": [
+          {
+            "length": 59,
+            "sha256": "c568fc6f547da49b935f137843d24ea69333bee672c06790ee76cc54935ae645"
+          },
+          {
+            "length": 80,
+            "sha256": "9cf7a9d7b7677842181869d9c2e07a6087986f53e70bdac19f46180202e24221"
+          },
+          {
+            "length": 41,
+            "sha256": "482dacaeb1935d47c8c33ec4c978f1d80fb75d7d4aaea7fb080d6cd4068ab943"
+          },
+          {
+            "length": 67,
+            "sha256": "60a16ffa42c28906736a1a2e898cf3316ebc4694d456217fe9df44fe98004841"
+          },
+          {
+            "length": 85,
+            "sha256": "c07166a8146423a102b4ab768c4b9944d1c00580252bca852f9527c147e57e99"
+          },
+          {
+            "length": 50,
+            "sha256": "fd3a189d7d8d264a89424b3d47b3ce03b4d913dd1eed5f159c3bd251b605b96f"
+          },
+          {
+            "length": 37,
+            "sha256": "23077809af2557c82bd62c9edacaace852e19a66d5df37a79b5b956dd9e866e1"
+          },
+          {
+            "length": 45,
+            "sha256": "ec0c525fc1c34915ba3aa90240f8a9a104fd0864f4f7036029107a49369e204d"
+          },
+          {
+            "length": 48,
+            "sha256": "7f24ac563ab10f4f81e7e32694419437b9f27894a0fc5aa276110aeab152e628"
+          },
+          {
+            "length": 40,
+            "sha256": "2e90575e24f23657b7a5f7b3829a2642e7fe3d66e8076dff64f92887fb392524"
+          },
+          {
+            "length": 60,
+            "sha256": "0d076f7d9a3f7d9517a7122ca35cbad397caa146c138eb00b4326e76a25a0901"
+          },
+          {
+            "length": 28,
+            "sha256": "9b2ad4812308102ea40b679d54c322ea32d2e279b607375d9bdc37209ff7861c"
+          },
+          {
+            "length": 40,
+            "sha256": "fd86b508d066371bdbd1b21808ecb33cb938957ed5428628620658906c25ccd7"
+          },
+          {
+            "length": 34,
+            "sha256": "6293fd12df4aac0adf9b4b9dfcbe04b55e0920e282c7ef8102f97dc3fc833ad4"
+          },
+          {
+            "length": 41,
+            "sha256": "ceda60ffdacee3991c419aa5f42d0965e0666941b5ab5550826deb48277a4334"
+          },
+          {
+            "length": 45,
+            "sha256": "d861e95d154799cd2a3683c919862aa90e08b78fc3a2e0205bce588b7d019371"
+          },
+          {
+            "length": 46,
+            "sha256": "d5cf8b3d809b57f7874903e38ea8e36ef11f18d4e03b6207226751d8734f10a3"
+          },
+          {
+            "length": 21,
+            "sha256": "fe645312221dd7316c1b0a287435544e6f8a82737e7bda0abdf3a51acee736ba"
+          },
+          {
+            "length": 51,
+            "sha256": "df999620693332379abad58968f90b95fd01fe3c85affb244d1288da42effd82"
+          },
+          {
+            "length": 59,
+            "sha256": "22bc44a8c88424e3ef247fe6971d3289e6ac0889a990c9f5af6c7d5a480e89ab"
+          },
+          {
+            "length": 40,
+            "sha256": "83b7b0a08afdf9994a82776f550419a498e69c0d2149fd04e5e01fc8484074c8"
+          },
+          {
+            "length": 74,
+            "sha256": "40e0ffaacc8098681a0aabef9ccc5d5bd0e5be9e46fe303fafa7a607a137099d"
+          },
+          {
+            "length": 43,
+            "sha256": "ce095f553f2422926000ff6d1131cb84f37e7cc8fe3dc368931b33dfe1056ff1"
+          },
+          {
+            "length": 34,
+            "sha256": "4ca4287f91f37f37b79160fd400fdfa3590dc54d216cfd93dbe304c8091f8568"
+          }
+        ],
+        "lead_image_source": "https://media.loom-app.com/roomie/dist/images/2026/09/DSCF6191-1.jpg?w=1200",
+        "clutter_markers": [
+          {
+            "length": 9,
+            "sha256": "35519d47fdb4545dc3da545040623304503a9f565275583d6722608755b28786"
+          },
+          {
+            "length": 5,
+            "sha256": "ef3a998ebf29c19bd623f5fdc52944f61cfa16407b38b8cab196afce99f3cb01"
+          }
+        ]
+      },
+      "formats": {
+        "html": {
+          "checks": {
+            "definition_bound": true,
+            "title": true,
+            "author": true,
+            "date_published": true,
+            "lead_image_url": true,
+            "body_segments": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "clutter_absent": [
+              true,
+              true
+            ],
+            "cover": true
+          },
+          "content_sha256": "5fe454732a84f04fd5a779dfe07704e2ddcf376c4b4cb9da33a9545a85ae64f4",
+          "visible_text": {
+            "length": 1672,
+            "sha256": "419b8ce5ab2b86bf7dfa2bd060d4da448f43da33aeb8b0e6284f47c72b8d8516"
+          },
+          "matched_segments": 24,
+          "segment_count": 24,
+          "command": [
+            "/Users/adityasharma/Projects/hermes/bin/full-transition-acceptance-bound-probe-v2/migration-probe",
+            "--definitions",
+            "/Users/adityasharma/Projects/hermes/bin/cohort37-parent-getnews-v2/GetnewsJpExtractor/definitions",
+            "--html",
+            "/Users/adityasharma/Projects/hermes/bin/issue37-cohortA-correction/retained-nonmarkdown-v1/GetnewsJpExtractor-b3cf9173e06470ebc48b7899795292da1dca93dc6a2f71ec5d70cb7995f05fb0.utf8.html",
+            "--url",
+            "https://getnews.jp/archives/3744571",
+            "--site",
+            "getnews.jp",
+            "--format",
+            "html"
+          ]
+        },
+        "markdown": {
+          "checks": {
+            "definition_bound": true,
+            "title": true,
+            "author": true,
+            "date_published": true,
+            "lead_image_url": true,
+            "body_segments": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "clutter_absent": [
+              true,
+              true
+            ],
+            "cover": true
+          },
+          "content_sha256": "33383b77fb6171d887f44b961a25a2ffe033aa0f6d125275057541ada46683ee",
+          "visible_text": {
+            "length": 1672,
+            "sha256": "419b8ce5ab2b86bf7dfa2bd060d4da448f43da33aeb8b0e6284f47c72b8d8516"
+          },
+          "matched_segments": 24,
+          "segment_count": 24,
+          "command": [
+            "/Users/adityasharma/Projects/hermes/bin/full-transition-acceptance-bound-probe-v2/migration-probe",
+            "--definitions",
+            "/Users/adityasharma/Projects/hermes/bin/cohort37-parent-getnews-v2/GetnewsJpExtractor/definitions",
+            "--html",
+            "/Users/adityasharma/Projects/hermes/bin/issue37-cohortA-correction/retained-nonmarkdown-v1/GetnewsJpExtractor-b3cf9173e06470ebc48b7899795292da1dca93dc6a2f71ec5d70cb7995f05fb0.utf8.html",
+            "--url",
+            "https://getnews.jp/archives/3744571",
+            "--site",
+            "getnews.jp",
+            "--format",
+            "markdown"
+          ]
+        },
+        "text": {
+          "checks": {
+            "definition_bound": true,
+            "title": true,
+            "author": true,
+            "date_published": true,
+            "lead_image_url": true,
+            "body_segments": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "clutter_absent": [
+              true,
+              true
+            ],
+            "cover": true
+          },
+          "content_sha256": "4dcc8406c1be05715ccc834373684aa7ad38f7adfceb9b89690d9b2e285fbd94",
+          "visible_text": {
+            "length": 1672,
+            "sha256": "419b8ce5ab2b86bf7dfa2bd060d4da448f43da33aeb8b0e6284f47c72b8d8516"
+          },
+          "matched_segments": 24,
+          "segment_count": 24,
+          "command": [
+            "/Users/adityasharma/Projects/hermes/bin/full-transition-acceptance-bound-probe-v2/migration-probe",
+            "--definitions",
+            "/Users/adityasharma/Projects/hermes/bin/cohort37-parent-getnews-v2/GetnewsJpExtractor/definitions",
+            "--html",
+            "/Users/adityasharma/Projects/hermes/bin/issue37-cohortA-correction/retained-nonmarkdown-v1/GetnewsJpExtractor-b3cf9173e06470ebc48b7899795292da1dca93dc6a2f71ec5d70cb7995f05fb0.utf8.html",
+            "--url",
+            "https://getnews.jp/archives/3744571",
+            "--site",
+            "getnews.jp",
+            "--format",
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "passed": true
+}

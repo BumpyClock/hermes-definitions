@@ -1,0 +1,343 @@
+{
+  "id": "ProspectMagazineCoUkExtractor",
+  "cohort": "selector-string-2",
+  "definition": "definitions/www.prospectmagazine.co.uk.yaml",
+  "cases": [
+    "fixtures/ProspectMagazineCoUkExtractor/positive.html",
+    "fixtures/ProspectMagazineCoUkExtractor/missing-metadata.html"
+  ],
+  "sourcepin": {
+    "inventory_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+    "source_file": "internal/extractors/custom/www_prospectmagazine_co_uk.go",
+    "source_sha256": "61e8446c80acef3425340b9b3b98e451e26a87e7fc400ab6c5f8a902a70043ed"
+  },
+  "freshattempts": [
+    {
+      "source_url": "https://www.prospectmagazine.co.uk/ideas/law/the-weekly-constitutional",
+      "final_url": "https://www.prospectmagazine.co.uk/ideas/law/the-weekly-constitutional",
+      "http_status": 200,
+      "bytes": 81312,
+      "html_sha256": "dec4f06739e0f978359534bafa6dbe3aad11c261e7322455f5a0f96062061f1a",
+      "attempted_at": "2026-09-19",
+      "response_body_retained": false,
+      "title_seen": ""
+    }
+  ],
+  "status": "current-layout-unverified",
+  "actualoutcome": {
+    "review": "The HTTP 200 page produced generic parser output, but the capture exposed no independent source document title or source paragraph baseline. It therefore does not demonstrate a representative article layout or validate the retained definition.",
+    "selector_signals": {
+      ".blog__container": 0,
+      "article .post_content": 0
+    },
+    "parser_evaluation": {
+      "entrypoint": "ParseHTML",
+      "formats": {
+        "html": {
+          "title": "The weekly constitutional",
+          "author_present": false,
+          "date_present": false,
+          "lead_image_present": false,
+          "content_bytes": 6633,
+          "content_sha256": "abdb07a82eef873783076298adf50b042eff3192fce053b9665e00b6226658a5",
+          "word_count": 93,
+          "nonempty": true,
+          "paragraphs": {
+            "count": 15,
+            "first": {
+              "sha256": "2251745d6f5736e71f614362122479cf2d16d53f3bf8178a4f08b3bb9308d324",
+              "length": 35,
+              "present": true
+            },
+            "middle": {
+              "sha256": "d5f63dbc0367497920de39d520fa23d194c88bcb85ced3275bf47a37a70226b9",
+              "length": 25,
+              "present": true
+            },
+            "last": {
+              "sha256": "e3e8b342009ea9da01ed9960f892b170a0ba48f09fa055ce243bc29d4dd8446e",
+              "length": 67,
+              "present": true
+            }
+          }
+        },
+        "markdown": {
+          "title": "The weekly constitutional",
+          "author_present": false,
+          "date_present": false,
+          "lead_image_present": false,
+          "content_bytes": 3332,
+          "content_sha256": "c568f4a05fc6dc15935c501094c17f16d2b5c46b28cc3925e2b251273635f6c3",
+          "word_count": 143,
+          "nonempty": true,
+          "paragraphs": {
+            "count": 0,
+            "first": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "middle": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "last": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            }
+          }
+        },
+        "text": {
+          "title": "The weekly constitutional",
+          "author_present": false,
+          "date_present": false,
+          "lead_image_present": false,
+          "content_bytes": 635,
+          "content_sha256": "f2d0419b98eac7e18916ab120b0cc36119379b307457c2333674bb6a24089c99",
+          "word_count": 93,
+          "nonempty": true,
+          "paragraphs": {
+            "count": 0,
+            "first": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "middle": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "last": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            }
+          }
+        }
+      },
+      "substantive_body_observed": true,
+      "upstream_body_retained": false,
+      "engine": "full-transition-rich35-probe/migration-probe"
+    },
+    "noise_review": {},
+    "paragraph_retention": {
+      "first_middle_last": {
+        "first": true,
+        "middle": true,
+        "last": true
+      },
+      "source_paragraph_count": 0,
+      "evidence": "SHA-256/length/presence flags only; no publisher paragraph quotations or raw HTML retained."
+    },
+    "proposed_selector_signals": {
+      "h1.prop-book-review-header-wrapper_headline": 0,
+      ".prop-book-review-header-wrapper_details-date": 0,
+      ".pros-article-body": 0
+    },
+    "unverified_reason": "Representative article validation was not demonstrated: the captured page had no independently observed headline or source paragraphs, so generic ParseHTML output alone is insufficient evidence."
+  },
+  "known_changes": [
+    "Typed schema migration of effective legacy selectors and ordered content groups.",
+    "Removed unobserved review-layout title/date/content additions; no parser repair is asserted."
+  ],
+  "droppedsettings": [
+    "allowMultiple",
+    "format",
+    "timezone",
+    "Extend",
+    "NextPageURL",
+    "unsupported Dek/Excerpt outputs"
+  ],
+  "testedengine": {
+    "probe_path": "../hermes/bin/full-transition-rich35-probe/migration-probe",
+    "isolated_probe_sha256": "09386c379f2dac6d3d68f3827a22f2da330077fdd576859831274ae4901fc717",
+    "base_candidate": {
+      "algorithms": [],
+      "boundary": "fixture-resolver-v1",
+      "build_id": "a8c7ade4b6a6fd23a34e9c7a8f7592521fe45bc6c63fb30e4dc3c97f6c0c40e7",
+      "executable_sha256": "b42da73a8d10a3ca3971c407a237b1e5038b79c12bcaca994868cca382341348",
+      "operations": [
+        "condition.descendant",
+        "condition.exists",
+        "condition.number",
+        "condition.text",
+        "content.default_cleaner",
+        "content.groups",
+        "content.preserve",
+        "content.remove",
+        "hosts.exact-www",
+        "hosts.wildcard",
+        "metadata.attribute",
+        "metadata.text",
+        "transform.attribute.copy",
+        "transform.attribute.remove",
+        "transform.attribute.set",
+        "transform.element.create",
+        "transform.element.move",
+        "transform.element.remove",
+        "transform.element.rename",
+        "transform.element.retain",
+        "transform.element.unwrap",
+        "transform.noscript.recover",
+        "transform.regex.capture",
+        "transform.string.replace",
+        "transform.url.build",
+        "transform.url.resolve"
+      ],
+      "protocol": 1,
+      "schema": 1,
+      "source_revision": "d1db16178411f5a7f3b508047e37a2a216acb709",
+      "source_sha256": "c4fea7538aa21b2808e978b607b0066a116b013662ca1fe879df621114491df5"
+    },
+    "probe_source_sha256": "59a66f3b9648ebdf97d997d9110453d6bfa5ca069a0cc29a581d111a62da0040",
+    "parser_eval": "Stable rich35 migration-probe ParseHTML with explicit one-definition YAML sets, caller-supplied public HTML, and no probe HTTP or DNS."
+  },
+  "bundledigests": {
+    "base_revision": "8a2c997db78011cd41be6cae0fe4334b5a6f4119",
+    "manifest_sha256": "c64bdf82cdeb3a95a3c19286e39919bfe637e39ffdf027c03f0a445a946c3758",
+    "archive_sha256": "e6d9bf0f86446ede95283e0edeb61ee2e2c486a722209580ee15828b0897c225",
+    "version": "cohort-b-38-correction"
+  },
+  "canonical_domain": "www.prospectmagazine.co.uk",
+  "hosts": [
+    "www.prospectmagazine.co.uk"
+  ],
+  "declared_aliases": [],
+  "alias_semantics": "Exact source-declared hosts with engine exact/www normalization; no aliases beyond frozen configuration.",
+  "source_vs_parser": {
+    "expected_source": {
+      "headline": {
+        "source_document_title": "",
+        "present": false
+      },
+      "paragraphs": {
+        "count": 0,
+        "first": {
+          "sha256": "",
+          "length": 0,
+          "present": false
+        },
+        "middle": {
+          "sha256": "",
+          "length": 0,
+          "present": false
+        },
+        "last": {
+          "sha256": "",
+          "length": 0,
+          "present": false
+        }
+      },
+      "selector_signals": {
+        ".blog__container": 0,
+        "article .post_content": 0
+      },
+      "proposed_selector_signals": {
+        "h1.prop-book-review-header-wrapper_headline": 0,
+        ".prop-book-review-header-wrapper_details-date": 0,
+        ".pros-article-body": 0
+      }
+    },
+    "actual_parser": {
+      "html": {
+        "title": "The weekly constitutional",
+        "author_present": false,
+        "date_present": false,
+        "lead_image_present": false,
+        "content_bytes": 6633,
+        "content_sha256": "abdb07a82eef873783076298adf50b042eff3192fce053b9665e00b6226658a5",
+        "word_count": 93,
+        "nonempty": true,
+        "paragraphs": {
+          "count": 15,
+          "first": {
+            "sha256": "2251745d6f5736e71f614362122479cf2d16d53f3bf8178a4f08b3bb9308d324",
+            "length": 35,
+            "present": true
+          },
+          "middle": {
+            "sha256": "d5f63dbc0367497920de39d520fa23d194c88bcb85ced3275bf47a37a70226b9",
+            "length": 25,
+            "present": true
+          },
+          "last": {
+            "sha256": "e3e8b342009ea9da01ed9960f892b170a0ba48f09fa055ce243bc29d4dd8446e",
+            "length": 67,
+            "present": true
+          }
+        }
+      },
+      "markdown": {
+        "title": "The weekly constitutional",
+        "author_present": false,
+        "date_present": false,
+        "lead_image_present": false,
+        "content_bytes": 3332,
+        "content_sha256": "c568f4a05fc6dc15935c501094c17f16d2b5c46b28cc3925e2b251273635f6c3",
+        "word_count": 143,
+        "nonempty": true,
+        "paragraphs": {
+          "count": 0,
+          "first": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "middle": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "last": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          }
+        }
+      },
+      "text": {
+        "title": "The weekly constitutional",
+        "author_present": false,
+        "date_present": false,
+        "lead_image_present": false,
+        "content_bytes": 635,
+        "content_sha256": "f2d0419b98eac7e18916ab120b0cc36119379b307457c2333674bb6a24089c99",
+        "word_count": 93,
+        "nonempty": true,
+        "paragraphs": {
+          "count": 0,
+          "first": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "middle": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "last": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          }
+        }
+      }
+    },
+    "actual_clutter_meta": {},
+    "retained_prose": false
+  },
+  "droppedsettings_evidence": {
+    "source": "inventory/settings-audit.md",
+    "facts": {
+      "AllowMultiple": "No active true values; customFieldValue/custom field extraction takes the first result.",
+      "Format/Timezone": "No member reads; configured hints are ineffective and fixed date parsing remains the consumer.",
+      "Extend": "No consumer; public Result has no extension map.",
+      "NextPageURL": "No active configuration/traversal consumer and no public pagination field.",
+      "Dek/Excerpt": "Not read by tryCustomExtractor as site-specific outputs; generic fallback/result-derived behavior is separate."
+    }
+  }
+}

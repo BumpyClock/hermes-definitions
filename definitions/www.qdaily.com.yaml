@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "site": "www.qdaily.com",
+  "hosts": [
+    "www.qdaily.com"
+  ],
+  "metadata": {
+    "title": [
+      {
+        "text": "h2"
+      },
+      {
+        "text": "h2.title"
+      }
+    ],
+    "author": [
+      {
+        "text": ".name"
+      }
+    ],
+    "date_published": [
+      {
+        "attribute": {
+          "selector": ".date.smart-date",
+          "name": "data-origindate"
+        }
+      }
+    ],
+    "lead_image_url": [
+      {
+        "attribute": {
+          "selector": ".article-detail-hd img",
+          "name": "src"
+        }
+      }
+    ]
+  },
+  "content": {
+    "groups": [
+      [
+        ".detail"
+      ]
+    ],
+    "remove": [
+      ".lazyload",
+      ".lazylad",
+      ".lazylood"
+    ]
+  }
+}

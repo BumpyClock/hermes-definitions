@@ -1,0 +1,350 @@
+{
+  "protocol": 1,
+  "id": "WeeklyAsciiJpExtractor",
+  "cohort": "selector-string-4",
+  "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "definition": "definitions/weekly.ascii.jp.yaml",
+  "live_capture": {
+    "attempted_at": "2026-09-19T12:07:55.990794+00:00",
+    "homepage_url": "https://weekly.ascii.jp/",
+    "article_url": "https://weekly.ascii.jp/elem/000/004/434/4434717/",
+    "homepage": {
+      "status": 200,
+      "final_url": "https://weekly.ascii.jp/",
+      "bytes": 87530,
+      "sha256": "24d4f41c58b194e36ba9b1d1a0cd365b1a507ee9406901a4fc41afb37aa43951",
+      "content_type": "text/html; charset=UTF-8"
+    },
+    "article": {
+      "status": 200,
+      "final_url": "https://weekly.ascii.jp/elem/000/004/434/4434717/",
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "8f318f8856d940af35ae8689d11492dc0b6e833715dbcfd5df2691d84fe288ee",
+      "bytes": 39889
+    },
+    "status": "fresh-validated",
+    "observations": {
+      "content_score": 20,
+      "title_or_h1_present": true,
+      "substantive_paragraph_count": 21,
+      "media_element_count": 20
+    },
+    "errors": [],
+    "candidate_links": [
+      "https://weekly.ascii.jp/elem/000/004/434/4434717/",
+      "https://weekly.ascii.jp/elem/000/004/436/4436507/",
+      "https://weekly.ascii.jp/elem/000/004/436/4436099/"
+    ],
+    "discovery_method": "homepage anchor scoring with article/card text, dated/permalink paths, and content-shape validation; max 3 candidates",
+    "candidate_attempts": [
+      {
+        "url": "https://weekly.ascii.jp/elem/000/004/434/4434717/",
+        "status": 200,
+        "final_url": "https://weekly.ascii.jp/elem/000/004/434/4434717/",
+        "content_type": "text/html; charset=UTF-8",
+        "content_score": 20
+      },
+      {
+        "url": "https://weekly.ascii.jp/elem/000/004/436/4436507/",
+        "status": 200,
+        "final_url": "https://weekly.ascii.jp/elem/000/004/436/4436507/",
+        "content_type": "text/html; charset=UTF-8",
+        "content_score": 20
+      },
+      {
+        "url": "https://weekly.ascii.jp/elem/000/004/436/4436099/",
+        "status": 200,
+        "final_url": "https://weekly.ascii.jp/elem/000/004/436/4436099/",
+        "content_type": "text/html; charset=UTF-8",
+        "content_score": 20
+      }
+    ],
+    "representative_candidate_shape": true,
+    "parser_probe": {
+      "url": "https://weekly.ascii.jp/elem/000/004/434/4434717/",
+      "title": "100Hzの27型WQHDゲーミングディスプレーがUSB Type-C給電にKVM、多機能スタンドで約2.7万円！いくらなんでも安すぎるので弱点を探してみた",
+      "author": "文● いちえもん　編集●ジサトライッペイ／ASCII 提供: 株式会社JAPANNEXT",
+      "date": "",
+      "lead_image_url": "https://ascii.jp/img/2026/09/14/4525505/l/7eae0e3b6c05b525.jpg",
+      "content_nonempty": true,
+      "content_length": 3697,
+      "content_marker_observations": []
+    }
+  },
+  "offline_cases": [
+    "WeeklyAsciiJpExtractor-synthetic-article"
+  ],
+  "source_inventory": "inventory/sites/WeeklyAsciiJpExtractor.json",
+  "legacy_audit": {
+    "omitted_or_unsupported": [
+      "Extend=null (no active behavior)",
+      "NextPageURL=null (no active behavior)"
+    ],
+    "evidence_source": "inventory/settings-audit.md and inventory/settings.json; isolated baseline differential probe recorded at inventory/settings-audit.md:16-21",
+    "effectiveness_evidence": {
+      "allowMultiple": "inventory/settings-audit.md: active definitions never set it true; customFieldValue always selects First and firstCustomField returns the first nonempty selector.",
+      "format_timezone": "inventory/settings-audit.md: no FieldExtractor.Format or timezone member reads; the isolated baseline probe found unchanged results and Japanese custom dates fail the fixed parser.",
+      "Extend": "inventory/settings-audit.md: no consumer; extraction constructs fixed results and public Result exposes no extension map.",
+      "NextPageURL": "inventory/settings-audit.md: no consumer; extraction does not set it and public Result does not expose pagination."
+    }
+  },
+  "representative_sample": {
+    "url": "https://weekly.ascii.jp/elem/000/004/434/4434717/",
+    "sha256": "8f318f8856d940af35ae8689d11492dc0b6e833715dbcfd5df2691d84fe288ee",
+    "bytes": 39889,
+    "storage": "platform session-state capture area"
+  },
+  "live_field_gaps": [
+    "DatePublished selector alternatives produced no value on current representative page"
+  ],
+  "fresh_validation": {
+    "source": {
+      "url": "https://weekly.ascii.jp/elem/000/004/434/4434717/",
+      "sha256": "8f318f8856d940af35ae8689d11492dc0b6e833715dbcfd5df2691d84fe288ee",
+      "bytes": 39889,
+      "headline": "100Hzの27型WQHDゲーミングディスプレーがUSB Type-C給電にKVM、多機能スタンドで約2.7万円！いくらなんでも安すぎるので弱点を探してみた",
+      "metadata_keys": [
+        "author",
+        "description",
+        "keywords",
+        "og:description",
+        "og:image",
+        "og:site_name",
+        "og:title",
+        "og:type",
+        "og:url",
+        "robots",
+        "twitter:card",
+        "twitter:site",
+        "viewport"
+      ],
+      "paragraph_boundaries": {
+        "count": 22,
+        "first": {
+          "present": true,
+          "sha256": "e6deba12ff390fca1b9d7ee1a0af08b189d00edf02925d8e757e04bc70397fc0",
+          "length": 46
+        },
+        "middle": {
+          "present": true,
+          "sha256": "437fb0c5fd27c0a75b7b1d3aec60ee9e66d9f41b7a60e8fc7c2a1e986b98090b",
+          "length": 101
+        },
+        "last": {
+          "present": true,
+          "sha256": "cae84cdda9019ba4bd2711a7fe0a63c2a1eb07794b22cd24ddb01759b15c037c",
+          "length": 48
+        }
+      },
+      "clutter_markers_observed": [
+        "class=\"ads\"",
+        "class=\"ads-item ads-item--height2\"",
+        "class=\"ads-item\"",
+        "class=\"ads__inner\"",
+        "class=\"adsbygoogle\"",
+        "class=\"advertisement sid_33625198988d20dfa0506d02c4a417743570d95393343a010075a544d79a2245\"",
+        "class=\"breadcrumb\"",
+        "class=\"drawer-nav\"",
+        "class=\"headerInner__largeAds\"",
+        "class=\"header__inner\"",
+        "class=\"related\"",
+        "class=\"snsShare ss--bottom\""
+      ],
+      "retained_outside_repository": true
+    },
+    "parser": {
+      "headline": "100Hzの27型WQHDゲーミングディスプレーがUSB Type-C給電にKVM、多機能スタンドで約2.7万円！いくらなんでも安すぎるので弱点を探してみた",
+      "author_present": true,
+      "date_present": false,
+      "lead_image_present": true,
+      "paragraph_boundaries": {
+        "count": 19,
+        "first": {
+          "present": true,
+          "sha256": "f0194699927c20bbb6e8064557c59d85f984a7a601768cc47d850d257713adda",
+          "length": 119
+        },
+        "middle": {
+          "present": true,
+          "sha256": "ebb3874605f77c5d94f08b19f144056133c0652298bf063e27a57fb0d6c3aabf",
+          "length": 118
+        },
+        "last": {
+          "present": true,
+          "sha256": "bda1bb3037010b2ec37a77c0fc9926226e5ec8f8a1e54291778b2651499e4323",
+          "length": 81
+        }
+      },
+      "content_length": 3697,
+      "clutter_absent": true
+    },
+    "comparison": {
+      "headline_normalized_match": true,
+      "source_has_first_middle_last": true,
+      "parser_has_first_middle_last": true,
+      "actual_clutter_absent": true
+    }
+  },
+  "encoding_contract": {
+    "original_raw_sha256": "8f318f8856d940af35ae8689d11492dc0b6e833715dbcfd5df2691d84fe288ee",
+    "original_bytes": 39889,
+    "declared_encoding": "UTF-8",
+    "used_encoding": "utf-8",
+    "decoded_input_sha256": "8f318f8856d940af35ae8689d11492dc0b6e833715dbcfd5df2691d84fe288ee",
+    "transcoded": false,
+    "replacement_errors": false,
+    "probe_input_contract": "migration-probe received the strict UTF-8 decoded string"
+  },
+  "independent_capture_2026_09_19": {
+    "capture": {
+      "attempted_at": "2026-09-19T13:19:38.349530+00:00",
+      "http_status": 200,
+      "final_url": "https://weekly.ascii.jp/elem/000/004/434/4434717/",
+      "content_type": "text/html; charset=UTF-8",
+      "encoding": "UTF-8",
+      "raw_sha256": "8f318f8856d940af35ae8689d11492dc0b6e833715dbcfd5df2691d84fe288ee",
+      "decoded_utf8_sha256": "8f318f8856d940af35ae8689d11492dc0b6e833715dbcfd5df2691d84fe288ee"
+    },
+    "source": {
+      "headline": "100Hzの27型WQHDゲーミングディスプレーがUSB Type-C給電にKVM、多機能スタンドで約2.7万円！いくらなんでも安すぎるので弱点を探してみた",
+      "headline_sha256": "c2411a71bf656221f84b38b8000ef7e63d0d5e1d2d573af532338c6f7aeed54a",
+      "headline_selector": "meta[property=\"og:title\"]",
+      "body_selector": "#contents_detail",
+      "body_selector_reason": "contents_detail is the publisher's article detail container; the ranking and recommendation blocks are outside it.",
+      "body_kind": "paragraphs",
+      "paragraph_count": 19,
+      "paragraph_sha256": [
+        "38cc3a85e8dbeeffcab71ac4abced4fc69d8b7b143623b3337a0635ef9a6c034",
+        "5e5b1b74d25ad2bf658852da2f9432770458fe0e325a276e8eda101e853a0120",
+        "d13326f8c39b458840bdffa225a901b98802583ac93e11dea1e2a5c8cffbda6f",
+        "906021a93039ca5c921359842797c7cbdc2e1d9756ac6d87c475781dd3adba0b",
+        "8dd3d0c1b6f58fd7dbc94737de49db24c13fd19f01d5abfc3c2c007356d40d3b",
+        "3c61fcdb8d58b85929e618124c6209236edf803d735ec5314dc53414ac9d1c9b",
+        "dd9eee529a6bb68ebca3e3d5935c99e51e93bac13bd32c1b0f20f118cffe0794",
+        "cf277abbc113de1c049fe3539447a81a137d6a4a4b73d151a38df2e6d6f95ea6",
+        "ebb3874605f77c5d94f08b19f144056133c0652298bf063e27a57fb0d6c3aabf",
+        "b79c56716455eb6a30c88ed405655839e8d3ff4d33175b496d75e1a4fc6ecc13",
+        "138db2c6b40fd5441d20573c3d7bbe4da435dd82f59d1c954b68481f3c7fa363",
+        "437fb0c5fd27c0a75b7b1d3aec60ee9e66d9f41b7a60e8fc7c2a1e986b98090b",
+        "6a5449e6ae33f432d4370f16bb783837d156a6821bbdf4428bfe5ab49a567d8a",
+        "e7fa9f0c0ead19fc1f5da6711ce7b7f926c989c8f31418a818e8460c2156192d",
+        "36ea95432a354b1b203198a38ffdeb79d82d319affc47e33bcf620f244f8b6ff",
+        "bc370c43451fc270dd78b1ef2db0a4974b953c1e39808af7af7e3165c341fe7c",
+        "be73132587fce1a03060396c890bb567807cf0abd16494b9715bf74a40722f66",
+        "0b33d5e42f0afce039f9396eceb0e8c197dbaca4282f48cb1c8873ea5eaeb1b6",
+        "bda1bb3037010b2ec37a77c0fc9926226e5ec8f8a1e54291778b2651499e4323"
+      ],
+      "paragraph_lengths": [
+        242,
+        134,
+        56,
+        169,
+        129,
+        146,
+        63,
+        41,
+        118,
+        32,
+        81,
+        101,
+        91,
+        59,
+        89,
+        111,
+        133,
+        115,
+        81
+      ]
+    },
+    "parser": {
+      "formats": {
+        "html": {
+          "headline": "100Hzの27型WQHDゲーミングディスプレーがUSB Type-C給電にKVM、多機能スタンドで約2.7万円！いくらなんでも安すぎるので弱点を探してみた",
+          "headline_matches_source": true,
+          "content_sha256": "32f4831fbb6fbee96e8d5290b780eb3edd943b40ed0d47adc03301109d311668",
+          "content_length": 2056,
+          "source_parts_present_anywhere": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "markdown": {
+          "headline": "100Hzの27型WQHDゲーミングディスプレーがUSB Type-C給電にKVM、多機能スタンドで約2.7万円！いくらなんでも安すぎるので弱点を探してみた",
+          "headline_matches_source": true,
+          "content_sha256": "7f30a4d2110a2600b4c0bd3a30c4cf2c444a6353c5aa41bad8a2978ab87566d1",
+          "content_length": 2146,
+          "source_parts_present_anywhere": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "text": {
+          "headline": "100Hzの27型WQHDゲーミングディスプレーがUSB Type-C給電にKVM、多機能スタンドで約2.7万円！いくらなんでも安すぎるので弱点を探してみた",
+          "headline_matches_source": true,
+          "content_sha256": "32f4831fbb6fbee96e8d5290b780eb3edd943b40ed0d47adc03301109d311668",
+          "content_length": 2056,
+          "source_parts_present_anywhere": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    }
+  },
+  "fresh_validation_superseded": {
+    "replaced_by": "independent_capture_2026_09_19",
+    "reason": "The prior comparison recorded only source/parser field-presence booleans. It did not establish independently selected source-body retention in parser output.",
+    "historical_capture_preserved": true
+  }
+}

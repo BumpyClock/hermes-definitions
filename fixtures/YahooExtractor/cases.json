@@ -1,0 +1,23 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_yahoo_com.go",
+  "cases": [
+    {
+      "file": "YahooExtractor-synthetic-article.html",
+      "seed": "issue40 YahooExtractor selector-string-3 synthetic article boundary",
+      "url": "https://www.yahoo.com/issue40/synthetic-article",
+      "title": "Synthetic YahooExtractor headline",
+      "exactly_once": [
+        "Main article paragraph one.",
+        "Main article paragraph two."
+      ],
+      "exclude": [
+        "Noise marker figure-caption"
+      ],
+      "author": "Ada Reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.yahoo.com/assets/YahooExtractor.jpg"
+    }
+  ]
+}

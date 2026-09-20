@@ -1,0 +1,27 @@
+schema: 1
+site: 'epaper.zeit.de'
+hosts: ['epaper.zeit.de']
+metadata:
+  title:
+    - text: 'p.title'
+  author:
+    - text: '.article__author'
+content:
+  groups:
+    - ['.article']
+  remove:
+    - 'image-credits'
+    - 'box[type=citation]'
+  transforms:
+    - target: descendants
+      selector: '.article__author'
+      element.rename: {tag: p}
+    - target: descendants
+      selector: 'byline'
+      element.rename: {tag: p}
+    - target: descendants
+      selector: 'linkbox'
+      element.rename: {tag: p}
+    - target: descendants
+      selector: 'p.title'
+      element.rename: {tag: h1}

@@ -1,0 +1,19 @@
+{
+  "synthetic": true,
+  "source_commit": "d1db16178411f5a7f3b508047e37a2a216acb709",
+  "source_file": "BumpyClock/hermes/internal/extractors/custom/medium.go",
+  "cases": [
+    {
+      "file": "figure-caption.html",
+      "seed": "Original synthetic Medium figure/image/caption transform pilot",
+      "url": "https://medium.com/synthetic/figure-caption",
+      "title": "Synthetic Medium figure report",
+      "author": "Ada Reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://medium.com/images/lead.jpg",
+      "exactly_once": ["Opening synthetic Medium report.", "Retained image caption.", "Closing synthetic Medium report."],
+      "contains": ["https://medium.com/images/full.jpg"],
+      "exclude": ["Discarded thumbnail", "Follow this writer", "Discarded wrapper"]
+    }
+  ]
+}

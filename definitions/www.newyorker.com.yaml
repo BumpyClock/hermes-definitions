@@ -1,0 +1,36 @@
+schema: 1
+site: 'www.newyorker.com'
+hosts: ['www.newyorker.com']
+metadata:
+  title:
+    - text: 'h1[class^="content-header"]'
+    - text: 'h1[class^="ArticleHeader__hed"]'
+    - text: 'h1[class*="ContentHeaderHed"]'
+    - attribute: {selector: 'meta[name="og:title"]', name: value}
+  author:
+    - text: 'article header div[class^="BylinesWrapper"]'
+    - attribute: {selector: 'meta[name="article:author"]', name: value}
+    - text: 'div[class^="ArticleContributors"] a[rel="author"]'
+    - text: 'article header div[class*="Byline__multipleContributors"]'
+  date_published:
+    - attribute: {selector: 'meta[name="article:published_time"]', name: value}
+    - text: 'time.content-header__publish-date'
+    - attribute: {selector: 'meta[name="pubdate"]', name: value}
+  lead_image_url:
+    - attribute: {selector: 'meta[name="og:image"]', name: value}
+content:
+  groups:
+    - ['.article__body']
+    - ['article.article.main-content']
+    - ['main[class^="Layout__content"]']
+  remove:
+    - 'footer[class^="ArticleFooter__footer"]'
+    - 'aside'
+  transforms:
+    - target: descendants
+      selector: '.caption__credit'
+      element.rename: {tag: figcaption}
+    - target: descendants
+      selector: '.caption__text'
+      element.rename: {tag: figcaption}
+  default_cleaner: true

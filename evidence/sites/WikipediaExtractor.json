@@ -1,0 +1,160 @@
+{
+  "protocol": 1,
+  "registry_id": "WikipediaExtractor",
+  "cohort": "complex-exception-45",
+  "cohort_issue": 45,
+  "definition": "definitions/wikipedia.yaml",
+  "offline_cases": [
+    "fixtures/wikipedia/article.html"
+  ],
+  "testedengine": {
+    "candidate_build_id": "47360ef99a27254df7d24f9733e66dad76207717577716ec60e2c6dfbf35e4e4",
+    "candidate_executable_sha256": "e3a3dabb1689f91ac0c7e13c96a6f2db6c8d3f8ba5473888efc06d5a64b095d7",
+    "probe_path": "/Users/adityasharma/Projects/hermes/bin/full-transition-corefinal-probe/migration-probe",
+    "probe_executable_sha256": "e81510f5819e3786ad3e6423c9b3fe521601e5a7440510ea3ed15b47438cba21",
+    "probe_provenance": "/Users/adityasharma/Projects/hermes/bin/full-transition-corefinal-probe/probe.json",
+    "probe_source_sha256": "59a66f3b9648ebdf97d997d9110453d6bfa5ca069a0cc29a581d111a62da0040",
+    "host_binding": "only the supplied source hostname is mapped in memory; probe HTTP is denied"
+  },
+  "fresh": {
+    "url": "https://en.wikipedia.org/wiki/Hermes_(mythology)",
+    "attempted_at_utc": "2026-09-19T13:55:00Z",
+    "status": 200,
+    "final_url": "https://en.wikipedia.org/wiki/Hermes_(mythology)",
+    "bytes": 1156012,
+    "response_body_retained": false,
+    "declared_encoding": "utf-8",
+    "original_raw_sha256": "d6c4cbe9cf112677edfa3aeed64327ef06423c3a281d743a805bb193c283023d",
+    "decoded_input_sha256": "d6c4cbe9cf112677edfa3aeed64327ef06423c3a281d743a805bb193c283023d",
+    "transcoded": false,
+    "selected_content_dom": {
+      "selected_selector": "#mw-content-text .mw-parser-output",
+      "selected_roots": 1,
+      "root_class": "mw-content-ltr mw-parser-output",
+      "nodes": 21224,
+      "max_depth": 30,
+      "data_bytes": 129218,
+      "text_bytes": 101044,
+      "attr_bytes": 706407,
+      "data_attrs": 1091,
+      "data_attr_bytes": 132506,
+      "initial_work_units": 856850,
+      "source_structure": {
+        "h2": 12,
+        "h3": 26,
+        "h4": 5,
+        "ul": 54,
+        "noninfobox_tables": 7,
+        "figure": 22,
+        "figcaption": 22,
+        "paragraphs": 84
+      },
+      "chrome_matches": {
+        ".mw-editsection": 43,
+        ".navbox": 4,
+        ".mw-references-wrap": 1
+      },
+      "corefinal_limits": {
+        "max_content_nodes": 32768,
+        "max_content_depth": 256,
+        "max_transform_work": 2097152
+      },
+      "resource_result": "all formats parse successfully",
+      "rendered_list_check": {
+        "source_ul_id": "mwExA",
+        "rendered_visible_sha256": "c6addb316d2e281c578a4e128ff388fce1ac530968b1150e3fba22387587aba8",
+        "html_exact_ul_match": true,
+        "html_visible_retained": true,
+        "markdown_visible_retained": true,
+        "text_visible_retained": true,
+        "oracle_correction": "The prior mismatch included stylesheet text in source DOM text. style/script/template content is excluded from rendered-visible comparison."
+      }
+    }
+  },
+  "independent_expected": {
+    "headline": "Hermes",
+    "meta": {
+      "og:title": "Hermes - Wikipedia",
+      "og:image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Hermes_Ingenui_Pio-Clementino_Inv544.jpg/960px-Hermes_Ingenui_Pio-Clementino_Inv544.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    "paragraph_normalization": "Strict UTF-8 decode; HTML entities decoded; Unicode NFKC; whitespace collapsed. HTML and Markdown comparisons use semantically rendered visible text, not raw markup.",
+    "source_paragraphs": 84,
+    "paragraph_sha256": [
+      "f6801baa571f6036029a842eac17ea643a69c1548fc027d00f6357d647d770a5",
+      "e1fec2ee21a67a6933343576202d5420ada7538cd0b16f07142388bbd0f23593",
+      "a264f7ab8d5cc8c43ba664b1595bdc7d703df888109377ea605db6cc85903be9"
+    ],
+    "clutter_markers": [
+      "Contents",
+      "Navigation"
+    ],
+    "edge_source_structure": [
+      {
+        "p_class": "",
+        "parent_class": "",
+        "parent_id": "mwAQ"
+      },
+      {
+        "p_class": "",
+        "parent_class": "",
+        "parent_id": "mwAwE"
+      },
+      {
+        "p_class": "",
+        "parent_class": "",
+        "parent_id": "mwCds"
+      }
+    ]
+  },
+  "yaml_parser": {
+    "entrypoint": "migration-probe ParseHTML with caller-supplied strictly decoded UTF-8 capture, actual source URL, and per-host in-memory DNS",
+    "formats": {
+      "html": {
+        "exit_code": 0,
+        "content_sha256": "48383dd6ad49c20df938c0d412ad362d1590a693072e9052c68ac324df8c5dca",
+        "paragraph_sha256_match": [
+          true,
+          true,
+          true
+        ],
+        "headings_retained": {
+          "h2": 12,
+          "h3": 26,
+          "h4": 5
+        },
+        "figures_retained": 22,
+        "captions_retained": 22,
+        "noninfobox_tables_retained": 6,
+        "normal_section_list_retained": true,
+        "chrome_markers_absent": true,
+        "normal_section_list_exact_ul_match": true
+      },
+      "markdown": {
+        "exit_code": 0,
+        "content_sha256": "f8f073ea29466b41595312d3960525c072d3c963a17f4d96a04fe706aebfc127",
+        "semantic_rendered_paragraph_sha256_match": [
+          true,
+          true,
+          true
+        ],
+        "citation_whitespace_checked": true
+      },
+      "text": {
+        "exit_code": 0,
+        "content_sha256": "a404bd6d4ac2cd5bcd878fabeb550004c1171db6cd7e1bd69cf46ec98b40cbc5",
+        "paragraph_sha256_match": [
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "errors": []
+  },
+  "status": "fresh-validated",
+  "actualoutcome": {
+    "review": "Corefinal clears actual resource limits and preserves the faithful root under rendered-visible comparison: sampled body edges, headings, figures/captions, meaningful tables, and the normal-section list all retain.",
+    "linked_list_regression": "The legacy extractor disables the default cleaner. A no-preserve variant therefore also retains the synthetic linked list; preserving it is harmless but cannot honestly be called old-fail/new-pass."
+  },
+  "legacy_function_status": "The apparent infobox-image transform is omitted because it is a no-op; caption and infobox renames are preserved and fixture-proven."
+}

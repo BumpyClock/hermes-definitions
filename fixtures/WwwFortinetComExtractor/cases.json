@@ -1,0 +1,35 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_fortinet_com.go",
+  "cases": [
+    {
+      "file": "WwwFortinetComExtractor-synthetic.html",
+      "seed": "issue44 WwwFortinetComExtractor current cmp-text selector and noscript recovery regression; original synthetic article content",
+      "url": "https://www.fortinet.com/issue44/wwwfortinetcomextractor-synthetic",
+      "title": "Fortinet migrated headline",
+      "author": "Jae Fortinet",
+      "exactly_once": [
+        "WwwFortinetComExtractor opening article paragraph.",
+        "WwwFortinetComExtractor closing article paragraph."
+      ],
+      "exclude": [
+        "Placeholder image",
+        "Advertisement noise",
+        "Related noise",
+        "Footer noise",
+        "Button noise",
+        "Share noise",
+        "Newsletter noise",
+        "Pitch noise",
+        "Description noise",
+        "<noscript"
+      ],
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.fortinet.com/assets/lead.jpg",
+      "contains": [
+        "https://www.fortinet.com/assets/recovered.jpg"
+      ]
+    }
+  ]
+}

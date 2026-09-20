@@ -1,0 +1,19 @@
+schema: 1
+site: 'www.bustle.com'
+hosts: ['www.bustle.com']
+metadata:
+  title:
+    - text: 'h1'
+    - text: 'h1.post-page__title'
+  author:
+    - text: 'a[href*="profile"]'
+    - text: 'div.content-meta__author'
+  date_published:
+    - attribute: {selector: 'time', name: datetime}
+  lead_image_url:
+    - attribute: {selector: 'meta[name="og:image"]', name: value}
+content:
+  groups:
+    - ['article']
+    - ['.post-page__body']
+  default_cleaner: true

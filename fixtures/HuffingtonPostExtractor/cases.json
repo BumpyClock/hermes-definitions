@@ -1,0 +1,92 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_huffingtonpost_com.go",
+  "cases": [
+    {
+      "file": "HuffingtonPostExtractor-current-body.html",
+      "seed": "Original current-body regression: real content-list hierarchy, primary paragraphs, duplicated pull quote and nonarticle controls",
+      "url": "https://www.huffpost.com/issue40/current-body",
+      "title": "Synthetic observatory funding report",
+      "author": "Ada Reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.huffpost.com/images/synthetic-report.jpg",
+      "exactly_once": [
+        "The first paragraph describes a proposal to support the town observatory.",
+        "The middle paragraph explains how the committee will assess the proposal.",
+        "The final paragraph reports when residents can attend the public meeting."
+      ],
+      "exclude": [
+        "OUTSIDE_HUFFPOST_NAVIGATION",
+        "OUTSIDE_HUFFPOST_DECK",
+        "UNWANTED_HUFFPOST_ADVERTISEMENT",
+        "UNWANTED_HUFFPOST_RELATED_LINK",
+        "UNWANTED_HUFFPOST_SIGNUP",
+        "OUTSIDE_HUFFPOST_RECOMMENDATIONS"
+      ]
+    },
+    {
+      "file": "HuffingtonPostExtractor-synthetic-article.html",
+      "seed": "issue40 HuffingtonPostExtractor selector-string-3 synthetic article boundary",
+      "url": "https://www.huffingtonpost.com/issue40/synthetic-article",
+      "title": "Synthetic HuffingtonPostExtractor headline",
+      "exactly_once": [
+        "Main article paragraph one.",
+        "Main article paragraph two."
+      ],
+      "exclude": [
+        "Noise marker pull-quote",
+        "Noise marker tag-cloud",
+        "Noise marker embed-asset",
+        "Noise marker below-entry",
+        "Noise marker entry-corrections",
+        "Noise marker suggested-story"
+      ],
+      "author": "Ada Reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.huffingtonpost.com/assets/HuffingtonPostExtractor.jpg"
+    },
+    {
+      "file": "HuffingtonPostExtractor-fallback-selector.html",
+      "seed": "issue40 HuffingtonPostExtractor fresh-selector fallback regression",
+      "url": "https://www.huffingtonpost.com/issue40/fallback-selector",
+      "title": "Fallback HuffPost headline",
+      "exactly_once": [
+        "Fallback HuffingtonPostExtractor paragraph one.",
+        "Fallback HuffingtonPostExtractor paragraph two."
+      ],
+      "exclude": [
+        "Fallback noise 0",
+        "Fallback noise 1",
+        "Fallback noise 2",
+        "Fallback noise 3",
+        "Fallback noise 4",
+        "Fallback noise 5"
+      ],
+      "author": "Fallback Reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.huffpost.com/fallback.jpg"
+    },
+    {
+      "file": "HuffingtonPostExtractor-current-host.html",
+      "seed": "issue40 HuffingtonPostExtractor explicit huffpost.com alias regression",
+      "url": "https://huffpost.com/issue40/current-host",
+      "title": "Fallback HuffPost headline",
+      "exactly_once": [
+        "Fallback HuffingtonPostExtractor paragraph one.",
+        "Fallback HuffingtonPostExtractor paragraph two."
+      ],
+      "exclude": [
+        "Fallback noise 0",
+        "Fallback noise 1",
+        "Fallback noise 2",
+        "Fallback noise 3",
+        "Fallback noise 4",
+        "Fallback noise 5"
+      ],
+      "author": "Fallback Reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.huffpost.com/fallback.jpg"
+    }
+  ]
+}

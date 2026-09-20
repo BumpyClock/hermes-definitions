@@ -1,0 +1,22 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/epaper_zeit_de.go",
+  "cases": [
+    {
+      "file": "EpaperZeitDeExtractor-synthetic-article.html",
+      "seed": "issue40 EpaperZeitDeExtractor selector-string-3 synthetic article boundary",
+      "url": "https://epaper.zeit.de/issue40/synthetic-article",
+      "title": "Synthetic EpaperZeitDeExtractor headline",
+      "exactly_once": [
+        "Main article paragraph one.",
+        "Main article paragraph two."
+      ],
+      "exclude": [
+        "Noise marker image-credits",
+        "Noise marker box-type-citation"
+      ],
+      "author": "Ada Reporter"
+    }
+  ]
+}

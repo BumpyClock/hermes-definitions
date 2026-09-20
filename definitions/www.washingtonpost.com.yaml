@@ -1,0 +1,24 @@
+schema: 1
+site: www.washingtonpost.com
+hosts: [www.washingtonpost.com]
+metadata:
+  title: [{text: '#topper-text-elems h1'}, {text: 'article header h1'}, {text: h1}, {text: '#topper-headline-wrapper'}]
+  author: [{attribute: {selector: 'meta[name="author"]', name: value}}, {text: .pb-author-name}]
+  date_published: [{attribute: {selector: '.author-timestamp[itemprop="datePublished"]', name: content}}]
+  lead_image_url: [{attribute: {selector: 'meta[name="og:image"]', name: value}}]
+content:
+  groups: [[.article-body]]
+  transforms:
+    - target: descendants
+      selector: div.inline-content
+      when: [{descendant: {selector: 'img, video', present: true}}]
+      element.rename: {tag: figure}
+    - target: descendants
+      selector: div.inline-content
+      when: [{descendant: {selector: 'img, video', present: false}}]
+      element.remove: {}
+    - target: descendants
+      selector: .pb-caption
+      element.rename: {tag: figcaption}
+  remove: [.interstitial-link, .newsletter-inline-unit]
+  default_cleaner: true

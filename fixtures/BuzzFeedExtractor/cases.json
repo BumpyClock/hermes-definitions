@@ -1,0 +1,36 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_buzzfeed_com.go",
+  "cases": [
+    {
+      "file": "BuzzFeedExtractor-synthetic.html",
+      "seed": "issue44 BuzzFeedExtractor synthetic DOM/noscript migration regression; original synthetic article content",
+      "url": "https://www.buzzfeed.com/issue44/buzzfeedextractor-synthetic",
+      "title": "BuzzFeed migrated headline",
+      "author": "Dee Buzz",
+      "exactly_once": [
+        "BuzzFeedExtractor opening article paragraph.",
+        "BuzzFeedExtractor closing article paragraph."
+      ],
+      "exclude": [
+        "Placeholder image",
+        "Comments noise.",
+        "Advertisement noise",
+        "Related noise",
+        "Footer noise",
+        "Button noise",
+        "Share noise",
+        "Newsletter noise",
+        "Pitch noise",
+        "Description noise"
+      ],
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.buzzfeed.com/assets/lead.jpg",
+      "contains": [
+        "Buzz section heading.",
+        "Buzz caption."
+      ]
+    }
+  ]
+}

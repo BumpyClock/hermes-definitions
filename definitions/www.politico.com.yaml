@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "site": "www.politico.com",
+  "hosts": [
+    "www.politico.com"
+  ],
+  "metadata": {
+    "title": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"og:title\"]",
+          "name": "value"
+        }
+      }
+    ],
+    "author": [
+      {
+        "attribute": {
+          "selector": "div[itemprop=\"author\"] meta[itemprop=\"name\"]",
+          "name": "value"
+        }
+      },
+      {
+        "text": ".story-meta__authors .vcard"
+      },
+      {
+        "text": ".story-main-content .byline .vcard"
+      }
+    ],
+    "date_published": [
+      {
+        "attribute": {
+          "selector": "time[itemprop=\"datePublished\"]",
+          "name": "datetime"
+        }
+      },
+      {
+        "attribute": {
+          "selector": ".story-meta__details time[datetime]",
+          "name": "datetime"
+        }
+      },
+      {
+        "attribute": {
+          "selector": ".story-main-content .timestamp time[datetime]",
+          "name": "datetime"
+        }
+      }
+    ],
+    "lead_image_url": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"og:image\"]",
+          "name": "value"
+        }
+      }
+    ]
+  },
+  "content": {
+    "groups": [
+      [
+        ".story-text"
+      ],
+      [
+        ".story-main-content"
+      ],
+      [
+        ".story-core"
+      ]
+    ],
+    "remove": [
+      "figcaption",
+      ".story-meta",
+      ".ad"
+    ]
+  }
+}

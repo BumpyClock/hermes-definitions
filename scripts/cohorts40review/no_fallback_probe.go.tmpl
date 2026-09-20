@@ -1,0 +1,63 @@
+package main
+
+import (
+	"context"
+	"encoding/json"
+	"flag"
+	"fmt"
+	"net/url"
+	"os"
+
+	"github.com/BumpyClock/hermes/internal/definitionbundle/offline"
+	"github.com/BumpyClock/hermes/internal/definitions"
+	"github.com/BumpyClock/hermes/internal/parser"
+)
+
+func main() {
+	definitionDirectory := flag.String("definitions", "", "directory containing one current definition")
+	htmlPath := flag.String("html", "", "strictly decoded local HTML capture")
+	articleURL := flag.String("url", "", "actual public article URL")
+	flag.Parse()
+	if *definitionDirectory == "" || *htmlPath == "" || *articleURL == "" {
+		fmt.Fprintln(os.Stderr, "definitions, HTML, and URL are required")
+		os.Exit(2)
+	}
+	parsedURL, err := url.Parse(*articleURL)
+	if err != nil || parsedURL.Hostname() == "" {
+		panic("article URL must contain a hostname")
+	}
+	offline.Configure([]string{parsedURL.Hostname()})
+	snapshot, err := definitions.LoadDirectory(*definitionDirectory)
+	if err != nil {
+		panic(err)
+	}
+	html, err := os.ReadFile(*htmlPath)
+	if err != nil {
+		panic(err)
+	}
+	options := &parser.ParserOptions{
+		Definitions:           snapshot,
+		DefinitionsConfigured: true,
+		Fallback:              false,
+		ContentType:           "html",
+	}
+	result, err := parser.New().ParseHTMLWithContext(context.Background(), string(html), *articleURL, options)
+	if err != nil {
+		panic(err)
+	}
+	output, err := json.Marshal(map[string]any{
+		"definitions_configured": true,
+		"fallback":              false,
+		"content_type":          "html",
+		"extractor_used":        result.ExtractorUsed,
+		"title":                 result.Title,
+		"author":                result.Author,
+		"date_published":        result.DatePublished,
+		"lead_image_url":        result.LeadImageURL,
+		"content":               result.Content,
+	})
+	if err != nil {
+		panic(err)
+	}
+	fmt.Println(string(output))
+}

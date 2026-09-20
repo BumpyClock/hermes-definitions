@@ -1,0 +1,229 @@
+{
+  "protocol": 1,
+  "id": "JvndbJvnJpExtractor",
+  "cohort": "selector-string-4",
+  "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "definition": "definitions/jvndb.jvn.jp.yaml",
+  "live_capture": {
+    "attempted_at": "2026-09-19T12:07:36.780999+00:00",
+    "homepage_url": "https://jvndb.jvn.jp/",
+    "article_url": "https://jvndb.jvn.jp/en/contents/2026/JVNDB-2026-003908.html",
+    "homepage": {
+      "status": 200,
+      "final_url": "https://jvndb.jvn.jp/en/",
+      "bytes": 18623,
+      "sha256": "aed9000e02bc716512f1691b7c7b2eb0ab01b4421d06aa42b7832ec23651a847",
+      "content_type": "text/html"
+    },
+    "article": {
+      "status": 200,
+      "final_url": "https://jvndb.jvn.jp/en/contents/2026/JVNDB-2026-003908.html",
+      "content_type": "text/html",
+      "sha256": "d670fa271870243f65eb1d89b12643a9cb43e4dc7dc031179d7f8facc71896e4",
+      "bytes": 13995
+    },
+    "status": "fresh-validated",
+    "observations": {
+      "content_score": 8,
+      "title_or_h1_present": true,
+      "substantive_paragraph_count": 0,
+      "media_element_count": 3
+    },
+    "errors": [],
+    "candidate_links": [
+      "https://jvndb.jvn.jp/en/contents/2026/JVNDB-2026-003908.html",
+      "https://jvndb.jvn.jp/en/contents/2026/JVNDB-2026-016982.html",
+      "https://jvndb.jvn.jp/en/contents/2026/JVNDB-2026-000137.html"
+    ],
+    "discovery_method": "homepage anchor scoring with article/card text, dated/permalink paths, and content-shape validation; max 3 candidates",
+    "candidate_attempts": [
+      {
+        "url": "https://jvndb.jvn.jp/en/contents/2026/JVNDB-2026-003908.html",
+        "status": 200,
+        "final_url": "https://jvndb.jvn.jp/en/contents/2026/JVNDB-2026-003908.html",
+        "content_type": "text/html",
+        "content_score": 8
+      },
+      {
+        "url": "https://jvndb.jvn.jp/en/contents/2026/JVNDB-2026-016982.html",
+        "status": 200,
+        "final_url": "https://jvndb.jvn.jp/en/contents/2026/JVNDB-2026-016982.html",
+        "content_type": "text/html",
+        "content_score": 8
+      },
+      {
+        "url": "https://jvndb.jvn.jp/en/contents/2026/JVNDB-2026-000137.html",
+        "status": 200,
+        "final_url": "https://jvndb.jvn.jp/en/contents/2026/JVNDB-2026-000137.html",
+        "content_type": "text/html",
+        "content_score": 8
+      }
+    ],
+    "representative_candidate_shape": true,
+    "parser_probe": {
+      "url": "https://jvndb.jvn.jp/en/contents/2026/JVNDB-2026-003908.html",
+      "title": "JVNDB-2026-003908 - JVN iPedia",
+      "author": "",
+      "date": "",
+      "lead_image_url": "",
+      "content_nonempty": true,
+      "content_length": 7168,
+      "content_marker_observations": []
+    }
+  },
+  "offline_cases": [
+    "JvndbJvnJpExtractor-synthetic-article"
+  ],
+  "source_inventory": "inventory/sites/JvndbJvnJpExtractor.json",
+  "legacy_audit": {
+    "omitted_or_unsupported": [
+      "Extend=null (no active behavior)",
+      "NextPageURL=null (no active behavior)"
+    ],
+    "evidence_source": "inventory/settings-audit.md and inventory/settings.json; isolated baseline differential probe recorded at inventory/settings-audit.md:16-21",
+    "effectiveness_evidence": {
+      "allowMultiple": "inventory/settings-audit.md: active definitions never set it true; customFieldValue always selects First and firstCustomField returns the first nonempty selector.",
+      "format_timezone": "inventory/settings-audit.md: no FieldExtractor.Format or timezone member reads; the isolated baseline probe found unchanged results and Japanese custom dates fail the fixed parser.",
+      "Extend": "inventory/settings-audit.md: no consumer; extraction constructs fixed results and public Result exposes no extension map.",
+      "NextPageURL": "inventory/settings-audit.md: no consumer; extraction does not set it and public Result does not expose pagination."
+    }
+  },
+  "representative_sample": {
+    "url": "https://jvndb.jvn.jp/en/contents/2026/JVNDB-2026-003908.html",
+    "sha256": "d670fa271870243f65eb1d89b12643a9cb43e4dc7dc031179d7f8facc71896e4",
+    "bytes": 13995,
+    "storage": "platform session-state capture area"
+  },
+  "live_field_gaps": [
+    "DatePublished selector alternatives produced no value on current representative page"
+  ],
+  "fresh_validation": {
+    "source": {
+      "url": "https://jvndb.jvn.jp/en/contents/2026/JVNDB-2026-003908.html",
+      "sha256": "d670fa271870243f65eb1d89b12643a9cb43e4dc7dc031179d7f8facc71896e4",
+      "bytes": 13995,
+      "headline": "JVNDB-2026-003908 - JVN iPedia",
+      "metadata_keys": [
+        "description",
+        "keywords"
+      ],
+      "paragraph_boundaries": {
+        "count": 0,
+        "first": {
+          "present": false
+        },
+        "middle": {
+          "present": false
+        },
+        "last": {
+          "present": false
+        }
+      },
+      "clutter_markers_observed": [
+        "class=\"jvnhead\"",
+        "class=\"vuln_table_clase_date_header_td\"",
+        "class=\"vuln_table_clase_td_header\""
+      ],
+      "retained_outside_repository": true
+    },
+    "parser": {
+      "headline": "JVNDB-2026-003908 - JVN iPedia",
+      "author_present": false,
+      "date_present": false,
+      "lead_image_present": false,
+      "paragraph_boundaries": {
+        "count": 60,
+        "first": {
+          "present": true,
+          "sha256": "8eb6f5d778eaa406c6a7a363773d09db9a4da1cf37382e99782c8a353c8a17ca",
+          "length": 174
+        },
+        "middle": {
+          "present": true,
+          "sha256": "eb358fe3a0061b19c732dde1f25b4105bd4e6c14aff8b0eeb3867dcafc2bd546",
+          "length": 81
+        },
+        "last": {
+          "present": true,
+          "sha256": "a8041c9b7a0eec665439bec2acf5520cade6e3ffb2ad8c376e913c95eb2865c1",
+          "length": 48
+        }
+      },
+      "content_length": 7168,
+      "clutter_absent": true
+    },
+    "comparison": {
+      "headline_normalized_match": true,
+      "source_has_first_middle_last": false,
+      "parser_has_first_middle_last": true,
+      "actual_clutter_absent": true
+    }
+  },
+  "encoding_contract": {
+    "original_raw_sha256": "d670fa271870243f65eb1d89b12643a9cb43e4dc7dc031179d7f8facc71896e4",
+    "original_bytes": 13995,
+    "declared_encoding": "UTF-8",
+    "used_encoding": "utf-8",
+    "decoded_input_sha256": "d670fa271870243f65eb1d89b12643a9cb43e4dc7dc031179d7f8facc71896e4",
+    "transcoded": false,
+    "replacement_errors": false,
+    "probe_input_contract": "migration-probe received the strict UTF-8 decoded string"
+  },
+  "independent_capture_2026_09_19": {
+    "capture": {
+      "attempted_at": "2026-09-19T13:19:33.776354+00:00",
+      "http_status": 200,
+      "final_url": "https://jvndb.jvn.jp/en/contents/2026/JVNDB-2026-003908.html",
+      "content_type": "text/html",
+      "encoding": "UTF-8",
+      "raw_sha256": "d670fa271870243f65eb1d89b12643a9cb43e4dc7dc031179d7f8facc71896e4",
+      "decoded_utf8_sha256": "d670fa271870243f65eb1d89b12643a9cb43e4dc7dc031179d7f8facc71896e4"
+    },
+    "source": {
+      "headline": "JVNDB-2026-003908 - JVN iPedia",
+      "headline_sha256": "ed1667cc1b43c3034a7ecb6435f4c3ec3597eee01d741e0cfd6a2812aa509bf3",
+      "headline_selector": "title",
+      "body_selector": "#news-list",
+      "body_selector_reason": "JVNDB publishes advisory prose as structured non-paragraph text in #news-list.",
+      "body_kind": "normalized-body-text",
+      "normalized_body_sha256": "b58ce2d0d166331eb4f20d7bec61848aa0840beac15ebd1611ace5337441cb81",
+      "normalized_body_length": 5085
+    },
+    "parser": {
+      "formats": {
+        "html": {
+          "headline": "JVNDB-2026-003908 - JVN iPedia",
+          "headline_matches_source": true,
+          "content_sha256": "65845bf1550c4ceec1a76752d0ceb86c5f2238dbfa845412d14f1fe15afd5864",
+          "content_length": 5085,
+          "source_parts_present_anywhere": [
+            true
+          ]
+        },
+        "markdown": {
+          "headline": "JVNDB-2026-003908 - JVN iPedia",
+          "headline_matches_source": true,
+          "content_sha256": "23fa043acca42d92ff1f42aa81d26f70e4251cb353f819ba69e1cde8902e669d",
+          "content_length": 5431,
+          "source_parts_present_anywhere": [
+            false
+          ]
+        },
+        "text": {
+          "headline": "JVNDB-2026-003908 - JVN iPedia",
+          "headline_matches_source": true,
+          "content_sha256": "65845bf1550c4ceec1a76752d0ceb86c5f2238dbfa845412d14f1fe15afd5864",
+          "content_length": 5085,
+          "source_parts_present_anywhere": [
+            true
+          ]
+        }
+      }
+    }
+  },
+  "fresh_validation_superseded": {
+    "replaced_by": "independent_capture_2026_09_19",
+    "reason": "The prior comparison recorded only source/parser field-presence booleans. It did not establish independently selected source-body retention in parser output.",
+    "historical_capture_preserved": true
+  }
+}

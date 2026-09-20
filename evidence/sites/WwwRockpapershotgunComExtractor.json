@@ -1,0 +1,1006 @@
+{
+  "protocol": 1,
+  "id": "WwwRockpapershotgunComExtractor",
+  "cohort": "selector-string-1",
+  "definition": "definitions/www.rockpapershotgun.com.yaml",
+  "source_pin": {
+    "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+    "inventory": "inventory/sites/WwwRockpapershotgunComExtractor.json",
+    "extractor": "internal/extractors/custom/www_rockpapershotgun_com.go"
+  },
+  "case_paths": [
+    "fixtures/WwwRockpapershotgunComExtractor/cases.json",
+    "fixtures/WwwRockpapershotgunComExtractor/WwwRockpapershotgunComExtractor-current-property-meta.html",
+    "fixtures/WwwRockpapershotgunComExtractor/rps-current-noise.html",
+    "fixtures/WwwRockpapershotgunComExtractor/WwwRockpapershotgunComExtractor-missing-optional.html",
+    "fixtures/WwwRockpapershotgunComExtractor/WwwRockpapershotgunComExtractor-synthetic-article.html",
+    "fixtures/WwwRockpapershotgunComExtractor/rps-prepared-meta.html"
+  ],
+  "attempts": [
+    {
+      "kind": "homepage",
+      "url": "https://www.rockpapershotgun.com/",
+      "attempted_at": "2026-09-19T13:07:02.722334+00:00",
+      "status": 200,
+      "final_url": "https://www.rockpapershotgun.com/",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 297239,
+      "original_html_sha256": "cd69074bf414e68a08e47c80f89c97fb1e07e79542e15e660d3a53142f3f2703",
+      "error": null
+    },
+    {
+      "kind": "article-specific",
+      "url": "https://www.rockpapershotgun.com/you-can-never-see-outside-of-yourself-the-house-before-is-a-body-horror-game-in-which-you-are-a-house-tunnelling-through-its-own-soul",
+      "attempted_at": "2026-09-19T13:18:06.466876+00:00",
+      "status": 200,
+      "final_url": "https://www.rockpapershotgun.com/you-can-never-see-outside-of-yourself-the-house-before-is-a-body-horror-game-in-which-you-are-a-house-tunnelling-through-its-own-soul",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 214666,
+      "original_html_sha256": "7f2c2975f0c324190729d38736fb18ef4ca0aa36224e2f1eaf494bf7a6fd40af",
+      "error": null
+    }
+  ],
+  "status": "repaired",
+  "status_reason": "Current-layout selector repair has all-format source proof and a generic-fallback-disabled red/green artifact.",
+  "observations": {
+    "homepage_candidate_links": [
+      "https://www.rockpapershotgun.com/publishers-are-afraid-of-certain-parts-of-the-world-saber-interactives-message-to-north-american-studios-is-to-get-their-head-out-of-their-own-geography?view=comments"
+    ],
+    "titles": [
+      "September 2026 Archive | Rock Paper Shotgun",
+      "Rock Paper Shotgun",
+      "September 2026 Archive"
+    ],
+    "substantive_paragraph_hashes": [
+      {
+        "sha256": "e63de7dca0e385270674afcd7e5f92e26cf28bbd8f12f8c14f55a6d8b3295cd7",
+        "length": 351
+      }
+    ],
+    "media_element_count": 2,
+    "noise_observations": [
+      {
+        "selector": ".desktop_mpu",
+        "source_marker_present": true,
+        "output_marker_present": false
+      },
+      {
+        "selector": ".mpu_container",
+        "source_marker_present": true,
+        "output_marker_present": false
+      },
+      {
+        "selector": ".advert_container",
+        "source_marker_present": true,
+        "output_marker_present": false
+      },
+      {
+        "selector": ".leaderboard_container",
+        "source_marker_present": true,
+        "output_marker_present": false
+      },
+      {
+        "selector": ".injection_placeholder",
+        "source_marker_present": true,
+        "output_marker_present": false
+      },
+      {
+        "selector": ".article_footer",
+        "source_marker_present": true,
+        "output_marker_present": false
+      },
+      {
+        "selector": ".comments__link",
+        "source_marker_present": true,
+        "output_marker_present": false
+      },
+      {
+        "selector": ".load-comments",
+        "source_marker_present": true,
+        "output_marker_present": false
+      },
+      {
+        "selector": ".smart-slot",
+        "source_marker_present": true,
+        "output_marker_present": false
+      },
+      {
+        "selector": ".sign-in-buttons",
+        "source_marker_present": true,
+        "output_marker_present": false
+      },
+      {
+        "selector": ".byline",
+        "source_marker_present": true,
+        "output_marker_present": false
+      },
+      {
+        "selector": ".metadata",
+        "source_marker_present": true,
+        "output_marker_present": false
+      },
+      {
+        "selector": ".avatar",
+        "source_marker_present": true,
+        "output_marker_present": false
+      },
+      {
+        "selector": ".published_at",
+        "source_marker_present": true,
+        "output_marker_present": false
+      },
+      {
+        "selector": ".author-inline",
+        "source_marker_present": true,
+        "output_marker_present": false
+      },
+      {
+        "selector": "button",
+        "source_marker_present": true,
+        "output_marker_present": false
+      },
+      {
+        "selector": "form",
+        "source_marker_present": true,
+        "output_marker_present": false
+      },
+      {
+        "selector": ".social-sign-in-button",
+        "source_marker_present": true,
+        "output_marker_present": false
+      },
+      {
+        "selector": ".comments-bubble",
+        "source_marker_present": true,
+        "output_marker_present": false
+      }
+    ],
+    "article_specific_candidate": "https://www.rockpapershotgun.com/you-can-never-see-outside-of-yourself-the-house-before-is-a-body-horror-game-in-which-you-are-a-house-tunnelling-through-its-own-soul",
+    "article_specific_titles": [
+      "\"You can never see outside of yourself\": The House Before is a body horror game in which you are a house tunnelling through its own soul | Rock Paper Shotgun",
+      "Rock Paper Shotgun"
+    ],
+    "article_specific_substantive_paragraph_hashes": [
+      {
+        "sha256": "05969565f15a23b529c61156d48c865b042ae384e13fc3878e2fc2c4db006584",
+        "length": 567
+      },
+      {
+        "sha256": "b813c41dd71cb7acce006089af221cea58f9cffade8c76f0ea08d6d03acedbe3",
+        "length": 543
+      },
+      {
+        "sha256": "b45df0fe239da15be11033324ec8f1dc9bb97f181dc7f9076611ac39e77e25d1",
+        "length": 619
+      }
+    ],
+    "article_specific_media_element_count": 14
+  },
+  "intentional_output_changes": {
+    "metadata": "Ordered typed title/author/date/image selectors preserve frozen alternatives; Dek/Excerpt are omitted because the legacy custom path does not publish them.",
+    "content": "Ordered groups, removals, default-cleaner state, and simple renames are represented in schema 1.",
+    "fresh_repairs": [
+      {
+        "field": "lead_image_url",
+        "before": "meta[property=\"og:image\"] content did not match the prepared document",
+        "after": "ordered meta[name=\"og:image\"] value alternative",
+        "evidence": "article-specific parser probe returned a lead image after the typed YAML selector repair",
+        "regression_case": "fixtures/WwwRockpapershotgunComExtractor/WwwRockpapershotgunComExtractor-current-property-meta.html"
+      }
+    ]
+  },
+  "dead_settings": {
+    "omitted": [
+      "allowMultiple",
+      "format",
+      "timezone",
+      "Extend",
+      "NextPageURL"
+    ],
+    "evidence": "inventory/settings-audit.md",
+    "site_note": "Date or lead-image assertion omitted where frozen selector is composite/ineffective against the prepared document; no unsupported semantics invented.",
+    "consumer_evidence": {
+      "allowMultiple": "Frozen customFieldValue always selects First and firstCustomField returns the first nonempty selector; no active definition relies on multivalue output.",
+      "format_timezone": "Frozen extract_all_fields never reads FieldExtractor.Format or Timezone; parseDate uses fixed layouts, and the baseline differential probe found unchanged results when these settings vary.",
+      "Extend": "Frozen custom extraction constructs fixed public results and the public Result has no extension map; Extend is not consumed.",
+      "NextPageURL": "Frozen extraction does not set pagination and public Result does not expose it; no active pagination consumer exists."
+    }
+  },
+  "tested_engine": {
+    "contract": "hermes-local-definitions-v1",
+    "build_id": "64e66221884dbcff2b8ec9cd2e66ed8d8f6693f0a99d8ba63575d487ba6324ce",
+    "executable_sha256": "e09da3a4bd8e891409fe4602f51e0be532aaeab9f4d82bae4f765cc7b5f86172",
+    "receipt": "../hermes/bin/full-transition-acceptance-candidate-v3/engine.json",
+    "scope": "current canonical fixture conformance; individual public-capture proofs retain their own pinned probe identities"
+  },
+  "bundle": {
+    "version": "cohort37-acceptance-v3",
+    "scope": "pilot",
+    "spec": "evidence/cohorts/37-spec.json",
+    "manifest_sha256": "a297cfdfe5c361a478fddd0e30887cce8dfaa4765fc56e5e0c8c52ede1d50ac7",
+    "archive_sha256": "0ac90a5c384d88216890022edbc344819ce57083b634908014f4f0240398cee0",
+    "case_format_runs": 183,
+    "http_operations": 0,
+    "offline_lookups": 366,
+    "report": "../hermes/bin/cohort37-acceptance-v3/conformance-report.json",
+    "report_sha256": "d92c294f598c865bef843ee0de08118074242bef34fb96298f2210f2932a3d5d"
+  },
+  "source_inventory": "inventory/sites/WwwRockpapershotgunComExtractor.json",
+  "parser_probe": {
+    "entrypoint": "hermes.New(WithDefinitions).ParseHTML",
+    "url": "https://www.rockpapershotgun.com/you-can-never-see-outside-of-yourself-the-house-before-is-a-body-horror-game-in-which-you-are-a-house-tunnelling-through-its-own-soul",
+    "title": "\"You can never see outside of yourself\": The House Before is a body horror game in which you are a house tunnelling through its own soul",
+    "author_present": true,
+    "date_published": "2026-09-09",
+    "lead_image_present": true,
+    "content_nonempty": true,
+    "content_length": 4146,
+    "content_sha256": "71d9c894a39b218466ccfa0f8d7ebbe80e29fe9077413b1a2ad74e733f0ccad1",
+    "errors": ""
+  },
+  "independent_source_parser": {
+    "source_capture": {
+      "url": "https://www.rockpapershotgun.com/you-can-never-see-outside-of-yourself-the-house-before-is-a-body-horror-game-in-which-you-are-a-house-tunnelling-through-its-own-soul",
+      "raw_file": "WwwRockpapershotgunComExtractor-article-specific.html",
+      "bytes": 214666,
+      "sha256": "7f2c2975f0c324190729d38736fb18ef4ca0aa36224e2f1eaf494bf7a6fd40af",
+      "retained_outside_repository": true,
+      "encoding": {
+        "original_raw_sha256": "7f2c2975f0c324190729d38736fb18ef4ca0aa36224e2f1eaf494bf7a6fd40af",
+        "declared_content_type": "text/html; charset=utf-8",
+        "decoded_input_encoding": "UTF-8",
+        "decoded_input_sha256": "7f2c2975f0c324190729d38736fb18ef4ca0aa36224e2f1eaf494bf7a6fd40af",
+        "transcoded": false,
+        "decoding_errors": false
+      }
+    },
+    "source_expected": {
+      "title_present": true,
+      "title_sha256": "25699c7f74a7ea36596feac8a3a4915a89121d68f05077f0ec73a1048e7ce303",
+      "author_present": false,
+      "date_present": true,
+      "lead_image_present": true,
+      "paragraphs": {
+        "count": 10,
+        "first": {
+          "present": true,
+          "length": 567,
+          "sha256": "05969565f15a23b529c61156d48c865b042ae384e13fc3878e2fc2c4db006584"
+        },
+        "middle": {
+          "present": true,
+          "length": 307,
+          "sha256": "97f2cd774e5adfec933023dc895276655517180a9b69ed4321145702aad9cd4d"
+        },
+        "last": {
+          "present": true,
+          "length": 351,
+          "sha256": "e63de7dca0e385270674afcd7e5f92e26cf28bbd8f12f8c14f55a6d8b3295cd7"
+        }
+      }
+    },
+    "parser_observed": {
+      "title_present": true,
+      "title_sha256": "25699c7f74a7ea36596feac8a3a4915a89121d68f05077f0ec73a1048e7ce303",
+      "author_present": true,
+      "date_present": true,
+      "lead_image_present": true,
+      "content_nonempty": true
+    },
+    "source_vs_parser": {
+      "headline_match": true,
+      "metadata_presence_match": {
+        "author": false,
+        "date": true,
+        "lead_image": true
+      },
+      "paragraph_boundaries": {
+        "source": {
+          "count": 10,
+          "first": {
+            "present": true,
+            "length": 567,
+            "sha256": "05969565f15a23b529c61156d48c865b042ae384e13fc3878e2fc2c4db006584"
+          },
+          "middle": {
+            "present": true,
+            "length": 307,
+            "sha256": "97f2cd774e5adfec933023dc895276655517180a9b69ed4321145702aad9cd4d"
+          },
+          "last": {
+            "present": true,
+            "length": 351,
+            "sha256": "e63de7dca0e385270674afcd7e5f92e26cf28bbd8f12f8c14f55a6d8b3295cd7"
+          }
+        },
+        "parser": {
+          "count": 7,
+          "first": {
+            "present": true,
+            "length": 567,
+            "sha256": "05969565f15a23b529c61156d48c865b042ae384e13fc3878e2fc2c4db006584"
+          },
+          "middle": {
+            "present": true,
+            "length": 277,
+            "sha256": "07fae1a78591362c8df6e8dba321807c9b8c7add1bc0c412a2086890c669a62e"
+          },
+          "last": {
+            "present": true,
+            "length": 219,
+            "sha256": "6cf70d3dbde70988b147311901b08e70a31f01165bd1dc923b4e646acf866dc1"
+          }
+        },
+        "comparison": {
+          "first": {
+            "source_present": true,
+            "parser_present": true,
+            "hash_match": true,
+            "source_length": 567,
+            "parser_length": 567
+          },
+          "middle": {
+            "source_present": true,
+            "parser_present": true,
+            "hash_match": false,
+            "source_length": 307,
+            "parser_length": 277
+          },
+          "last": {
+            "source_present": true,
+            "parser_present": true,
+            "hash_match": false,
+            "source_length": 351,
+            "parser_length": 219
+          }
+        }
+      }
+    },
+    "actual_clutter_absence": [
+      {
+        "selector": ".desktop_mpu",
+        "source_marker_present": true,
+        "parser_marker_present": false,
+        "absent_after_parse": true
+      },
+      {
+        "selector": ".mpu_container",
+        "source_marker_present": true,
+        "parser_marker_present": false,
+        "absent_after_parse": true
+      },
+      {
+        "selector": ".advert_container",
+        "source_marker_present": true,
+        "parser_marker_present": true,
+        "absent_after_parse": false
+      },
+      {
+        "selector": ".leaderboard_container",
+        "source_marker_present": true,
+        "parser_marker_present": true,
+        "absent_after_parse": false
+      },
+      {
+        "selector": ".injection_placeholder",
+        "source_marker_present": true,
+        "parser_marker_present": false,
+        "absent_after_parse": true
+      },
+      {
+        "selector": ".article_footer",
+        "source_marker_present": true,
+        "parser_marker_present": false,
+        "absent_after_parse": true
+      },
+      {
+        "selector": ".comments__link",
+        "source_marker_present": true,
+        "parser_marker_present": true,
+        "absent_after_parse": false
+      },
+      {
+        "selector": ".load-comments",
+        "source_marker_present": true,
+        "parser_marker_present": false,
+        "absent_after_parse": true
+      },
+      {
+        "selector": ".smart-slot",
+        "source_marker_present": true,
+        "parser_marker_present": false,
+        "absent_after_parse": true
+      },
+      {
+        "selector": ".sign-in-buttons",
+        "source_marker_present": true,
+        "parser_marker_present": false,
+        "absent_after_parse": true
+      },
+      {
+        "selector": ".byline",
+        "source_marker_present": true,
+        "parser_marker_present": false,
+        "absent_after_parse": true
+      },
+      {
+        "selector": ".metadata",
+        "source_marker_present": true,
+        "parser_marker_present": true,
+        "absent_after_parse": false
+      },
+      {
+        "selector": ".avatar",
+        "source_marker_present": true,
+        "parser_marker_present": false,
+        "absent_after_parse": true
+      },
+      {
+        "selector": ".published_at",
+        "source_marker_present": true,
+        "parser_marker_present": false,
+        "absent_after_parse": true
+      },
+      {
+        "selector": ".author-inline",
+        "source_marker_present": true,
+        "parser_marker_present": false,
+        "absent_after_parse": true
+      },
+      {
+        "selector": "button",
+        "source_marker_present": true,
+        "parser_marker_present": true,
+        "absent_after_parse": false
+      },
+      {
+        "selector": "form",
+        "source_marker_present": true,
+        "parser_marker_present": false,
+        "absent_after_parse": true
+      },
+      {
+        "selector": ".social-sign-in-button",
+        "source_marker_present": true,
+        "parser_marker_present": false,
+        "absent_after_parse": true
+      },
+      {
+        "selector": ".comments-bubble",
+        "source_marker_present": true,
+        "parser_marker_present": true,
+        "absent_after_parse": false
+      }
+    ]
+  },
+  "stable_rich35_probe": {
+    "binary_sha256": "09386c379f2dac6d3d68f3827a22f2da330077fdd576859831274ae4901fc717",
+    "binary": "bin/full-transition-rich35-probe/migration-probe",
+    "url": "https://www.rockpapershotgun.com/you-can-never-see-outside-of-yourself-the-house-before-is-a-body-horror-game-in-which-you-are-a-house-tunnelling-through-its-own-soul",
+    "formats": {
+      "html": {
+        "title_present": true,
+        "title_sha256": "25699c7f74a7ea36596feac8a3a4915a89121d68f05077f0ec73a1048e7ce303",
+        "author_present": true,
+        "date_present": true,
+        "lead_image_present": true,
+        "content_nonempty": true,
+        "content_length": 4146,
+        "content_sha256": "71d9c894a39b218466ccfa0f8d7ebbe80e29fe9077413b1a2ad74e733f0ccad1",
+        "word_count": 541,
+        "paragraph_boundaries": {
+          "count": 7,
+          "first": {
+            "present": true,
+            "length": 567,
+            "sha256": "05969565f15a23b529c61156d48c865b042ae384e13fc3878e2fc2c4db006584"
+          },
+          "middle": {
+            "present": true,
+            "length": 277,
+            "sha256": "07fae1a78591362c8df6e8dba321807c9b8c7add1bc0c412a2086890c669a62e"
+          },
+          "last": {
+            "present": true,
+            "length": 219,
+            "sha256": "6cf70d3dbde70988b147311901b08e70a31f01165bd1dc923b4e646acf866dc1"
+          }
+        }
+      },
+      "markdown": {
+        "title_present": true,
+        "title_sha256": "25699c7f74a7ea36596feac8a3a4915a89121d68f05077f0ec73a1048e7ce303",
+        "author_present": true,
+        "date_present": true,
+        "lead_image_present": true,
+        "content_nonempty": true,
+        "content_length": 3749,
+        "content_sha256": "32debb15247847d4d53ab90e1fc4b3577bac52d3904d44b87bafd74ae0b52d4f",
+        "word_count": 541
+      },
+      "text": {
+        "title_present": true,
+        "title_sha256": "25699c7f74a7ea36596feac8a3a4915a89121d68f05077f0ec73a1048e7ce303",
+        "author_present": true,
+        "date_present": true,
+        "lead_image_present": true,
+        "content_nonempty": true,
+        "content_length": 3184,
+        "content_sha256": "a5a920fb46ba954a97cac9605c80808e3861e07f5ccb96be50bab0e87f6bf065",
+        "word_count": 541
+      }
+    },
+    "source_vs_stable_probe": {
+      "paragraph_boundaries": {
+        "source": {
+          "count": 10,
+          "first": {
+            "present": true,
+            "length": 567,
+            "sha256": "05969565f15a23b529c61156d48c865b042ae384e13fc3878e2fc2c4db006584"
+          },
+          "middle": {
+            "present": true,
+            "length": 307,
+            "sha256": "97f2cd774e5adfec933023dc895276655517180a9b69ed4321145702aad9cd4d"
+          },
+          "last": {
+            "present": true,
+            "length": 351,
+            "sha256": "e63de7dca0e385270674afcd7e5f92e26cf28bbd8f12f8c14f55a6d8b3295cd7"
+          }
+        },
+        "probe_html": {
+          "count": 7,
+          "first": {
+            "present": true,
+            "length": 567,
+            "sha256": "05969565f15a23b529c61156d48c865b042ae384e13fc3878e2fc2c4db006584"
+          },
+          "middle": {
+            "present": true,
+            "length": 277,
+            "sha256": "07fae1a78591362c8df6e8dba321807c9b8c7add1bc0c412a2086890c669a62e"
+          },
+          "last": {
+            "present": true,
+            "length": 219,
+            "sha256": "6cf70d3dbde70988b147311901b08e70a31f01165bd1dc923b4e646acf866dc1"
+          }
+        },
+        "comparison": {
+          "first": {
+            "source_present": true,
+            "probe_present": true,
+            "hash_match": true,
+            "source_length": 567,
+            "probe_length": 567
+          },
+          "middle": {
+            "source_present": true,
+            "probe_present": true,
+            "hash_match": false,
+            "source_length": 307,
+            "probe_length": 277
+          },
+          "last": {
+            "source_present": true,
+            "probe_present": true,
+            "hash_match": false,
+            "source_length": 351,
+            "probe_length": 219
+          }
+        }
+      },
+      "metadata_presence_match": {
+        "author_present": false,
+        "date_present": true,
+        "lead_image_present": true
+      },
+      "headline_exact_hash_match": true
+    },
+    "input_encoding": {
+      "original_raw_sha256": "7f2c2975f0c324190729d38736fb18ef4ca0aa36224e2f1eaf494bf7a6fd40af",
+      "declared_content_type": "text/html; charset=utf-8",
+      "decoded_input_encoding": "UTF-8",
+      "decoded_input_sha256": "7f2c2975f0c324190729d38736fb18ef4ca0aa36224e2f1eaf494bf7a6fd40af",
+      "transcoded": false,
+      "decoding_errors": false
+    }
+  },
+  "superseded_2026_09_19": {
+    "reason": "The earlier positional paragraph/hash claim is not acceptance evidence after the corrected independent-oracle review.",
+    "correction": "correction_2026_09_19"
+  },
+  "correction_2026_09_19": {
+    "protocol": 1,
+    "capture_artifact": {
+      "path": "../hermes/bin/issue37-cohortA-correction/capture-report-v2.json",
+      "sha256": "e6d9d23d68ea6d1e24c4cc48078cd7c3c33ee7f5fa5b6965652bb7d0baca5d10"
+    },
+    "probe": {
+      "binary": "../hermes/bin/full-transition-structured41-probe/migration-probe",
+      "sha256": "e64c98838ebfde3e9be59de048eec7e41f19e46406b3e097d3ded964ebb179ac"
+    },
+    "independent_oracle": {
+      "capture": {
+        "captured_at": "2026-09-19T13:43:32.112162+00:00",
+        "content_type": "text/html; charset=utf-8",
+        "encoding": {
+          "declared": "utf-8",
+          "declared_by": "http-content-type",
+          "decoded_utf8_sha256": "7f2c2975f0c324190729d38736fb18ef4ca0aa36224e2f1eaf494bf7a6fd40af",
+          "strict_decode": true
+        },
+        "final_url": "https://www.rockpapershotgun.com/you-can-never-see-outside-of-yourself-the-house-before-is-a-body-horror-game-in-which-you-are-a-house-tunnelling-through-its-own-soul",
+        "http_status": 200,
+        "raw_bytes": 214666,
+        "raw_sha256": "7f2c2975f0c324190729d38736fb18ef4ca0aa36224e2f1eaf494bf7a6fd40af"
+      },
+      "parser": {
+        "errors": [],
+        "formats": {
+          "html": {
+            "clutter": [
+              {
+                "absent_after_parse": true,
+                "selector": ".advert_container",
+                "source_marker_present": true
+              },
+              {
+                "absent_after_parse": true,
+                "selector": ".leaderboard_container",
+                "source_marker_present": false
+              },
+              {
+                "absent_after_parse": true,
+                "selector": ".comments__link",
+                "source_marker_present": true
+              },
+              {
+                "absent_after_parse": true,
+                "selector": ".metadata",
+                "source_marker_present": true
+              },
+              {
+                "absent_after_parse": true,
+                "selector": "button",
+                "source_marker_present": true
+              },
+              {
+                "absent_after_parse": true,
+                "selector": ".comments-bubble",
+                "source_marker_present": true
+              }
+            ],
+            "headline_matches_source": true,
+            "headline_sha256": "25699c7f74a7ea36596feac8a3a4915a89121d68f05077f0ec73a1048e7ce303",
+            "named_body_edges": {
+              "first": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "00cad8a5a86441b9cb43c265a6613c3e1cd692b6e0c9e3172ed44bc9dc3853fc",
+                "source_sha256": "05969565f15a23b529c61156d48c865b042ae384e13fc3878e2fc2c4db006584"
+              },
+              "last": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "00cad8a5a86441b9cb43c265a6613c3e1cd692b6e0c9e3172ed44bc9dc3853fc",
+                "source_sha256": "6cf70d3dbde70988b147311901b08e70a31f01165bd1dc923b4e646acf866dc1"
+              },
+              "middle": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "00cad8a5a86441b9cb43c265a6613c3e1cd692b6e0c9e3172ed44bc9dc3853fc",
+                "source_sha256": "07fae1a78591362c8df6e8dba321807c9b8c7add1bc0c412a2086890c669a62e"
+              }
+            },
+            "rendered_visible_text_length": 3184,
+            "rendered_visible_text_sha256": "00cad8a5a86441b9cb43c265a6613c3e1cd692b6e0c9e3172ed44bc9dc3853fc",
+            "source_body_exactly_contained": false
+          },
+          "markdown": {
+            "clutter": [
+              {
+                "absent_after_parse": true,
+                "selector": ".advert_container",
+                "source_marker_present": true
+              },
+              {
+                "absent_after_parse": true,
+                "selector": ".leaderboard_container",
+                "source_marker_present": false
+              },
+              {
+                "absent_after_parse": true,
+                "selector": ".comments__link",
+                "source_marker_present": true
+              },
+              {
+                "absent_after_parse": true,
+                "selector": ".metadata",
+                "source_marker_present": true
+              },
+              {
+                "absent_after_parse": true,
+                "selector": "button",
+                "source_marker_present": true
+              },
+              {
+                "absent_after_parse": true,
+                "selector": ".comments-bubble",
+                "source_marker_present": true
+              }
+            ],
+            "headline_matches_source": true,
+            "headline_sha256": "25699c7f74a7ea36596feac8a3a4915a89121d68f05077f0ec73a1048e7ce303",
+            "named_body_edges": {
+              "first": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "00cad8a5a86441b9cb43c265a6613c3e1cd692b6e0c9e3172ed44bc9dc3853fc",
+                "source_sha256": "05969565f15a23b529c61156d48c865b042ae384e13fc3878e2fc2c4db006584"
+              },
+              "last": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "00cad8a5a86441b9cb43c265a6613c3e1cd692b6e0c9e3172ed44bc9dc3853fc",
+                "source_sha256": "6cf70d3dbde70988b147311901b08e70a31f01165bd1dc923b4e646acf866dc1"
+              },
+              "middle": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "00cad8a5a86441b9cb43c265a6613c3e1cd692b6e0c9e3172ed44bc9dc3853fc",
+                "source_sha256": "07fae1a78591362c8df6e8dba321807c9b8c7add1bc0c412a2086890c669a62e"
+              }
+            },
+            "rendered_visible_text_length": 3184,
+            "rendered_visible_text_sha256": "00cad8a5a86441b9cb43c265a6613c3e1cd692b6e0c9e3172ed44bc9dc3853fc",
+            "source_body_exactly_contained": false
+          },
+          "text": {
+            "clutter": [
+              {
+                "absent_after_parse": true,
+                "selector": ".advert_container",
+                "source_marker_present": true
+              },
+              {
+                "absent_after_parse": true,
+                "selector": ".leaderboard_container",
+                "source_marker_present": false
+              },
+              {
+                "absent_after_parse": true,
+                "selector": ".comments__link",
+                "source_marker_present": true
+              },
+              {
+                "absent_after_parse": true,
+                "selector": ".metadata",
+                "source_marker_present": true
+              },
+              {
+                "absent_after_parse": true,
+                "selector": "button",
+                "source_marker_present": true
+              },
+              {
+                "absent_after_parse": true,
+                "selector": ".comments-bubble",
+                "source_marker_present": true
+              }
+            ],
+            "headline_matches_source": true,
+            "headline_sha256": "25699c7f74a7ea36596feac8a3a4915a89121d68f05077f0ec73a1048e7ce303",
+            "named_body_edges": {
+              "first": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "00cad8a5a86441b9cb43c265a6613c3e1cd692b6e0c9e3172ed44bc9dc3853fc",
+                "source_sha256": "05969565f15a23b529c61156d48c865b042ae384e13fc3878e2fc2c4db006584"
+              },
+              "last": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "00cad8a5a86441b9cb43c265a6613c3e1cd692b6e0c9e3172ed44bc9dc3853fc",
+                "source_sha256": "6cf70d3dbde70988b147311901b08e70a31f01165bd1dc923b4e646acf866dc1"
+              },
+              "middle": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "00cad8a5a86441b9cb43c265a6613c3e1cd692b6e0c9e3172ed44bc9dc3853fc",
+                "source_sha256": "07fae1a78591362c8df6e8dba321807c9b8c7add1bc0c412a2086890c669a62e"
+              }
+            },
+            "rendered_visible_text_length": 3184,
+            "rendered_visible_text_sha256": "00cad8a5a86441b9cb43c265a6613c3e1cd692b6e0c9e3172ed44bc9dc3853fc",
+            "source_body_exactly_contained": false
+          }
+        }
+      },
+      "source": {
+        "body": {
+          "body_exclusions": [
+            {
+              "reason": "caption/deck is not article body",
+              "selector": "p.strapline"
+            }
+          ],
+          "kind": "semantic-paragraphs",
+          "named_edges": {
+            "first": {
+              "length": 567,
+              "sha256": "05969565f15a23b529c61156d48c865b042ae384e13fc3878e2fc2c4db006584"
+            },
+            "last": {
+              "length": 219,
+              "sha256": "6cf70d3dbde70988b147311901b08e70a31f01165bd1dc923b4e646acf866dc1"
+            },
+            "middle": {
+              "length": 277,
+              "sha256": "07fae1a78591362c8df6e8dba321807c9b8c7add1bc0c412a2086890c669a62e"
+            }
+          },
+          "normalized_length": 3167,
+          "normalized_sha256": "a2b9851ff39eddc8bbd068340aa18c71f777bcd8db1c4c8826f5af41821cd559",
+          "root": "article.article",
+          "segments": [
+            {
+              "length": 567,
+              "selector": "p",
+              "sha256": "05969565f15a23b529c61156d48c865b042ae384e13fc3878e2fc2c4db006584"
+            },
+            {
+              "length": 541,
+              "selector": "p",
+              "sha256": "a40b7b96aae85a6a50738b093218e7807c5986d293aff977e06ea7905bb7d1fc"
+            },
+            {
+              "length": 619,
+              "selector": "p",
+              "sha256": "b45df0fe239da15be11033324ec8f1dc9bb97f181dc7f9076611ac39e77e25d1"
+            },
+            {
+              "length": 277,
+              "selector": "p",
+              "sha256": "07fae1a78591362c8df6e8dba321807c9b8c7add1bc0c412a2086890c669a62e"
+            },
+            {
+              "length": 631,
+              "selector": "p",
+              "sha256": "bed8e18917057c868d6658869882b7e52a8f535b959509e8844e44a739efd21b"
+            },
+            {
+              "length": 307,
+              "selector": "p",
+              "sha256": "97f2cd774e5adfec933023dc895276655517180a9b69ed4321145702aad9cd4d"
+            },
+            {
+              "length": 219,
+              "selector": "p",
+              "sha256": "6cf70d3dbde70988b147311901b08e70a31f01165bd1dc923b4e646acf866dc1"
+            }
+          ]
+        },
+        "clutter": [
+          {
+            "marker_sha256": [],
+            "selector": ".advert_container",
+            "source_marker_present": true
+          },
+          {
+            "marker_sha256": [],
+            "selector": ".leaderboard_container",
+            "source_marker_present": false
+          },
+          {
+            "marker_sha256": [],
+            "selector": ".comments__link",
+            "source_marker_present": true
+          },
+          {
+            "marker_sha256": [],
+            "selector": ".metadata",
+            "source_marker_present": true
+          },
+          {
+            "marker_sha256": [],
+            "selector": "button",
+            "source_marker_present": true
+          },
+          {
+            "marker_sha256": [],
+            "selector": ".comments-bubble",
+            "source_marker_present": true
+          }
+        ],
+        "headline_length": 136,
+        "headline_origin": "article h1",
+        "headline_sha256": "25699c7f74a7ea36596feac8a3a4915a89121d68f05077f0ec73a1048e7ce303"
+      }
+    },
+    "metadata_presence": {
+      "source": {
+        "author": false,
+        "date_published": true,
+        "lead_image": true
+      },
+      "rendered_html": {
+        "author": true,
+        "date_published": true,
+        "lead_image": true
+      },
+      "matches": {
+        "author": false,
+        "date_published": true,
+        "lead_image": true
+      }
+    },
+    "paired_no_fallback_proof": {
+      "artifact": {
+        "path": "../hermes/bin/issue37-cohortA-correction-paired-v4/paired-results.json",
+        "sha256": "332cd94a4779d1cf4088b63e8f71134f32cfccf88fb69dbcab0e83924cdc137d"
+      },
+      "result": {
+        "current_definition_sha256": "ee0e7693eda51cbda09cb55fc7fb3ad2fbfb49b24e5dd9424ba004c7ef955a12",
+        "engine_source": "hermes/bin/full-transition-structured41-candidate/source",
+        "engine_source_sha256": "76bfdba293f00e98b4046f1dacf856c51309cc2c4236da801634e227486f593a",
+        "fixture": "fixtures/WwwRockpapershotgunComExtractor/rps-prepared-meta.html",
+        "fixture_sha256": "18a9f09bad7a172f463b7302fe8cf8264c5d772f4d1b5844a4818eb7a13742ba",
+        "generic_fallback": false,
+        "legacy_definition_sha256": "88949cfe0cc7fef72e3dbad5df0b7a7a34fbc950032eb2822b1c620f230dc36e",
+        "protocol": 1,
+        "results": {
+          "current": {
+            "definitions_configured": true,
+            "fallback": false,
+            "formats": {
+              "html": {
+                "content_empty": false,
+                "lead_image_url": "https://www.rockpapershotgun.com/assets/WwwRockpapershotgunComExtractor.jpg"
+              },
+              "markdown": {
+                "content_empty": false,
+                "lead_image_url": "https://www.rockpapershotgun.com/assets/WwwRockpapershotgunComExtractor.jpg"
+              },
+              "text": {
+                "content_empty": false,
+                "lead_image_url": "https://www.rockpapershotgun.com/assets/WwwRockpapershotgunComExtractor.jpg"
+              }
+            }
+          },
+          "legacy": {
+            "definitions_configured": true,
+            "fallback": false,
+            "formats": {
+              "html": {
+                "content_empty": false,
+                "lead_image_url": ""
+              },
+              "markdown": {
+                "content_empty": false,
+                "lead_image_url": ""
+              },
+              "text": {
+                "content_empty": false,
+                "lead_image_url": ""
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "historical_conformance": {
+    "before_final_cohort_reconciliation": {
+      "tested_engine": {
+        "contract": "hermes-local-definitions-v1",
+        "build_id": "f727851a7ca4123d73ce939f2830f2d9b35f8a8cc2293a94b6547b4b8d4f03b2",
+        "executable_sha256": "9245d570c9396867228f4e68e5f54c6e3e58610f947fa2027b683c40ada6d91c",
+        "receipt": "bin/issue33-current-candidate-final/engine.json"
+      },
+      "bundle": {
+        "version": "cohort37-pilot",
+        "scope": "pilot",
+        "spec": "evidence/cohorts/37-spec.json",
+        "manifest_sha256": "824558ce15a0c653f5545215ef2a61233596913a8990698e12237ce0e9fb69b7",
+        "archive_sha256": "732bc4f2d8018b11d01916897c87eef29fdb3e0ac567c8d0993688a6a675f933",
+        "case_format_runs": 141,
+        "http_operations": 0,
+        "offline_lookups": 282
+      }
+    }
+  }
+}

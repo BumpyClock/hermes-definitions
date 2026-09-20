@@ -1,0 +1,706 @@
+{
+  "protocol": 1,
+  "registry_id": "USMagazineExtractor",
+  "cohort": "selector-string-3",
+  "cohort_issue": 40,
+  "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "definition": "definitions/www.usmagazine.com.yaml",
+  "source_file": "internal/extractors/custom/www_usmagazine_com.go",
+  "canonical_domain": "www.usmagazine.com",
+  "hosts": [
+    "www.usmagazine.com"
+  ],
+  "declared_aliases": [],
+  "alias_semantics": "exact canonical host with reviewed www normalization; no additional aliases declared in frozen inventory",
+  "migrated": {
+    "metadata": [
+      "title",
+      "author",
+      "date_published",
+      "lead_image_url"
+    ],
+    "content_groups": [
+      [
+        "div.article-content"
+      ]
+    ],
+    "remove": [
+      ".module-related"
+    ],
+    "default_cleaner": true,
+    "tag_renames": {}
+  },
+  "omitted_or_unsupported": [],
+  "offline_cases": [
+    "USMagazineExtractor-media-and-controls",
+    "USMagazineExtractor-synthetic-article"
+  ],
+  "fresh": {
+    "attempts": [
+      {
+        "requested_at_utc": "2026-09-19T12:10:18.570185+00:00",
+        "status": 200,
+        "final_url": "https://www.usmagazine.com/celebrity-news/news/lady-gaga-shares-pic-of-ex-taylor-kinney-with-her-mom-w454419/",
+        "redirects": [],
+        "bytes": 389388,
+        "html_sha256": "b95b9369c6509c0063f694bdd87dab912f84beccec162ba8722cfe7dd6544798",
+        "content_type": "text/html; charset=UTF-8",
+        "error": null
+      }
+    ],
+    "observations": {
+      "titles": [
+        "Lady Gaga Shares Pic of Ex Taylor Kinney With Her Mom - Us"
+      ],
+      "media_element_count": 38,
+      "metadata_names": [
+        "Forgot password?",
+        "Login",
+        "Reset Password",
+        "Show or hide password",
+        "Sign In",
+        "Sign Up",
+        "Sign up now!",
+        "Submit",
+        "_s",
+        "action",
+        "appleSignUpButton",
+        "article:modified_time",
+        "article:published_time",
+        "article:publisher",
+        "article:section",
+        "author",
+        "description",
+        "email",
+        "fo-verify",
+        "googleSignUpButton",
+        "ir-site-verification-token",
+        "iv",
+        "lists[usweekly_breaking_newsletter]",
+        "lists[usweekly_justfromus_newsletter]",
+        "message",
+        "mrf:canonical",
+        "mrf:sections",
+        "mrf:tags",
+        "msapplication-TileImage",
+        "name",
+        "og:description",
+        "og:image",
+        "og:image:height",
+        "og:image:secure_url",
+        "og:image:width",
+        "og:locale",
+        "og:site_name",
+        "og:title",
+        "og:type",
+        "og:updated_time"
+      ],
+      "noise_class_observations": [
+        "class=\"ad-container desktop-only\"",
+        "class=\"ad-container mobile-hidden sticky-wrapper\"",
+        "class=\"ad-container\"",
+        "class=\"ad-slot banner top-banner has-stuck\"",
+        "class=\"ad-slot sticky-rail rail\"",
+        "class=\"ad-slot teads\"",
+        "class=\"add-to-google-banner\"",
+        "class=\"add-to-google-banner-event\"",
+        "class=\"add-to-google-banner__badge\"",
+        "class=\"add-to-google-banner__content\"",
+        "class=\"add-to-google-banner__text\"",
+        "class=\"advertisement htlad-leader1\"",
+        "class=\"advertisement htlad-leader2\"",
+        "class=\"advertisement htlad-rr1\"",
+        "class=\"advertisement js-box-inline htlad-rr2\"",
+        "class=\"advertisement js-box-inline htlad-rr3\"",
+        "class=\"advertisement js-box-inline sticky-top htlad-rr4\"",
+        "class=\"alert__popup-header\"",
+        "class=\"already-have-acc\"",
+        "class=\"article__title-link related-ab-test\""
+      ],
+      "selector_marker_checks": [],
+      "substantive_paragraphs_summary": [
+        {
+          "sha256": "302412e5b711e0d8df682288e1392fe989a9e9340fe33758524318bc48bac519",
+          "chars": 170,
+          "words": 30
+        },
+        {
+          "sha256": "ad3d0a32ee6de5c96b786c0057b9aba3049e5bb112e5ee8556685f2c56a0c2f4",
+          "chars": 240,
+          "words": 42
+        },
+        {
+          "sha256": "9437e73c412213e4a740a14665bb9ad797b74197f86370e15f82821e638b6fa7",
+          "chars": 216,
+          "words": 33
+        },
+        {
+          "sha256": "f29381f33f267519ce015ab42d964df3ed8cc4b126df34ee70386fd5cea1f71f",
+          "chars": 68,
+          "words": 14
+        },
+        {
+          "sha256": "6c7a236e9960ea9e2b06a039faab73d023619dcc29d8016a76b70bd22258abdf",
+          "chars": 240,
+          "words": 38
+        },
+        {
+          "sha256": "7c3659d6d94128db2d3e7d26655d9a0133e9f982552aa0a5bab61bdb467f4c5d",
+          "chars": 239,
+          "words": 41
+        },
+        {
+          "sha256": "f41bf27b51d3aff53ed60233c07b90a04e1815a308de73a521a256918622c3d6",
+          "chars": 240,
+          "words": 45
+        },
+        {
+          "sha256": "27d5170729d1a29aa0b572344d655a491271a0f8be213537e6148eccd632249c",
+          "chars": 84,
+          "words": 17
+        }
+      ]
+    },
+    "reviewed_expectations": {
+      "metadata": [
+        "title",
+        "author",
+        "date_published",
+        "lead_image_url"
+      ],
+      "body": [
+        "substantive article paragraphs"
+      ],
+      "media": "lead image URL selector where declared",
+      "noise": [
+        ".module-related"
+      ]
+    },
+    "status": "repaired",
+    "validation_note": "The actual article retains all six editorial paragraphs and both embedded-post context paragraphs in all formats. Precise YAML preservation retains Instagram context, explicit removals exclude signup/news-app/subscription widgets, and shared emphasis serialization preserves literal-bracket adjacency. The paired no-generic-fallback proof shows the prior rule lost embedded content and retained unwanted controls.",
+    "yaml_repairs": [],
+    "repair_status": "no selector repair accepted; no safe failing-before/passing-after evidence",
+    "article_link_discovery": {
+      "source": "frozen fixture articleURL/og:url hint or site permalink",
+      "filtering": "article/content permalink only; feeds, static assets, fonts, manifests, navigation, privacy, index and listing URLs excluded",
+      "sample_kind": "representative public article"
+    },
+    "historical_probes": {
+      "source_output_comparison": {
+        "source_html_sha256": "b95b9369c6509c0063f694bdd87dab912f84beccec162ba8722cfe7dd6544798",
+        "source_html_bytes": 389388,
+        "headline": {
+          "source_markup": {
+            "sha256": "0a591b8424a51f578edeb07b088c948da67d9d10d253b4699114290ea4c776c9",
+            "chars": 86,
+            "value": "Lady Gaga Shares Photo of Ex Taylor Kinney Hanging With Her Mom and Now We\u2019re Confused"
+          },
+          "parser_output": {
+            "sha256": "0a591b8424a51f578edeb07b088c948da67d9d10d253b4699114290ea4c776c9",
+            "chars": 86,
+            "value": "Lady Gaga Shares Photo of Ex Taylor Kinney Hanging With Her Mom and Now We\u2019re Confused"
+          },
+          "output_matches_source": true
+        },
+        "body": {
+          "source_substantive_count": 19,
+          "source_edges": {
+            "first": {
+              "sha256": "302412e5b711e0d8df682288e1392fe989a9e9340fe33758524318bc48bac519",
+              "chars": 170,
+              "words": 30
+            },
+            "middle": {
+              "sha256": "f7306aac1c78ee9deeb5803bedd9efd45a521dbe1483420c0fce1fd0f190c7ad",
+              "chars": 103,
+              "words": 15
+            },
+            "last": {
+              "sha256": "6bf00a9f5f5e6a41131e274aa941458f0d5159892c991d0e5330b664be5aa312",
+              "chars": 37,
+              "words": 8
+            }
+          },
+          "output_substantive_count": 7,
+          "output_edges": {
+            "first": {
+              "sha256": "302412e5b711e0d8df682288e1392fe989a9e9340fe33758524318bc48bac519",
+              "chars": 170,
+              "words": 30
+            },
+            "middle": {
+              "sha256": "6348eacdbd75b1affa32254940b951b2a98854fcad0cd86bb55c5b8835aed0fe",
+              "chars": 540,
+              "words": 92
+            },
+            "last": {
+              "sha256": "f7306aac1c78ee9deeb5803bedd9efd45a521dbe1483420c0fce1fd0f190c7ad",
+              "chars": 103,
+              "words": 15
+            }
+          },
+          "source_edge_presence_in_output": {
+            "first": {
+              "source": {
+                "sha256": "302412e5b711e0d8df682288e1392fe989a9e9340fe33758524318bc48bac519",
+                "chars": 170,
+                "words": 30
+              },
+              "present_in_output": false
+            },
+            "middle": {
+              "source": {
+                "sha256": "f7306aac1c78ee9deeb5803bedd9efd45a521dbe1483420c0fce1fd0f190c7ad",
+                "chars": 103,
+                "words": 15
+              },
+              "present_in_output": true
+            },
+            "last": {
+              "source": {
+                "sha256": "6bf00a9f5f5e6a41131e274aa941458f0d5159892c991d0e5330b664be5aa312",
+                "chars": 37,
+                "words": 8
+              },
+              "present_in_output": false
+            }
+          }
+        },
+        "noise": {
+          "configured_removals": [
+            {
+              "selector": ".module-related",
+              "source_present": false,
+              "output_present": false,
+              "expected_absent": false
+            }
+          ],
+          "generic_clutter_class_count": {
+            "source": 124,
+            "output": 3
+          }
+        },
+        "findings": {
+          "headline_present": true,
+          "substantive_body_present": true,
+          "known_configured_noise_absent": true
+        },
+        "metadata": {
+          "source_author_candidates": [
+            "Megan French",
+            "By"
+          ],
+          "source_date_candidates": [
+            "2018-02-08T23:12:30+00:00",
+            "2016-12-08T01:53:36+00:00",
+            "2016-12-05T17:10:10+00:00"
+          ],
+          "parser_author": "Megan French",
+          "parser_date_published": "2016-12-08T01:53:36Z",
+          "author_matches_source": true,
+          "date_matches_source": true
+        }
+      },
+      "reviewed_expected": {
+        "headline": "Lady Gaga Shares Photo of Ex Taylor Kinney Hanging With Her Mom and Now We\u2019re Confused",
+        "source_metadata": {
+          "source_author_candidates": [
+            "Megan French",
+            "By"
+          ],
+          "source_date_candidates": [
+            "2018-02-08T23:12:30+00:00",
+            "2016-12-08T01:53:36+00:00",
+            "2016-12-05T17:10:10+00:00"
+          ],
+          "parser_author": "Megan French",
+          "parser_date_published": "2016-12-08T01:53:36Z",
+          "author_matches_source": true,
+          "date_matches_source": true
+        },
+        "body_assertions": {
+          "source_edges": {
+            "first": {
+              "sha256": "302412e5b711e0d8df682288e1392fe989a9e9340fe33758524318bc48bac519",
+              "chars": 170,
+              "words": 30
+            },
+            "middle": {
+              "sha256": "f7306aac1c78ee9deeb5803bedd9efd45a521dbe1483420c0fce1fd0f190c7ad",
+              "chars": 103,
+              "words": 15
+            },
+            "last": {
+              "sha256": "6bf00a9f5f5e6a41131e274aa941458f0d5159892c991d0e5330b664be5aa312",
+              "chars": 37,
+              "words": 8
+            }
+          },
+          "output_presence": {
+            "first": {
+              "source": {
+                "sha256": "302412e5b711e0d8df682288e1392fe989a9e9340fe33758524318bc48bac519",
+                "chars": 170,
+                "words": 30
+              },
+              "present_in_output": false
+            },
+            "middle": {
+              "source": {
+                "sha256": "f7306aac1c78ee9deeb5803bedd9efd45a521dbe1483420c0fce1fd0f190c7ad",
+                "chars": 103,
+                "words": 15
+              },
+              "present_in_output": true
+            },
+            "last": {
+              "source": {
+                "sha256": "6bf00a9f5f5e6a41131e274aa941458f0d5159892c991d0e5330b664be5aa312",
+                "chars": 37,
+                "words": 8
+              },
+              "present_in_output": false
+            }
+          },
+          "substantive_output_count": 7
+        },
+        "noise_assertions": [
+          {
+            "selector": ".module-related",
+            "source_present": false,
+            "output_present": false,
+            "expected_absent": false
+          }
+        ],
+        "finding": "independent source-markup versus parser-output comparison; publisher body prose retained only as hashes/lengths"
+      },
+      "parser_evaluation": {
+        "parser": "bin/hermes",
+        "definitions": "bin/issue40-cohortC-candidate/loaded-definitions",
+        "url": "https://www.usmagazine.com/celebrity-news/news/lady-gaga-shares-pic-of-ex-taylor-kinney-with-her-mom-w454419/",
+        "validation_scope": "real parser evaluation of obtained public article; content retained only as hashes/counts",
+        "exit_code": 0,
+        "stderr": "",
+        "parsed": true,
+        "result": {
+          "url": "https://www.usmagazine.com/celebrity-news/news/lady-gaga-shares-pic-of-ex-taylor-kinney-with-her-mom-w454419/",
+          "title": "Lady Gaga Shares Photo of Ex Taylor Kinney Hanging With Her Mom and Now We\u2019re Confused",
+          "author": "Megan French",
+          "date_published": "2016-12-08T01:53:36Z",
+          "lead_image_url": "https://www.usmagazine.com/wp-content/uploads/lady-gaga-taylor-kinney-9662aa39-cb01-4b53-9aa0-7aa8c6e3e94f.jpg?crop=0px%2C0px%2C1500px%2C788px&resize=1200%2C630&quality=82&strip=all",
+          "word_count": 456
+        },
+        "content_observation": {
+          "html_sha256": "39abd8b77eba7aedb2fd6daad4537d6be391bbe5acf37f36b984675414856fd9",
+          "text_sha256": "4af7c978df959fd69118ea4d304da86f01853c9518d0a4308354a632ffd3ad43",
+          "html_chars": 5680,
+          "text_chars": 2707,
+          "word_count": 465
+        },
+        "final_candidate": {
+          "exit_code": 0,
+          "parsed": true,
+          "result": {
+            "title": "Lady Gaga Shares Photo of Ex Taylor Kinney Hanging With Her Mom and Now We\u2019re Confused",
+            "author": "Megan French",
+            "date_published": "2016-12-08T01:53:36Z",
+            "lead_image_url": "https://www.usmagazine.com/wp-content/uploads/lady-gaga-taylor-kinney-9662aa39-cb01-4b53-9aa0-7aa8c6e3e94f.jpg?crop=0px%2C0px%2C1500px%2C788px&resize=1200%2C630&quality=82&strip=all"
+          },
+          "content": {
+            "html_sha256": "39abd8b77eba7aedb2fd6daad4537d6be391bbe5acf37f36b984675414856fd9",
+            "text_sha256": "4af7c978df959fd69118ea4d304da86f01853c9518d0a4308354a632ffd3ad43",
+            "html_chars": 5680,
+            "text_chars": 2707,
+            "word_count": 465
+          },
+          "archive_sha256": "8da04b8731d5ded52d56246712f6ebfa8c1b271cc3341e2548b345749597fc12"
+        }
+      }
+    },
+    "authoritative_evidence": "final_acceptance"
+  },
+  "consumer_audit": {
+    "CustomExtractor.Dek": "not consumed by custom path; generic GenericDekExtractor supplies current Dek behavior",
+    "CustomExtractor.Excerpt": "not consumed by custom path; Excerpt is derived from content",
+    "CustomExtractor.Extend": "no current consumer or public Result field; known unused"
+  },
+  "status": "repaired",
+  "status_reason": "The actual article retains all six editorial paragraphs and both embedded-post context paragraphs in all formats. Precise YAML preservation retains Instagram context, explicit removals exclude signup/news-app/subscription widgets, and shared emphasis serialization preserves literal-bracket adjacency. The paired no-generic-fallback proof shows the prior rule lost embedded content and retained unwanted controls.",
+  "final_acceptance": {
+    "capture": {
+      "status": 200,
+      "url": "https://www.usmagazine.com/celebrity-news/news/lady-gaga-shares-pic-of-ex-taylor-kinney-with-her-mom-w454419/",
+      "content_type": "text/html; charset=UTF-8",
+      "raw_sha256": "b95b9369c6509c0063f694bdd87dab912f84beccec162ba8722cfe7dd6544798",
+      "final_url": "https://www.usmagazine.com/celebrity-news/news/lady-gaga-shares-pic-of-ex-taylor-kinney-with-her-mom-w454419/",
+      "encoding": {
+        "decoded_utf8_sha256": "b95b9369c6509c0063f694bdd87dab912f84beccec162ba8722cfe7dd6544798",
+        "strict_decode": true
+      },
+      "retained_outside_repository": true
+    },
+    "definition": "definitions/www.usmagazine.com.yaml",
+    "definition_sha256": "d7c1559d7eb3753dafa22c8195c6ce255abc0fd0559005048ba8d8f48d0cc30a",
+    "source": {
+      "root": "div.article-content",
+      "exclusions_by_role": [
+        "newsletter signup confirmations and disclaimers",
+        "news-app promotion",
+        "subscription widget"
+      ],
+      "title": {
+        "length": 86,
+        "sha256": "0a591b8424a51f578edeb07b088c948da67d9d10d253b4699114290ea4c776c9"
+      },
+      "author": {
+        "length": 12,
+        "sha256": "6a0c694bbe2612c6f1822ccf11187ee0590709421b2384e88aaf41f25f35263c"
+      },
+      "date_published": "2016-12-08T01:53:36+00:00",
+      "lead_image_url": "https://www.usmagazine.com/wp-content/uploads/lady-gaga-taylor-kinney-9662aa39-cb01-4b53-9aa0-7aa8c6e3e94f.jpg?crop=0px%2C0px%2C1500px%2C788px&resize=1200%2C630&quality=82&strip=all",
+      "segments": [
+        {
+          "length": 169,
+          "sha256": "0c754c5566cf72aac0a365483474cd6655bf1f467ae6654f9da1b3c18b9f635c"
+        },
+        {
+          "length": 353,
+          "sha256": "2793294758e75df0f1f8317c603ae120fdc033bbe6cfb8c6199fd40428b2fea7"
+        },
+        {
+          "length": 216,
+          "sha256": "9437e73c412213e4a740a14665bb9ad797b74197f86370e15f82821e638b6fa7"
+        },
+        {
+          "length": 68,
+          "sha256": "f29381f33f267519ce015ab42d964df3ed8cc4b126df34ee70386fd5cea1f71f"
+        },
+        {
+          "length": 259,
+          "sha256": "82b03dce800b67caa57bf650dc2705ab6bacb2690f204d6c0cb74094b9f46ca7"
+        },
+        {
+          "length": 540,
+          "sha256": "6348eacdbd75b1affa32254940b951b2a98854fcad0cd86bb55c5b8835aed0fe"
+        },
+        {
+          "length": 330,
+          "sha256": "d4e1c8d9798be2019de8fa2913c027e7798a99604cf92b668170a76645376ba6"
+        },
+        {
+          "length": 296,
+          "sha256": "2d8e2750cf830ccab361081365b7de8f52ab9cc55df21e4f789076f3354f1d2f"
+        }
+      ],
+      "lead_image_source": "https://www.usmagazine.com/wp-content/uploads/lady-gaga-taylor-kinney-9662aa39-cb01-4b53-9aa0-7aa8c6e3e94f.jpg?crop=0px%2C0px%2C1500px%2C788px&resize=1200%2C630&quality=82&strip=all",
+      "clutter_markers": [
+        {
+          "length": 33,
+          "sha256": "37c9f3404b9d6957cc25e3c7b31a17c388b78ac17eeb2116a99df1c47c6e502e"
+        },
+        {
+          "length": 84,
+          "sha256": "27d5170729d1a29aa0b572344d655a491271a0f8be213537e6148eccd632249c"
+        },
+        {
+          "length": 36,
+          "sha256": "84da7fd13bf712bc678f36ed6e19ae3a55b5a82c99c89e8a7766ff738c038b68"
+        },
+        {
+          "length": 35,
+          "sha256": "f78739f1f8efc29a03a0183bf09ff63f6d9d3989a827b91e840b2bf95da46bfb"
+        },
+        {
+          "length": 33,
+          "sha256": "37c9f3404b9d6957cc25e3c7b31a17c388b78ac17eeb2116a99df1c47c6e502e"
+        },
+        {
+          "length": 38,
+          "sha256": "f9a87cd5a4527ed1e99182214e73962b49dfe7e400a358f8df65f3f5c38f0e42"
+        },
+        {
+          "length": 103,
+          "sha256": "f7306aac1c78ee9deeb5803bedd9efd45a521dbe1483420c0fce1fd0f190c7ad"
+        },
+        {
+          "length": 56,
+          "sha256": "ba30d238b8342a0f3e204cee0973af567e2cf37d6a44b6dd5ee429e09c156ad0"
+        }
+      ]
+    },
+    "formats": {
+      "html": {
+        "checks": {
+          "definition_bound": true,
+          "title": true,
+          "author": true,
+          "date_published": true,
+          "lead_image_url": true,
+          "body_segments": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "clutter_absent": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "cover": true
+        },
+        "content_sha256": "7ebcb52106406badd37633e8fe44b89d9da2de92ddd83e5f06bc4098dbc6615b",
+        "visible_text": {
+          "length": 2626,
+          "sha256": "54bf4215908b638db5c02ab279a609210434e1176fbb30335e151a741a6b3bfc"
+        },
+        "matched_segments": 8,
+        "segment_count": 8
+      },
+      "markdown": {
+        "checks": {
+          "definition_bound": true,
+          "title": true,
+          "author": true,
+          "date_published": true,
+          "lead_image_url": true,
+          "body_segments": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "clutter_absent": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "cover": true
+        },
+        "content_sha256": "78e728d12a8211bdee91a733dde3742beb06e28759759e5fd6452c41d6996494",
+        "visible_text": {
+          "length": 2626,
+          "sha256": "54bf4215908b638db5c02ab279a609210434e1176fbb30335e151a741a6b3bfc"
+        },
+        "matched_segments": 8,
+        "segment_count": 8
+      },
+      "text": {
+        "checks": {
+          "definition_bound": true,
+          "title": true,
+          "author": true,
+          "date_published": true,
+          "lead_image_url": true,
+          "body_segments": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "clutter_absent": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "cover": true
+        },
+        "content_sha256": "0a29cc9bcff6091e51ebf1f3efe4ef00ce33548157553fff5c49dfeb9578ed7d",
+        "visible_text": {
+          "length": 2626,
+          "sha256": "54bf4215908b638db5c02ab279a609210434e1176fbb30335e151a741a6b3bfc"
+        },
+        "matched_segments": 8,
+        "segment_count": 8
+      }
+    },
+    "status": "repaired",
+    "artifact": "../hermes/bin/cohort40-parent-usmagazine-v3/proof.json",
+    "artifact_sha256": "4517c95b2cebe6754367907a24ba0e63eb7d74cdd8ea2789bb11d7fd20808b68",
+    "probe_sha256": "95160d3c17744ddc358141f1f68aad3982a57771bfb21355c78746862d8a74c9",
+    "normalizer_sha256": "9ae1c43595f9593fd8f547173cdc062d15b01d2c8bb268e42d8dbf6b3e146287",
+    "markdown_renderer_sha256": "280987c220bc8a3cbe788a1c634d2d31926ad78114e27d506d8429375b11c7e0",
+    "all_checks_passed": true,
+    "paired_no_fallback": {
+      "artifact": "../hermes/bin/parent-usmagazine-paired-v1/normalized-proof.json",
+      "sha256": "5c5cafec39f3f74c8ff38060daec93f0451ce6c87d3ddc84ef89b5a2090e894a",
+      "result": {
+        "content_type": "html",
+        "current": {
+          "contains": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "content_empty": false,
+          "content_length": 501,
+          "excludes": [
+            true,
+            true,
+            true
+          ],
+          "extractor_used": "custom:www.usmagazine.com"
+        },
+        "definitions_configured": true,
+        "fallback": false,
+        "legacy": {
+          "contains": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "content_empty": false,
+          "content_length": 495,
+          "excludes": [
+            false,
+            false,
+            false
+          ],
+          "extractor_used": "custom:www.usmagazine.com"
+        }
+      },
+      "current_sha256": "d7c1559d7eb3753dafa22c8195c6ce255abc0fd0559005048ba8d8f48d0cc30a",
+      "legacy_sha256": "540345e225deb59a856f868e7c4affa2ec354bcb65126c5781dd9b8a939d56dd",
+      "fixture": "fixtures/USMagazineExtractor/USMagazineExtractor-media-and-controls.html",
+      "fixture_sha256": "e96e96cf6ceaf701174d5ea16881dc24224af404382bea67b3882505c79da9ef"
+    },
+    "conformance": {
+      "artifact": "../hermes/bin/parent-usmagazine-conformance-v1/conformance-report.json",
+      "sha256": "d98689e447b1e9f55afaaeb7fb1c632602fe984cd39d29d43c10167ec55ca948",
+      "manifest_sha256": "66b49ac075e61c04743713560df5511ee414153ef40b23333c2d62c2adacfe7b",
+      "archive_sha256": "e3a9790510a84c407fdcb44f9a12d40fdf9dc0a9a1291e7116a364767e468158",
+      "engine_build_id": "7173d45309d26856a452dfddbafcfa1fbddc2eec734f9d6f4dfe5734540d5899",
+      "site_case_format_runs": 6,
+      "passed": true
+    }
+  }
+}

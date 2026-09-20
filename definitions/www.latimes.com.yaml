@@ -1,0 +1,16 @@
+schema: 1
+site: www.latimes.com
+hosts: [www.latimes.com]
+metadata:
+  title: [{text: h1.headline}, {text: .trb_ar_hl}]
+  author: [{text: 'a[data-click="standardBylineAuthorName"]'}, {attribute: {selector: 'meta[name="author"]', name: value}}]
+  date_published: [{attribute: {selector: 'meta[name="article:published_time"]', name: value}}, {attribute: {selector: 'meta[itemprop="datePublished"]', name: value}}]
+  lead_image_url: [{attribute: {selector: 'meta[name="og:image"]', name: value}}]
+content:
+  groups: [[article], [.page-article-body], [.trb_ar_main]]
+  transforms:
+    - target: descendants
+      selector: .trb_ar_la
+      element.retain: {selector: figure, select: all}
+  remove: [.trb_ar_by, .trb_ar_cr, .google-dfp-ad-wrapper]
+  default_cleaner: true

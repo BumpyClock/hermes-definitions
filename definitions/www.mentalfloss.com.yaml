@@ -1,0 +1,25 @@
+schema: 1
+site: "www.mentalfloss.com"
+hosts: ["www.mentalfloss.com"]
+metadata:
+  title:
+    - attribute: {selector: "meta[name=\"og:title\"]", name: "value"}
+    - text: "h1.title"
+    - text: ".title-group"
+    - text: ".inner"
+  author:
+    - text: "a[data-vars-label*=\"authors\"]"
+    - text: ".field-name-field-enhanced-authors"
+  date_published:
+    - attribute: {selector: "meta[name=\"article:published_time\"]", name: "value"}
+    - text: ".date-display-single"
+  lead_image_url:
+    - attribute: {selector: "meta[name=\"og:image\"]", name: "value"}
+content:
+  groups:
+    - ["article#main-article"]
+    - ["article main"]
+    - ["div.field.field-name-body"]
+  remove:
+    - "small"
+  default_cleaner: true

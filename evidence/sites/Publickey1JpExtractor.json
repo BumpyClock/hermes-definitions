@@ -1,0 +1,560 @@
+{
+  "protocol": 1,
+  "registry_id": "Publickey1JpExtractor",
+  "cohort": "selector-string-3",
+  "cohort_issue": 40,
+  "definition": "definitions/www.publickey1.jp.yaml",
+  "offline_cases": [
+    "fixtures/Publickey1JpExtractor/Publickey1JpExtractor-synthetic-article.html",
+    "fixtures/Publickey1JpExtractor/current-entrybody.html"
+  ],
+  "sourcepin": {
+    "inventory_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+    "source_file": "internal/extractors/custom/www_publickey1_jp.go"
+  },
+  "historical_probe_status": "Superseded: earlier source_edge_presence_in_output flags used incomplete source segmentation or non-rendered Markdown. This reconciliation uses strict decoded UTF-8, selected real editorial roots, rendered Markdown, and the shared normalizer. Acceptance v2 supersedes prior date/whitespace results where stated. Acceptance v3 replay retained frozen capture/definitions and supersedes v2 where stated. Acceptance v4 is the authoritative current proof; older contradictory source-edge/date/whitespace fields remain historical.",
+  "capture": {
+    "url": "https://www.publickey1.jp/blog/19/1ssdintel_ssd_d5-p4326qlc14643d_nandssd.html",
+    "final_url": "https://www.publickey1.jp/blog/19/1ssdintel_ssd_d5-p4326qlc14643d_nandssd.html",
+    "content_type": "text/html",
+    "declared_encoding": "UTF-8",
+    "strict_decoder": "utf-8",
+    "raw_sha256": "2cf35f6468e2ce8a9bbbbf8e5fdb74a3328c3302cd06c97f09f2b7c3915745ea",
+    "decoded_utf8_sha256": "2cf35f6468e2ce8a9bbbbf8e5fdb74a3328c3302cd06c97f09f2b7c3915745ea",
+    "raw_bytes": 42196,
+    "decoded_utf8_bytes": 42196
+  },
+  "source_oracle": {
+    "root_selector": "div.entrybody.clearfix",
+    "normalized_chars": 953,
+    "normalized_sha256": "49b0be21c0c3df0f448f6ec54997e8c97dfd6ae66579ffc26a8421a90d60275b",
+    "unique_editorial_blocks": 8,
+    "metadata": {
+      "title": "\u30a4\u30f3\u30c6\u30eb\u30011U\u3067\u5bb9\u91cf1\u30da\u30bf\u30d0\u30a4\u30c8\u306eSSD\u300cIntel SSD D5-P4326\u300d\u767a\u58f2\u3002QLC(1\u30bb\u30eb\u3042\u305f\u308a4\u30d3\u30c3\u30c8)\u306864\u5c64\u306e3D NAND\u6280\u8853\u3092\u7528\u3044\u3066\u5927\u5bb9\u91cfSSD\u3092\u5b9f\u73fe",
+      "author": "Junichi Niino(jniino) IT\u7cfb\u306e\u96d1\u8a8c\u7de8\u96c6\u8005\u3001\u30aa\u30f3\u30e9\u30a4\u30f3\u30e1\u30c7\u30a3\u30a2\u767a\u884c\u4eba\u3092\u7d4c\u3066\u72ec\u7acb\u30022009\u5e74\u306bPublickey\u3092\u958b\u59cb\u3057\u307e\u3057\u305f\u3002 (\u8a73\u3057\u3044\u30d7\u30ed\u30d5\u30a3\u30fc\u30eb)",
+      "date_published": "2019\u5e744\u67084\u65e5",
+      "lead_image_url": "https://www.publickey1.jp/2019/p4236ga01.gif"
+    }
+  },
+  "bound_probe": {
+    "candidate_path": "/Users/adityasharma/Projects/hermes/bin/full-transition-acceptance-candidate-v1/definition-conformance",
+    "candidate_build_id": "fc9a29d2f3dbc140ddc8a72d2fd87e4828362cd25f03a3b9c2a97da8a231588d",
+    "candidate_executable_sha256": "353fe469e7789bd0bbb7e6edcde2fe2c1919de4f3afb9334c289c7fb5780782e",
+    "bound_probe_path": "/Users/adityasharma/Projects/hermes/bin/full-transition-acceptance-bound-probe-v1/migration-probe",
+    "bound_probe_executable_sha256": "8ee29a6b877eed208cdb608d041bdc40bdbacba0f57455d4083bb38514aab1e2",
+    "definitions_scope": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/files/cohort40-four-site-reconcile/definitions",
+    "markdown_renderer": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/files/cohortA-bound-followup/render-markdown",
+    "normalizer": "scripts/migration/text_evidence.py"
+  },
+  "formats": {
+    "html": {
+      "normalized_chars": 953,
+      "normalized_sha256": "49b0be21c0c3df0f448f6ec54997e8c97dfd6ae66579ffc26a8421a90d60275b",
+      "strict_equal": true,
+      "editorial_blocks_retained": 8,
+      "editorial_blocks_total": 8,
+      "failed_blocks": [],
+      "nonspace_content_sequence_equal": true,
+      "result_metadata": {
+        "title": "\u30a4\u30f3\u30c6\u30eb\u30011U\u3067\u5bb9\u91cf1\u30da\u30bf\u30d0\u30a4\u30c8\u306eSSD\u300cIntel SSD D5-P4326\u300d\u767a\u58f2\u3002QLC\uff081\u30bb\u30eb\u3042\u305f\u308a4\u30d3\u30c3\u30c8\uff09\u306864\u5c64\u306e3D NAND\u6280\u8853\u3092\u7528\u3044\u3066\u5927\u5bb9\u91cfSSD\u3092\u5b9f\u73fe",
+        "author": "Junichi Niino\uff08jniino\uff09\nIT\u7cfb\u306e\u96d1\u8a8c\u7de8\u96c6\u8005\u3001\u30aa\u30f3\u30e9\u30a4\u30f3\u30e1\u30c7\u30a3\u30a2\u767a\u884c\u4eba\u3092\u7d4c\u3066\u72ec\u7acb\u30022009\u5e74\u306bPublickey\u3092\u958b\u59cb\u3057\u307e\u3057\u305f\u3002\n\uff08\u8a73\u3057\u3044\u30d7\u30ed\u30d5\u30a3\u30fc\u30eb\uff09",
+        "date_published": "1994-02-01T04:00:00Z",
+        "lead_image_url": "https://www.publickey1.jp/2019/p4236ga01.gif"
+      }
+    },
+    "markdown": {
+      "normalized_chars": 953,
+      "normalized_sha256": "49b0be21c0c3df0f448f6ec54997e8c97dfd6ae66579ffc26a8421a90d60275b",
+      "strict_equal": true,
+      "editorial_blocks_retained": 8,
+      "editorial_blocks_total": 8,
+      "failed_blocks": [],
+      "nonspace_content_sequence_equal": true,
+      "result_metadata": {
+        "title": "\u30a4\u30f3\u30c6\u30eb\u30011U\u3067\u5bb9\u91cf1\u30da\u30bf\u30d0\u30a4\u30c8\u306eSSD\u300cIntel SSD D5-P4326\u300d\u767a\u58f2\u3002QLC\uff081\u30bb\u30eb\u3042\u305f\u308a4\u30d3\u30c3\u30c8\uff09\u306864\u5c64\u306e3D NAND\u6280\u8853\u3092\u7528\u3044\u3066\u5927\u5bb9\u91cfSSD\u3092\u5b9f\u73fe",
+        "author": "Junichi Niino\uff08jniino\uff09\nIT\u7cfb\u306e\u96d1\u8a8c\u7de8\u96c6\u8005\u3001\u30aa\u30f3\u30e9\u30a4\u30f3\u30e1\u30c7\u30a3\u30a2\u767a\u884c\u4eba\u3092\u7d4c\u3066\u72ec\u7acb\u30022009\u5e74\u306bPublickey\u3092\u958b\u59cb\u3057\u307e\u3057\u305f\u3002\n\uff08\u8a73\u3057\u3044\u30d7\u30ed\u30d5\u30a3\u30fc\u30eb\uff09",
+        "date_published": "1994-02-01T04:00:00Z",
+        "lead_image_url": "https://www.publickey1.jp/2019/p4236ga01.gif"
+      }
+    },
+    "text": {
+      "normalized_chars": 953,
+      "normalized_sha256": "49b0be21c0c3df0f448f6ec54997e8c97dfd6ae66579ffc26a8421a90d60275b",
+      "strict_equal": true,
+      "editorial_blocks_retained": 8,
+      "editorial_blocks_total": 8,
+      "failed_blocks": [],
+      "nonspace_content_sequence_equal": true,
+      "result_metadata": {
+        "title": "\u30a4\u30f3\u30c6\u30eb\u30011U\u3067\u5bb9\u91cf1\u30da\u30bf\u30d0\u30a4\u30c8\u306eSSD\u300cIntel SSD D5-P4326\u300d\u767a\u58f2\u3002QLC\uff081\u30bb\u30eb\u3042\u305f\u308a4\u30d3\u30c3\u30c8\uff09\u306864\u5c64\u306e3D NAND\u6280\u8853\u3092\u7528\u3044\u3066\u5927\u5bb9\u91cfSSD\u3092\u5b9f\u73fe",
+        "author": "Junichi Niino\uff08jniino\uff09\nIT\u7cfb\u306e\u96d1\u8a8c\u7de8\u96c6\u8005\u3001\u30aa\u30f3\u30e9\u30a4\u30f3\u30e1\u30c7\u30a3\u30a2\u767a\u884c\u4eba\u3092\u7d4c\u3066\u72ec\u7acb\u30022009\u5e74\u306bPublickey\u3092\u958b\u59cb\u3057\u307e\u3057\u305f\u3002\n\uff08\u8a73\u3057\u3044\u30d7\u30ed\u30d5\u30a3\u30fc\u30eb\uff09",
+        "date_published": "1994-02-01T04:00:00Z",
+        "lead_image_url": "https://www.publickey1.jp/2019/p4236ga01.gif"
+      }
+    }
+  },
+  "status": "repaired",
+  "disposition": "Authoritative v4 proof: entrybody selector repair plus Japanese visible-date layout produce complete strict bodies and 2019-04-04T00:00:00Z in all formats.",
+  "capability_additions": [],
+  "yaml_repair": {
+    "content_groups": [
+      [
+        "div.entrybody.clearfix"
+      ],
+      [
+        "#maincol"
+      ]
+    ],
+    "legacy_fallback_preserved": true,
+    "paired_no_fallback_proof": {
+      "definitions_configured": true,
+      "fallback": false,
+      "legacy": {
+        "content_empty": false,
+        "editorial_markers_retained": true,
+        "ui_excludes": [
+          true,
+          true,
+          true,
+          false
+        ]
+      },
+      "current": {
+        "content_empty": false,
+        "editorial_markers_retained": true,
+        "ui_excludes": [
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    }
+  },
+  "metadata_note": "The source pubdate is Japanese text. The bound parser result is 1994-02-01T04:00:00Z; no unsupported YAML format or timezone key was added.",
+  "metadata_repro": {
+    "selector": "div.pubdate",
+    "raw_visible_text": "2019\u5e744\u67084\u65e5\n\n",
+    "expected_iso_date": "2019-04-04",
+    "parser_date_published": "1994-02-01T04:00:00Z",
+    "definition_sha256": "13ce3e6e11e61fc3eaef7afbe556ddc41721045556be6b1164b02626bffd8369",
+    "action": "Body selector repair is complete. Do not add unsupported YAML format/timezone keys; await generic date-layout support.",
+    "yaml_selector": "div.pubdate",
+    "fixture": "fixtures/Publickey1JpExtractor/japanese-pubdate.html",
+    "new_layout": "shared generic 2006\u5e741\u67082\u65e5 layout supplied by parent; awaiting a candidate that contains it for fresh proof.",
+    "fresh_v2_result": "2019-04-04T00:00:00Z in HTML, Markdown, and text.",
+    "fixture_v3_result": [
+      "2019-04-04T00:00:00Z",
+      "2019-04-04T00:00:00Z",
+      "2019-04-04T00:00:00Z"
+    ]
+  },
+  "bound_probe_v2": {
+    "candidate_path": "/Users/adityasharma/Projects/hermes/bin/full-transition-acceptance-candidate-v2/definition-conformance",
+    "candidate_build_id": "7173d45309d26856a452dfddbafcfa1fbddc2eec734f9d6f4dfe5734540d5899",
+    "candidate_executable_sha256": "6d31f8f5a586ff0b9262a4142aab3db6a8c8cf1d281132ed6f8fa9658f3b405f",
+    "bound_probe_path": "/Users/adityasharma/Projects/hermes/bin/full-transition-acceptance-bound-probe-v2/migration-probe",
+    "bound_probe_executable_sha256": "95160d3c17744ddc358141f1f68aad3982a57771bfb21355c78746862d8a74c9",
+    "definitions_scope": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/files/cohort40-four-site-reconcile/definitions",
+    "markdown_renderer": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/files/cohortA-bound-followup/render-markdown",
+    "normalizer": "scripts/migration/text_evidence.py"
+  },
+  "source_oracle_v2": {
+    "normalized_chars": 953,
+    "normalized_sha256": "49b0be21c0c3df0f448f6ec54997e8c97dfd6ae66579ffc26a8421a90d60275b"
+  },
+  "formats_v2": {
+    "html": {
+      "chars": 953,
+      "sha256": "49b0be21c0c3df0f448f6ec54997e8c97dfd6ae66579ffc26a8421a90d60275b",
+      "strict_equal": true,
+      "metadata": {
+        "title": "\u30a4\u30f3\u30c6\u30eb\u30011U\u3067\u5bb9\u91cf1\u30da\u30bf\u30d0\u30a4\u30c8\u306eSSD\u300cIntel SSD D5-P4326\u300d\u767a\u58f2\u3002QLC\uff081\u30bb\u30eb\u3042\u305f\u308a4\u30d3\u30c3\u30c8\uff09\u306864\u5c64\u306e3D NAND\u6280\u8853\u3092\u7528\u3044\u3066\u5927\u5bb9\u91cfSSD\u3092\u5b9f\u73fe",
+        "author": "Junichi Niino\uff08jniino\uff09\nIT\u7cfb\u306e\u96d1\u8a8c\u7de8\u96c6\u8005\u3001\u30aa\u30f3\u30e9\u30a4\u30f3\u30e1\u30c7\u30a3\u30a2\u767a\u884c\u4eba\u3092\u7d4c\u3066\u72ec\u7acb\u30022009\u5e74\u306bPublickey\u3092\u958b\u59cb\u3057\u307e\u3057\u305f\u3002\n\uff08\u8a73\u3057\u3044\u30d7\u30ed\u30d5\u30a3\u30fc\u30eb\uff09",
+        "date_published": "2019-04-04T00:00:00Z",
+        "lead_image_url": "https://www.publickey1.jp/2019/p4236ga01.gif"
+      }
+    },
+    "markdown": {
+      "chars": 953,
+      "sha256": "49b0be21c0c3df0f448f6ec54997e8c97dfd6ae66579ffc26a8421a90d60275b",
+      "strict_equal": true,
+      "metadata": {
+        "title": "\u30a4\u30f3\u30c6\u30eb\u30011U\u3067\u5bb9\u91cf1\u30da\u30bf\u30d0\u30a4\u30c8\u306eSSD\u300cIntel SSD D5-P4326\u300d\u767a\u58f2\u3002QLC\uff081\u30bb\u30eb\u3042\u305f\u308a4\u30d3\u30c3\u30c8\uff09\u306864\u5c64\u306e3D NAND\u6280\u8853\u3092\u7528\u3044\u3066\u5927\u5bb9\u91cfSSD\u3092\u5b9f\u73fe",
+        "author": "Junichi Niino\uff08jniino\uff09\nIT\u7cfb\u306e\u96d1\u8a8c\u7de8\u96c6\u8005\u3001\u30aa\u30f3\u30e9\u30a4\u30f3\u30e1\u30c7\u30a3\u30a2\u767a\u884c\u4eba\u3092\u7d4c\u3066\u72ec\u7acb\u30022009\u5e74\u306bPublickey\u3092\u958b\u59cb\u3057\u307e\u3057\u305f\u3002\n\uff08\u8a73\u3057\u3044\u30d7\u30ed\u30d5\u30a3\u30fc\u30eb\uff09",
+        "date_published": "2019-04-04T00:00:00Z",
+        "lead_image_url": "https://www.publickey1.jp/2019/p4236ga01.gif"
+      }
+    },
+    "text": {
+      "chars": 953,
+      "sha256": "49b0be21c0c3df0f448f6ec54997e8c97dfd6ae66579ffc26a8421a90d60275b",
+      "strict_equal": true,
+      "metadata": {
+        "title": "\u30a4\u30f3\u30c6\u30eb\u30011U\u3067\u5bb9\u91cf1\u30da\u30bf\u30d0\u30a4\u30c8\u306eSSD\u300cIntel SSD D5-P4326\u300d\u767a\u58f2\u3002QLC\uff081\u30bb\u30eb\u3042\u305f\u308a4\u30d3\u30c3\u30c8\uff09\u306864\u5c64\u306e3D NAND\u6280\u8853\u3092\u7528\u3044\u3066\u5927\u5bb9\u91cfSSD\u3092\u5b9f\u73fe",
+        "author": "Junichi Niino\uff08jniino\uff09\nIT\u7cfb\u306e\u96d1\u8a8c\u7de8\u96c6\u8005\u3001\u30aa\u30f3\u30e9\u30a4\u30f3\u30e1\u30c7\u30a3\u30a2\u767a\u884c\u4eba\u3092\u7d4c\u3066\u72ec\u7acb\u30022009\u5e74\u306bPublickey\u3092\u958b\u59cb\u3057\u307e\u3057\u305f\u3002\n\uff08\u8a73\u3057\u3044\u30d7\u30ed\u30d5\u30a3\u30fc\u30eb\uff09",
+        "date_published": "2019-04-04T00:00:00Z",
+        "lead_image_url": "https://www.publickey1.jp/2019/p4236ga01.gif"
+      }
+    }
+  },
+  "bound_probe_v3": {
+    "candidate_path": "/Users/adityasharma/Projects/hermes/bin/full-transition-acceptance-candidate-v3/definition-conformance",
+    "candidate_build_id": "64e66221884dbcff2b8ec9cd2e66ed8d8f6693f0a99d8ba63575d487ba6324ce",
+    "candidate_executable_sha256": "e09da3a4bd8e891409fe4602f51e0be532aaeab9f4d82bae4f765cc7b5f86172",
+    "bound_probe_path": "/Users/adityasharma/Projects/hermes/bin/full-transition-acceptance-bound-probe-v3/migration-probe",
+    "bound_probe_executable_sha256": "1c14ff0821e9feebfffb1d80d8dd4bb8f51235a72994af7a752410e2eeb19279",
+    "definitions_scope": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/files/cohort40-four-site-reconcile/definitions",
+    "markdown_renderer": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/files/cohortA-bound-followup/render-markdown",
+    "normalizer": "scripts/migration/text_evidence.py"
+  },
+  "source_oracle_v3": {
+    "normalized_chars": 953,
+    "normalized_sha256": "49b0be21c0c3df0f448f6ec54997e8c97dfd6ae66579ffc26a8421a90d60275b"
+  },
+  "formats_v3": {
+    "html": {
+      "chars": 953,
+      "sha256": "49b0be21c0c3df0f448f6ec54997e8c97dfd6ae66579ffc26a8421a90d60275b",
+      "strict_equal": true,
+      "metadata": {
+        "title": "\u30a4\u30f3\u30c6\u30eb\u30011U\u3067\u5bb9\u91cf1\u30da\u30bf\u30d0\u30a4\u30c8\u306eSSD\u300cIntel SSD D5-P4326\u300d\u767a\u58f2\u3002QLC\uff081\u30bb\u30eb\u3042\u305f\u308a4\u30d3\u30c3\u30c8\uff09\u306864\u5c64\u306e3D NAND\u6280\u8853\u3092\u7528\u3044\u3066\u5927\u5bb9\u91cfSSD\u3092\u5b9f\u73fe",
+        "author": "Junichi Niino\uff08jniino\uff09\nIT\u7cfb\u306e\u96d1\u8a8c\u7de8\u96c6\u8005\u3001\u30aa\u30f3\u30e9\u30a4\u30f3\u30e1\u30c7\u30a3\u30a2\u767a\u884c\u4eba\u3092\u7d4c\u3066\u72ec\u7acb\u30022009\u5e74\u306bPublickey\u3092\u958b\u59cb\u3057\u307e\u3057\u305f\u3002\n\uff08\u8a73\u3057\u3044\u30d7\u30ed\u30d5\u30a3\u30fc\u30eb\uff09",
+        "date_published": "2019-04-04T00:00:00Z",
+        "lead_image_url": "https://www.publickey1.jp/2019/p4236ga01.gif"
+      }
+    },
+    "markdown": {
+      "chars": 953,
+      "sha256": "49b0be21c0c3df0f448f6ec54997e8c97dfd6ae66579ffc26a8421a90d60275b",
+      "strict_equal": true,
+      "metadata": {
+        "title": "\u30a4\u30f3\u30c6\u30eb\u30011U\u3067\u5bb9\u91cf1\u30da\u30bf\u30d0\u30a4\u30c8\u306eSSD\u300cIntel SSD D5-P4326\u300d\u767a\u58f2\u3002QLC\uff081\u30bb\u30eb\u3042\u305f\u308a4\u30d3\u30c3\u30c8\uff09\u306864\u5c64\u306e3D NAND\u6280\u8853\u3092\u7528\u3044\u3066\u5927\u5bb9\u91cfSSD\u3092\u5b9f\u73fe",
+        "author": "Junichi Niino\uff08jniino\uff09\nIT\u7cfb\u306e\u96d1\u8a8c\u7de8\u96c6\u8005\u3001\u30aa\u30f3\u30e9\u30a4\u30f3\u30e1\u30c7\u30a3\u30a2\u767a\u884c\u4eba\u3092\u7d4c\u3066\u72ec\u7acb\u30022009\u5e74\u306bPublickey\u3092\u958b\u59cb\u3057\u307e\u3057\u305f\u3002\n\uff08\u8a73\u3057\u3044\u30d7\u30ed\u30d5\u30a3\u30fc\u30eb\uff09",
+        "date_published": "2019-04-04T00:00:00Z",
+        "lead_image_url": "https://www.publickey1.jp/2019/p4236ga01.gif"
+      }
+    },
+    "text": {
+      "chars": 953,
+      "sha256": "49b0be21c0c3df0f448f6ec54997e8c97dfd6ae66579ffc26a8421a90d60275b",
+      "strict_equal": true,
+      "metadata": {
+        "title": "\u30a4\u30f3\u30c6\u30eb\u30011U\u3067\u5bb9\u91cf1\u30da\u30bf\u30d0\u30a4\u30c8\u306eSSD\u300cIntel SSD D5-P4326\u300d\u767a\u58f2\u3002QLC\uff081\u30bb\u30eb\u3042\u305f\u308a4\u30d3\u30c3\u30c8\uff09\u306864\u5c64\u306e3D NAND\u6280\u8853\u3092\u7528\u3044\u3066\u5927\u5bb9\u91cfSSD\u3092\u5b9f\u73fe",
+        "author": "Junichi Niino\uff08jniino\uff09\nIT\u7cfb\u306e\u96d1\u8a8c\u7de8\u96c6\u8005\u3001\u30aa\u30f3\u30e9\u30a4\u30f3\u30e1\u30c7\u30a3\u30a2\u767a\u884c\u4eba\u3092\u7d4c\u3066\u72ec\u7acb\u30022009\u5e74\u306bPublickey\u3092\u958b\u59cb\u3057\u307e\u3057\u305f\u3002\n\uff08\u8a73\u3057\u3044\u30d7\u30ed\u30d5\u30a3\u30fc\u30eb\uff09",
+        "date_published": "2019-04-04T00:00:00Z",
+        "lead_image_url": "https://www.publickey1.jp/2019/p4236ga01.gif"
+      }
+    }
+  },
+  "bound_probe_v4": {
+    "candidate_path": "/Users/adityasharma/Projects/hermes/bin/full-transition-acceptance-candidate-v4/definition-conformance",
+    "candidate_build_id": "d533f6567e9b9549fd0691b7f698eefb84d8858f44e2ee7810afa298ed3564fa",
+    "candidate_executable_sha256": "9395b970f265ba6faccd409f30f2319b7fb050af975148bd8109ad5dc801dac2",
+    "bound_probe_path": "/Users/adityasharma/Projects/hermes/bin/full-transition-acceptance-bound-probe-v4/migration-probe",
+    "bound_probe_executable_sha256": "62a56f9f6a122df4ca1f66d457e37eaf80dbb78bc3d627a0b02590a5ca0f0530",
+    "definitions_scope": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/files/cohort40-four-site-reconcile/definitions",
+    "markdown_renderer": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/files/cohortA-bound-followup/render-markdown",
+    "normalizer": "scripts/migration/text_evidence.py"
+  },
+  "fresh": {
+    "authoritative_evidence": "fresh.current_proof",
+    "capture_manifest": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/files/cohort40-four-site-reconcile/capture-manifest.json",
+    "capture_raw_sha256": "2cf35f6468e2ce8a9bbbbf8e5fdb74a3328c3302cd06c97f09f2b7c3915745ea",
+    "capture_decoded_utf8_sha256": "2cf35f6468e2ce8a9bbbbf8e5fdb74a3328c3302cd06c97f09f2b7c3915745ea",
+    "current_proof": {
+      "source": {
+        "normalized_chars": 953,
+        "normalized_sha256": "49b0be21c0c3df0f448f6ec54997e8c97dfd6ae66579ffc26a8421a90d60275b",
+        "metadata": {
+          "title": {
+            "value": "\u30a4\u30f3\u30c6\u30eb\u30011U\u3067\u5bb9\u91cf1\u30da\u30bf\u30d0\u30a4\u30c8\u306eSSD\u300cIntel SSD D5-P4326\u300d\u767a\u58f2\u3002QLC(1\u30bb\u30eb\u3042\u305f\u308a4\u30d3\u30c3\u30c8)\u306864\u5c64\u306e3D NAND\u6280\u8853\u3092\u7528\u3044\u3066\u5927\u5bb9\u91cfSSD\u3092\u5b9f\u73fe",
+            "sha256": "b3b022d7e89bad5be41950137baf983062156e61a32065d3d8802fbe36ec895d"
+          },
+          "author": {
+            "value": "Junichi Niino(jniino) IT\u7cfb\u306e\u96d1\u8a8c\u7de8\u96c6\u8005\u3001\u30aa\u30f3\u30e9\u30a4\u30f3\u30e1\u30c7\u30a3\u30a2\u767a\u884c\u4eba\u3092\u7d4c\u3066\u72ec\u7acb\u30022009\u5e74\u306bPublickey\u3092\u958b\u59cb\u3057\u307e\u3057\u305f\u3002 (\u8a73\u3057\u3044\u30d7\u30ed\u30d5\u30a3\u30fc\u30eb)",
+            "sha256": "95bfc6b54efb26a9f9393c7d9e5e35c710a53100d86728cddd3dcece4feb0ae8"
+          },
+          "date_published": {
+            "value": "2019\u5e744\u67084\u65e5",
+            "sha256": "5fce7d1c584d6cb2ee9dd158fb3a692f0b56b032a673febe5dd025e92dee996e"
+          },
+          "lead_image_url": {
+            "value": "https://www.publickey1.jp/2019/p4236ga01.gif",
+            "sha256": "5a3bd87ac52c29183a4b09c033ba7a8cf7e91690a908af5bb32e23330bb2de8a"
+          }
+        }
+      },
+      "formats": {
+        "html": {
+          "normalized_chars": 953,
+          "normalized_sha256": "49b0be21c0c3df0f448f6ec54997e8c97dfd6ae66579ffc26a8421a90d60275b",
+          "strict_equal": true,
+          "metadata": {
+            "title": {
+              "value": "\u30a4\u30f3\u30c6\u30eb\u30011U\u3067\u5bb9\u91cf1\u30da\u30bf\u30d0\u30a4\u30c8\u306eSSD\u300cIntel SSD D5-P4326\u300d\u767a\u58f2\u3002QLC\uff081\u30bb\u30eb\u3042\u305f\u308a4\u30d3\u30c3\u30c8\uff09\u306864\u5c64\u306e3D NAND\u6280\u8853\u3092\u7528\u3044\u3066\u5927\u5bb9\u91cfSSD\u3092\u5b9f\u73fe",
+              "sha256": "bd928f212ceba1ef1abe7e9f202acbab78146e817521bf4aa005cd1d15f792ef"
+            },
+            "author": {
+              "value": "Junichi Niino\uff08jniino\uff09\nIT\u7cfb\u306e\u96d1\u8a8c\u7de8\u96c6\u8005\u3001\u30aa\u30f3\u30e9\u30a4\u30f3\u30e1\u30c7\u30a3\u30a2\u767a\u884c\u4eba\u3092\u7d4c\u3066\u72ec\u7acb\u30022009\u5e74\u306bPublickey\u3092\u958b\u59cb\u3057\u307e\u3057\u305f\u3002\n\uff08\u8a73\u3057\u3044\u30d7\u30ed\u30d5\u30a3\u30fc\u30eb\uff09",
+              "sha256": "1655c78689f09e11eadb76ebd6d01ae49f3bb7304b9658ef079cf0786fb0d624"
+            },
+            "date_published": {
+              "value": "2019-04-04T00:00:00Z",
+              "sha256": "25969dad71761e691d8f741ddf06205bbc869344de13292634e003f9d74e1957"
+            },
+            "lead_image_url": {
+              "value": "https://www.publickey1.jp/2019/p4236ga01.gif",
+              "sha256": "5a3bd87ac52c29183a4b09c033ba7a8cf7e91690a908af5bb32e23330bb2de8a"
+            }
+          }
+        },
+        "markdown": {
+          "normalized_chars": 953,
+          "normalized_sha256": "49b0be21c0c3df0f448f6ec54997e8c97dfd6ae66579ffc26a8421a90d60275b",
+          "strict_equal": true,
+          "metadata": {
+            "title": {
+              "value": "\u30a4\u30f3\u30c6\u30eb\u30011U\u3067\u5bb9\u91cf1\u30da\u30bf\u30d0\u30a4\u30c8\u306eSSD\u300cIntel SSD D5-P4326\u300d\u767a\u58f2\u3002QLC\uff081\u30bb\u30eb\u3042\u305f\u308a4\u30d3\u30c3\u30c8\uff09\u306864\u5c64\u306e3D NAND\u6280\u8853\u3092\u7528\u3044\u3066\u5927\u5bb9\u91cfSSD\u3092\u5b9f\u73fe",
+              "sha256": "bd928f212ceba1ef1abe7e9f202acbab78146e817521bf4aa005cd1d15f792ef"
+            },
+            "author": {
+              "value": "Junichi Niino\uff08jniino\uff09\nIT\u7cfb\u306e\u96d1\u8a8c\u7de8\u96c6\u8005\u3001\u30aa\u30f3\u30e9\u30a4\u30f3\u30e1\u30c7\u30a3\u30a2\u767a\u884c\u4eba\u3092\u7d4c\u3066\u72ec\u7acb\u30022009\u5e74\u306bPublickey\u3092\u958b\u59cb\u3057\u307e\u3057\u305f\u3002\n\uff08\u8a73\u3057\u3044\u30d7\u30ed\u30d5\u30a3\u30fc\u30eb\uff09",
+              "sha256": "1655c78689f09e11eadb76ebd6d01ae49f3bb7304b9658ef079cf0786fb0d624"
+            },
+            "date_published": {
+              "value": "2019-04-04T00:00:00Z",
+              "sha256": "25969dad71761e691d8f741ddf06205bbc869344de13292634e003f9d74e1957"
+            },
+            "lead_image_url": {
+              "value": "https://www.publickey1.jp/2019/p4236ga01.gif",
+              "sha256": "5a3bd87ac52c29183a4b09c033ba7a8cf7e91690a908af5bb32e23330bb2de8a"
+            }
+          }
+        },
+        "text": {
+          "normalized_chars": 953,
+          "normalized_sha256": "49b0be21c0c3df0f448f6ec54997e8c97dfd6ae66579ffc26a8421a90d60275b",
+          "strict_equal": true,
+          "metadata": {
+            "title": {
+              "value": "\u30a4\u30f3\u30c6\u30eb\u30011U\u3067\u5bb9\u91cf1\u30da\u30bf\u30d0\u30a4\u30c8\u306eSSD\u300cIntel SSD D5-P4326\u300d\u767a\u58f2\u3002QLC\uff081\u30bb\u30eb\u3042\u305f\u308a4\u30d3\u30c3\u30c8\uff09\u306864\u5c64\u306e3D NAND\u6280\u8853\u3092\u7528\u3044\u3066\u5927\u5bb9\u91cfSSD\u3092\u5b9f\u73fe",
+              "sha256": "bd928f212ceba1ef1abe7e9f202acbab78146e817521bf4aa005cd1d15f792ef"
+            },
+            "author": {
+              "value": "Junichi Niino\uff08jniino\uff09\nIT\u7cfb\u306e\u96d1\u8a8c\u7de8\u96c6\u8005\u3001\u30aa\u30f3\u30e9\u30a4\u30f3\u30e1\u30c7\u30a3\u30a2\u767a\u884c\u4eba\u3092\u7d4c\u3066\u72ec\u7acb\u30022009\u5e74\u306bPublickey\u3092\u958b\u59cb\u3057\u307e\u3057\u305f\u3002\n\uff08\u8a73\u3057\u3044\u30d7\u30ed\u30d5\u30a3\u30fc\u30eb\uff09",
+              "sha256": "1655c78689f09e11eadb76ebd6d01ae49f3bb7304b9658ef079cf0786fb0d624"
+            },
+            "date_published": {
+              "value": "2019-04-04T00:00:00Z",
+              "sha256": "25969dad71761e691d8f741ddf06205bbc869344de13292634e003f9d74e1957"
+            },
+            "lead_image_url": {
+              "value": "https://www.publickey1.jp/2019/p4236ga01.gif",
+              "sha256": "5a3bd87ac52c29183a4b09c033ba7a8cf7e91690a908af5bb32e23330bb2de8a"
+            }
+          }
+        }
+      },
+      "artifact": "../hermes/bin/cohort40-jp-authoritative-v4/acceptance-v4-authoritative.json",
+      "artifact_sha256": "fb1af40967f3bd5d83e77613deb08b97f7cf031749825667addbdabbe5a202e0",
+      "capture": {
+        "url": "https://www.publickey1.jp/blog/19/1ssdintel_ssd_d5-p4326qlc14643d_nandssd.html",
+        "final_url": "https://www.publickey1.jp/blog/19/1ssdintel_ssd_d5-p4326qlc14643d_nandssd.html",
+        "content_type": "text/html",
+        "declared_encoding": "UTF-8",
+        "strict_decoder": "utf-8",
+        "raw_sha256": "2cf35f6468e2ce8a9bbbbf8e5fdb74a3328c3302cd06c97f09f2b7c3915745ea",
+        "decoded_utf8_sha256": "2cf35f6468e2ce8a9bbbbf8e5fdb74a3328c3302cd06c97f09f2b7c3915745ea",
+        "raw_bytes": 42196,
+        "decoded_utf8_bytes": 42196
+      },
+      "definition_sha256": "13ce3e6e11e61fc3eaef7afbe556ddc41721045556be6b1164b02626bffd8369",
+      "probe": {
+        "candidate_path": "/Users/adityasharma/Projects/hermes/bin/full-transition-acceptance-candidate-v4/definition-conformance",
+        "candidate_build_id": "d533f6567e9b9549fd0691b7f698eefb84d8858f44e2ee7810afa298ed3564fa",
+        "candidate_executable_sha256": "9395b970f265ba6faccd409f30f2319b7fb050af975148bd8109ad5dc801dac2",
+        "bound_probe_path": "/Users/adityasharma/Projects/hermes/bin/full-transition-acceptance-bound-probe-v4/migration-probe",
+        "bound_probe_executable_sha256": "62a56f9f6a122df4ca1f66d457e37eaf80dbb78bc3d627a0b02590a5ca0f0530",
+        "definitions_scope": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/files/cohort40-four-site-reconcile/definitions",
+        "markdown_renderer": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/files/cohortA-bound-followup/render-markdown",
+        "normalizer": "scripts/migration/text_evidence.py"
+      },
+      "date_precision": {
+        "expected_day": "2019-04-04",
+        "contract": "The declared text selector preserves the visible publication calendar day; no exact-time equivalence is claimed for date-only extraction."
+      },
+      "author_contract": "The existing configured author-container text is retained, including its profile description; this is not a claim that the field contains only a personal name."
+    },
+    "status": "repaired"
+  },
+  "source_oracle_v4": {
+    "normalized_chars": 953,
+    "normalized_sha256": "49b0be21c0c3df0f448f6ec54997e8c97dfd6ae66579ffc26a8421a90d60275b",
+    "metadata": {
+      "title": {
+        "value": "\u30a4\u30f3\u30c6\u30eb\u30011U\u3067\u5bb9\u91cf1\u30da\u30bf\u30d0\u30a4\u30c8\u306eSSD\u300cIntel SSD D5-P4326\u300d\u767a\u58f2\u3002QLC(1\u30bb\u30eb\u3042\u305f\u308a4\u30d3\u30c3\u30c8)\u306864\u5c64\u306e3D NAND\u6280\u8853\u3092\u7528\u3044\u3066\u5927\u5bb9\u91cfSSD\u3092\u5b9f\u73fe",
+        "sha256": "b3b022d7e89bad5be41950137baf983062156e61a32065d3d8802fbe36ec895d"
+      },
+      "author": {
+        "value": "Junichi Niino(jniino) IT\u7cfb\u306e\u96d1\u8a8c\u7de8\u96c6\u8005\u3001\u30aa\u30f3\u30e9\u30a4\u30f3\u30e1\u30c7\u30a3\u30a2\u767a\u884c\u4eba\u3092\u7d4c\u3066\u72ec\u7acb\u30022009\u5e74\u306bPublickey\u3092\u958b\u59cb\u3057\u307e\u3057\u305f\u3002 (\u8a73\u3057\u3044\u30d7\u30ed\u30d5\u30a3\u30fc\u30eb)",
+        "sha256": "95bfc6b54efb26a9f9393c7d9e5e35c710a53100d86728cddd3dcece4feb0ae8"
+      },
+      "date_published": {
+        "value": "2019\u5e744\u67084\u65e5",
+        "sha256": "5fce7d1c584d6cb2ee9dd158fb3a692f0b56b032a673febe5dd025e92dee996e"
+      },
+      "lead_image_url": {
+        "value": "https://www.publickey1.jp/2019/p4236ga01.gif",
+        "sha256": "5a3bd87ac52c29183a4b09c033ba7a8cf7e91690a908af5bb32e23330bb2de8a"
+      }
+    }
+  },
+  "formats_v4": {
+    "html": {
+      "normalized_chars": 953,
+      "normalized_sha256": "49b0be21c0c3df0f448f6ec54997e8c97dfd6ae66579ffc26a8421a90d60275b",
+      "strict_equal": true,
+      "metadata": {
+        "title": {
+          "value": "\u30a4\u30f3\u30c6\u30eb\u30011U\u3067\u5bb9\u91cf1\u30da\u30bf\u30d0\u30a4\u30c8\u306eSSD\u300cIntel SSD D5-P4326\u300d\u767a\u58f2\u3002QLC\uff081\u30bb\u30eb\u3042\u305f\u308a4\u30d3\u30c3\u30c8\uff09\u306864\u5c64\u306e3D NAND\u6280\u8853\u3092\u7528\u3044\u3066\u5927\u5bb9\u91cfSSD\u3092\u5b9f\u73fe",
+          "sha256": "bd928f212ceba1ef1abe7e9f202acbab78146e817521bf4aa005cd1d15f792ef"
+        },
+        "author": {
+          "value": "Junichi Niino\uff08jniino\uff09\nIT\u7cfb\u306e\u96d1\u8a8c\u7de8\u96c6\u8005\u3001\u30aa\u30f3\u30e9\u30a4\u30f3\u30e1\u30c7\u30a3\u30a2\u767a\u884c\u4eba\u3092\u7d4c\u3066\u72ec\u7acb\u30022009\u5e74\u306bPublickey\u3092\u958b\u59cb\u3057\u307e\u3057\u305f\u3002\n\uff08\u8a73\u3057\u3044\u30d7\u30ed\u30d5\u30a3\u30fc\u30eb\uff09",
+          "sha256": "1655c78689f09e11eadb76ebd6d01ae49f3bb7304b9658ef079cf0786fb0d624"
+        },
+        "date_published": {
+          "value": "2019-04-04T00:00:00Z",
+          "sha256": "25969dad71761e691d8f741ddf06205bbc869344de13292634e003f9d74e1957"
+        },
+        "lead_image_url": {
+          "value": "https://www.publickey1.jp/2019/p4236ga01.gif",
+          "sha256": "5a3bd87ac52c29183a4b09c033ba7a8cf7e91690a908af5bb32e23330bb2de8a"
+        }
+      }
+    },
+    "markdown": {
+      "normalized_chars": 953,
+      "normalized_sha256": "49b0be21c0c3df0f448f6ec54997e8c97dfd6ae66579ffc26a8421a90d60275b",
+      "strict_equal": true,
+      "metadata": {
+        "title": {
+          "value": "\u30a4\u30f3\u30c6\u30eb\u30011U\u3067\u5bb9\u91cf1\u30da\u30bf\u30d0\u30a4\u30c8\u306eSSD\u300cIntel SSD D5-P4326\u300d\u767a\u58f2\u3002QLC\uff081\u30bb\u30eb\u3042\u305f\u308a4\u30d3\u30c3\u30c8\uff09\u306864\u5c64\u306e3D NAND\u6280\u8853\u3092\u7528\u3044\u3066\u5927\u5bb9\u91cfSSD\u3092\u5b9f\u73fe",
+          "sha256": "bd928f212ceba1ef1abe7e9f202acbab78146e817521bf4aa005cd1d15f792ef"
+        },
+        "author": {
+          "value": "Junichi Niino\uff08jniino\uff09\nIT\u7cfb\u306e\u96d1\u8a8c\u7de8\u96c6\u8005\u3001\u30aa\u30f3\u30e9\u30a4\u30f3\u30e1\u30c7\u30a3\u30a2\u767a\u884c\u4eba\u3092\u7d4c\u3066\u72ec\u7acb\u30022009\u5e74\u306bPublickey\u3092\u958b\u59cb\u3057\u307e\u3057\u305f\u3002\n\uff08\u8a73\u3057\u3044\u30d7\u30ed\u30d5\u30a3\u30fc\u30eb\uff09",
+          "sha256": "1655c78689f09e11eadb76ebd6d01ae49f3bb7304b9658ef079cf0786fb0d624"
+        },
+        "date_published": {
+          "value": "2019-04-04T00:00:00Z",
+          "sha256": "25969dad71761e691d8f741ddf06205bbc869344de13292634e003f9d74e1957"
+        },
+        "lead_image_url": {
+          "value": "https://www.publickey1.jp/2019/p4236ga01.gif",
+          "sha256": "5a3bd87ac52c29183a4b09c033ba7a8cf7e91690a908af5bb32e23330bb2de8a"
+        }
+      }
+    },
+    "text": {
+      "normalized_chars": 953,
+      "normalized_sha256": "49b0be21c0c3df0f448f6ec54997e8c97dfd6ae66579ffc26a8421a90d60275b",
+      "strict_equal": true,
+      "metadata": {
+        "title": {
+          "value": "\u30a4\u30f3\u30c6\u30eb\u30011U\u3067\u5bb9\u91cf1\u30da\u30bf\u30d0\u30a4\u30c8\u306eSSD\u300cIntel SSD D5-P4326\u300d\u767a\u58f2\u3002QLC\uff081\u30bb\u30eb\u3042\u305f\u308a4\u30d3\u30c3\u30c8\uff09\u306864\u5c64\u306e3D NAND\u6280\u8853\u3092\u7528\u3044\u3066\u5927\u5bb9\u91cfSSD\u3092\u5b9f\u73fe",
+          "sha256": "bd928f212ceba1ef1abe7e9f202acbab78146e817521bf4aa005cd1d15f792ef"
+        },
+        "author": {
+          "value": "Junichi Niino\uff08jniino\uff09\nIT\u7cfb\u306e\u96d1\u8a8c\u7de8\u96c6\u8005\u3001\u30aa\u30f3\u30e9\u30a4\u30f3\u30e1\u30c7\u30a3\u30a2\u767a\u884c\u4eba\u3092\u7d4c\u3066\u72ec\u7acb\u30022009\u5e74\u306bPublickey\u3092\u958b\u59cb\u3057\u307e\u3057\u305f\u3002\n\uff08\u8a73\u3057\u3044\u30d7\u30ed\u30d5\u30a3\u30fc\u30eb\uff09",
+          "sha256": "1655c78689f09e11eadb76ebd6d01ae49f3bb7304b9658ef079cf0786fb0d624"
+        },
+        "date_published": {
+          "value": "2019-04-04T00:00:00Z",
+          "sha256": "25969dad71761e691d8f741ddf06205bbc869344de13292634e003f9d74e1957"
+        },
+        "lead_image_url": {
+          "value": "https://www.publickey1.jp/2019/p4236ga01.gif",
+          "sha256": "5a3bd87ac52c29183a4b09c033ba7a8cf7e91690a908af5bb32e23330bb2de8a"
+        }
+      }
+    }
+  },
+  "metadata_v4": {
+    "source": {
+      "title": {
+        "value": "\u30a4\u30f3\u30c6\u30eb\u30011U\u3067\u5bb9\u91cf1\u30da\u30bf\u30d0\u30a4\u30c8\u306eSSD\u300cIntel SSD D5-P4326\u300d\u767a\u58f2\u3002QLC(1\u30bb\u30eb\u3042\u305f\u308a4\u30d3\u30c3\u30c8)\u306864\u5c64\u306e3D NAND\u6280\u8853\u3092\u7528\u3044\u3066\u5927\u5bb9\u91cfSSD\u3092\u5b9f\u73fe",
+        "sha256": "b3b022d7e89bad5be41950137baf983062156e61a32065d3d8802fbe36ec895d"
+      },
+      "author": {
+        "value": "Junichi Niino(jniino) IT\u7cfb\u306e\u96d1\u8a8c\u7de8\u96c6\u8005\u3001\u30aa\u30f3\u30e9\u30a4\u30f3\u30e1\u30c7\u30a3\u30a2\u767a\u884c\u4eba\u3092\u7d4c\u3066\u72ec\u7acb\u30022009\u5e74\u306bPublickey\u3092\u958b\u59cb\u3057\u307e\u3057\u305f\u3002 (\u8a73\u3057\u3044\u30d7\u30ed\u30d5\u30a3\u30fc\u30eb)",
+        "sha256": "95bfc6b54efb26a9f9393c7d9e5e35c710a53100d86728cddd3dcece4feb0ae8"
+      },
+      "date_published": {
+        "value": "2019\u5e744\u67084\u65e5",
+        "sha256": "5fce7d1c584d6cb2ee9dd158fb3a692f0b56b032a673febe5dd025e92dee996e"
+      },
+      "lead_image_url": {
+        "value": "https://www.publickey1.jp/2019/p4236ga01.gif",
+        "sha256": "5a3bd87ac52c29183a4b09c033ba7a8cf7e91690a908af5bb32e23330bb2de8a"
+      }
+    },
+    "result_by_format": {
+      "html": {
+        "title": {
+          "value": "\u30a4\u30f3\u30c6\u30eb\u30011U\u3067\u5bb9\u91cf1\u30da\u30bf\u30d0\u30a4\u30c8\u306eSSD\u300cIntel SSD D5-P4326\u300d\u767a\u58f2\u3002QLC\uff081\u30bb\u30eb\u3042\u305f\u308a4\u30d3\u30c3\u30c8\uff09\u306864\u5c64\u306e3D NAND\u6280\u8853\u3092\u7528\u3044\u3066\u5927\u5bb9\u91cfSSD\u3092\u5b9f\u73fe",
+          "sha256": "bd928f212ceba1ef1abe7e9f202acbab78146e817521bf4aa005cd1d15f792ef"
+        },
+        "author": {
+          "value": "Junichi Niino\uff08jniino\uff09\nIT\u7cfb\u306e\u96d1\u8a8c\u7de8\u96c6\u8005\u3001\u30aa\u30f3\u30e9\u30a4\u30f3\u30e1\u30c7\u30a3\u30a2\u767a\u884c\u4eba\u3092\u7d4c\u3066\u72ec\u7acb\u30022009\u5e74\u306bPublickey\u3092\u958b\u59cb\u3057\u307e\u3057\u305f\u3002\n\uff08\u8a73\u3057\u3044\u30d7\u30ed\u30d5\u30a3\u30fc\u30eb\uff09",
+          "sha256": "1655c78689f09e11eadb76ebd6d01ae49f3bb7304b9658ef079cf0786fb0d624"
+        },
+        "date_published": {
+          "value": "2019-04-04T00:00:00Z",
+          "sha256": "25969dad71761e691d8f741ddf06205bbc869344de13292634e003f9d74e1957"
+        },
+        "lead_image_url": {
+          "value": "https://www.publickey1.jp/2019/p4236ga01.gif",
+          "sha256": "5a3bd87ac52c29183a4b09c033ba7a8cf7e91690a908af5bb32e23330bb2de8a"
+        }
+      },
+      "markdown": {
+        "title": {
+          "value": "\u30a4\u30f3\u30c6\u30eb\u30011U\u3067\u5bb9\u91cf1\u30da\u30bf\u30d0\u30a4\u30c8\u306eSSD\u300cIntel SSD D5-P4326\u300d\u767a\u58f2\u3002QLC\uff081\u30bb\u30eb\u3042\u305f\u308a4\u30d3\u30c3\u30c8\uff09\u306864\u5c64\u306e3D NAND\u6280\u8853\u3092\u7528\u3044\u3066\u5927\u5bb9\u91cfSSD\u3092\u5b9f\u73fe",
+          "sha256": "bd928f212ceba1ef1abe7e9f202acbab78146e817521bf4aa005cd1d15f792ef"
+        },
+        "author": {
+          "value": "Junichi Niino\uff08jniino\uff09\nIT\u7cfb\u306e\u96d1\u8a8c\u7de8\u96c6\u8005\u3001\u30aa\u30f3\u30e9\u30a4\u30f3\u30e1\u30c7\u30a3\u30a2\u767a\u884c\u4eba\u3092\u7d4c\u3066\u72ec\u7acb\u30022009\u5e74\u306bPublickey\u3092\u958b\u59cb\u3057\u307e\u3057\u305f\u3002\n\uff08\u8a73\u3057\u3044\u30d7\u30ed\u30d5\u30a3\u30fc\u30eb\uff09",
+          "sha256": "1655c78689f09e11eadb76ebd6d01ae49f3bb7304b9658ef079cf0786fb0d624"
+        },
+        "date_published": {
+          "value": "2019-04-04T00:00:00Z",
+          "sha256": "25969dad71761e691d8f741ddf06205bbc869344de13292634e003f9d74e1957"
+        },
+        "lead_image_url": {
+          "value": "https://www.publickey1.jp/2019/p4236ga01.gif",
+          "sha256": "5a3bd87ac52c29183a4b09c033ba7a8cf7e91690a908af5bb32e23330bb2de8a"
+        }
+      },
+      "text": {
+        "title": {
+          "value": "\u30a4\u30f3\u30c6\u30eb\u30011U\u3067\u5bb9\u91cf1\u30da\u30bf\u30d0\u30a4\u30c8\u306eSSD\u300cIntel SSD D5-P4326\u300d\u767a\u58f2\u3002QLC\uff081\u30bb\u30eb\u3042\u305f\u308a4\u30d3\u30c3\u30c8\uff09\u306864\u5c64\u306e3D NAND\u6280\u8853\u3092\u7528\u3044\u3066\u5927\u5bb9\u91cfSSD\u3092\u5b9f\u73fe",
+          "sha256": "bd928f212ceba1ef1abe7e9f202acbab78146e817521bf4aa005cd1d15f792ef"
+        },
+        "author": {
+          "value": "Junichi Niino\uff08jniino\uff09\nIT\u7cfb\u306e\u96d1\u8a8c\u7de8\u96c6\u8005\u3001\u30aa\u30f3\u30e9\u30a4\u30f3\u30e1\u30c7\u30a3\u30a2\u767a\u884c\u4eba\u3092\u7d4c\u3066\u72ec\u7acb\u30022009\u5e74\u306bPublickey\u3092\u958b\u59cb\u3057\u307e\u3057\u305f\u3002\n\uff08\u8a73\u3057\u3044\u30d7\u30ed\u30d5\u30a3\u30fc\u30eb\uff09",
+          "sha256": "1655c78689f09e11eadb76ebd6d01ae49f3bb7304b9658ef079cf0786fb0d624"
+        },
+        "date_published": {
+          "value": "2019-04-04T00:00:00Z",
+          "sha256": "25969dad71761e691d8f741ddf06205bbc869344de13292634e003f9d74e1957"
+        },
+        "lead_image_url": {
+          "value": "https://www.publickey1.jp/2019/p4236ga01.gif",
+          "sha256": "5a3bd87ac52c29183a4b09c033ba7a8cf7e91690a908af5bb32e23330bb2de8a"
+        }
+      }
+    }
+  }
+}

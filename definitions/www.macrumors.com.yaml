@@ -1,0 +1,19 @@
+schema: 1
+site: 'www.macrumors.com'
+hosts: ['www.macrumors.com']
+metadata:
+  title:
+    - text: 'h1'
+    - text: 'h1.title'
+  author:
+    - text: 'article a[rel="author"]'
+    - text: '.author-url'
+  date_published:
+    - attribute: {selector: 'time', name: datetime}
+  lead_image_url:
+    - attribute: {selector: 'meta[name="og:image"]', name: value}
+content:
+  groups:
+    - ['article']
+    - ['.article']
+  default_cleaner: true

@@ -1,0 +1,23 @@
+schema: 1
+site: "www.tmz.com"
+hosts: ["www.tmz.com"]
+metadata:
+  title:
+    - text: ".post-title-breadcrumb"
+    - text: "h1"
+    - text: ".headline"
+  author:
+    - text: "TMZ STAFF"
+  date_published:
+    - text: ".article__published-at"
+    - text: ".article-posted-date"
+  lead_image_url:
+    - attribute: {selector: "meta[name=\"og:image\"]", name: "value"}
+content:
+  groups:
+    - [".article__blocks"]
+    - [".article-content"]
+    - [".all-post-body"]
+  remove:
+    - ".lightbox-link"
+  default_cleaner: true

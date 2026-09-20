@@ -1,0 +1,1393 @@
+{
+  "protocol": 1,
+  "id": "WesternJournalismExtractor",
+  "cohort": "selector-string-1",
+  "definition": "definitions/www.westernjournalism.com.yaml",
+  "source_pin": {
+    "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+    "inventory": "inventory/sites/WesternJournalismExtractor.json",
+    "extractor": "internal/extractors/custom/www_westernjournalism_com.go"
+  },
+  "case_paths": [
+    "fixtures/WesternJournalismExtractor/cases.json",
+    "fixtures/WesternJournalismExtractor/current-single-post.html",
+    "fixtures/WesternJournalismExtractor/current-host-metadata.html",
+    "fixtures/WesternJournalismExtractor/WesternJournalismExtractor-missing-optional.html",
+    "fixtures/WesternJournalismExtractor/WesternJournalismExtractor-synthetic-article.html"
+  ],
+  "attempts": [
+    {
+      "kind": "homepage",
+      "url": "https://www.westernjournalism.com/",
+      "attempted_at": "2026-09-19T13:07:00.427220+00:00",
+      "status": 200,
+      "final_url": "https://www.westernjournal.com/",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 301476,
+      "original_html_sha256": "8252fdba5f56c8978774f6e686a8f352ae8d40055e9656fb8baabf5b53e5353a",
+      "error": null
+    },
+    {
+      "kind": "article-specific",
+      "url": "https://www.westernjournal.com/handled-dutch-officials-legally-euthanize-toddler-first-ever-killing-new-child-euthanasia-law/",
+      "attempted_at": "2026-09-19T13:18:06.047412+00:00",
+      "status": 200,
+      "final_url": "https://www.westernjournal.com/handled-dutch-officials-legally-euthanize-toddler-first-ever-killing-new-child-euthanasia-law/",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 309028,
+      "original_html_sha256": "b02dda272dd3fd8d9463f8089164d8853f8a0f873449fa7c20469ff68e93feec",
+      "error": null
+    }
+  ],
+  "status": "repaired",
+  "status_reason": "Actual current hostnames select the intended immutable YAML rules. Independent source headline, byline presence/value, publication instant, lead image and all 35 Blogger or 22 Western paragraphs are retained in every format. Paired custom-only regressions establish real host/body repair, while Blogger sidebar profile controls remain absent from the author field.",
+  "observations": {
+    "homepage_candidate_links": [
+      "https://www.westernjournalism.com/sponsored/",
+      "https://www.westernjournalism.com/lifestyle/",
+      "https://www.westernjournalism.com/latest-news/",
+      "https://www.westernjournalism.com/commentary/"
+    ],
+    "titles": [
+      "Home Page | Liftable.com",
+      "menu",
+      "menu",
+      "Rare Item Reveals Just How Radically Different \"Superman\" Almost Was",
+      "Heisman Trophy Trust Comes Under Fire for \"Crazy\" Response to OJ Simpson's Death"
+    ],
+    "substantive_paragraph_hashes": [],
+    "media_element_count": 35,
+    "noise_observations": [
+      {
+        "note": "No declared removal selector marker was present in the fetched article source; substantive body was still present."
+      }
+    ],
+    "article_specific_candidate": "https://www.westernjournal.com/handled-dutch-officials-legally-euthanize-toddler-first-ever-killing-new-child-euthanasia-law/",
+    "article_specific_titles": [
+      "'Handled Well': Dutch Officials Legally Euthanize Toddler in First-Ever Killing of New Child Euthanasia Law",
+      "menu",
+      "Facebook"
+    ],
+    "article_specific_substantive_paragraph_hashes": [
+      {
+        "sha256": "bc183a96de9aa61367685351c104720bc4abad1f8522205eaeef0a2a33ea5b08",
+        "length": 149
+      },
+      {
+        "sha256": "f646d98bd89657350b7d9a655efa86ece709c2a5bff5f058610822184bc3a0a0",
+        "length": 194
+      },
+      {
+        "sha256": "f1cd53c14e6ee6c442faf402ac9d404a344273b4ab3fdd340979f870e20672ec",
+        "length": 98
+      }
+    ],
+    "article_specific_media_element_count": 32
+  },
+  "intentional_output_changes": {
+    "metadata": "Ordered typed title/author/date/image selectors preserve frozen alternatives; Dek/Excerpt are omitted because the legacy custom path does not publish them.",
+    "content": "Ordered groups, removals, default-cleaner state, and simple renames are represented in schema 1.",
+    "fresh_repairs": []
+  },
+  "dead_settings": {
+    "omitted": [
+      "allowMultiple",
+      "format",
+      "timezone",
+      "Extend",
+      "NextPageURL"
+    ],
+    "evidence": "inventory/settings-audit.md",
+    "consumer_evidence": {
+      "allowMultiple": "Frozen customFieldValue always selects First and firstCustomField returns the first nonempty selector; no active definition relies on multivalue output.",
+      "format_timezone": "Frozen extract_all_fields never reads FieldExtractor.Format or Timezone; parseDate uses fixed layouts, and the baseline differential probe found unchanged results when these settings vary.",
+      "Extend": "Frozen custom extraction constructs fixed public results and the public Result has no extension map; Extend is not consumed.",
+      "NextPageURL": "Frozen extraction does not set pagination and public Result does not expose it; no active pagination consumer exists."
+    }
+  },
+  "tested_engine": {
+    "contract": "hermes-local-definitions-v1",
+    "build_id": "64e66221884dbcff2b8ec9cd2e66ed8d8f6693f0a99d8ba63575d487ba6324ce",
+    "executable_sha256": "e09da3a4bd8e891409fe4602f51e0be532aaeab9f4d82bae4f765cc7b5f86172",
+    "receipt": "../hermes/bin/full-transition-acceptance-candidate-v3/engine.json",
+    "scope": "current canonical fixture conformance; individual public-capture proofs retain their own pinned probe identities"
+  },
+  "bundle": {
+    "version": "cohort37-acceptance-v3",
+    "scope": "pilot",
+    "spec": "evidence/cohorts/37-spec.json",
+    "manifest_sha256": "a297cfdfe5c361a478fddd0e30887cce8dfaa4765fc56e5e0c8c52ede1d50ac7",
+    "archive_sha256": "0ac90a5c384d88216890022edbc344819ce57083b634908014f4f0240398cee0",
+    "case_format_runs": 183,
+    "http_operations": 0,
+    "offline_lookups": 366,
+    "report": "../hermes/bin/cohort37-acceptance-v3/conformance-report.json",
+    "report_sha256": "d92c294f598c865bef843ee0de08118074242bef34fb96298f2210f2932a3d5d"
+  },
+  "source_inventory": "inventory/sites/WesternJournalismExtractor.json",
+  "parser_probe": {
+    "entrypoint": "hermes.New(WithDefinitions).ParseHTML",
+    "url": "https://www.westernjournal.com/handled-dutch-officials-legally-euthanize-toddler-first-ever-killing-new-child-euthanasia-law/",
+    "title": "'Handled Well': Dutch Officials Legally Euthanize Toddler in First-Ever Killing of New Child Euthanasia Law",
+    "author_present": false,
+    "date_published": "2026-09-19",
+    "lead_image_present": true,
+    "content_nonempty": true,
+    "content_length": 4352,
+    "content_sha256": "13559f91a9a035351c6943aaf7f5a630dd5da51bc9009cc090f4d86dc9dddf39",
+    "errors": "",
+    "evidence_status": "historical; superseded by final_acceptance"
+  },
+  "independent_source_parser": {
+    "source_capture": {
+      "url": "https://www.westernjournal.com/handled-dutch-officials-legally-euthanize-toddler-first-ever-killing-new-child-euthanasia-law/",
+      "raw_file": "WesternJournalismExtractor-article-specific.html",
+      "bytes": 309028,
+      "sha256": "b02dda272dd3fd8d9463f8089164d8853f8a0f873449fa7c20469ff68e93feec",
+      "retained_outside_repository": true,
+      "encoding": {
+        "original_raw_sha256": "b02dda272dd3fd8d9463f8089164d8853f8a0f873449fa7c20469ff68e93feec",
+        "declared_content_type": "text/html; charset=UTF-8",
+        "decoded_input_encoding": "UTF-8",
+        "decoded_input_sha256": "b02dda272dd3fd8d9463f8089164d8853f8a0f873449fa7c20469ff68e93feec",
+        "transcoded": false,
+        "decoding_errors": false
+      }
+    },
+    "source_expected": {
+      "title_present": true,
+      "title_sha256": "fa807d48f75db9ceeea26d212b7664a46681aa720ae07b0b8647dd5a05869ba9",
+      "author_present": true,
+      "date_present": true,
+      "lead_image_present": true,
+      "paragraphs": {
+        "count": 31,
+        "first": {
+          "present": true,
+          "length": 149,
+          "sha256": "bc183a96de9aa61367685351c104720bc4abad1f8522205eaeef0a2a33ea5b08"
+        },
+        "middle": {
+          "present": true,
+          "length": 400,
+          "sha256": "23103dfecb277c4d0037f3595eb156e5c1f32bc0b2fe47e7515956b9ff2f8164"
+        },
+        "last": {
+          "present": true,
+          "length": 98,
+          "sha256": "2590f0540ac9e7e646b1e9e549b7ca3ae84c966cf3251ba193bd8f6c1025e207"
+        }
+      }
+    },
+    "parser_observed": {
+      "title_present": true,
+      "title_sha256": "fa807d48f75db9ceeea26d212b7664a46681aa720ae07b0b8647dd5a05869ba9",
+      "author_present": false,
+      "date_present": true,
+      "lead_image_present": true,
+      "content_nonempty": true
+    },
+    "source_vs_parser": {
+      "headline_match": true,
+      "metadata_presence_match": {
+        "author": false,
+        "date": true,
+        "lead_image": true
+      },
+      "paragraph_boundaries": {
+        "source": {
+          "count": 31,
+          "first": {
+            "present": true,
+            "length": 149,
+            "sha256": "bc183a96de9aa61367685351c104720bc4abad1f8522205eaeef0a2a33ea5b08"
+          },
+          "middle": {
+            "present": true,
+            "length": 400,
+            "sha256": "23103dfecb277c4d0037f3595eb156e5c1f32bc0b2fe47e7515956b9ff2f8164"
+          },
+          "last": {
+            "present": true,
+            "length": 98,
+            "sha256": "2590f0540ac9e7e646b1e9e549b7ca3ae84c966cf3251ba193bd8f6c1025e207"
+          }
+        },
+        "parser": {
+          "count": 22,
+          "first": {
+            "present": true,
+            "length": 149,
+            "sha256": "bc183a96de9aa61367685351c104720bc4abad1f8522205eaeef0a2a33ea5b08"
+          },
+          "middle": {
+            "present": true,
+            "length": 187,
+            "sha256": "dab3d0167ca5a7055fcda3fcc436d93f767692586da5ae05b4dacd14b08d81ce"
+          },
+          "last": {
+            "present": true,
+            "length": 94,
+            "sha256": "87c5023b22e0e50d2a3561167d8dbe07c9bc7bf0f818edf4002afff7161ee51b"
+          }
+        },
+        "comparison": {
+          "first": {
+            "source_present": true,
+            "parser_present": true,
+            "hash_match": true,
+            "source_length": 149,
+            "parser_length": 149
+          },
+          "middle": {
+            "source_present": true,
+            "parser_present": true,
+            "hash_match": false,
+            "source_length": 400,
+            "parser_length": 187
+          },
+          "last": {
+            "source_present": true,
+            "parser_present": true,
+            "hash_match": false,
+            "source_length": 98,
+            "parser_length": 94
+          }
+        }
+      }
+    },
+    "actual_clutter_absence": [],
+    "evidence_status": "historical; superseded by final_acceptance"
+  },
+  "stable_rich35_probe": {
+    "binary_sha256": "09386c379f2dac6d3d68f3827a22f2da330077fdd576859831274ae4901fc717",
+    "binary": "bin/full-transition-rich35-probe/migration-probe",
+    "url": "https://www.westernjournal.com/handled-dutch-officials-legally-euthanize-toddler-first-ever-killing-new-child-euthanasia-law/",
+    "formats": {
+      "html": {
+        "title_present": true,
+        "title_sha256": "fa807d48f75db9ceeea26d212b7664a46681aa720ae07b0b8647dd5a05869ba9",
+        "author_present": false,
+        "date_present": true,
+        "lead_image_present": true,
+        "content_nonempty": true,
+        "content_length": 4270,
+        "content_sha256": "13559f91a9a035351c6943aaf7f5a630dd5da51bc9009cc090f4d86dc9dddf39",
+        "word_count": 512,
+        "paragraph_boundaries": {
+          "count": 22,
+          "first": {
+            "present": true,
+            "length": 149,
+            "sha256": "bc183a96de9aa61367685351c104720bc4abad1f8522205eaeef0a2a33ea5b08"
+          },
+          "middle": {
+            "present": true,
+            "length": 187,
+            "sha256": "dab3d0167ca5a7055fcda3fcc436d93f767692586da5ae05b4dacd14b08d81ce"
+          },
+          "last": {
+            "present": true,
+            "length": 94,
+            "sha256": "87c5023b22e0e50d2a3561167d8dbe07c9bc7bf0f818edf4002afff7161ee51b"
+          }
+        }
+      },
+      "markdown": {
+        "title_present": true,
+        "title_sha256": "fa807d48f75db9ceeea26d212b7664a46681aa720ae07b0b8647dd5a05869ba9",
+        "author_present": false,
+        "date_present": true,
+        "lead_image_present": true,
+        "content_nonempty": true,
+        "content_length": 3822,
+        "content_sha256": "6431299c623f95dd1df2fc07169925090557adc5ddddce9082180db4dcd691bf",
+        "word_count": 516
+      },
+      "text": {
+        "title_present": true,
+        "title_sha256": "fa807d48f75db9ceeea26d212b7664a46681aa720ae07b0b8647dd5a05869ba9",
+        "author_present": false,
+        "date_present": true,
+        "lead_image_present": true,
+        "content_nonempty": true,
+        "content_length": 3201,
+        "content_sha256": "00db6e7d9f283cab5ef2afe7341097b71e60e5c9aa23b710ea4dcac97e7f9b72",
+        "word_count": 512
+      }
+    },
+    "source_vs_stable_probe": {
+      "paragraph_boundaries": {
+        "source": {
+          "count": 31,
+          "first": {
+            "present": true,
+            "length": 149,
+            "sha256": "bc183a96de9aa61367685351c104720bc4abad1f8522205eaeef0a2a33ea5b08"
+          },
+          "middle": {
+            "present": true,
+            "length": 400,
+            "sha256": "23103dfecb277c4d0037f3595eb156e5c1f32bc0b2fe47e7515956b9ff2f8164"
+          },
+          "last": {
+            "present": true,
+            "length": 98,
+            "sha256": "2590f0540ac9e7e646b1e9e549b7ca3ae84c966cf3251ba193bd8f6c1025e207"
+          }
+        },
+        "probe_html": {
+          "count": 22,
+          "first": {
+            "present": true,
+            "length": 149,
+            "sha256": "bc183a96de9aa61367685351c104720bc4abad1f8522205eaeef0a2a33ea5b08"
+          },
+          "middle": {
+            "present": true,
+            "length": 187,
+            "sha256": "dab3d0167ca5a7055fcda3fcc436d93f767692586da5ae05b4dacd14b08d81ce"
+          },
+          "last": {
+            "present": true,
+            "length": 94,
+            "sha256": "87c5023b22e0e50d2a3561167d8dbe07c9bc7bf0f818edf4002afff7161ee51b"
+          }
+        },
+        "comparison": {
+          "first": {
+            "source_present": true,
+            "probe_present": true,
+            "hash_match": true,
+            "source_length": 149,
+            "probe_length": 149
+          },
+          "middle": {
+            "source_present": true,
+            "probe_present": true,
+            "hash_match": false,
+            "source_length": 400,
+            "probe_length": 187
+          },
+          "last": {
+            "source_present": true,
+            "probe_present": true,
+            "hash_match": false,
+            "source_length": 98,
+            "probe_length": 94
+          }
+        }
+      },
+      "metadata_presence_match": {
+        "author_present": false,
+        "date_present": true,
+        "lead_image_present": true
+      },
+      "headline_exact_hash_match": true
+    },
+    "input_encoding": {
+      "original_raw_sha256": "b02dda272dd3fd8d9463f8089164d8853f8a0f873449fa7c20469ff68e93feec",
+      "declared_content_type": "text/html; charset=UTF-8",
+      "decoded_input_encoding": "UTF-8",
+      "decoded_input_sha256": "b02dda272dd3fd8d9463f8089164d8853f8a0f873449fa7c20469ff68e93feec",
+      "transcoded": false,
+      "decoding_errors": false
+    },
+    "evidence_status": "historical; superseded by final_acceptance"
+  },
+  "superseded_2026_09_19": {
+    "reason": "The earlier positional paragraph/hash claim is not acceptance evidence after the corrected independent-oracle review.",
+    "correction": "correction_2026_09_19"
+  },
+  "historical_correction_2026_09_19": {
+    "protocol": 1,
+    "capture_artifact": {
+      "path": "../hermes/bin/issue37-cohortA-correction/capture-report-v2.json",
+      "sha256": "e6d9d23d68ea6d1e24c4cc48078cd7c3c33ee7f5fa5b6965652bb7d0baca5d10"
+    },
+    "probe": {
+      "binary": "../hermes/bin/full-transition-structured41-probe/migration-probe",
+      "sha256": "e64c98838ebfde3e9be59de048eec7e41f19e46406b3e097d3ded964ebb179ac"
+    },
+    "independent_oracle": {
+      "capture": {
+        "captured_at": "2026-09-19T13:43:30.624258+00:00",
+        "content_type": "text/html; charset=UTF-8",
+        "encoding": {
+          "declared": "UTF-8",
+          "declared_by": "http-content-type",
+          "decoded_utf8_sha256": "b02dda272dd3fd8d9463f8089164d8853f8a0f873449fa7c20469ff68e93feec",
+          "strict_decode": true
+        },
+        "final_url": "https://www.westernjournal.com/handled-dutch-officials-legally-euthanize-toddler-first-ever-killing-new-child-euthanasia-law/",
+        "http_status": 200,
+        "raw_bytes": 309028,
+        "raw_sha256": "b02dda272dd3fd8d9463f8089164d8853f8a0f873449fa7c20469ff68e93feec"
+      },
+      "parser": {
+        "errors": [],
+        "formats": {
+          "html": {
+            "clutter": [],
+            "headline_matches_source": true,
+            "headline_sha256": "fa807d48f75db9ceeea26d212b7664a46681aa720ae07b0b8647dd5a05869ba9",
+            "named_body_edges": {
+              "first": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "7fde311dc496eaefba54d5b22fe8d8d742753dced2cbdc5934f029736af2dae5",
+                "source_sha256": "bc183a96de9aa61367685351c104720bc4abad1f8522205eaeef0a2a33ea5b08"
+              },
+              "last": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "7fde311dc496eaefba54d5b22fe8d8d742753dced2cbdc5934f029736af2dae5",
+                "source_sha256": "87c5023b22e0e50d2a3561167d8dbe07c9bc7bf0f818edf4002afff7161ee51b"
+              },
+              "middle": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "7fde311dc496eaefba54d5b22fe8d8d742753dced2cbdc5934f029736af2dae5",
+                "source_sha256": "dab3d0167ca5a7055fcda3fcc436d93f767692586da5ae05b4dacd14b08d81ce"
+              }
+            },
+            "rendered_visible_text_length": 3201,
+            "rendered_visible_text_sha256": "7fde311dc496eaefba54d5b22fe8d8d742753dced2cbdc5934f029736af2dae5",
+            "source_body_exactly_contained": false
+          },
+          "markdown": {
+            "clutter": [],
+            "headline_matches_source": true,
+            "headline_sha256": "fa807d48f75db9ceeea26d212b7664a46681aa720ae07b0b8647dd5a05869ba9",
+            "named_body_edges": {
+              "first": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "660673e3927a022fa4ea6e26a3344d5bb2df915b403fd5b5f8585034fd126672",
+                "source_sha256": "bc183a96de9aa61367685351c104720bc4abad1f8522205eaeef0a2a33ea5b08"
+              },
+              "last": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "660673e3927a022fa4ea6e26a3344d5bb2df915b403fd5b5f8585034fd126672",
+                "source_sha256": "87c5023b22e0e50d2a3561167d8dbe07c9bc7bf0f818edf4002afff7161ee51b"
+              },
+              "middle": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "660673e3927a022fa4ea6e26a3344d5bb2df915b403fd5b5f8585034fd126672",
+                "source_sha256": "dab3d0167ca5a7055fcda3fcc436d93f767692586da5ae05b4dacd14b08d81ce"
+              }
+            },
+            "rendered_visible_text_length": 3209,
+            "rendered_visible_text_sha256": "660673e3927a022fa4ea6e26a3344d5bb2df915b403fd5b5f8585034fd126672",
+            "source_body_exactly_contained": false
+          },
+          "text": {
+            "clutter": [],
+            "headline_matches_source": true,
+            "headline_sha256": "fa807d48f75db9ceeea26d212b7664a46681aa720ae07b0b8647dd5a05869ba9",
+            "named_body_edges": {
+              "first": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "7fde311dc496eaefba54d5b22fe8d8d742753dced2cbdc5934f029736af2dae5",
+                "source_sha256": "bc183a96de9aa61367685351c104720bc4abad1f8522205eaeef0a2a33ea5b08"
+              },
+              "last": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "7fde311dc496eaefba54d5b22fe8d8d742753dced2cbdc5934f029736af2dae5",
+                "source_sha256": "87c5023b22e0e50d2a3561167d8dbe07c9bc7bf0f818edf4002afff7161ee51b"
+              },
+              "middle": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "7fde311dc496eaefba54d5b22fe8d8d742753dced2cbdc5934f029736af2dae5",
+                "source_sha256": "dab3d0167ca5a7055fcda3fcc436d93f767692586da5ae05b4dacd14b08d81ce"
+              }
+            },
+            "rendered_visible_text_length": 3201,
+            "rendered_visible_text_sha256": "7fde311dc496eaefba54d5b22fe8d8d742753dced2cbdc5934f029736af2dae5",
+            "source_body_exactly_contained": false
+          }
+        }
+      },
+      "source": {
+        "body": {
+          "body_exclusions": [],
+          "kind": "semantic-paragraphs",
+          "named_edges": {
+            "first": {
+              "length": 149,
+              "sha256": "bc183a96de9aa61367685351c104720bc4abad1f8522205eaeef0a2a33ea5b08"
+            },
+            "last": {
+              "length": 94,
+              "sha256": "87c5023b22e0e50d2a3561167d8dbe07c9bc7bf0f818edf4002afff7161ee51b"
+            },
+            "middle": {
+              "length": 187,
+              "sha256": "dab3d0167ca5a7055fcda3fcc436d93f767692586da5ae05b4dacd14b08d81ce"
+            }
+          },
+          "normalized_length": 3201,
+          "normalized_sha256": "dec32a562173e1f1732c09c89bfcc5bd91f3774a6a5d3995fba1ecbe6cab7f73",
+          "root": "article.single-post",
+          "segments": [
+            {
+              "length": 149,
+              "selector": "p",
+              "sha256": "bc183a96de9aa61367685351c104720bc4abad1f8522205eaeef0a2a33ea5b08"
+            },
+            {
+              "length": 193,
+              "selector": "p",
+              "sha256": "fb41d783b9820d55a34a064c0ba5019b672adb6b9a5c678d6fbb6a986cfced2b"
+            },
+            {
+              "length": 98,
+              "selector": "p",
+              "sha256": "f1cd53c14e6ee6c442faf402ac9d404a344273b4ab3fdd340979f870e20672ec"
+            },
+            {
+              "length": 91,
+              "selector": "p",
+              "sha256": "bb0912022259b7954b46446f9844569c740a3b84ac2e2ca5167b080faffec12d"
+            },
+            {
+              "length": 138,
+              "selector": "p",
+              "sha256": "f57b1352f19919a40e3fc9c9a87b7d846522269df8a7ac827018c073ad109cf4"
+            },
+            {
+              "length": 106,
+              "selector": "p",
+              "sha256": "37bb2db6c4f6897741e03f712e9584040cde905e7f4539dbd80d83cac6d47338"
+            },
+            {
+              "length": 47,
+              "selector": "p",
+              "sha256": "bfb83cf268383c3fd57396aade42f1b4fa3de21d261da1be1846e4608263ef0d"
+            },
+            {
+              "length": 91,
+              "selector": "p",
+              "sha256": "a46149b26c7a11963f2f75bc509a3465ed595c98d4c04c8d73bac910b7533da6"
+            },
+            {
+              "length": 171,
+              "selector": "p",
+              "sha256": "b6851447c6bebde2cfeb6bc0cc1362b1848d515f5559323a27820dee380d6744"
+            },
+            {
+              "length": 237,
+              "selector": "p",
+              "sha256": "26e7c2409c52ffba3f9b45e5af006ee778b617bbf743866559b53487892334c6"
+            },
+            {
+              "length": 160,
+              "selector": "p",
+              "sha256": "ee39ab2e7b3285174ccec50b31f057d177ba84c6a38b7cbf39f81f00d32baf3c"
+            },
+            {
+              "length": 187,
+              "selector": "p",
+              "sha256": "dab3d0167ca5a7055fcda3fcc436d93f767692586da5ae05b4dacd14b08d81ce"
+            },
+            {
+              "length": 126,
+              "selector": "p",
+              "sha256": "9a06b097102cb3980816bd26ccc65cb6c9bb60c46ba0b3b39e1b511af626ca77"
+            },
+            {
+              "length": 192,
+              "selector": "p",
+              "sha256": "7c511a33999de0f0c82c064d3ba38f45475752ebd0c94f99c74c5977e01f2fe2"
+            },
+            {
+              "length": 152,
+              "selector": "p",
+              "sha256": "14a3fd38f929e26ae4c4ff375a303c799cd2a0a958d7185d618c114fda7e9af1"
+            },
+            {
+              "length": 400,
+              "selector": "p",
+              "sha256": "23103dfecb277c4d0037f3595eb156e5c1f32bc0b2fe47e7515956b9ff2f8164"
+            },
+            {
+              "length": 184,
+              "selector": "p",
+              "sha256": "3cb6a00959e9a6b2baf5fbd0029f42fe11b51d7b78df136e2a5195a8c4d9107c"
+            },
+            {
+              "length": 62,
+              "selector": "p",
+              "sha256": "e669c2ab37f53dfcb522641d6901e653a519bcc2f3334a3eb0d0dbf902eb40af"
+            },
+            {
+              "length": 88,
+              "selector": "p",
+              "sha256": "2e0238314ee6496a432cf59eb032c7dc838ccae493e780dc2720b5021893f65b"
+            },
+            {
+              "length": 90,
+              "selector": "p",
+              "sha256": "dda325845a2593c15cfa5ad458fd0d6c5788260fb4e3c015d0c31b082f6ab34c"
+            },
+            {
+              "length": 124,
+              "selector": "p",
+              "sha256": "f30cf88d3746ae259ec5eabf11ef65df73aba2f36947e43e3a694fd9cea075fa"
+            },
+            {
+              "length": 94,
+              "selector": "p.ff-truth-accuracy-text",
+              "sha256": "87c5023b22e0e50d2a3561167d8dbe07c9bc7bf0f818edf4002afff7161ee51b"
+            }
+          ]
+        },
+        "clutter": [],
+        "headline_length": 107,
+        "headline_origin": "article h1",
+        "headline_sha256": "fa807d48f75db9ceeea26d212b7664a46681aa720ae07b0b8647dd5a05869ba9"
+      }
+    },
+    "metadata_presence": {
+      "source": {
+        "author": true,
+        "date_published": true,
+        "lead_image": true
+      },
+      "rendered_html": {
+        "author": false,
+        "date_published": true,
+        "lead_image": true
+      },
+      "matches": {
+        "author": false,
+        "date_published": true,
+        "lead_image": true
+      }
+    }
+  },
+  "correction_2026_09_19": {
+    "protocol": 2,
+    "capture": {
+      "path": "western.utf8.html",
+      "sha256": "0f9b80121de6c86748135899d23d60367fcf8d57eea3ae0dbd3a11679e4c85c2",
+      "bytes": 308732,
+      "url": "https://www.westernjournal.com/handled-dutch-officials-legally-euthanize-toddler-first-ever-killing-new-child-euthanasia-law/"
+    },
+    "bound_probe": {
+      "binary": "../hermes/bin/full-transition-acceptance-bound-probe-v2/migration-probe",
+      "sha256": "95160d3c17744ddc358141f1f68aad3982a57771bfb21355c78746862d8a74c9",
+      "site": "www.westernjournalism.com",
+      "core_build_id": "7173d45309d26856a452dfddbafcfa1fbddc2eec734f9d6f4dfe5734540d5899",
+      "core_source_sha256": "2bd09c3cd7c70eceb5d69ad214dc94d7c5d4b6a3d06ce2f22e62ceab2e3946a9"
+    },
+    "source_metadata": {
+      "headline": {
+        "value": "'Handled Well': Dutch Officials Legally Euthanize Toddler in First-Ever Killing of New Child Euthanasia Law",
+        "role": "article.single-post h1.inner-content"
+      },
+      "author": {
+        "value": "Michael Austin",
+        "present": true,
+        "role": "meta[name=author]"
+      },
+      "date_published": {
+        "value": "2026-09-19T11:00:00+00:00",
+        "role": "meta[property=article:published_time]"
+      },
+      "lead_image_url": {
+        "present": true,
+        "role": "meta[property=og:image]"
+      },
+      "body": {
+        "root": "article.single-post",
+        "source_paragraph_count": 22,
+        "rendered_markdown_matched_segments": 22,
+        "all_formats_verified": true,
+        "artifact": "session files/cohortA-bound-followup western html/markdown/text replay plus independent Goldmark comparison"
+      }
+    },
+    "bound_formats": {
+      "html": {
+        "title": "'Handled Well': Dutch Officials Legally Euthanize Toddler in First-Ever Killing of New Child Euthanasia Law",
+        "author": "Michael Austin",
+        "date_published": "2026-09-19T11:00:00Z",
+        "lead_image_url": "https://www.westernjournal.com/wp-content/uploads/2026/09/Ben-Working-Feature-Image-2026-09-18T003651.375.jpg",
+        "content_sha256": "94d8743b593be36de492a41437dc3dbb5191806546bb76c5fbecafd7c2c7212e",
+        "content_length": 18604,
+        "word_count": 748
+      },
+      "markdown": {
+        "title": "'Handled Well': Dutch Officials Legally Euthanize Toddler in First-Ever Killing of New Child Euthanasia Law",
+        "author": "Michael Austin",
+        "date_published": "2026-09-19T11:00:00Z",
+        "lead_image_url": "https://www.westernjournal.com/wp-content/uploads/2026/09/Ben-Working-Feature-Image-2026-09-18T003651.375.jpg",
+        "content_sha256": "54f7a2821abe0794ad91d1fa15dea1d845c2ea9cb711471d8945e5ff03edc9ba",
+        "content_length": 12124,
+        "word_count": 794
+      },
+      "text": {
+        "title": "'Handled Well': Dutch Officials Legally Euthanize Toddler in First-Ever Killing of New Child Euthanasia Law",
+        "author": "Michael Austin",
+        "date_published": "2026-09-19T11:00:00Z",
+        "lead_image_url": "https://www.westernjournal.com/wp-content/uploads/2026/09/Ben-Working-Feature-Image-2026-09-18T003651.375.jpg",
+        "content_sha256": "390a8fc6f1f3662b38b23c4f575f4e33ad5f8675156ee28227d9710c7f3fd208",
+        "content_length": 4971,
+        "word_count": 766
+      }
+    },
+    "metadata_presence": {
+      "source": {
+        "author": true,
+        "date_published": true,
+        "lead_image_url": true
+      },
+      "rendered": {
+        "author": {
+          "html": true,
+          "markdown": true,
+          "text": true
+        },
+        "date_published": {
+          "html": true,
+          "markdown": true,
+          "text": true
+        },
+        "lead_image_url": {
+          "html": true,
+          "markdown": true,
+          "text": true
+        }
+      },
+      "matches": {
+        "author": true,
+        "date_published": true,
+        "lead_image_url": true
+      }
+    },
+    "body_proof": {
+      "root": "article.single-post",
+      "source_paragraph_count": 22,
+      "rendered_markdown_matched_segments": 22,
+      "all_formats_verified": true,
+      "artifact": "session files/cohortA-bound-followup western html/markdown/text replay plus independent Goldmark comparison"
+    },
+    "no_fallback_proof": {
+      "artifact": {
+        "path": "bin/issue37-blogger-western-acceptance-no-fallback-v2/report.json",
+        "sha256": "dd067dbaf9cd71097e2b539be00f6435cfb55ea4716e4acca30605f3773756a6"
+      },
+      "result": {
+        "current": {
+          "definitions_configured": true,
+          "fallback": false,
+          "formats": {
+            "html": {
+              "author": "Synthetic WesternJournalismExtractor author",
+              "contains": [
+                true,
+                true
+              ],
+              "content_empty": false,
+              "date_published": "2024-03-04",
+              "excludes": [
+                true,
+                true,
+                true
+              ],
+              "lead_image_url": "https://www.westernjournal.com/assets/current-host.jpg",
+              "title": "Synthetic WesternJournalismExtractor current-host headline"
+            },
+            "markdown": {
+              "author": "Synthetic WesternJournalismExtractor author",
+              "contains": [
+                true,
+                true
+              ],
+              "content_empty": false,
+              "date_published": "2024-03-04",
+              "excludes": [
+                true,
+                true,
+                true
+              ],
+              "lead_image_url": "https://www.westernjournal.com/assets/current-host.jpg",
+              "title": "Synthetic WesternJournalismExtractor current-host headline"
+            },
+            "text": {
+              "author": "Synthetic WesternJournalismExtractor author",
+              "contains": [
+                true,
+                true
+              ],
+              "content_empty": false,
+              "date_published": "2024-03-04",
+              "excludes": [
+                true,
+                true,
+                true
+              ],
+              "lead_image_url": "https://www.westernjournal.com/assets/current-host.jpg",
+              "title": "Synthetic WesternJournalismExtractor current-host headline"
+            }
+          }
+        },
+        "legacy": {
+          "definitions_configured": true,
+          "fallback": false,
+          "formats": {
+            "html": {
+              "author": "Synthetic WesternJournalismExtractor author",
+              "contains": [
+                false,
+                false
+              ],
+              "content_empty": true,
+              "date_published": "",
+              "excludes": [
+                true,
+                true,
+                true
+              ],
+              "lead_image_url": "https://www.westernjournal.com/assets/current-host.jpg",
+              "title": ""
+            },
+            "markdown": {
+              "author": "Synthetic WesternJournalismExtractor author",
+              "contains": [
+                false,
+                false
+              ],
+              "content_empty": true,
+              "date_published": "",
+              "excludes": [
+                true,
+                true,
+                true
+              ],
+              "lead_image_url": "https://www.westernjournal.com/assets/current-host.jpg",
+              "title": ""
+            },
+            "text": {
+              "author": "Synthetic WesternJournalismExtractor author",
+              "contains": [
+                false,
+                false
+              ],
+              "content_empty": true,
+              "date_published": "",
+              "excludes": [
+                true,
+                true,
+                true
+              ],
+              "lead_image_url": "https://www.westernjournal.com/assets/current-host.jpg",
+              "title": ""
+            }
+          }
+        }
+      },
+      "generic_fallback": false,
+      "acceptance_build_id": "7173d45309d26856a452dfddbafcfa1fbddc2eec734f9d6f4dfe5734540d5899",
+      "acceptance_source_sha256": "2bd09c3cd7c70eceb5d69ad214dc94d7c5d4b6a3d06ce2f22e62ceab2e3946a9"
+    },
+    "historical_probes": "The prior structured41 metadata-presence observation is retained under historical_correction_2026_09_19 and is superseded by this bound identity/source-role replay.",
+    "disposition": "Current alias/body/title/date metadata selectors and all source-backed metadata/body/noise checks pass in all formats.",
+    "capabilities_required": [
+      "metadata.attribute",
+      "metadata.text",
+      "content.groups",
+      "hosts.exact-www",
+      "hosts.wildcard"
+    ],
+    "capability_change_required": false,
+    "historical_bound_probes": [
+      {
+        "probe": {
+          "binary": "../hermes/bin/full-transition-acceptance-bound-probe-v1/migration-probe",
+          "sha256": "8ee29a6b877eed208cdb608d041bdc40bdbacba0f57455d4083bb38514aab1e2",
+          "site": "www.westernjournalism.com",
+          "core_build_id": "fc9a29d2f3dbc140ddc8a72d2fd87e4828362cd25f03a3b9c2a97da8a231588d",
+          "core_source_sha256": "b27deacf1455712b793b7d37a11f909779c60f88ee8a43703df44f04b1ea648d"
+        },
+        "formats": {
+          "html": {
+            "title": "'Handled Well': Dutch Officials Legally Euthanize Toddler in First-Ever Killing of New Child Euthanasia Law",
+            "author": "Michael Austin",
+            "date_published": "2026-09-19T11:00:00Z",
+            "lead_image_url": "https://www.westernjournal.com/wp-content/uploads/2026/09/Ben-Working-Feature-Image-2026-09-18T003651.375.jpg",
+            "content_sha256": "94d8743b593be36de492a41437dc3dbb5191806546bb76c5fbecafd7c2c7212e",
+            "content_length": 18604,
+            "word_count": 748
+          },
+          "markdown": {
+            "title": "'Handled Well': Dutch Officials Legally Euthanize Toddler in First-Ever Killing of New Child Euthanasia Law",
+            "author": "Michael Austin",
+            "date_published": "2026-09-19T11:00:00Z",
+            "lead_image_url": "https://www.westernjournal.com/wp-content/uploads/2026/09/Ben-Working-Feature-Image-2026-09-18T003651.375.jpg",
+            "content_sha256": "54f7a2821abe0794ad91d1fa15dea1d845c2ea9cb711471d8945e5ff03edc9ba",
+            "content_length": 12124,
+            "word_count": 794
+          },
+          "text": {
+            "title": "'Handled Well': Dutch Officials Legally Euthanize Toddler in First-Ever Killing of New Child Euthanasia Law",
+            "author": "Michael Austin",
+            "date_published": "2026-09-19T11:00:00Z",
+            "lead_image_url": "https://www.westernjournal.com/wp-content/uploads/2026/09/Ben-Working-Feature-Image-2026-09-18T003651.375.jpg",
+            "content_sha256": "7c734d22b85f7f5c92df934ed044b186c28b0a597103ff98c3c5db46bc8f7ec5",
+            "content_length": 4953,
+            "word_count": 748
+          }
+        },
+        "no_fallback_proof": {
+          "artifact": {
+            "path": "bin/issue37-blogger-western-acceptance-no-fallback-v1/report.json",
+            "sha256": "e91fb5bc3fc739f3770b9cf2cca346d2ffe51d6a84eb88d29fd46a72392f8fe5"
+          },
+          "result": {
+            "current": {
+              "definitions_configured": true,
+              "fallback": false,
+              "formats": {
+                "html": {
+                  "author": "Synthetic WesternJournalismExtractor author",
+                  "contains": [
+                    true,
+                    true
+                  ],
+                  "content_empty": false,
+                  "date_published": "2024-03-04",
+                  "excludes": [
+                    true,
+                    true,
+                    true
+                  ],
+                  "lead_image_url": "https://www.westernjournal.com/assets/current-host.jpg",
+                  "title": "Synthetic WesternJournalismExtractor current-host headline"
+                },
+                "markdown": {
+                  "author": "Synthetic WesternJournalismExtractor author",
+                  "contains": [
+                    true,
+                    true
+                  ],
+                  "content_empty": false,
+                  "date_published": "2024-03-04",
+                  "excludes": [
+                    true,
+                    true,
+                    true
+                  ],
+                  "lead_image_url": "https://www.westernjournal.com/assets/current-host.jpg",
+                  "title": "Synthetic WesternJournalismExtractor current-host headline"
+                },
+                "text": {
+                  "author": "Synthetic WesternJournalismExtractor author",
+                  "contains": [
+                    true,
+                    true
+                  ],
+                  "content_empty": false,
+                  "date_published": "2024-03-04",
+                  "excludes": [
+                    true,
+                    true,
+                    true
+                  ],
+                  "lead_image_url": "https://www.westernjournal.com/assets/current-host.jpg",
+                  "title": "Synthetic WesternJournalismExtractor current-host headline"
+                }
+              }
+            },
+            "legacy": {
+              "definitions_configured": true,
+              "fallback": false,
+              "formats": {
+                "html": {
+                  "author": "Synthetic WesternJournalismExtractor author",
+                  "contains": [
+                    false,
+                    false
+                  ],
+                  "content_empty": true,
+                  "date_published": "",
+                  "excludes": [
+                    true,
+                    true,
+                    true
+                  ],
+                  "lead_image_url": "https://www.westernjournal.com/assets/current-host.jpg",
+                  "title": ""
+                },
+                "markdown": {
+                  "author": "Synthetic WesternJournalismExtractor author",
+                  "contains": [
+                    false,
+                    false
+                  ],
+                  "content_empty": true,
+                  "date_published": "",
+                  "excludes": [
+                    true,
+                    true,
+                    true
+                  ],
+                  "lead_image_url": "https://www.westernjournal.com/assets/current-host.jpg",
+                  "title": ""
+                },
+                "text": {
+                  "author": "Synthetic WesternJournalismExtractor author",
+                  "contains": [
+                    false,
+                    false
+                  ],
+                  "content_empty": true,
+                  "date_published": "",
+                  "excludes": [
+                    true,
+                    true,
+                    true
+                  ],
+                  "lead_image_url": "https://www.westernjournal.com/assets/current-host.jpg",
+                  "title": ""
+                }
+              }
+            }
+          },
+          "generic_fallback": false,
+          "acceptance_build_id": "fc9a29d2f3dbc140ddc8a72d2fd87e4828362cd25f03a3b9c2a97da8a231588d",
+          "acceptance_source_sha256": "b27deacf1455712b793b7d37a11f909779c60f88ee8a43703df44f04b1ea648d"
+        }
+      }
+    ],
+    "evidence_status": "historical; superseded by final_acceptance"
+  },
+  "historical_conformance": {
+    "before_final_cohort_reconciliation": {
+      "tested_engine": {
+        "contract": "hermes-local-definitions-v1",
+        "build_id": "f727851a7ca4123d73ce939f2830f2d9b35f8a8cc2293a94b6547b4b8d4f03b2",
+        "executable_sha256": "9245d570c9396867228f4e68e5f54c6e3e58610f947fa2027b683c40ada6d91c",
+        "receipt": "bin/issue33-current-candidate-final/engine.json"
+      },
+      "bundle": {
+        "version": "cohort37-pilot",
+        "scope": "pilot",
+        "spec": "evidence/cohorts/37-spec.json",
+        "manifest_sha256": "824558ce15a0c653f5545215ef2a61233596913a8990698e12237ce0e9fb69b7",
+        "archive_sha256": "732bc4f2d8018b11d01916897c87eef29fdb3e0ac567c8d0993688a6a675f933",
+        "case_format_runs": 141,
+        "http_operations": 0,
+        "offline_lookups": 282
+      }
+    }
+  },
+  "final_acceptance": {
+    "capture": {
+      "captured_at": "2026-09-19T14:50:04.357165+00:00",
+      "content_type": "text/html; charset=UTF-8",
+      "encoding": {
+        "declared": "UTF-8",
+        "declared_by": "http-content-type",
+        "decoded_utf8_sha256": "0f9b80121de6c86748135899d23d60367fcf8d57eea3ae0dbd3a11679e4c85c2",
+        "strict_decode": true
+      },
+      "final_url": "https://www.westernjournal.com/handled-dutch-officials-legally-euthanize-toddler-first-ever-killing-new-child-euthanasia-law/",
+      "http_status": 200,
+      "raw_bytes": 308732,
+      "raw_sha256": "0f9b80121de6c86748135899d23d60367fcf8d57eea3ae0dbd3a11679e4c85c2",
+      "retained_outside_repository": true
+    },
+    "definition": "definitions/www.westernjournalism.com.yaml",
+    "definition_sha256": "b0ee0d43c703ae071d14331dcb3cd4afbf4db12a71aac808e187f50180660901",
+    "source": {
+      "root": "article.single-post",
+      "exclusions_by_role": [
+        "site newsletter controls outside the article prose"
+      ],
+      "title": {
+        "length": 107,
+        "sha256": "fa807d48f75db9ceeea26d212b7664a46681aa720ae07b0b8647dd5a05869ba9"
+      },
+      "author": {
+        "length": 14,
+        "sha256": "cecd3f64af3f1f62b0e68ad669495c25345e862d06a61662d3e762ad1562a3c2"
+      },
+      "date_published": "2026-09-19T11:00:00+00:00",
+      "lead_image_url": "https://www.westernjournal.com/wp-content/uploads/2026/09/Ben-Working-Feature-Image-2026-09-18T003651.375.jpg",
+      "segments": [
+        {
+          "length": 149,
+          "sha256": "bc183a96de9aa61367685351c104720bc4abad1f8522205eaeef0a2a33ea5b08"
+        },
+        {
+          "length": 193,
+          "sha256": "fb41d783b9820d55a34a064c0ba5019b672adb6b9a5c678d6fbb6a986cfced2b"
+        },
+        {
+          "length": 98,
+          "sha256": "f1cd53c14e6ee6c442faf402ac9d404a344273b4ab3fdd340979f870e20672ec"
+        },
+        {
+          "length": 91,
+          "sha256": "bb0912022259b7954b46446f9844569c740a3b84ac2e2ca5167b080faffec12d"
+        },
+        {
+          "length": 138,
+          "sha256": "f57b1352f19919a40e3fc9c9a87b7d846522269df8a7ac827018c073ad109cf4"
+        },
+        {
+          "length": 106,
+          "sha256": "37bb2db6c4f6897741e03f712e9584040cde905e7f4539dbd80d83cac6d47338"
+        },
+        {
+          "length": 47,
+          "sha256": "bfb83cf268383c3fd57396aade42f1b4fa3de21d261da1be1846e4608263ef0d"
+        },
+        {
+          "length": 91,
+          "sha256": "a46149b26c7a11963f2f75bc509a3465ed595c98d4c04c8d73bac910b7533da6"
+        },
+        {
+          "length": 171,
+          "sha256": "b6851447c6bebde2cfeb6bc0cc1362b1848d515f5559323a27820dee380d6744"
+        },
+        {
+          "length": 237,
+          "sha256": "26e7c2409c52ffba3f9b45e5af006ee778b617bbf743866559b53487892334c6"
+        },
+        {
+          "length": 160,
+          "sha256": "ee39ab2e7b3285174ccec50b31f057d177ba84c6a38b7cbf39f81f00d32baf3c"
+        },
+        {
+          "length": 187,
+          "sha256": "dab3d0167ca5a7055fcda3fcc436d93f767692586da5ae05b4dacd14b08d81ce"
+        },
+        {
+          "length": 126,
+          "sha256": "9a06b097102cb3980816bd26ccc65cb6c9bb60c46ba0b3b39e1b511af626ca77"
+        },
+        {
+          "length": 192,
+          "sha256": "7c511a33999de0f0c82c064d3ba38f45475752ebd0c94f99c74c5977e01f2fe2"
+        },
+        {
+          "length": 152,
+          "sha256": "14a3fd38f929e26ae4c4ff375a303c799cd2a0a958d7185d618c114fda7e9af1"
+        },
+        {
+          "length": 400,
+          "sha256": "23103dfecb277c4d0037f3595eb156e5c1f32bc0b2fe47e7515956b9ff2f8164"
+        },
+        {
+          "length": 184,
+          "sha256": "3cb6a00959e9a6b2baf5fbd0029f42fe11b51d7b78df136e2a5195a8c4d9107c"
+        },
+        {
+          "length": 62,
+          "sha256": "e669c2ab37f53dfcb522641d6901e653a519bcc2f3334a3eb0d0dbf902eb40af"
+        },
+        {
+          "length": 88,
+          "sha256": "2e0238314ee6496a432cf59eb032c7dc838ccae493e780dc2720b5021893f65b"
+        },
+        {
+          "length": 90,
+          "sha256": "dda325845a2593c15cfa5ad458fd0d6c5788260fb4e3c015d0c31b082f6ab34c"
+        },
+        {
+          "length": 124,
+          "sha256": "f30cf88d3746ae259ec5eabf11ef65df73aba2f36947e43e3a694fd9cea075fa"
+        },
+        {
+          "length": 94,
+          "sha256": "87c5023b22e0e50d2a3561167d8dbe07c9bc7bf0f818edf4002afff7161ee51b"
+        }
+      ],
+      "lead_image_source": "https://www.westernjournal.com/wp-content/uploads/2026/09/Ben-Working-Feature-Image-2026-09-18T003651.375.jpg",
+      "clutter_markers": []
+    },
+    "formats": {
+      "html": {
+        "checks": {
+          "definition_bound": true,
+          "title": true,
+          "author": true,
+          "date_published": true,
+          "lead_image_url": true,
+          "body_segments": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "clutter_absent": [],
+          "cover": true
+        },
+        "content_sha256": "94d8743b593be36de492a41437dc3dbb5191806546bb76c5fbecafd7c2c7212e",
+        "visible_text": {
+          "length": 4969,
+          "sha256": "871b0f7065bb1f7ecd3a3a2cfe5c42a7c3730e05b4d5f83b232197064d269083"
+        },
+        "matched_segments": 22,
+        "segment_count": 22
+      },
+      "markdown": {
+        "checks": {
+          "definition_bound": true,
+          "title": true,
+          "author": true,
+          "date_published": true,
+          "lead_image_url": true,
+          "body_segments": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "clutter_absent": [],
+          "cover": true
+        },
+        "content_sha256": "54f7a2821abe0794ad91d1fa15dea1d845c2ea9cb711471d8945e5ff03edc9ba",
+        "visible_text": {
+          "length": 4969,
+          "sha256": "871b0f7065bb1f7ecd3a3a2cfe5c42a7c3730e05b4d5f83b232197064d269083"
+        },
+        "matched_segments": 22,
+        "segment_count": 22
+      },
+      "text": {
+        "checks": {
+          "definition_bound": true,
+          "title": true,
+          "author": true,
+          "date_published": true,
+          "lead_image_url": true,
+          "body_segments": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "clutter_absent": [],
+          "cover": true
+        },
+        "content_sha256": "390a8fc6f1f3662b38b23c4f575f4e33ad5f8675156ee28227d9710c7f3fd208",
+        "visible_text": {
+          "length": 4969,
+          "sha256": "871b0f7065bb1f7ecd3a3a2cfe5c42a7c3730e05b4d5f83b232197064d269083"
+        },
+        "matched_segments": 22,
+        "segment_count": 22
+      }
+    },
+    "status": "repaired",
+    "artifact": "../hermes/bin/cohort37-parent-blogger-western-v3/proof.json",
+    "artifact_sha256": "88adf6160d13781c011ee46c76abffae1e63d0c0776dc4db2aa33d93a79cb204",
+    "probe_sha256": "1c14ff0821e9feebfffb1d80d8dd4bb8f51235a72994af7a752410e2eeb19279",
+    "normalizer_sha256": "9ae1c43595f9593fd8f547173cdc062d15b01d2c8bb268e42d8dbf6b3e146287",
+    "markdown_renderer_sha256": "280987c220bc8a3cbe788a1c634d2d31926ad78114e27d506d8429375b11c7e0",
+    "all_checks_passed": true,
+    "paired_no_fallback": {
+      "artifact": "../hermes/bin/parent-blogger-western-paired-v3/proof.json",
+      "sha256": "c327ec4dbfc268371c942122d476b4ef2b9d97c74c557bd50a527e6732ed0e84",
+      "result": {
+        "definitions_configured": true,
+        "fallback": false,
+        "content_type": "html",
+        "legacy": {
+          "content_empty": true,
+          "content_length": 0,
+          "extractor_used": "custom:www.westernjournalism.com",
+          "contains": [
+            false,
+            false
+          ],
+          "excludes": [
+            true,
+            true,
+            true
+          ]
+        },
+        "current": {
+          "content_empty": false,
+          "content_length": 140,
+          "extractor_used": "custom:www.westernjournalism.com",
+          "contains": [
+            true,
+            true
+          ],
+          "excludes": [
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "current_sha256": "b0ee0d43c703ae071d14331dcb3cd4afbf4db12a71aac808e187f50180660901",
+      "legacy_sha256": "77d36f93e19cc8e8d9a5aad92ef59a10d1ab91564e95b8eaabcecfaceb00638a",
+      "fixture": "fixtures/WesternJournalismExtractor/current-host-metadata.html",
+      "fixture_sha256": "d92e83c422f3238393638f6b2359e9ebde1d676b121a9cbaa7436382170f338e"
+    },
+    "conformance": {
+      "artifact": "../hermes/bin/cohort37-acceptance-v3/conformance-report.json",
+      "sha256": "d92c294f598c865bef843ee0de08118074242bef34fb96298f2210f2932a3d5d",
+      "manifest_sha256": "a297cfdfe5c361a478fddd0e30887cce8dfaa4765fc56e5e0c8c52ede1d50ac7",
+      "archive_sha256": "0ac90a5c384d88216890022edbc344819ce57083b634908014f4f0240398cee0",
+      "engine_build_id": "64e66221884dbcff2b8ec9cd2e66ed8d8f6693f0a99d8ba63575d487ba6324ce",
+      "site_case_format_runs": 12,
+      "passed": true
+    }
+  }
+}

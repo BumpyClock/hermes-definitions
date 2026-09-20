@@ -1,0 +1,595 @@
+{
+  "protocol": 1,
+  "id": "LadBibleExtractor",
+  "cohort": "selector-string-1",
+  "definition": "definitions/www.ladbible.com.yaml",
+  "source_pin": {
+    "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+    "inventory": "inventory/sites/LadBibleExtractor.json",
+    "extractor": "internal/extractors/custom/www_ladbible_com.go"
+  },
+  "case_paths": [
+    "fixtures/LadBibleExtractor/cases.json",
+    "fixtures/LadBibleExtractor/LadBibleExtractor-missing-optional.html",
+    "fixtures/LadBibleExtractor/LadBibleExtractor-synthetic-article.html"
+  ],
+  "attempts": [
+    {
+      "kind": "homepage",
+      "url": "https://www.ladbible.com/",
+      "attempted_at": "2026-09-19T13:06:46.613810+00:00",
+      "status": 200,
+      "final_url": "https://www.ladbible.com/",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 613376,
+      "original_html_sha256": "8cdbf73c327f08a79f2765942c3813419e4c9134d78fa82215cde2e8bcf83f3a",
+      "error": null
+    },
+    {
+      "kind": "article-specific",
+      "url": "https://www.ladbible.com/news/world-news/world-war-three-fears-switzerland-issues-warning-781262-20260919",
+      "attempted_at": "2026-09-19T13:09:35.570347+00:00",
+      "status": 200,
+      "final_url": "https://www.ladbible.com/news/world-news/world-war-three-fears-switzerland-issues-warning-781262-20260919",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 443249,
+      "original_html_sha256": "8b6604d6ddec6f7793d6c7c9890eb4897a95b69f4869023ad692f980944479be",
+      "error": null
+    }
+  ],
+  "status": "current-layout-unverified",
+  "status_reason": "The successful response is a rendering/access shell: its only semantic article paragraphs are summary, author, topic, or Piano-loading UI rather than an independently observable article body.",
+  "observations": {
+    "homepage_candidate_links": [
+      "https://www.ladbible.com/news/world-news/world-war-three-fears-switzerland-issues-warning-781262-20260919",
+      "https://www.ladbible.com/news/us-news/sinkhole-us-news-woman-fell-898830-20260919",
+      "https://www.ladbible.com/news/us-news/lizzie-borden-millionaire-net-worth-will-testament-132399-20260916",
+      "https://www.ladbible.com/news/uk-news/woman-gives-birth-kfc-car-park-baby-nickname-150367-20260919",
+      "https://www.ladbible.com/news/uk-news/uk-news-manchester-girl-missing-mum-074917-20260919"
+    ],
+    "titles": [
+      "WW3 fears increase after Switzerland issues chilling warning about 'deteriorating situation'",
+      "WW3 fears increase after Switzerland issues chilling warning about 'deteriorating situation'",
+      "Latest",
+      "Woman who fell into sinkhole in her back garden feared she'd be 'buried alive'",
+      "Scientists left baffled after new \u2018footprints\u2019 discovered on Mars"
+    ],
+    "substantive_paragraph_hashes": [
+      {
+        "sha256": "4c9c3dcdcca3c6bf71db960780cc87ae38214e0fae959d3cf18de14a564a628a",
+        "length": 47
+      },
+      {
+        "sha256": "5392c936efea3e4ff91a946d360c061e32d269992057cc06790cb07ad64f0365",
+        "length": 111
+      },
+      {
+        "sha256": "dda7bd396483f939e3a691fa199dca7dd80b812caa104a46677cfea81ddce3db",
+        "length": 167
+      }
+    ],
+    "media_element_count": 14,
+    "noise_observations": [
+      "Publisher HTML was reviewed in session-state only; no raw publisher body is committed."
+    ]
+  },
+  "intentional_output_changes": {
+    "metadata": "Ordered typed title/author/date/image selectors preserve frozen alternatives; Dek/Excerpt are omitted because the legacy custom path does not publish them.",
+    "content": "Ordered groups, removals, default-cleaner state, and simple renames are represented in schema 1.",
+    "fresh_repairs": []
+  },
+  "dead_settings": {
+    "omitted": [
+      "allowMultiple",
+      "format",
+      "timezone",
+      "Extend",
+      "NextPageURL"
+    ],
+    "evidence": "inventory/settings-audit.md",
+    "consumer_evidence": {
+      "allowMultiple": "Frozen customFieldValue always selects First and firstCustomField returns the first nonempty selector; no active definition relies on multivalue output.",
+      "format_timezone": "Frozen extract_all_fields never reads FieldExtractor.Format or Timezone; parseDate uses fixed layouts, and the baseline differential probe found unchanged results when these settings vary.",
+      "Extend": "Frozen custom extraction constructs fixed public results and the public Result has no extension map; Extend is not consumed.",
+      "NextPageURL": "Frozen extraction does not set pagination and public Result does not expose it; no active pagination consumer exists."
+    }
+  },
+  "tested_engine": {
+    "contract": "hermes-local-definitions-v1",
+    "build_id": "64e66221884dbcff2b8ec9cd2e66ed8d8f6693f0a99d8ba63575d487ba6324ce",
+    "executable_sha256": "e09da3a4bd8e891409fe4602f51e0be532aaeab9f4d82bae4f765cc7b5f86172",
+    "receipt": "../hermes/bin/full-transition-acceptance-candidate-v3/engine.json",
+    "scope": "current canonical fixture conformance; individual public-capture proofs retain their own pinned probe identities"
+  },
+  "bundle": {
+    "version": "cohort37-acceptance-v3",
+    "scope": "pilot",
+    "spec": "evidence/cohorts/37-spec.json",
+    "manifest_sha256": "a297cfdfe5c361a478fddd0e30887cce8dfaa4765fc56e5e0c8c52ede1d50ac7",
+    "archive_sha256": "0ac90a5c384d88216890022edbc344819ce57083b634908014f4f0240398cee0",
+    "case_format_runs": 183,
+    "http_operations": 0,
+    "offline_lookups": 366,
+    "report": "../hermes/bin/cohort37-acceptance-v3/conformance-report.json",
+    "report_sha256": "d92c294f598c865bef843ee0de08118074242bef34fb96298f2210f2932a3d5d"
+  },
+  "source_inventory": "inventory/sites/LadBibleExtractor.json",
+  "parser_probe": {
+    "entrypoint": "hermes.New(WithDefinitions).ParseHTML",
+    "url": "https://www.ladbible.com/news/world-news/world-war-three-fears-switzerland-issues-warning-781262-20260919",
+    "title": "WW3 fears increase after Switzerland issues chilling warning about 'deteriorating situation'",
+    "author_present": false,
+    "date_published": "",
+    "lead_image_present": true,
+    "content_nonempty": true,
+    "content_length": 5528,
+    "content_sha256": "178220f230b895c3fb1421354c95832209ee50d362c3c9956aef5e244d5bff85",
+    "errors": ""
+  },
+  "independent_source_parser": {
+    "source_capture": {
+      "url": "https://www.ladbible.com/news/world-news/world-war-three-fears-switzerland-issues-warning-781262-20260919",
+      "raw_file": "LadBibleExtractor-article.html",
+      "bytes": 443249,
+      "sha256": "8b6604d6ddec6f7793d6c7c9890eb4897a95b69f4869023ad692f980944479be",
+      "retained_outside_repository": true,
+      "encoding": {
+        "original_raw_sha256": "8b6604d6ddec6f7793d6c7c9890eb4897a95b69f4869023ad692f980944479be",
+        "declared_content_type": "text/html; charset=utf-8",
+        "decoded_input_encoding": "UTF-8",
+        "decoded_input_sha256": "8b6604d6ddec6f7793d6c7c9890eb4897a95b69f4869023ad692f980944479be",
+        "transcoded": false,
+        "decoding_errors": false
+      }
+    },
+    "source_expected": {
+      "title_present": true,
+      "title_sha256": "b0eb81f75826f757955fbf972551f56b165be01881c6bc236c9b29cd7305c736",
+      "author_present": false,
+      "date_present": true,
+      "lead_image_present": true,
+      "paragraphs": {
+        "count": 24,
+        "first": {
+          "present": true,
+          "length": 47,
+          "sha256": "4c9c3dcdcca3c6bf71db960780cc87ae38214e0fae959d3cf18de14a564a628a"
+        },
+        "middle": {
+          "present": true,
+          "length": 173,
+          "sha256": "ab2cfeb955c31a869c7aa4a99670df09605c2e65ba4fe9a8cf211764c1ebeb41"
+        },
+        "last": {
+          "present": true,
+          "length": 112,
+          "sha256": "4f802ec07af99a1e2cb7d0a316eb8e82bbbb7407b621ef13c611909ebab5c004"
+        }
+      }
+    },
+    "parser_observed": {
+      "title_present": true,
+      "title_sha256": "b0eb81f75826f757955fbf972551f56b165be01881c6bc236c9b29cd7305c736",
+      "author_present": false,
+      "date_present": false,
+      "lead_image_present": true,
+      "content_nonempty": true
+    },
+    "source_vs_parser": {
+      "headline_match": true,
+      "metadata_presence_match": {
+        "author": true,
+        "date": false,
+        "lead_image": true
+      },
+      "paragraph_boundaries": {
+        "source": {
+          "count": 24,
+          "first": {
+            "present": true,
+            "length": 47,
+            "sha256": "4c9c3dcdcca3c6bf71db960780cc87ae38214e0fae959d3cf18de14a564a628a"
+          },
+          "middle": {
+            "present": true,
+            "length": 173,
+            "sha256": "ab2cfeb955c31a869c7aa4a99670df09605c2e65ba4fe9a8cf211764c1ebeb41"
+          },
+          "last": {
+            "present": true,
+            "length": 112,
+            "sha256": "4f802ec07af99a1e2cb7d0a316eb8e82bbbb7407b621ef13c611909ebab5c004"
+          }
+        },
+        "parser": {
+          "count": 18,
+          "first": {
+            "present": true,
+            "length": 111,
+            "sha256": "5392c936efea3e4ff91a946d360c061e32d269992057cc06790cb07ad64f0365"
+          },
+          "middle": {
+            "present": true,
+            "length": 111,
+            "sha256": "54844e40d92bfa0eaa9e6d2a3f1376d0b0aa95a466158ff661dc9d9b98ddc52e"
+          },
+          "last": {
+            "present": true,
+            "length": 119,
+            "sha256": "beaf135188658fed3e37f6c294854e7e6363ca02a2dfce74e767e3b80a5e8cfe"
+          }
+        },
+        "comparison": {
+          "first": {
+            "source_present": true,
+            "parser_present": true,
+            "hash_match": false,
+            "source_length": 47,
+            "parser_length": 111
+          },
+          "middle": {
+            "source_present": true,
+            "parser_present": true,
+            "hash_match": false,
+            "source_length": 173,
+            "parser_length": 111
+          },
+          "last": {
+            "source_present": true,
+            "parser_present": true,
+            "hash_match": false,
+            "source_length": 112,
+            "parser_length": 119
+          }
+        }
+      }
+    },
+    "actual_clutter_absence": [
+      {
+        "selector": "time",
+        "source_marker_present": true,
+        "parser_marker_present": false,
+        "absent_after_parse": true
+      },
+      {
+        "selector": "source",
+        "source_marker_present": true,
+        "parser_marker_present": false,
+        "absent_after_parse": true
+      },
+      {
+        "selector": "a[href^=\"https://www.ladbible.com/\"]",
+        "source_marker_present": true,
+        "parser_marker_present": true,
+        "absent_after_parse": false
+      }
+    ]
+  },
+  "stable_rich35_probe": {
+    "binary_sha256": "09386c379f2dac6d3d68f3827a22f2da330077fdd576859831274ae4901fc717",
+    "binary": "bin/full-transition-rich35-probe/migration-probe",
+    "url": "https://www.ladbible.com/news/world-news/world-war-three-fears-switzerland-issues-warning-781262-20260919",
+    "formats": {
+      "html": {
+        "title_present": true,
+        "title_sha256": "b0eb81f75826f757955fbf972551f56b165be01881c6bc236c9b29cd7305c736",
+        "author_present": false,
+        "date_present": false,
+        "lead_image_present": true,
+        "content_nonempty": true,
+        "content_length": 5526,
+        "content_sha256": "bb1f33a3687927cb84f9b9c34c98b1269ef775b4625621bd11303cff1d3e548d",
+        "word_count": 431,
+        "paragraph_boundaries": {
+          "count": 18,
+          "first": {
+            "present": true,
+            "length": 111,
+            "sha256": "5392c936efea3e4ff91a946d360c061e32d269992057cc06790cb07ad64f0365"
+          },
+          "middle": {
+            "present": true,
+            "length": 111,
+            "sha256": "54844e40d92bfa0eaa9e6d2a3f1376d0b0aa95a466158ff661dc9d9b98ddc52e"
+          },
+          "last": {
+            "present": true,
+            "length": 119,
+            "sha256": "beaf135188658fed3e37f6c294854e7e6363ca02a2dfce74e767e3b80a5e8cfe"
+          }
+        }
+      },
+      "markdown": {
+        "title_present": true,
+        "title_sha256": "b0eb81f75826f757955fbf972551f56b165be01881c6bc236c9b29cd7305c736",
+        "author_present": false,
+        "date_present": false,
+        "lead_image_present": true,
+        "content_nonempty": true,
+        "content_length": 4175,
+        "content_sha256": "8175195c2df1d30e8ad9d693ac12fb925308352d3deee21748c4d90df50157ed",
+        "word_count": 463
+      },
+      "text": {
+        "title_present": true,
+        "title_sha256": "b0eb81f75826f757955fbf972551f56b165be01881c6bc236c9b29cd7305c736",
+        "author_present": false,
+        "date_present": false,
+        "lead_image_present": true,
+        "content_nonempty": true,
+        "content_length": 2918,
+        "content_sha256": "a972a855cf0f75043234297b84cbc5cbf48db737a6126fe5872b3fe48c7a1499",
+        "word_count": 431
+      }
+    },
+    "source_vs_stable_probe": {
+      "paragraph_boundaries": {
+        "source": {
+          "count": 24,
+          "first": {
+            "present": true,
+            "length": 47,
+            "sha256": "4c9c3dcdcca3c6bf71db960780cc87ae38214e0fae959d3cf18de14a564a628a"
+          },
+          "middle": {
+            "present": true,
+            "length": 173,
+            "sha256": "ab2cfeb955c31a869c7aa4a99670df09605c2e65ba4fe9a8cf211764c1ebeb41"
+          },
+          "last": {
+            "present": true,
+            "length": 112,
+            "sha256": "4f802ec07af99a1e2cb7d0a316eb8e82bbbb7407b621ef13c611909ebab5c004"
+          }
+        },
+        "probe_html": {
+          "count": 18,
+          "first": {
+            "present": true,
+            "length": 111,
+            "sha256": "5392c936efea3e4ff91a946d360c061e32d269992057cc06790cb07ad64f0365"
+          },
+          "middle": {
+            "present": true,
+            "length": 111,
+            "sha256": "54844e40d92bfa0eaa9e6d2a3f1376d0b0aa95a466158ff661dc9d9b98ddc52e"
+          },
+          "last": {
+            "present": true,
+            "length": 119,
+            "sha256": "beaf135188658fed3e37f6c294854e7e6363ca02a2dfce74e767e3b80a5e8cfe"
+          }
+        },
+        "comparison": {
+          "first": {
+            "source_present": true,
+            "probe_present": true,
+            "hash_match": false,
+            "source_length": 47,
+            "probe_length": 111
+          },
+          "middle": {
+            "source_present": true,
+            "probe_present": true,
+            "hash_match": false,
+            "source_length": 173,
+            "probe_length": 111
+          },
+          "last": {
+            "source_present": true,
+            "probe_present": true,
+            "hash_match": false,
+            "source_length": 112,
+            "probe_length": 119
+          }
+        }
+      },
+      "metadata_presence_match": {
+        "author_present": true,
+        "date_present": false,
+        "lead_image_present": true
+      },
+      "headline_exact_hash_match": true
+    },
+    "input_encoding": {
+      "original_raw_sha256": "8b6604d6ddec6f7793d6c7c9890eb4897a95b69f4869023ad692f980944479be",
+      "declared_content_type": "text/html; charset=utf-8",
+      "decoded_input_encoding": "UTF-8",
+      "decoded_input_sha256": "8b6604d6ddec6f7793d6c7c9890eb4897a95b69f4869023ad692f980944479be",
+      "transcoded": false,
+      "decoding_errors": false
+    }
+  },
+  "superseded_2026_09_19": {
+    "reason": "The earlier positional paragraph/hash claim is not acceptance evidence after the corrected independent-oracle review.",
+    "correction": "correction_2026_09_19"
+  },
+  "correction_2026_09_19": {
+    "protocol": 1,
+    "capture_artifact": {
+      "path": "../hermes/bin/issue37-cohortA-correction/capture-report-v2.json",
+      "sha256": "e6d9d23d68ea6d1e24c4cc48078cd7c3c33ee7f5fa5b6965652bb7d0baca5d10"
+    },
+    "probe": {
+      "binary": "../hermes/bin/full-transition-structured41-probe/migration-probe",
+      "sha256": "e64c98838ebfde3e9be59de048eec7e41f19e46406b3e097d3ded964ebb179ac"
+    },
+    "independent_oracle": {
+      "capture": {
+        "captured_at": "2026-09-19T13:43:23.857892+00:00",
+        "content_type": "text/html; charset=utf-8",
+        "encoding": {
+          "declared": "utf-8",
+          "declared_by": "http-content-type",
+          "decoded_utf8_sha256": "6ca9854ad28183830e1f26935a721c211a860c383b757bfd758d37b47b67b61f",
+          "strict_decode": true
+        },
+        "final_url": "https://www.ladbible.com/news/world-news/world-war-three-fears-switzerland-issues-warning-781262-20260919",
+        "http_status": 200,
+        "raw_bytes": 443148,
+        "raw_sha256": "6ca9854ad28183830e1f26935a721c211a860c383b757bfd758d37b47b67b61f"
+      },
+      "parser": {
+        "errors": [],
+        "formats": {
+          "html": {
+            "clutter": [],
+            "headline_matches_source": true,
+            "headline_sha256": "b0eb81f75826f757955fbf972551f56b165be01881c6bc236c9b29cd7305c736",
+            "named_body_edges": {
+              "first": {
+                "contained_anywhere": false,
+                "rendered_visible_text_sha256": "a972a855cf0f75043234297b84cbc5cbf48db737a6126fe5872b3fe48c7a1499",
+                "source_sha256": "4c9c3dcdcca3c6bf71db960780cc87ae38214e0fae959d3cf18de14a564a628a"
+              },
+              "last": {
+                "contained_anywhere": false,
+                "rendered_visible_text_sha256": "a972a855cf0f75043234297b84cbc5cbf48db737a6126fe5872b3fe48c7a1499",
+                "source_sha256": "9ec5059249c2da5d7e579f34bbfc91e5cc1e8ce605c7d78ada5b2b268cb7e003"
+              },
+              "middle": {
+                "contained_anywhere": false,
+                "rendered_visible_text_sha256": "a972a855cf0f75043234297b84cbc5cbf48db737a6126fe5872b3fe48c7a1499",
+                "source_sha256": "a9ebf564d979c6d02aff98a00d5345cf952a0a4a40e13fa7066314cf941ca282"
+              }
+            },
+            "rendered_visible_text_length": 2918,
+            "rendered_visible_text_sha256": "a972a855cf0f75043234297b84cbc5cbf48db737a6126fe5872b3fe48c7a1499",
+            "source_body_exactly_contained": false
+          },
+          "markdown": {
+            "clutter": [],
+            "headline_matches_source": true,
+            "headline_sha256": "b0eb81f75826f757955fbf972551f56b165be01881c6bc236c9b29cd7305c736",
+            "named_body_edges": {
+              "first": {
+                "contained_anywhere": false,
+                "rendered_visible_text_sha256": "f49cbd3804df213b30d7bdd15cd067bb0f66769dd110f5123fdc79a412ad243a",
+                "source_sha256": "4c9c3dcdcca3c6bf71db960780cc87ae38214e0fae959d3cf18de14a564a628a"
+              },
+              "last": {
+                "contained_anywhere": false,
+                "rendered_visible_text_sha256": "f49cbd3804df213b30d7bdd15cd067bb0f66769dd110f5123fdc79a412ad243a",
+                "source_sha256": "9ec5059249c2da5d7e579f34bbfc91e5cc1e8ce605c7d78ada5b2b268cb7e003"
+              },
+              "middle": {
+                "contained_anywhere": false,
+                "rendered_visible_text_sha256": "f49cbd3804df213b30d7bdd15cd067bb0f66769dd110f5123fdc79a412ad243a",
+                "source_sha256": "a9ebf564d979c6d02aff98a00d5345cf952a0a4a40e13fa7066314cf941ca282"
+              }
+            },
+            "rendered_visible_text_length": 3114,
+            "rendered_visible_text_sha256": "f49cbd3804df213b30d7bdd15cd067bb0f66769dd110f5123fdc79a412ad243a",
+            "source_body_exactly_contained": false
+          },
+          "text": {
+            "clutter": [],
+            "headline_matches_source": true,
+            "headline_sha256": "b0eb81f75826f757955fbf972551f56b165be01881c6bc236c9b29cd7305c736",
+            "named_body_edges": {
+              "first": {
+                "contained_anywhere": false,
+                "rendered_visible_text_sha256": "a972a855cf0f75043234297b84cbc5cbf48db737a6126fe5872b3fe48c7a1499",
+                "source_sha256": "4c9c3dcdcca3c6bf71db960780cc87ae38214e0fae959d3cf18de14a564a628a"
+              },
+              "last": {
+                "contained_anywhere": false,
+                "rendered_visible_text_sha256": "a972a855cf0f75043234297b84cbc5cbf48db737a6126fe5872b3fe48c7a1499",
+                "source_sha256": "9ec5059249c2da5d7e579f34bbfc91e5cc1e8ce605c7d78ada5b2b268cb7e003"
+              },
+              "middle": {
+                "contained_anywhere": false,
+                "rendered_visible_text_sha256": "a972a855cf0f75043234297b84cbc5cbf48db737a6126fe5872b3fe48c7a1499",
+                "source_sha256": "a9ebf564d979c6d02aff98a00d5345cf952a0a4a40e13fa7066314cf941ca282"
+              }
+            },
+            "rendered_visible_text_length": 2918,
+            "rendered_visible_text_sha256": "a972a855cf0f75043234297b84cbc5cbf48db737a6126fe5872b3fe48c7a1499",
+            "source_body_exactly_contained": false
+          }
+        }
+      },
+      "source": {
+        "body": {
+          "body_exclusions": [],
+          "kind": "semantic-paragraphs",
+          "named_edges": {
+            "first": {
+              "length": 47,
+              "sha256": "4c9c3dcdcca3c6bf71db960780cc87ae38214e0fae959d3cf18de14a564a628a"
+            },
+            "last": {
+              "length": 45,
+              "sha256": "9ec5059249c2da5d7e579f34bbfc91e5cc1e8ce605c7d78ada5b2b268cb7e003"
+            },
+            "middle": {
+              "length": 10,
+              "sha256": "a9ebf564d979c6d02aff98a00d5345cf952a0a4a40e13fa7066314cf941ca282"
+            }
+          },
+          "normalized_length": 104,
+          "normalized_sha256": "a826fd5fc5f6d5ee5b2ebb7e63d0f7077af260438c9c207cffd90bcd9bd1432a",
+          "root": "article.content-template_leftColumn__5xtVc.content-template_splitRail__E4nop",
+          "segments": [
+            {
+              "length": 47,
+              "selector": "p.summary_summary__q_VAA",
+              "sha256": "4c9c3dcdcca3c6bf71db960780cc87ae38214e0fae959d3cf18de14a564a628a"
+            },
+            {
+              "length": 10,
+              "selector": "p.author-bio_name__K8OCn",
+              "sha256": "a9ebf564d979c6d02aff98a00d5345cf952a0a4a40e13fa7066314cf941ca282"
+            },
+            {
+              "length": 45,
+              "selector": "p.topics-list_topic__nSIGw",
+              "sha256": "9ec5059249c2da5d7e579f34bbfc91e5cc1e8ce605c7d78ada5b2b268cb7e003"
+            }
+          ]
+        },
+        "clutter": [],
+        "headline_length": 92,
+        "headline_origin": "article h1",
+        "headline_sha256": "b0eb81f75826f757955fbf972551f56b165be01881c6bc236c9b29cd7305c736"
+      }
+    },
+    "metadata_presence": {
+      "source": {
+        "author": false,
+        "date_published": true,
+        "lead_image": true
+      },
+      "rendered_html": {
+        "author": false,
+        "date_published": false,
+        "lead_image": true
+      },
+      "matches": {
+        "author": true,
+        "date_published": false,
+        "lead_image": true
+      }
+    }
+  },
+  "historical_conformance": {
+    "before_final_cohort_reconciliation": {
+      "tested_engine": {
+        "contract": "hermes-local-definitions-v1",
+        "build_id": "f727851a7ca4123d73ce939f2830f2d9b35f8a8cc2293a94b6547b4b8d4f03b2",
+        "executable_sha256": "9245d570c9396867228f4e68e5f54c6e3e58610f947fa2027b683c40ada6d91c",
+        "receipt": "bin/issue33-current-candidate-final/engine.json"
+      },
+      "bundle": {
+        "version": "cohort37-pilot",
+        "scope": "pilot",
+        "spec": "evidence/cohorts/37-spec.json",
+        "manifest_sha256": "824558ce15a0c653f5545215ef2a61233596913a8990698e12237ce0e9fb69b7",
+        "archive_sha256": "732bc4f2d8018b11d01916897c87eef29fdb3e0ac567c8d0993688a6a675f933",
+        "case_format_runs": 141,
+        "http_operations": 0,
+        "offline_lookups": 282
+      }
+    }
+  }
+}

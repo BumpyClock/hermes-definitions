@@ -1,0 +1,22 @@
+schema: 1
+site: nymag.com
+hosts: [nymag.com]
+metadata:
+  title: [{text: h1.lede-feature-title}, {text: h1.headline-primary}, {text: h1}]
+  author: [{text: .by-authors}, {text: .lede-feature-author}]
+  date_published: [{attribute: {selector: 'time.article-timestamp[datetime]', name: datetime}}, {text: time.article-timestamp}]
+content:
+  groups: [[article], ['div.article-content'], [section.body], ['article.article']]
+  transforms:
+    - target: descendants
+      selector: h1
+      element.rename: {tag: h2}
+    - target: descendants
+      selector: noscript
+      noscript.recover:
+        source: {self: true}
+        target: {self: true}
+        position: replace
+  remove: [.ad, .single-related-story]
+  preserve: [article]
+  default_cleaner: true

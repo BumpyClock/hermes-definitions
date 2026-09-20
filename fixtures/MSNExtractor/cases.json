@@ -1,0 +1,37 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_msn_com.go",
+  "cases": [
+    {
+      "file": "MSNExtractor-missing-optional.html",
+      "seed": "issue37 MSNExtractor missing optional metadata edge case",
+      "url": "https://www.msn.com/issue37/missing-optional",
+      "title": "Synthetic MSNExtractor headline",
+      "exactly_once": [
+        "MSNExtractor primary paragraph.",
+        "MSNExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_MSNExtractor",
+        "OUTSIDE_RELATED_MSNExtractor"
+      ]
+    },
+    {
+      "file": "MSNExtractor-synthetic-article.html",
+      "seed": "issue37 MSNExtractor synthetic article boundary",
+      "url": "https://www.msn.com/issue37/synthetic-article",
+      "title": "Synthetic MSNExtractor headline",
+      "exactly_once": [
+        "MSNExtractor primary paragraph.",
+        "MSNExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_MSNExtractor",
+        "OUTSIDE_RELATED_MSNExtractor"
+      ],
+      "author": "Synthetic MSNExtractor author",
+      "date_published": "2024-03-04"
+    }
+  ]
+}

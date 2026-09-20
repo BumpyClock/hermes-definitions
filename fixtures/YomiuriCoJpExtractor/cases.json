@@ -1,0 +1,23 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_yomiuri_co_jp.go",
+  "cases": [
+    {
+      "file": "YomiuriCoJpExtractor-synthetic-article.html",
+      "seed": "issue39 YomiuriCoJpExtractor selector-string-4 synthetic article boundary",
+      "url": "https://www.yomiuri.co.jp/issue39/synthetic-article",
+      "title": "Synthetic YomiuriCoJpExtractor headline",
+      "exactly_once": [
+        "YomiuriCoJpExtractor primary paragraph.",
+        "YomiuriCoJpExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_YomiuriCoJpExtractor",
+        "DO_NOT_INCLUDE_YomiuriCoJpExtractor"
+      ],
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.yomiuri.co.jp/assets/YomiuriCoJpExtractor.jpg"
+    }
+  ]
+}

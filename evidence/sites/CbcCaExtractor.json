@@ -1,0 +1,337 @@
+{
+  "id": "CbcCaExtractor",
+  "cohort": "selector-string-2",
+  "definition": "definitions/www.cbc.ca.yaml",
+  "cases": [
+    "fixtures/CbcCaExtractor/positive.html",
+    "fixtures/CbcCaExtractor/missing-metadata.html"
+  ],
+  "sourcepin": {
+    "inventory_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+    "source_file": "internal/extractors/custom/www_cbc_ca.go",
+    "source_sha256": "7e26494baa41df49621b15c57c2f8f9109a79445a2b46fd359a17514b2b17c75"
+  },
+  "freshattempts": [
+    {
+      "source_url": "https://www.cbc.ca/news/business/crea-september-numbers-1.6616369",
+      "attempted_at": "2026-09-19",
+      "http_status": 200,
+      "final_url": "https://www.cbc.ca/news/business/crea-september-numbers-1.6616369",
+      "bytes": 202776,
+      "html_sha256": "aa90a5c6a15d1986aeb2203709fe231bc4680f645652a39aaaee806424f690bd",
+      "response_body_retained": false,
+      "title_seen": "Housing market slowdown continues with sales and average prices well down from last year | CBC News"
+    }
+  ],
+  "status": "fresh-capture-only",
+  "actualoutcome": {
+    "review": "Fresh article HTML was reviewed in memory for title, substantive body, media/noise signals and the listed selector anchors; upstream HTML was not retained and this is not a production compatibility claim.",
+    "selector_signals": [
+      ".story",
+      ".authorText",
+      ".timeStamp[datetime]"
+    ],
+    "title_seen": "Housing market slowdown continues with sales and average prices well down from last year | CBC News",
+    "parser_evaluation": {
+      "entrypoint": "ParseHTML",
+      "formats": {
+        "html": {
+          "author_present": true,
+          "content_bytes": 5438,
+          "date_present": true,
+          "lead_image_present": true,
+          "nonempty": true,
+          "paragraphs": {
+            "count": 21,
+            "first": {
+              "sha256": "721a1c7d14e6b481478c261cf8e74bd3e7a477af6e245a78d40dd73401e1baa9",
+              "length": 150,
+              "present": true
+            },
+            "middle": {
+              "sha256": "3130b0477b80ff8c27dc9ab6ae15caf6f9399b4b6a87a7438596b81f5b8bfdea",
+              "length": 95,
+              "present": true
+            },
+            "last": {
+              "sha256": "011aee788281a4cd75fd32482d0080b081eab495da7a706dabf234250fc4f39b",
+              "length": 267,
+              "present": true
+            },
+            "parser_matches": {
+              "first": true,
+              "last": true,
+              "middle": true
+            },
+            "parser_contains": {
+              "first": true,
+              "last": true,
+              "middle": true
+            }
+          },
+          "title": "Housing market slowdown continues with sales and average prices well down from last year",
+          "word_count": 767
+        },
+        "markdown": {
+          "author_present": true,
+          "content_bytes": 4661,
+          "date_present": true,
+          "lead_image_present": true,
+          "nonempty": true,
+          "paragraphs": {
+            "count": 0,
+            "first": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "middle": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "last": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "parser_matches": {},
+            "parser_contains": {}
+          },
+          "title": "Housing market slowdown continues with sales and average prices well down from last year",
+          "word_count": 794
+        },
+        "text": {
+          "author_present": true,
+          "content_bytes": 4453,
+          "date_present": true,
+          "lead_image_present": true,
+          "nonempty": true,
+          "paragraphs": {
+            "count": 0,
+            "first": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "middle": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "last": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "parser_matches": {},
+            "parser_contains": {}
+          },
+          "title": "Housing market slowdown continues with sales and average prices well down from last year",
+          "word_count": 767
+        }
+      },
+      "substantive_body_observed": true,
+      "upstream_body_retained": false
+    },
+    "noise_review": {},
+    "paragraph_retention": {
+      "first_middle_last": {
+        "first": true,
+        "last": true,
+        "middle": true
+      },
+      "source_paragraph_count": 21,
+      "evidence": "SHA-256/length/presence flags only; no paragraph quotations retained."
+    }
+  },
+  "known_changes": [
+    "Typed schema migration of effective selectors, ordered content groups, removals and default-cleaner state."
+  ],
+  "droppedsettings": [
+    "allowMultiple",
+    "format",
+    "timezone",
+    "Extend",
+    "NextPageURL",
+    "unsupported Dek/Excerpt outputs"
+  ],
+  "testedengine": {
+    "build_id": "f727851a7ca4123d73ce939f2830f2d9b35f8a8cc2293a94b6547b4b8d4f03b2",
+    "source_revision": "d1db16178411f5a7f3b508047e37a2a216acb709",
+    "executable_sha256": "9245d570c9396867228f4e68e5f54c6e3e58610f947fa2027b683c40ada6d91c",
+    "parser_eval": "Hermes ParseHTML via current worktree LoadDefinitions; three output formats, no network during parser evaluation."
+  },
+  "bundledigests": {
+    "base_revision": "8a2c997db78011cd41be6cae0fe4334b5a6f4119",
+    "manifest_sha256": "d71e87b9d9aa381e96867e22a43a51051a3d59c5fe80cf11d95e20993627af0c",
+    "archive_sha256": "5a0734a0db330b81ff8dfb26dc1696364447ef30e5502aaf384b96ada98e6869",
+    "version": "cohort-b-38"
+  },
+  "canonical_domain": "www.cbc.ca",
+  "hosts": [
+    "www.cbc.ca"
+  ],
+  "declared_aliases": [],
+  "alias_semantics": "Exact source-declared hosts with engine exact/www normalization; no aliases beyond frozen configuration.",
+  "source_vs_parser": {
+    "expected_source": {
+      "metadata": {
+        "author": {
+          "source": "Pete Evans",
+          "actual": "Pete Evans",
+          "match": true,
+          "present": true
+        },
+        "date": {
+          "source": "2022-10-14T18:10:39.659Z",
+          "actual": "2022-10-14",
+          "match": true,
+          "present": true
+        },
+        "lead_image_url": {
+          "source": "https://i.cbc.ca/ais/1.6616381,1680217780000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C343%2C3727%2C2096%29%3BResize%3D620",
+          "actual": "https://i.cbc.ca/ais/1.6616381,1680217780000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C343%2C3727%2C2096%29%3BResize%3D620",
+          "match": true,
+          "present": true
+        },
+        "title": {
+          "source": "Housing market slowdown continues with sales and average prices well down from last year",
+          "actual": "Housing market slowdown continues with sales and average prices well down from last year",
+          "match": true,
+          "present": true
+        }
+      },
+      "paragraphs": {
+        "count": 21,
+        "first": {
+          "sha256": "721a1c7d14e6b481478c261cf8e74bd3e7a477af6e245a78d40dd73401e1baa9",
+          "length": 150,
+          "present": true
+        },
+        "middle": {
+          "sha256": "3130b0477b80ff8c27dc9ab6ae15caf6f9399b4b6a87a7438596b81f5b8bfdea",
+          "length": 95,
+          "present": true
+        },
+        "last": {
+          "sha256": "011aee788281a4cd75fd32482d0080b081eab495da7a706dabf234250fc4f39b",
+          "length": 267,
+          "present": true
+        },
+        "parser_matches": {},
+        "parser_contains": {}
+      },
+      "root": ".story"
+    },
+    "actual_parser": {
+      "html": {
+        "author_present": true,
+        "content_bytes": 5438,
+        "date_present": true,
+        "lead_image_present": true,
+        "nonempty": true,
+        "paragraphs": {
+          "count": 21,
+          "first": {
+            "sha256": "721a1c7d14e6b481478c261cf8e74bd3e7a477af6e245a78d40dd73401e1baa9",
+            "length": 150,
+            "present": true
+          },
+          "middle": {
+            "sha256": "3130b0477b80ff8c27dc9ab6ae15caf6f9399b4b6a87a7438596b81f5b8bfdea",
+            "length": 95,
+            "present": true
+          },
+          "last": {
+            "sha256": "011aee788281a4cd75fd32482d0080b081eab495da7a706dabf234250fc4f39b",
+            "length": 267,
+            "present": true
+          },
+          "parser_matches": {
+            "first": true,
+            "last": true,
+            "middle": true
+          },
+          "parser_contains": {
+            "first": true,
+            "last": true,
+            "middle": true
+          }
+        },
+        "title": "Housing market slowdown continues with sales and average prices well down from last year",
+        "word_count": 767
+      },
+      "markdown": {
+        "author_present": true,
+        "content_bytes": 4661,
+        "date_present": true,
+        "lead_image_present": true,
+        "nonempty": true,
+        "paragraphs": {
+          "count": 0,
+          "first": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "middle": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "last": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "parser_matches": {},
+          "parser_contains": {}
+        },
+        "title": "Housing market slowdown continues with sales and average prices well down from last year",
+        "word_count": 794
+      },
+      "text": {
+        "author_present": true,
+        "content_bytes": 4453,
+        "date_present": true,
+        "lead_image_present": true,
+        "nonempty": true,
+        "paragraphs": {
+          "count": 0,
+          "first": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "middle": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "last": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "parser_matches": {},
+          "parser_contains": {}
+        },
+        "title": "Housing market slowdown continues with sales and average prices well down from last year",
+        "word_count": 767
+      }
+    },
+    "actual_clutter_absence": {},
+    "retained_prose": false
+  },
+  "droppedsettings_evidence": {
+    "source": "inventory/settings-audit.md",
+    "facts": {
+      "AllowMultiple": "No active true values; customFieldValue/custom field extraction takes the first result.",
+      "Format/Timezone": "No member reads; configured hints are ineffective and fixed date parsing remains the consumer.",
+      "Extend": "No consumer; public Result has no extension map.",
+      "NextPageURL": "No active configuration/traversal consumer and no public pagination field.",
+      "Dek/Excerpt": "Not read by tryCustomExtractor as site-specific outputs; generic fallback/result-derived behavior is separate."
+    }
+  }
+}

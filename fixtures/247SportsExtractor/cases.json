@@ -1,0 +1,39 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/247sports_com.go",
+  "cases": [
+    {
+      "file": "247SportsExtractor-synthetic-article.html",
+      "seed": "issue40 247SportsExtractor selector-string-3 synthetic article boundary",
+      "url": "https://247sports.com/issue40/synthetic-article",
+      "title": "Synthetic 247SportsExtractor headline",
+      "exactly_once": [
+        "Main article paragraph one.",
+        "Main article paragraph two."
+      ],
+      "exclude": [
+        "Noise marker outside article"
+      ],
+      "author": "Ada Reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://247sports.com/assets/247SportsExtractor.jpg"
+    },
+    {
+      "file": "247SportsExtractor-fallback-selector.html",
+      "seed": "issue40 247SportsExtractor fresh-selector fallback regression",
+      "url": "https://247sports.com/issue40/fallback-selector",
+      "title": "Fallback 247Sports headline",
+      "exactly_once": [
+        "Fallback 247SportsExtractor paragraph one.",
+        "Fallback 247SportsExtractor paragraph two."
+      ],
+      "exclude": [
+        "Fallback noise outside selected article"
+      ],
+      "author": "Fallback Reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://247sports.com/fallback.jpg"
+    }
+  ]
+}

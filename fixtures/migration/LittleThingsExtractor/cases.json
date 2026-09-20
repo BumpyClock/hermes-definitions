@@ -1,0 +1,23 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_littlethings_com.go",
+  "cases": [
+    {
+      "file": "LittleThingsExtractor-synthetic-article.html",
+      "seed": "issue39 LittleThingsExtractor selector-string-4 synthetic article boundary",
+      "url": "https://www.littlethings.com/issue39/synthetic-article",
+      "title": "Synthetic LittleThingsExtractor headline",
+      "exactly_once": [
+        "LittleThingsExtractor primary paragraph.",
+        "LittleThingsExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_LittleThingsExtractor",
+        "DO_NOT_INCLUDE_LittleThingsExtractor"
+      ],
+      "author": "Ada Reporter",
+      "lead_image_url": "https://www.littlethings.com/assets/LittleThingsExtractor.jpg"
+    }
+  ]
+}

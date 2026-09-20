@@ -1,0 +1,61 @@
+{
+  "protocol": 1,
+  "registry_id": "AbendblattDeExtractor",
+  "cohort": "complex-exception-45",
+  "cohort_issue": 45,
+  "definition": "definitions/abendblatt.yaml",
+  "offline_cases": [
+    "fixtures/abendblatt/obfuscated-text.html",
+    "fixtures/abendblatt/current-page-main.html"
+  ],
+  "testedengine": {
+    "candidate_build_id": "da92c850c103263560eb818227225104a8d914b81b584c88539154dbaee86557",
+    "candidate_executable_sha256": "bdbeeb7182f0af5eb1d431f23efbcd6136f28cc0b541a89770e1d58678b269b6",
+    "probe_path": "/Users/adityasharma/Projects/hermes/bin/full-transition-structured41-probe/migration-probe",
+    "probe_executable_sha256": "e64c98838ebfde3e9be59de048eec7e41f19e46406b3e097d3ded964ebb179ac",
+    "host_binding": "only the supplied source hostname is mapped in memory; probe HTTP is denied"
+  },
+  "fresh": {
+    "url": "https://www.abendblatt.de/hamburg/article413196760/wetter-hamburg-schauer-gewitter-sturmboeen-dieses-wochenende-wird-ungemuetlich.html",
+    "attempted_at_utc": "2026-09-19T13:00:00Z",
+    "status": 200,
+    "final_url": "https://www.abendblatt.de/hamburg/article413196760/wetter-hamburg-schauer-gewitter-sturmboeen-dieses-wochenende-wird-ungemuetlich.html",
+    "bytes": 313355,
+    "response_body_retained": false,
+    "declared_encoding": "utf-8",
+    "original_raw_sha256": "8971a17399b283d5133cde37f0333b2b64b83dc36ebf2f8ba854df3b1aeb2146",
+    "decoded_input_sha256": "8971a17399b283d5133cde37f0333b2b64b83dc36ebf2f8ba854df3b1aeb2146",
+    "transcoded": false
+  },
+  "yaml_parser": {
+    "entrypoint": "migration-probe ParseHTML with caller-supplied strictly decoded UTF-8 capture and actual source URL",
+    "status": "not compared: static HTML exposed modal/footer paragraphs rather than independently identifiable article prose"
+  },
+  "status": "current-layout-unverified",
+  "actualoutcome": {
+    "review": "The static capture exposed only modal/footer paragraphs, not independently identifiable article prose. No browser JavaScript or paywall bypass was attempted.",
+    "source_edge_retention": {
+      "html": [
+        false,
+        false,
+        false
+      ],
+      "markdown": [
+        false,
+        false,
+        false
+      ],
+      "text": [
+        false,
+        false,
+        false
+      ]
+    },
+    "clutter_absence": {
+      "html": true,
+      "markdown": true,
+      "text": true
+    }
+  },
+  "legacy_function_status": "The explicit decoder is covered offline; current rendered article-body extraction is unverified."
+}

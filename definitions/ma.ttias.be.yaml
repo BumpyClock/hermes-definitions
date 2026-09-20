@@ -1,0 +1,21 @@
+schema: 1
+site: ma.ttias.be
+hosts: [ma.ttias.be]
+metadata:
+  title: [{attribute: {selector: 'meta[name="twitter:title"]', name: value}}]
+  author: [{attribute: {selector: 'meta[name="author"]', name: value}}]
+  date_published: [{attribute: {selector: 'meta[name="article:published_time"]', name: value}}]
+content:
+  groups: [[.content]]
+  preserve: [h1, h2, h3, ul]
+  default_cleaner: true
+  transforms:
+    - target: descendants
+      selector: h2
+      attribute.remove: {name: id}
+    - target: descendants
+      selector: h2
+      element.rename: {tag: h3}
+    - target: descendants
+      selector: h1
+      attribute.remove: {name: id}

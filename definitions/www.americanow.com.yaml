@@ -1,0 +1,21 @@
+schema: 1
+site: 'www.americanow.com'
+hosts: ['www.americanow.com']
+metadata:
+  title:
+    - text: '.title'
+    - attribute: {selector: 'meta[name="title"]', name: value}
+  author:
+    - text: '.byline'
+  date_published:
+    - attribute: {selector: 'meta[name="publish_date"]', name: value}
+  lead_image_url:
+    - attribute: {selector: 'meta[name="og:image"]', name: value}
+content:
+  groups:
+    - ['.article-content', '.image', '.body']
+    - ['.body']
+  remove:
+    - '.article-video-wrapper'
+    - '.show-for-small-only'
+  default_cleaner: true

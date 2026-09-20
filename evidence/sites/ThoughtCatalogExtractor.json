@@ -1,0 +1,366 @@
+{
+  "protocol": 1,
+  "id": "ThoughtCatalogExtractor",
+  "cohort": "selector-string-4",
+  "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "definition": "definitions/thoughtcatalog.com.yaml",
+  "live_capture": {
+    "attempted_at": "2026-09-19T12:07:54.745809+00:00",
+    "homepage_url": "https://thoughtcatalog.com/",
+    "article_url": "https://thoughtcatalog.com/jeremy-london/2026/09/andrew-tates-new-dispatch-from-jail-this-is-a-cruel-and-unusual-punishment-this-violates-civil-rights-this-is-being-done-to-me-on-purpose/",
+    "homepage": {
+      "status": 200,
+      "final_url": "https://thoughtcatalog.com/",
+      "bytes": 260860,
+      "sha256": "cd87f3b7bc1c7a5b33a2c9c00edefc727e2fa882d11b0676b31775c8c78e767e",
+      "content_type": "text/html; charset=UTF-8"
+    },
+    "article": {
+      "status": 200,
+      "final_url": "https://thoughtcatalog.com/jeremy-london/2026/09/andrew-tates-new-dispatch-from-jail-this-is-a-cruel-and-unusual-punishment-this-violates-civil-rights-this-is-being-done-to-me-on-purpose/",
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "5f0cd0041711f2de7ee67a294a5321202b73710df6318239967a5e3ded6cdb99",
+      "bytes": 190936
+    },
+    "status": "fresh-validated",
+    "observations": {
+      "content_score": 20,
+      "title_or_h1_present": true,
+      "substantive_paragraph_count": 16,
+      "media_element_count": 21
+    },
+    "errors": [],
+    "candidate_links": [
+      "https://thoughtcatalog.com/jeremy-london/2026/09/andrew-tates-new-dispatch-from-jail-this-is-a-cruel-and-unusual-punishment-this-violates-civil-rights-this-is-being-done-to-me-on-purpose/",
+      "https://thoughtcatalog.com/jeremy-london/2026/09/hours-after-threatening-to-demolish-the-kennedy-center-trump-was-photographed-studying-a-kennedy-center-demolished-poster-on-air-force-one/",
+      "https://thoughtcatalog.com/christine-stockton/2026/09/alan-cumming-says-the-regular-people-on-the-traitors-new-blood-take-it-more-seriously-than-the-celebrities-theres-a-lot-of-screaming/"
+    ],
+    "discovery_method": "homepage anchor scoring with article/card text, dated/permalink paths, and content-shape validation; max 3 candidates",
+    "candidate_attempts": [
+      {
+        "url": "https://thoughtcatalog.com/jeremy-london/2026/09/andrew-tates-new-dispatch-from-jail-this-is-a-cruel-and-unusual-punishment-this-violates-civil-rights-this-is-being-done-to-me-on-purpose/",
+        "status": 200,
+        "final_url": "https://thoughtcatalog.com/jeremy-london/2026/09/andrew-tates-new-dispatch-from-jail-this-is-a-cruel-and-unusual-punishment-this-violates-civil-rights-this-is-being-done-to-me-on-purpose/",
+        "content_type": "text/html; charset=UTF-8",
+        "content_score": 20
+      },
+      {
+        "url": "https://thoughtcatalog.com/jeremy-london/2026/09/hours-after-threatening-to-demolish-the-kennedy-center-trump-was-photographed-studying-a-kennedy-center-demolished-poster-on-air-force-one/",
+        "status": 200,
+        "final_url": "https://thoughtcatalog.com/jeremy-london/2026/09/hours-after-threatening-to-demolish-the-kennedy-center-trump-was-photographed-studying-a-kennedy-center-demolished-poster-on-air-force-one/",
+        "content_type": "text/html; charset=UTF-8",
+        "content_score": 20
+      },
+      {
+        "url": "https://thoughtcatalog.com/christine-stockton/2026/09/alan-cumming-says-the-regular-people-on-the-traitors-new-blood-take-it-more-seriously-than-the-celebrities-theres-a-lot-of-screaming/",
+        "status": 200,
+        "final_url": "https://thoughtcatalog.com/christine-stockton/2026/09/alan-cumming-says-the-regular-people-on-the-traitors-new-blood-take-it-more-seriously-than-the-celebrities-theres-a-lot-of-screaming/",
+        "content_type": "text/html; charset=UTF-8",
+        "content_score": 20
+      }
+    ],
+    "representative_candidate_shape": true,
+    "parser_probe": {
+      "url": "https://thoughtcatalog.com/jeremy-london/2026/09/andrew-tates-new-dispatch-from-jail-this-is-a-cruel-and-unusual-punishment-this-violates-civil-rights-this-is-being-done-to-me-on-purpose/",
+      "title": "Andrew Tate’s New Dispatch from Jail: “This Is A Cruel And Unusual Punishment. This Violates Civil Rights. This Is Being Done to Me on Purpose”",
+      "author": "Jerome London",
+      "date": "2026-09-17",
+      "lead_image_url": "https://thoughtcatalog.com/wp-content/uploads/2026/09/andrew-tate-s-new-dispatch-from-jail-this-is-a-cruel-and-unusual-punishment-this.jpg?w=1536&h=768&crop=1",
+      "content_nonempty": true,
+      "content_length": 5395,
+      "content_marker_observations": []
+    }
+  },
+  "offline_cases": [
+    "ThoughtCatalogExtractor-synthetic-article"
+  ],
+  "source_inventory": "inventory/sites/ThoughtCatalogExtractor.json",
+  "legacy_audit": {
+    "omitted_or_unsupported": [
+      "Extend=null (no active behavior)",
+      "NextPageURL=null (no active behavior)"
+    ],
+    "evidence_source": "inventory/settings-audit.md and inventory/settings.json; isolated baseline differential probe recorded at inventory/settings-audit.md:16-21",
+    "effectiveness_evidence": {
+      "allowMultiple": "inventory/settings-audit.md: active definitions never set it true; customFieldValue always selects First and firstCustomField returns the first nonempty selector.",
+      "format_timezone": "inventory/settings-audit.md: no FieldExtractor.Format or timezone member reads; the isolated baseline probe found unchanged results and Japanese custom dates fail the fixed parser.",
+      "Extend": "inventory/settings-audit.md: no consumer; extraction constructs fixed results and public Result exposes no extension map.",
+      "NextPageURL": "inventory/settings-audit.md: no consumer; extraction does not set it and public Result does not expose pagination."
+    }
+  },
+  "representative_sample": {
+    "url": "https://thoughtcatalog.com/jeremy-london/2026/09/andrew-tates-new-dispatch-from-jail-this-is-a-cruel-and-unusual-punishment-this-violates-civil-rights-this-is-being-done-to-me-on-purpose/",
+    "sha256": "5f0cd0041711f2de7ee67a294a5321202b73710df6318239967a5e3ded6cdb99",
+    "bytes": 190936,
+    "storage": "platform session-state capture area"
+  },
+  "fresh_validation": {
+    "source": {
+      "url": "https://thoughtcatalog.com/jeremy-london/2026/09/andrew-tates-new-dispatch-from-jail-this-is-a-cruel-and-unusual-punishment-this-violates-civil-rights-this-is-being-done-to-me-on-purpose/",
+      "sha256": "5f0cd0041711f2de7ee67a294a5321202b73710df6318239967a5e3ded6cdb99",
+      "bytes": 190936,
+      "headline": "Andrew Tate’s New Dispatch from Jail: “This Is A Cruel And Unusual Punishment. This Violates Civil Rights. This Is Being Done to Me on Purpose”",
+      "metadata_keys": [
+        "article:modified_time",
+        "article:published_time",
+        "fb:app_id",
+        "fb:pages",
+        "generator",
+        "google-site-verification",
+        "msapplication-tileimage",
+        "og:description",
+        "og:image",
+        "og:image:alt",
+        "og:image:height",
+        "og:image:width",
+        "og:locale",
+        "og:site_name",
+        "og:title",
+        "og:type",
+        "og:url",
+        "robots",
+        "twitter:card",
+        "twitter:image",
+        "twitter:image:alt",
+        "twitter:text:title",
+        "viewport"
+      ],
+      "paragraph_boundaries": {
+        "count": 22,
+        "first": {
+          "present": true,
+          "sha256": "18225f985642aebe08e3c5258eedc6804fe5e4a11da321cb1fe9a39356c6aa36",
+          "length": 323
+        },
+        "middle": {
+          "present": true,
+          "sha256": "5ccb948dc45a0f321bc707340e027a4793985dd891878ede7c8eb0c254926cc9",
+          "length": 66
+        },
+        "last": {
+          "present": true,
+          "sha256": "d7ee789ebd7960470523883e54fff72e0056231025d52dfa69b00b9a73ab3065",
+          "length": 45
+        }
+      },
+      "clutter_markers_observed": [
+        "class=\"cata-related-content--pair wp-block-cata-related-content\"",
+        "class=\"cata-related-content__image wp-post-image object-position-center-center\"",
+        "class=\"cata-related-content__item\"",
+        "class=\"cata-related-content__items\"",
+        "class=\"cata-related-content__link\"",
+        "class=\"cata-related-content__media\"",
+        "class=\"cata-related-content__title\"",
+        "class=\"has-global-padding is-layout-constrained\"",
+        "class=\"header__navbar\"",
+        "class=\"menu-footer-metadata-container\"",
+        "class=\"nav-categories\"",
+        "class=\"nav-explore\""
+      ],
+      "retained_outside_repository": true
+    },
+    "parser": {
+      "headline": "Andrew Tate’s New Dispatch from Jail: “This Is A Cruel And Unusual Punishment. This Violates Civil Rights. This Is Being Done to Me on Purpose”",
+      "author_present": true,
+      "date_present": true,
+      "lead_image_present": true,
+      "paragraph_boundaries": {
+        "count": 18,
+        "first": {
+          "present": true,
+          "sha256": "c49fbfdb09a0d623562771a466afb4005d1d271184ebc4e1e6960490059e462a",
+          "length": 219
+        },
+        "middle": {
+          "present": true,
+          "sha256": "0dccbb04fb885aeab827c666b9882c7aed388acecd476b4b4eabe689c6f030b5",
+          "length": 220
+        },
+        "last": {
+          "present": true,
+          "sha256": "f13865cf7e8a82bfac454d32ab88411c83e281cde99aed1d0ef7bfd0ca40aa88",
+          "length": 46
+        }
+      },
+      "content_length": 5395,
+      "clutter_absent": true
+    },
+    "comparison": {
+      "headline_normalized_match": true,
+      "source_has_first_middle_last": true,
+      "parser_has_first_middle_last": true,
+      "actual_clutter_absent": true
+    }
+  },
+  "encoding_contract": {
+    "original_raw_sha256": "5f0cd0041711f2de7ee67a294a5321202b73710df6318239967a5e3ded6cdb99",
+    "original_bytes": 190936,
+    "declared_encoding": "UTF-8",
+    "used_encoding": "utf-8",
+    "decoded_input_sha256": "5f0cd0041711f2de7ee67a294a5321202b73710df6318239967a5e3ded6cdb99",
+    "transcoded": false,
+    "replacement_errors": false,
+    "probe_input_contract": "migration-probe received the strict UTF-8 decoded string"
+  },
+  "independent_capture_2026_09_19": {
+    "capture": {
+      "attempted_at": "2026-09-19T13:19:37.297888+00:00",
+      "http_status": 200,
+      "final_url": "https://thoughtcatalog.com/jeremy-london/2026/09/andrew-tates-new-dispatch-from-jail-this-is-a-cruel-and-unusual-punishment-this-violates-civil-rights-this-is-being-done-to-me-on-purpose/",
+      "content_type": "text/html; charset=UTF-8",
+      "encoding": "UTF-8",
+      "raw_sha256": "2b300d8e15ec131a6d00eaa784cba3b1187b14f8b8b86fdcfc151ff617cef496",
+      "decoded_utf8_sha256": "2b300d8e15ec131a6d00eaa784cba3b1187b14f8b8b86fdcfc151ff617cef496"
+    },
+    "source": {
+      "headline": "Andrew Tate’s New Dispatch from Jail: “This Is A Cruel And Unusual Punishment. This Violates Civil Rights. This Is Being Done to Me on Purpose”",
+      "headline_sha256": "f52044831257c9c8de6ccff4694cccb4f87cadae2e1a063b3080d070a3a719e8",
+      "headline_selector": "meta[property=\"og:title\"]",
+      "body_selector": "article.wp-block-post-content",
+      "body_selector_reason": "The current wp-block-post-content article is the published prose container, excluding related posts and the footer.",
+      "body_kind": "paragraphs",
+      "paragraph_count": 12,
+      "paragraph_sha256": [
+        "18225f985642aebe08e3c5258eedc6804fe5e4a11da321cb1fe9a39356c6aa36",
+        "add5f7f64799632b8a7b368067d4144d115cdf06f955dc8559dd51d1121173cb",
+        "c57c9f328c18b8b4fb0ccffee670836bee4a72547123535d9d6bacb190f834d3",
+        "56c8f678e534a04e247fb09218b6d2afeb3934c0f92a44ccd63519b4fa7d998e",
+        "91598bc978b0b07bdafae83be595f8e8bbc5c3dfcde7c449382681d92b68975f",
+        "cb7cd6f067c6c7a1dc6ec415ea255449369b3787836c9dc20bd537a9a216100a",
+        "622434d082842beb1e9e0f4277cd44993a654e8c341f4fe0a2f2e5107cb0cc17",
+        "80c959e86fc634a8af81a5c78c6bd0f2aa601189e3ce7dff310118a3ba4554e6",
+        "1e931f534ddd980ff8ffea1d56d25ff365806c7394f6e03f2ceecbdc05d22275",
+        "b8fb377619733334ab9d825b224a6a865a2fea8835a7344d23cbb959857c07b6",
+        "ee1e30e4d447aafdded26a1ccfde9a09886638ee8352b0b7255ad5e33e5653ae",
+        "cfbc848319b9903989cd406de252eccabe8110fa76cf368331aedb8336b53f66"
+      ],
+      "paragraph_lengths": [
+        323,
+        232,
+        376,
+        299,
+        283,
+        289,
+        415,
+        16,
+        361,
+        274,
+        335,
+        88
+      ]
+    },
+    "parser": {
+      "formats": {
+        "html": {
+          "headline": "Andrew Tate’s New Dispatch from Jail: “This Is A Cruel And Unusual Punishment. This Violates Civil Rights. This Is Being Done to Me on Purpose”",
+          "headline_matches_source": true,
+          "content_sha256": "281af9384169aa38f0f47f7345202bbc91dabefd409c23f56bed257255e20286",
+          "content_length": 3732,
+          "source_parts_present_anywhere": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "markdown": {
+          "headline": "Andrew Tate’s New Dispatch from Jail: “This Is A Cruel And Unusual Punishment. This Violates Civil Rights. This Is Being Done to Me on Purpose”",
+          "headline_matches_source": true,
+          "content_sha256": "e770e4d6ff78870f6c7ec5a73dbb201e847526aaecd4afbc84adb26959e2da53",
+          "content_length": 4058,
+          "source_parts_present_anywhere": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "text": {
+          "headline": "Andrew Tate’s New Dispatch from Jail: “This Is A Cruel And Unusual Punishment. This Violates Civil Rights. This Is Being Done to Me on Purpose”",
+          "headline_matches_source": true,
+          "content_sha256": "281af9384169aa38f0f47f7345202bbc91dabefd409c23f56bed257255e20286",
+          "content_length": 3732,
+          "source_parts_present_anywhere": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    }
+  },
+  "fresh_validation_superseded": {
+    "replaced_by": "independent_capture_2026_09_19",
+    "reason": "The prior comparison recorded only source/parser field-presence booleans. It did not establish independently selected source-body retention in parser output.",
+    "historical_capture_preserved": true
+  },
+  "paired_no_fallback_proof": {
+    "artifact": "bin/issue39-cohortD-paired-proof-v2/paired-results.json",
+    "artifact_sha256": "734d69e1f214a08117cf7e1428964be20e5175396f1133fef7e7471aa881b4c9",
+    "result": {
+      "definitions_configured": true,
+      "fallback": false,
+      "content_type": "html",
+      "legacy": {
+        "content_empty": true,
+        "content_length": 0,
+        "extractor_used": "custom:thoughtcatalog.com",
+        "contains": [
+          false,
+          false
+        ],
+        "excludes": [
+          true,
+          true
+        ]
+      },
+      "current": {
+        "content_empty": false,
+        "content_length": 199,
+        "extractor_used": "custom:thoughtcatalog.com",
+        "contains": [
+          true,
+          true
+        ],
+        "excludes": [
+          true,
+          true
+        ]
+      },
+      "fixture": "fixtures/ThoughtCatalogExtractor/ThoughtCatalogExtractor-synthetic-article.html",
+      "url": "https://thoughtcatalog.com/issue39/synthetic-article",
+      "current_definition": "bin/issue39-cohortD-paired-proof-v2/current-definitions/ThoughtCatalogExtractor/thoughtcatalog.com.yaml",
+      "legacy_definition": "bin/issue39-cohortD-paired-proof-v2/legacy-equivalent-definitions/ThoughtCatalogExtractor/thoughtcatalog.com.yaml"
+    },
+    "legacy_equivalent": {
+      "source": "../hermes/bin/issue39-parent-verified/loaded-definitions/thoughtcatalog.com.yaml",
+      "dead_fields_omitted": "The frozen schema-1 baseline has no runtime-only legacy fields; no dead field was reintroduced."
+    },
+    "scope_note": "This proves the new custom rule repairs this fixture with generic fallback disabled. It does not claim generic fallback was broken on public pages."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "synthetic": true,
+  "source_commit": "d1db16178411f5a7f3b508047e37a2a216acb709",
+  "source_file": "BumpyClock/hermes/internal/extractors/custom/news_nationalgeographic_com.go",
+  "cases": [
+    {
+      "file": "news-image.html",
+      "seed": "Original synthetic News National Geographic platform-src image branch",
+      "url": "https://news.nationalgeographic.com/synthetic/news-image",
+      "title": "Synthetic News National Geographic image",
+      "author": "Cy Reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://news.nationalgeographic.com/images/lead.jpg",
+      "exactly_once": ["News National Geographic opening.", "News National Geographic closing."],
+      "contains": ["https://news.nationalgeographic.com/images/news.jpg"],
+      "exclude": ["Large pull quote"]
+    }
+  ]
+}

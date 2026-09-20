@@ -1,0 +1,214 @@
+{
+  "id": "VoxExtractor",
+  "cohort": "dom-noscript-44",
+  "definition": "definitions/www.vox.com.yaml",
+  "cases": [
+    "fixtures/VoxExtractor/VoxExtractor-synthetic.html"
+  ],
+  "sourcepin": {
+    "inventory_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+    "source_file": "internal/extractors/custom/www_vox_com.go",
+    "source_sha256": "5749475e22ee630f3485a93da8ee54f7b852a28e15e1399c39d6c407200d8cf4"
+  },
+  "freshattempts": [
+    {
+      "source_url": "https://www.vox.com/culture/2016/12/10/13898352/trump-twitter-harassment-policy-bannable",
+      "attempted_at": "2026-09-19",
+      "discovery": "Retained fixture canonical article URL; one bounded direct public request, no crawl.",
+      "response_body_retained": false,
+      "probe": {
+        "executable_sha256": "09386c379f2dac6d3d68f3827a22f2da330077fdd576859831274ae4901fc717",
+        "base_candidate_build_id": "a8c7ade4b6a6fd23a34e9c7a8f7592521fe45bc6c63fb30e4dc3c97f6c0c40e7",
+        "host_binding": "only the actual source hostname was mapped in memory; HTTP is denied by the probe"
+      },
+      "http_status": 200,
+      "final_url": "https://www.vox.com/culture/2016/12/10/13898352/trump-twitter-harassment-policy-bannable",
+      "bytes": 319262,
+      "html_sha256": "003d838946cdce0b070512552831997a0daf858aa70fcd59c47677da86c4f056",
+      "independent_expected": {
+        "title": "Donald Trump\u2019s tweets fit a pattern of harassment Twitter has banned before | Vox Vox Podcast Video Vox Close Video Podcast Crossword Facebook Instagram Youtube RSS TikTok Vox Share Gift Podcast Podcast Podcast Podcast Podcast Vox Facebook Instagram Youtube RSS TikTok",
+        "meta": {
+          "og:title": "Donald Trump\u2019s tweets \u00a0fit a pattern of harassment Twitter has banned before",
+          "article:published_time": "2016-12-10T15:20:01+00:00",
+          "og:image": "https://platform.vox.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/7617955/628656068.jpg?quality=90&strip=all&crop=0%2C12.322955568215%2C100%2C75.35408886357&w=1200",
+          "author": "Aja Romano"
+        },
+        "paragraph_normalization": "Source text and every rendered format use HTML entity decoding, Unicode NFKC, typography folding, and whitespace collapse. HTML is parsed by paragraph; Markdown is rendered with Goldmark 1.7.1 and parsed as visible text; text is normalized directly.",
+        "paragraph_sha256": [
+          "faeeee3f5974efe990440cb642e7829456aabb6dc7a3f676fa4a82c5565ef47e",
+          "37f241d9d99fb6f24c18b861a10ee84e1cd829b9afd199f0fb3e3d699c6c798a",
+          "27018a43c9d446b7ad500ea3f9ec837e54be6a724ecaa7becb0d5196a21311fc"
+        ]
+      },
+      "yaml_parser": {
+        "entrypoint": "migration-probe ParseHTML with caller-supplied capture, actual source URL, and per-host in-memory DNS",
+        "formats": {
+          "html": {
+            "exit_code": 0,
+            "title": "Donald Trump\u2019s tweets \u00a0fit a pattern of harassment Twitter has banned before",
+            "author": "Aja Romano",
+            "date_published": "2016-12-10T15:20:01Z",
+            "lead_image_url": "https://platform.vox.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/7617955/628656068.jpg?quality=90&strip=all&crop=0%2C12.322955568215%2C100%2C75.35408886357&w=1200",
+            "content_sha256": "9d9ae39f9d5023b2329ddad40d810087dcd63a6c87db05c44905a6434fac6bd8",
+            "paragraph_sha256_match": [
+              true,
+              true,
+              true
+            ],
+            "clutter_markers_absent": true
+          },
+          "markdown": {
+            "exit_code": 0,
+            "title": "Donald Trump\u2019s tweets \u00a0fit a pattern of harassment Twitter has banned before",
+            "author": "Aja Romano",
+            "date_published": "2016-12-10T15:20:01Z",
+            "lead_image_url": "https://platform.vox.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/7617955/628656068.jpg?quality=90&strip=all&crop=0%2C12.322955568215%2C100%2C75.35408886357&w=1200",
+            "content_sha256": "4d6fd353e7b258bbd7f908630fd8a84a25a79d9fef96166a55ac264a2dff1992",
+            "paragraph_sha256_match": [
+              true,
+              true,
+              false
+            ],
+            "clutter_markers_absent": true
+          },
+          "text": {
+            "exit_code": 0,
+            "title": "Donald Trump\u2019s tweets \u00a0fit a pattern of harassment Twitter has banned before",
+            "author": "Aja Romano",
+            "date_published": "2016-12-10T15:20:01Z",
+            "lead_image_url": "https://platform.vox.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/7617955/628656068.jpg?quality=90&strip=all&crop=0%2C12.322955568215%2C100%2C75.35408886357&w=1200",
+            "content_sha256": "0fc1a90a85361d9cab393463af59af97d369d5da3e76a1047450977aa27325f9",
+            "paragraph_sha256_match": [
+              true,
+              true,
+              true
+            ],
+            "clutter_markers_absent": true
+          }
+        },
+        "comparison": "Presence, never paragraph index: each source first/middle/last article paragraph must occur in the corresponding parsed rendered output.",
+        "decoded_input": "The probe received the strict decoded UTF-8 capture. No replacement decoding is used.",
+        "corefinal_formats": {
+          "html": [
+            true,
+            true,
+            true
+          ],
+          "markdown": [
+            true,
+            true,
+            false
+          ],
+          "text": [
+            true,
+            true,
+            true
+          ]
+        },
+        "corefinal_semantic_formats": {
+          "html": [
+            true,
+            true,
+            true
+          ],
+          "markdown": [
+            true,
+            true,
+            true
+          ],
+          "text": [
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "capture_encoding": {
+        "declared_encoding": "utf-8",
+        "raw_sha256": "003d838946cdce0b070512552831997a0daf858aa70fcd59c47677da86c4f056",
+        "decoded_input_sha256": "003d838946cdce0b070512552831997a0daf858aa70fcd59c47677da86c4f056",
+        "transcoded": false
+      },
+      "coherent_capture_manifest": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/files/issue44-corefinal-coherent-repro/repro-manifest.json"
+    }
+  ],
+  "status": "fresh-validated",
+  "actualoutcome": {
+    "review": "Independent coherent-capture review confirmed all three semantic body hashes exactly once in rendered HTML, Goldmark-rendered Markdown, and text. No production YAML change was required.",
+    "parser_evaluation": {
+      "entrypoint": "ParseHTML",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "fixture_backed": true,
+      "network": false
+    },
+    "repairs": [
+      "Typed DOM transform retains source nodes and removes only the declared structural noise."
+    ],
+    "noscript_recovery": {
+      "mode": "per-selected-noscript self replacement",
+      "images": [
+        "https://www.vox.com/assets/recovered.jpg"
+      ],
+      "image_url_count": 1,
+      "noscript_count": 0,
+      "fixture": "fixtures/VoxExtractor/VoxExtractor-synthetic.html"
+    },
+    "semantic_body_proof": {
+      "manifest": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/files/issue44-corefinal-coherent-repro/repro-manifest.json",
+      "source_group_selector": ".duet--article--article-body-component",
+      "source_root_count": 38,
+      "source_paragraph_count": 32,
+      "normalizer": "scripts/migration/text_evidence.py::normalized_fragment_text",
+      "node_exclusions": [
+        "source",
+        "script",
+        "style",
+        "template"
+      ],
+      "normalization": "inline adjacency preserved; block and break separators inserted; NFKC plus whitespace collapse",
+      "rendered_format_matches": {
+        "html": [
+          true,
+          true,
+          true
+        ],
+        "markdown": [
+          true,
+          true,
+          true
+        ],
+        "text": [
+          true,
+          true,
+          true
+        ]
+      },
+      "cause_of_previous_mismatch": "The earlier oracle counted non-visible source/style/script/template text rather than only the selected visible article body."
+    }
+  },
+  "known_changes": [
+    "Migrated effective scalar metadata and content selectors into schema-1 YAML.",
+    "Meta property/name lookups use the schema metadata attribute name/value form; legacy Attribute=content was normalized from actual DOM attribute access."
+  ],
+  "droppedsettings": [
+    "Format, timezone, AllowMultiple, Dek, Excerpt, Extend and NextPageURL have no applicable public schema-1 consumer; see inventory/settings-audit.md."
+  ],
+  "declared_aliases": [],
+  "canonical_domain": "www.vox.com",
+  "hosts": [
+    "www.vox.com"
+  ],
+  "testedengine": {
+    "probe": {
+      "path": "/Users/adityasharma/Projects/hermes/bin/full-transition-recovery-probe/migration-probe",
+      "executable_sha256": "3a57cdbfacb95d7882bae6ef23b23f2a00563410ac1d303fbca443781e7c2b64",
+      "base_candidate_build_id": "51f96517837f6a21b72936b8a3061f95b06d1fb1e6113ac83f4f4e307aedc754",
+      "purpose": "caller-supplied decoded UTF-8 HTML with actual host-only in-memory DNS and HTTP denial"
+    },
+    "parser_eval": "Recovery candidate ParseHTML source-shaped regression."
+  }
+}

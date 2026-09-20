@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "site": "jvndb.jvn.jp",
+  "hosts": [
+    "jvndb.jvn.jp"
+  ],
+  "metadata": {
+    "title": [
+      {
+        "text": "title"
+      }
+    ],
+    "date_published": [
+      {
+        "text": "div.modifytxt:nth-child(2)"
+      }
+    ]
+  },
+  "content": {
+    "groups": [
+      [
+        "#news-list"
+      ]
+    ],
+    "default_cleaner": false
+  }
+}

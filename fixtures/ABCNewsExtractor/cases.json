@@ -1,0 +1,23 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/abcnews_go_com.go",
+  "cases": [
+    {
+      "file": "ABCNewsExtractor-synthetic-article.html",
+      "seed": "issue39 ABCNewsExtractor selector-string-4 synthetic article boundary",
+      "url": "https://abcnews.go.com/issue39/synthetic-article",
+      "title": "Synthetic ABCNewsExtractor headline",
+      "exactly_once": [
+        "ABCNewsExtractor primary paragraph.",
+        "ABCNewsExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_ABCNewsExtractor",
+        "DO_NOT_INCLUDE_ABCNewsExtractor"
+      ],
+      "author": "Ada Reporter",
+      "lead_image_url": "https://abcnews.go.com/assets/ABCNewsExtractor.jpg"
+    }
+  ]
+}

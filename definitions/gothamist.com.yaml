@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "site": "gothamist.com",
+  "hosts": [
+    "gothamist.com",
+    "chicagoist.com",
+    "laist.com",
+    "sfist.com",
+    "shanghaiist.com",
+    "dcist.com"
+  ],
+  "metadata": {
+    "title": [
+      {
+        "text": "h1"
+      },
+      {
+        "text": ".entry-header h1"
+      }
+    ],
+    "author": [
+      {
+        "text": ".article-metadata:nth-child(3) .byline-author"
+      },
+      {
+        "text": ".author"
+      }
+    ],
+    "date_published": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"article:published_time\"]",
+          "name": "value"
+        }
+      },
+      {
+        "text": "abbr"
+      },
+      {
+        "text": "abbr.published"
+      }
+    ],
+    "lead_image_url": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"og:image\"]",
+          "name": "value"
+        }
+      }
+    ]
+  },
+  "content": {
+    "groups": [
+      [
+        ".article-body"
+      ],
+      [
+        ".entry-body"
+      ]
+    ],
+    "transforms": [
+      {
+        "target": "descendants",
+        "selector": ".image-left i",
+        "element.rename": {
+          "tag": "figcaption"
+        }
+      },
+      {
+        "target": "descendants",
+        "selector": ".image-none i",
+        "element.rename": {
+          "tag": "figcaption"
+        }
+      },
+      {
+        "target": "descendants",
+        "selector": ".image-right i",
+        "element.rename": {
+          "tag": "figcaption"
+        }
+      },
+      {
+        "target": "descendants",
+        "selector": "div.image-left",
+        "element.rename": {
+          "tag": "figure"
+        }
+      },
+      {
+        "target": "descendants",
+        "selector": "div.image-none",
+        "element.rename": {
+          "tag": "figure"
+        }
+      },
+      {
+        "target": "descendants",
+        "selector": "div.image-right",
+        "element.rename": {
+          "tag": "figure"
+        }
+      }
+    ],
+    "remove": [
+      ".image-none br",
+      ".image-left br",
+      ".image-right br",
+      ".galleryEase"
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "protocol": 1,
+  "id": "BloombergExtractor",
+  "cohort": "selector-string-4",
+  "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "definition": "definitions/www.bloomberg.com.yaml",
+  "live_capture": {
+    "attempted_at": "2026-09-19T12:07:31.068774+00:00",
+    "homepage_url": "https://www.bloomberg.com/",
+    "article_url": null,
+    "homepage": {
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    "article": {},
+    "status": "current-layout-unverified",
+    "observations": {},
+    "errors": [
+      "homepage fetch failed"
+    ]
+  },
+  "offline_cases": [
+    "BloombergExtractor-synthetic-article"
+  ],
+  "source_inventory": "inventory/sites/BloombergExtractor.json",
+  "legacy_audit": {
+    "omitted_or_unsupported": [
+      "Extend=null (no active behavior)",
+      "NextPageURL=null (no active behavior)"
+    ],
+    "evidence_source": "inventory/settings-audit.md and inventory/settings.json; isolated baseline differential probe recorded at inventory/settings-audit.md:16-21",
+    "effectiveness_evidence": {
+      "allowMultiple": "inventory/settings-audit.md: active definitions never set it true; customFieldValue always selects First and firstCustomField returns the first nonempty selector.",
+      "format_timezone": "inventory/settings-audit.md: no FieldExtractor.Format or timezone member reads; the isolated baseline probe found unchanged results and Japanese custom dates fail the fixed parser.",
+      "Extend": "inventory/settings-audit.md: no consumer; extraction constructs fixed results and public Result exposes no extension map.",
+      "NextPageURL": "inventory/settings-audit.md: no consumer; extraction does not set it and public Result does not expose pagination."
+    }
+  }
+}

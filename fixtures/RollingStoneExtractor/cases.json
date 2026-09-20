@@ -1,0 +1,58 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_rollingstone_com.go",
+  "cases": [
+    {
+      "file": "RollingStoneExtractor-synthetic-article.html",
+      "seed": "issue40 RollingStoneExtractor selector-string-3 synthetic article boundary",
+      "url": "https://www.rollingstone.com/issue40/synthetic-article",
+      "title": "Synthetic RollingStoneExtractor headline",
+      "exactly_once": [
+        "Main article paragraph one.",
+        "Main article paragraph two."
+      ],
+      "exclude": [
+        "Noise marker c-related-links-wrapper",
+        "Noise marker module-related"
+      ],
+      "author": "Ada Reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.rollingstone.com/assets/RollingStoneExtractor.jpg"
+    },
+    {
+      "file": "RollingStoneExtractor-fallback-selector.html",
+      "seed": "issue40 RollingStoneExtractor fresh-selector fallback regression",
+      "url": "https://www.rollingstone.com/issue40/fallback-selector",
+      "title": "Fallback Rolling Stone headline",
+      "exactly_once": [
+        "Fallback RollingStoneExtractor paragraph one.",
+        "Fallback RollingStoneExtractor paragraph two."
+      ],
+      "exclude": [
+        "Fallback noise 0",
+        "Fallback noise 1"
+      ],
+      "author": "Fallback Reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.rollingstone.com/fallback.jpg"
+    },
+    {
+      "file": "RollingStoneExtractor-current-shape.html",
+      "seed": "issue40 RollingStoneExtractor obtained current custom-root boundary",
+      "url": "https://www.rollingstone.com/issue40/current-shape",
+      "title": "Current Rolling Stone headline",
+      "exactly_once": [
+        "Current RollingStoneExtractor paragraph one.",
+        "Current RollingStoneExtractor paragraph two."
+      ],
+      "exclude": [
+        "Current RollingStoneExtractor advertisement noise.",
+        "Current RollingStoneExtractor recirculation noise."
+      ],
+      "author": "Ada Reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.rollingstone.com/current.jpg"
+    }
+  ]
+}
