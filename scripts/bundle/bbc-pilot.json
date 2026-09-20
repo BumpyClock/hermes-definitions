@@ -1,0 +1,20 @@
+{
+  "protocol": 1,
+  "definitions": ["definitions/bbc.yaml"],
+  "case_sources": [
+    {
+      "definition": "definitions/bbc.yaml",
+      "path": "fixtures/bbc/cases.json",
+      "prefix": "bbc"
+    }
+  ],
+  "operations": [
+    "content.default_cleaner",
+    "content.groups",
+    "content.remove",
+    "hosts.exact-www",
+    "metadata.attribute",
+    "metadata.text"
+  ],
+  "algorithms": []
+}
