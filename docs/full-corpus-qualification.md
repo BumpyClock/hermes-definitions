@@ -10,24 +10,33 @@ An offline success is not a new successful publisher capture.
 
 | Input or artifact | Identity |
 | --- | --- |
-| Engine source | `bc6d1866871a50195fb5516eb5188527f3eca59d` |
+| Engine source | `e4560ca2774c359ff66af51d4d5f8408c0eedbb9` |
 | Definitions source | `fb626db414b875dcddad110174303d1e1bd34e84` |
 | Definitions source state | `pristine` |
 | Selected input SHA-256 | `04b60fbd3df6aa4edebd4cf7d717716d829b1c872b1d8dc106bd23eaaa52f8a1` |
-| Engine prepared source SHA-256 | `24b05344f3f7c8e246be63894554fad2aa70dde42a95e2284681dccd545b386d` |
-| Engine build ID | `c4d443f5df1a093fbb33203d366f9c4573ec9edce87019a92765a280bfd427a9` |
-| Engine executable SHA-256 | `bf8fbdfda99541123794ee6fa8cb4955fa0ea08ed71dcbcb81f7e685b89862d6` |
+| Engine prepared source SHA-256 | `fc1dad2227f799d833584d6edf515a0c3a4fb7ebfe7e003027441b8c6b7baff6` |
+| Engine build ID | `75e5e4120573e9a95b911af8d4a3fdf64f76958aefefec3d27090c016052a84a` |
+| Engine executable SHA-256 | `5217924215bc8b49355032a3caf4758b3134a6a37f423c033d55fca764170bd2` |
 | Manifest SHA-256 | `6c075acd18fc6fe4220a7b4e17d80bf2d6e83af8c0e5b62fb5d69d174644316a` |
 | Archive SHA-256 | `1db1084e880697ed55975d832bd0f754a80e2fed17ef1599b69f514ac054151b` |
-| Conformance report SHA-256 | `ee3431bd9f0d1f09c3489fedfaa1e4b12e91a4d055af4ba785c67434e4671fb0` |
+| Conformance report SHA-256 | `85e18e534b6efdd0be5f10b7c76758f755f8ccdb35403bc9bf2eec51a82adf62` |
 
 The artifact version is `full-corpus-qualification-1`. Persistent receipts,
 manifest, report, host audit and historical observations/review live in
 `evidence/qualification/final/`. Generated archive bytes remain in ignored
-`bin/full-corpus-final/`; the committed inputs reconstruct them exactly.
+`bin/full-corpus-e4560ca/`; the committed inputs reconstruct them exactly.
 The whole canonical checkout used by the parent is the Git archive at
 `bin/definitions-fb626db/`, not the flattened bundle definitions directory.
 Later evidence-only commits do not change the tested source commit.
+
+The earlier `bc6d186` receipts and reports are preserved byte-for-byte under
+`evidence/qualification/history/bc6d186/`. The final runtime avoids redundant
+configured-HTML sanitization while preserving its previous whitespace contract.
+An intermediate `d0fa48f` candidate passed the corpus but introduced leading and
+trailing HTML whitespace in four historical routes, so it was not accepted as
+the final pair. After the engine correction, **all 36 observation rows exactly
+equal the prior `bc6d186` results**, not merely the same changed-row count.
+The final verifier checks this equality and the prior evidence digest.
 
 ## Dispositions and evidence
 
@@ -119,7 +128,7 @@ python3 scripts/baseline/baseline.py audit --engine ../hermes
 
 python3 scripts/bundle/prepare_engine.py \
   --engine-repo ../hermes \
-  --revision bc6d1866871a50195fb5516eb5188527f3eca59d \
+  --revision e4560ca2774c359ff66af51d4d5f8408c0eedbb9 \
   --output bin/qualification-engine
 
 python3 scripts/bundle/bundle.py prepare \
@@ -132,7 +141,7 @@ python3 scripts/bundle/bundle.py prepare \
 
 python3 scripts/qualification/historical.py \
   --engine ../hermes \
-  --revision bc6d1866871a50195fb5516eb5188527f3eca59d \
+  --revision e4560ca2774c359ff66af51d4d5f8408c0eedbb9 \
   --output bin/historical
 
 HERMES_HOST_AUDIT="$PWD/bin/historical/hosts" \
@@ -178,7 +187,7 @@ On 2026-09-20, Go 1.27.1 on darwin/arm64:
 | Repeated preparation | Engine receipt/provenance/executable and bundle archive/manifest/pins/report byte-identical. |
 | Actual host audit | 810 checks; 161 frozen host strings, plus declared host patterns. |
 | Historical candidate comparison | 36 observations; 18 unchanged, 18 explicitly reviewed differences; comparator exit 1 retained. |
-| Python suites | 92 tests passed with explicit integration inputs, no skips. |
+| Python suites | 93 tests passed with explicit integration inputs, no skips. |
 
 Exact Python suite invocations:
 
@@ -190,11 +199,11 @@ python3 -m unittest discover -s scripts/cohorts40review -p 'test_*.py' -v
 python3 -m unittest discover -s scripts/cohorts43review -p 'test_*.py' -v
 python3 -m unittest discover -s scripts/migration -p 'test_*.py' -v
 
-HERMES_HOST_AUDIT="$PWD/bin/qualification-historical-bc6d186-v2/hosts" \
+HERMES_HOST_AUDIT="$PWD/bin/qualification-historical-e4560ca/hosts" \
   python3 -m unittest discover -s scripts/qualification -p 'test_*.py' -v
 
-HERMES_CANDIDATE_ENGINE="$PWD/bin/qualification-engine-bc6d186/definition-conformance" \
-HERMES_CANDIDATE_RECEIPT="$PWD/bin/qualification-engine-bc6d186/engine.json" \
+HERMES_CANDIDATE_ENGINE="$PWD/bin/qualification-engine-e4560ca/definition-conformance" \
+HERMES_CANDIDATE_RECEIPT="$PWD/bin/qualification-engine-e4560ca/engine.json" \
 HERMES_ENGINE_ROOT="$PWD/../hermes" \
 HERMES_DEFINITIONS_REVISION=fb626db414b875dcddad110174303d1e1bd34e84 \
 HERMES_OLD_CANDIDATE_ENGINE="$PWD/../hermes/bin/issue33-review-fixed-baseline/definition-conformance" \
@@ -202,7 +211,7 @@ HERMES_OLD_CANDIDATE_RECEIPT="$PWD/../hermes/bin/issue33-review-fixed-baseline/e
   python3 -m unittest discover -s scripts/bundle -p 'test_*.py' -v
 ```
 
-Suite counts respectively are 19, 6, 6, 8, 5, 6, 14 and 28. The final evidence
+Suite counts respectively are 19, 6, 6, 8, 5, 6, 15 and 28. The final evidence
 verifier reconstructs archive bytes and checks current input identities,
 manifest/archive/engine pins, exact case/format outcomes and reviewed historical
 digests. Regression tests reject a missing case, failed assertion, fabricated
