@@ -1,0 +1,895 @@
+{
+  "protocol": 1,
+  "id": "BookwalkerJpExtractor",
+  "cohort": "selector-string-1",
+  "definition": "definitions/bookwalker.jp.yaml",
+  "source_pin": {
+    "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+    "inventory": "inventory/sites/BookwalkerJpExtractor.json",
+    "extractor": "internal/extractors/custom/bookwalker_jp.go"
+  },
+  "case_paths": [
+    "fixtures/BookwalkerJpExtractor/cases.json",
+    "fixtures/BookwalkerJpExtractor/BookwalkerJpExtractor-current-product.html",
+    "fixtures/BookwalkerJpExtractor/BookwalkerJpExtractor-missing-optional.html",
+    "fixtures/BookwalkerJpExtractor/BookwalkerJpExtractor-synthetic-article.html"
+  ],
+  "attempts": [
+    {
+      "kind": "homepage",
+      "url": "https://bookwalker.jp/",
+      "attempted_at": "2026-09-19T13:06:37.128040+00:00",
+      "status": 200,
+      "final_url": "https://bookwalker.jp/",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 1158577,
+      "original_html_sha256": "fe809a4adbd643cc00db60874e968d557ef0000634841950d03a3dc978c1f752",
+      "error": null
+    },
+    {
+      "kind": "article-specific",
+      "url": "https://bookwalker.jp/de2b8f78c6-f6bb-4da9-8d15-202e8c6c185b/",
+      "attempted_at": "2026-09-19T13:18:00.538561+00:00",
+      "status": 200,
+      "final_url": "https://bookwalker.jp/de2b8f78c6-f6bb-4da9-8d15-202e8c6c185b/",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 267683,
+      "original_html_sha256": "c9b4cf5525234006f07be9e0a5497d2077f0074b0ece115c84e549c576f653b8",
+      "error": null
+    }
+  ],
+  "status": "repaired",
+  "status_reason": "Current product markup now selects the primary synopsis and lazy cover, exposes the actual author and release date, and excludes alternate synopses and purchase controls. All-format independent source checks and frozen-rule/current-rule tests with generic fallback disabled pass.",
+  "observations": {
+    "homepage_candidate_links": [
+      "https://user.bookwalker.jp/ppa/member/giftcode/",
+      "https://help.bookwalker.jp/faq/60",
+      "https://help.bookwalker.jp/faq/43",
+      "https://help.bookwalker.jp/faq/2681",
+      "https://help.bookwalker.jp/faq/"
+    ],
+    "titles": [
+      "\u30ed\u30b0\u30a4\u30f3\uff5c\u96fb\u5b50\u66f8\u7c4d\u30b9\u30c8\u30a2 - BOOK\u2606WALKER",
+      "\u30ed\u30b0\u30a4\u30f3"
+    ],
+    "substantive_paragraph_hashes": [],
+    "media_element_count": 0,
+    "noise_observations": [
+      {
+        "note": "No declared removal selector marker was present in the fetched article source; substantive body was still present."
+      }
+    ],
+    "article_specific_candidate": "https://bookwalker.jp/de2b8f78c6-f6bb-4da9-8d15-202e8c6c185b/",
+    "article_specific_titles": [
+      "\u7570\u4e16\u754c\u304a\u3082\u3044\u3067\u98df\u5802 \uff5e\u5049\u4eba\u3068\u548c\u98df\u306e\u3042\u3063\u305f\u304b\u30b4\u30cf\u30f3\uff5e - \u65b0\u6587\u82b8\u30fb\u30d6\u30c3\u30af\u30b9 \u304a\u7c73\u30b4\u30cf\u30f3/\u6c50\u8857\u30b3\u30ca\uff1a\u96fb\u5b50\u66f8\u7c4d\u8a66\u3057\u8aad\u307f\u7121\u6599 - BOOK\u2606WALKER -"
+    ],
+    "article_specific_substantive_paragraph_hashes": [
+      {
+        "sha256": "c55064f876d6d41fce3a2910c8594e31952e5a8426695c76d5815e6175736cd2",
+        "length": 454
+      },
+      {
+        "sha256": "c55064f876d6d41fce3a2910c8594e31952e5a8426695c76d5815e6175736cd2",
+        "length": 454
+      },
+      {
+        "sha256": "6987c957ad8785dda2e1b69a55d6d61e059847ef52e4a5a9e422ee3616beea36",
+        "length": 94
+      }
+    ],
+    "article_specific_media_element_count": 35
+  },
+  "intentional_output_changes": {
+    "metadata": "Ordered typed title/author/date/image selectors preserve frozen alternatives; Dek/Excerpt are omitted because the legacy custom path does not publish them.",
+    "content": "Ordered groups, removals, default-cleaner state, and simple renames are represented in schema 1.",
+    "fresh_repairs": []
+  },
+  "dead_settings": {
+    "omitted": [
+      "allowMultiple",
+      "format",
+      "timezone",
+      "Extend",
+      "NextPageURL"
+    ],
+    "evidence": "inventory/settings-audit.md",
+    "consumer_evidence": {
+      "allowMultiple": "Frozen customFieldValue always selects First and firstCustomField returns the first nonempty selector; no active definition relies on multivalue output.",
+      "format_timezone": "Frozen extract_all_fields never reads FieldExtractor.Format or Timezone; parseDate uses fixed layouts, and the baseline differential probe found unchanged results when these settings vary.",
+      "Extend": "Frozen custom extraction constructs fixed public results and the public Result has no extension map; Extend is not consumed.",
+      "NextPageURL": "Frozen extraction does not set pagination and public Result does not expose it; no active pagination consumer exists."
+    }
+  },
+  "tested_engine": {
+    "contract": "hermes-local-definitions-v1",
+    "build_id": "64e66221884dbcff2b8ec9cd2e66ed8d8f6693f0a99d8ba63575d487ba6324ce",
+    "executable_sha256": "e09da3a4bd8e891409fe4602f51e0be532aaeab9f4d82bae4f765cc7b5f86172",
+    "receipt": "../hermes/bin/full-transition-acceptance-candidate-v3/engine.json",
+    "scope": "current canonical fixture conformance; individual public-capture proofs retain their own pinned probe identities"
+  },
+  "bundle": {
+    "version": "cohort37-acceptance-v3",
+    "scope": "pilot",
+    "spec": "evidence/cohorts/37-spec.json",
+    "manifest_sha256": "a297cfdfe5c361a478fddd0e30887cce8dfaa4765fc56e5e0c8c52ede1d50ac7",
+    "archive_sha256": "0ac90a5c384d88216890022edbc344819ce57083b634908014f4f0240398cee0",
+    "case_format_runs": 183,
+    "http_operations": 0,
+    "offline_lookups": 366,
+    "report": "../hermes/bin/cohort37-acceptance-v3/conformance-report.json",
+    "report_sha256": "d92c294f598c865bef843ee0de08118074242bef34fb96298f2210f2932a3d5d"
+  },
+  "source_inventory": "inventory/sites/BookwalkerJpExtractor.json",
+  "parser_probe": {
+    "entrypoint": "hermes.New(WithDefinitions).ParseHTML",
+    "url": "https://bookwalker.jp/de2b8f78c6-f6bb-4da9-8d15-202e8c6c185b/",
+    "title": "\u7570\u4e16\u754c\u304a\u3082\u3044\u3067\u98df\u5802 \uff5e\u5049\u4eba\u3068\u548c\u98df\u306e\u3042\u3063\u305f\u304b\u30b4\u30cf\u30f3\uff5e",
+    "author_present": false,
+    "date_published": "",
+    "lead_image_present": true,
+    "content_nonempty": true,
+    "content_length": 5866,
+    "content_sha256": "e6f598d40552e5d122fd60eb927fa330e5aee6b8db63abcc59efa466cfec6b7c",
+    "errors": "",
+    "evidence_status": "historical; superseded by final_acceptance"
+  },
+  "independent_source_parser": {
+    "source_capture": {
+      "url": "https://bookwalker.jp/de2b8f78c6-f6bb-4da9-8d15-202e8c6c185b/",
+      "raw_file": "BookwalkerJpExtractor-article-specific.html",
+      "bytes": 267683,
+      "sha256": "c9b4cf5525234006f07be9e0a5497d2077f0074b0ece115c84e549c576f653b8",
+      "retained_outside_repository": true,
+      "encoding": {
+        "original_raw_sha256": "c9b4cf5525234006f07be9e0a5497d2077f0074b0ece115c84e549c576f653b8",
+        "declared_content_type": "text/html; charset=UTF-8",
+        "decoded_input_encoding": "UTF-8",
+        "decoded_input_sha256": "c9b4cf5525234006f07be9e0a5497d2077f0074b0ece115c84e549c576f653b8",
+        "transcoded": false,
+        "decoding_errors": false
+      }
+    },
+    "source_expected": {
+      "title_present": true,
+      "title_sha256": "a695ee51c8a505dc656f94c32df300bb9823220999210fa7646874eabe084425",
+      "author_present": false,
+      "date_present": false,
+      "lead_image_present": true,
+      "paragraphs": {
+        "count": 7,
+        "first": {
+          "present": true,
+          "length": 441,
+          "sha256": "e1efe9ab922d386de90cec1435190d4745f3876d9cc8f6f6362a3e7c113d2b1f"
+        },
+        "middle": {
+          "present": true,
+          "length": 94,
+          "sha256": "6987c957ad8785dda2e1b69a55d6d61e059847ef52e4a5a9e422ee3616beea36"
+        },
+        "last": {
+          "present": true,
+          "length": 50,
+          "sha256": "d0bf976d5676a5f19b2fa3609c501845075429ea8e2a23fa79153b9800a2397e"
+        }
+      }
+    },
+    "parser_observed": {
+      "title_present": true,
+      "title_sha256": "a695ee51c8a505dc656f94c32df300bb9823220999210fa7646874eabe084425",
+      "author_present": false,
+      "date_present": false,
+      "lead_image_present": true,
+      "content_nonempty": true
+    },
+    "source_vs_parser": {
+      "headline_match": false,
+      "metadata_presence_match": {
+        "author": true,
+        "date": true,
+        "lead_image": true
+      },
+      "paragraph_boundaries": {
+        "source": {
+          "count": 7,
+          "first": {
+            "present": true,
+            "length": 441,
+            "sha256": "e1efe9ab922d386de90cec1435190d4745f3876d9cc8f6f6362a3e7c113d2b1f"
+          },
+          "middle": {
+            "present": true,
+            "length": 94,
+            "sha256": "6987c957ad8785dda2e1b69a55d6d61e059847ef52e4a5a9e422ee3616beea36"
+          },
+          "last": {
+            "present": true,
+            "length": 50,
+            "sha256": "d0bf976d5676a5f19b2fa3609c501845075429ea8e2a23fa79153b9800a2397e"
+          }
+        },
+        "parser": {
+          "count": 2,
+          "first": {
+            "present": true,
+            "length": 441,
+            "sha256": "e1efe9ab922d386de90cec1435190d4745f3876d9cc8f6f6362a3e7c113d2b1f"
+          },
+          "middle": {
+            "present": true,
+            "length": 40,
+            "sha256": "55b183fdf235294aa110df4ab25c289357e807f070c9addb1808ffa90ce5f398"
+          },
+          "last": {
+            "present": true,
+            "length": 40,
+            "sha256": "55b183fdf235294aa110df4ab25c289357e807f070c9addb1808ffa90ce5f398"
+          }
+        },
+        "comparison": {
+          "first": {
+            "source_present": true,
+            "parser_present": true,
+            "hash_match": true,
+            "source_length": 441,
+            "parser_length": 441
+          },
+          "middle": {
+            "source_present": true,
+            "parser_present": true,
+            "hash_match": false,
+            "source_length": 94,
+            "parser_length": 40
+          },
+          "last": {
+            "source_present": true,
+            "parser_present": true,
+            "hash_match": false,
+            "source_length": 50,
+            "parser_length": 40
+          }
+        }
+      }
+    },
+    "actual_clutter_absence": [],
+    "evidence_status": "historical; superseded by final_acceptance"
+  },
+  "stable_rich35_probe": {
+    "binary_sha256": "09386c379f2dac6d3d68f3827a22f2da330077fdd576859831274ae4901fc717",
+    "binary": "bin/full-transition-rich35-probe/migration-probe",
+    "url": "https://bookwalker.jp/de2b8f78c6-f6bb-4da9-8d15-202e8c6c185b/",
+    "formats": {
+      "html": {
+        "title_present": true,
+        "title_sha256": "a695ee51c8a505dc656f94c32df300bb9823220999210fa7646874eabe084425",
+        "author_present": false,
+        "date_present": false,
+        "lead_image_present": true,
+        "content_nonempty": true,
+        "content_length": 4404,
+        "content_sha256": "e6f598d40552e5d122fd60eb927fa330e5aee6b8db63abcc59efa466cfec6b7c",
+        "word_count": 34,
+        "paragraph_boundaries": {
+          "count": 2,
+          "first": {
+            "present": true,
+            "length": 441,
+            "sha256": "e1efe9ab922d386de90cec1435190d4745f3876d9cc8f6f6362a3e7c113d2b1f"
+          },
+          "middle": {
+            "present": true,
+            "length": 40,
+            "sha256": "55b183fdf235294aa110df4ab25c289357e807f070c9addb1808ffa90ce5f398"
+          },
+          "last": {
+            "present": true,
+            "length": 40,
+            "sha256": "55b183fdf235294aa110df4ab25c289357e807f070c9addb1808ffa90ce5f398"
+          }
+        }
+      },
+      "markdown": {
+        "title_present": true,
+        "title_sha256": "a695ee51c8a505dc656f94c32df300bb9823220999210fa7646874eabe084425",
+        "author_present": false,
+        "date_present": false,
+        "lead_image_present": true,
+        "content_nonempty": true,
+        "content_length": 1309,
+        "content_sha256": "8d68ea00576371bc31ce66164a069e2bff5ba699d336576b90191eebb61a3a7d",
+        "word_count": 50
+      },
+      "text": {
+        "title_present": true,
+        "title_sha256": "a695ee51c8a505dc656f94c32df300bb9823220999210fa7646874eabe084425",
+        "author_present": false,
+        "date_present": false,
+        "lead_image_present": true,
+        "content_nonempty": true,
+        "content_length": 777,
+        "content_sha256": "caf30359cc9f6b9f60dbcf166448775903eb9e70ec034bb711a4e8620e71423d",
+        "word_count": 34
+      }
+    },
+    "source_vs_stable_probe": {
+      "paragraph_boundaries": {
+        "source": {
+          "count": 7,
+          "first": {
+            "present": true,
+            "length": 441,
+            "sha256": "e1efe9ab922d386de90cec1435190d4745f3876d9cc8f6f6362a3e7c113d2b1f"
+          },
+          "middle": {
+            "present": true,
+            "length": 94,
+            "sha256": "6987c957ad8785dda2e1b69a55d6d61e059847ef52e4a5a9e422ee3616beea36"
+          },
+          "last": {
+            "present": true,
+            "length": 50,
+            "sha256": "d0bf976d5676a5f19b2fa3609c501845075429ea8e2a23fa79153b9800a2397e"
+          }
+        },
+        "probe_html": {
+          "count": 2,
+          "first": {
+            "present": true,
+            "length": 441,
+            "sha256": "e1efe9ab922d386de90cec1435190d4745f3876d9cc8f6f6362a3e7c113d2b1f"
+          },
+          "middle": {
+            "present": true,
+            "length": 40,
+            "sha256": "55b183fdf235294aa110df4ab25c289357e807f070c9addb1808ffa90ce5f398"
+          },
+          "last": {
+            "present": true,
+            "length": 40,
+            "sha256": "55b183fdf235294aa110df4ab25c289357e807f070c9addb1808ffa90ce5f398"
+          }
+        },
+        "comparison": {
+          "first": {
+            "source_present": true,
+            "probe_present": true,
+            "hash_match": true,
+            "source_length": 441,
+            "probe_length": 441
+          },
+          "middle": {
+            "source_present": true,
+            "probe_present": true,
+            "hash_match": false,
+            "source_length": 94,
+            "probe_length": 40
+          },
+          "last": {
+            "source_present": true,
+            "probe_present": true,
+            "hash_match": false,
+            "source_length": 50,
+            "probe_length": 40
+          }
+        }
+      },
+      "metadata_presence_match": {
+        "author_present": true,
+        "date_present": true,
+        "lead_image_present": true
+      },
+      "headline_exact_hash_match": true
+    },
+    "input_encoding": {
+      "original_raw_sha256": "c9b4cf5525234006f07be9e0a5497d2077f0074b0ece115c84e549c576f653b8",
+      "declared_content_type": "text/html; charset=UTF-8",
+      "decoded_input_encoding": "UTF-8",
+      "decoded_input_sha256": "c9b4cf5525234006f07be9e0a5497d2077f0074b0ece115c84e549c576f653b8",
+      "transcoded": false,
+      "decoding_errors": false
+    },
+    "evidence_status": "historical; superseded by final_acceptance"
+  },
+  "superseded_2026_09_19": {
+    "reason": "The earlier positional paragraph/hash claim is not acceptance evidence after the corrected independent-oracle review.",
+    "correction": "correction_2026_09_19"
+  },
+  "correction_2026_09_19": {
+    "protocol": 1,
+    "capture_artifact": {
+      "path": "../hermes/bin/issue37-cohortA-correction/capture-report-v2.json",
+      "sha256": "e6d9d23d68ea6d1e24c4cc48078cd7c3c33ee7f5fa5b6965652bb7d0baca5d10"
+    },
+    "probe": {
+      "binary": "../hermes/bin/full-transition-structured41-probe/migration-probe",
+      "sha256": "e64c98838ebfde3e9be59de048eec7e41f19e46406b3e097d3ded964ebb179ac"
+    },
+    "independent_oracle": {
+      "capture": {
+        "captured_at": "2026-09-19T13:43:20.269091+00:00",
+        "content_type": "text/html; charset=UTF-8",
+        "encoding": {
+          "declared": "UTF-8",
+          "declared_by": "http-content-type",
+          "decoded_utf8_sha256": "d1f6c5461cbba7e32856bb88135ad0aa4d2c6488d6b1d0efefb20de221ddcce9",
+          "strict_decode": true
+        },
+        "final_url": "https://bookwalker.jp/de2b8f78c6-f6bb-4da9-8d15-202e8c6c185b/",
+        "http_status": 200,
+        "raw_bytes": 267692,
+        "raw_sha256": "d1f6c5461cbba7e32856bb88135ad0aa4d2c6488d6b1d0efefb20de221ddcce9"
+      },
+      "parser": {
+        "errors": [],
+        "formats": {
+          "html": {
+            "clutter": [],
+            "headline_matches_source": true,
+            "headline_sha256": "a761ab1b614e89fae246c16afe884dc724e034dc868192fd5375f0282b91e3cd",
+            "named_body_edges": {
+              "first": {
+                "contained_anywhere": false,
+                "rendered_visible_text_sha256": "5be132198806a30aeb0a98e9e4852d381e5c435b38ef24d8f62393bc27fc75dc",
+                "source_sha256": "73d8514cdf14023f52dbe1098943b74643a06b96a355035a18314208ae328142"
+              },
+              "last": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "5be132198806a30aeb0a98e9e4852d381e5c435b38ef24d8f62393bc27fc75dc",
+                "source_sha256": "98649908dd76774655d60146e7ef60dbcb3aaf1b0983cec70840b4a9f900680e"
+              },
+              "middle": {
+                "contained_anywhere": false,
+                "rendered_visible_text_sha256": "5be132198806a30aeb0a98e9e4852d381e5c435b38ef24d8f62393bc27fc75dc",
+                "source_sha256": "7db936892bcaf85d379dd7b1a9cdf6198dc9fd66c1ff47ec2b68e580f819e322"
+              }
+            },
+            "rendered_visible_text_length": 774,
+            "rendered_visible_text_sha256": "5be132198806a30aeb0a98e9e4852d381e5c435b38ef24d8f62393bc27fc75dc",
+            "source_body_exactly_contained": false
+          },
+          "markdown": {
+            "clutter": [],
+            "headline_matches_source": true,
+            "headline_sha256": "a761ab1b614e89fae246c16afe884dc724e034dc868192fd5375f0282b91e3cd",
+            "named_body_edges": {
+              "first": {
+                "contained_anywhere": false,
+                "rendered_visible_text_sha256": "0701cb547c6166f11bdc6b7d58887cf55a8687eed60c753a81026ba911a14d48",
+                "source_sha256": "73d8514cdf14023f52dbe1098943b74643a06b96a355035a18314208ae328142"
+              },
+              "last": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "0701cb547c6166f11bdc6b7d58887cf55a8687eed60c753a81026ba911a14d48",
+                "source_sha256": "98649908dd76774655d60146e7ef60dbcb3aaf1b0983cec70840b4a9f900680e"
+              },
+              "middle": {
+                "contained_anywhere": false,
+                "rendered_visible_text_sha256": "0701cb547c6166f11bdc6b7d58887cf55a8687eed60c753a81026ba911a14d48",
+                "source_sha256": "7db936892bcaf85d379dd7b1a9cdf6198dc9fd66c1ff47ec2b68e580f819e322"
+              }
+            },
+            "rendered_visible_text_length": 957,
+            "rendered_visible_text_sha256": "0701cb547c6166f11bdc6b7d58887cf55a8687eed60c753a81026ba911a14d48",
+            "source_body_exactly_contained": false
+          },
+          "text": {
+            "clutter": [],
+            "headline_matches_source": true,
+            "headline_sha256": "a761ab1b614e89fae246c16afe884dc724e034dc868192fd5375f0282b91e3cd",
+            "named_body_edges": {
+              "first": {
+                "contained_anywhere": false,
+                "rendered_visible_text_sha256": "5be132198806a30aeb0a98e9e4852d381e5c435b38ef24d8f62393bc27fc75dc",
+                "source_sha256": "73d8514cdf14023f52dbe1098943b74643a06b96a355035a18314208ae328142"
+              },
+              "last": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "5be132198806a30aeb0a98e9e4852d381e5c435b38ef24d8f62393bc27fc75dc",
+                "source_sha256": "98649908dd76774655d60146e7ef60dbcb3aaf1b0983cec70840b4a9f900680e"
+              },
+              "middle": {
+                "contained_anywhere": false,
+                "rendered_visible_text_sha256": "5be132198806a30aeb0a98e9e4852d381e5c435b38ef24d8f62393bc27fc75dc",
+                "source_sha256": "7db936892bcaf85d379dd7b1a9cdf6198dc9fd66c1ff47ec2b68e580f819e322"
+              }
+            },
+            "rendered_visible_text_length": 774,
+            "rendered_visible_text_sha256": "5be132198806a30aeb0a98e9e4852d381e5c435b38ef24d8f62393bc27fc75dc",
+            "source_body_exactly_contained": false
+          }
+        }
+      },
+      "source": {
+        "body": {
+          "body_exclusions": [],
+          "kind": "semantic-paragraphs",
+          "named_edges": {
+            "first": {
+              "length": 19,
+              "sha256": "73d8514cdf14023f52dbe1098943b74643a06b96a355035a18314208ae328142"
+            },
+            "last": {
+              "length": 40,
+              "sha256": "98649908dd76774655d60146e7ef60dbcb3aaf1b0983cec70840b4a9f900680e"
+            },
+            "middle": {
+              "length": 31,
+              "sha256": "7db936892bcaf85d379dd7b1a9cdf6198dc9fd66c1ff47ec2b68e580f819e322"
+            }
+          },
+          "normalized_length": 1781,
+          "normalized_sha256": "774415b5ea4c822208bfc61f6ae9c646e4c2c8acd1f8c441163cda50ad104646",
+          "root": "article.t-p-detail__article",
+          "segments": [
+            {
+              "length": 19,
+              "selector": "p.t-m-product-review-modal__rating-text",
+              "sha256": "73d8514cdf14023f52dbe1098943b74643a06b96a355035a18314208ae328142"
+            },
+            {
+              "length": 31,
+              "selector": "p.t-c-product-synopsis-main__excerpt",
+              "sha256": "7db936892bcaf85d379dd7b1a9cdf6198dc9fd66c1ff47ec2b68e580f819e322"
+            },
+            {
+              "length": 445,
+              "selector": "p.t-c-synopsis-accordion__text._text.js-synopsis-accordion-main-text._line-clamp",
+              "sha256": "e143bcdc60e1d8ea44df6b93a0557c38227a040f0f469e199599d1ff6635b971"
+            },
+            {
+              "length": 19,
+              "selector": "p.t-c-product-synopsis-main__copyright",
+              "sha256": "166580d264c314c67a5916dd4ae36f67aa5dd62f1b912143ef15f4903185a45d"
+            },
+            {
+              "length": 11,
+              "selector": "p.t-c-product-action-parts-price__value",
+              "sha256": "f5594979b6b53784e245070941c3f1fabae298ece534170369619389eae7ceea"
+            },
+            {
+              "length": 18,
+              "selector": "p.t-c-product-action-parts-price__tax",
+              "sha256": "5c7c0d89bb07a07bb24d45db5d4230158af238c4d0b6d669070e6c9bf46fa0c1"
+            },
+            {
+              "length": 2,
+              "selector": "p.t-c-product-action-parts-new-user-coin__notice",
+              "sha256": "2e38e77b22c314a449e91fafed92a43826ac6aa403ae6a8acb6cf58239fbaf5d"
+            },
+            {
+              "length": 12,
+              "selector": "p.t-c-product-subscription-entry__button-fee",
+              "sha256": "13cd5bd9e29eb67846cdcc29f60092ae0c3deaeb09801f593c9272351524984f"
+            },
+            {
+              "length": 9,
+              "selector": "p.t-o-book-label.--coin_up_reserve",
+              "sha256": "4bd2a1b690edba0feee3ccc51a0bf765b2c491022367e3cde310ec6707c366dd"
+            },
+            {
+              "length": 6,
+              "selector": "p.t-m-product-grant-coin-modal__heading-coin",
+              "sha256": "31d9efc6cdb5bee9e2293ac611c04075fcebbb5786f8455866c712d9cbbd4ba1"
+            },
+            {
+              "length": 9,
+              "selector": "p.t-m-product-grant-coin-modal__block-note.--rank",
+              "sha256": "69929419f7f36660741033261320f153f04d638d79602eb933ed9e75f74271b6"
+            },
+            {
+              "length": 2,
+              "selector": "p.t-m-product-grant-coin-modal__block-num",
+              "sha256": "0b410286768489843cb776ea40bb31603d6d76cf10684d9a9e9f15694d4d3c4a"
+            },
+            {
+              "length": 40,
+              "selector": "p.t-m-product-grant-coin-modal__block-note",
+              "sha256": "98649908dd76774655d60146e7ef60dbcb3aaf1b0983cec70840b4a9f900680e"
+            },
+            {
+              "length": 31,
+              "selector": "p.t-c-product-synopsis-about__excerpt",
+              "sha256": "7db936892bcaf85d379dd7b1a9cdf6198dc9fd66c1ff47ec2b68e580f819e322"
+            },
+            {
+              "length": 445,
+              "selector": "p.t-c-synopsis-accordion__text._text.js-synopsis-accordion-about-text._line-clamp",
+              "sha256": "e143bcdc60e1d8ea44df6b93a0557c38227a040f0f469e199599d1ff6635b971"
+            },
+            {
+              "length": 19,
+              "selector": "p.t-c-product-synopsis-about__copyright",
+              "sha256": "166580d264c314c67a5916dd4ae36f67aa5dd62f1b912143ef15f4903185a45d"
+            },
+            {
+              "length": 94,
+              "selector": "p.t-m-product-page-count-modal__description",
+              "sha256": "6987c957ad8785dda2e1b69a55d6d61e059847ef52e4a5a9e422ee3616beea36"
+            },
+            {
+              "length": 11,
+              "selector": "p.t-c-product-series-cart-lump__main-price",
+              "sha256": "245db82c38d95bd666305062dabda62f237d48009a23de4282a09b73d942adf2"
+            },
+            {
+              "length": 445,
+              "selector": "p.t-c-synopsis-accordion__text._text.js-series-synopsis-accordion-text._line-clamp",
+              "sha256": "e143bcdc60e1d8ea44df6b93a0557c38227a040f0f469e199599d1ff6635b971"
+            },
+            {
+              "length": 11,
+              "selector": "p.t-c-product-action-parts-price__value",
+              "sha256": "f5594979b6b53784e245070941c3f1fabae298ece534170369619389eae7ceea"
+            },
+            {
+              "length": 18,
+              "selector": "p.t-c-product-action-parts-price__tax",
+              "sha256": "5c7c0d89bb07a07bb24d45db5d4230158af238c4d0b6d669070e6c9bf46fa0c1"
+            },
+            {
+              "length": 2,
+              "selector": "p.t-c-product-action-parts-new-user-coin__notice",
+              "sha256": "2e38e77b22c314a449e91fafed92a43826ac6aa403ae6a8acb6cf58239fbaf5d"
+            },
+            {
+              "length": 6,
+              "selector": "p.t-m-product-grant-coin-modal__heading-coin",
+              "sha256": "31d9efc6cdb5bee9e2293ac611c04075fcebbb5786f8455866c712d9cbbd4ba1"
+            },
+            {
+              "length": 9,
+              "selector": "p.t-m-product-grant-coin-modal__block-note.--rank",
+              "sha256": "69929419f7f36660741033261320f153f04d638d79602eb933ed9e75f74271b6"
+            },
+            {
+              "length": 2,
+              "selector": "p.t-m-product-grant-coin-modal__block-num",
+              "sha256": "0b410286768489843cb776ea40bb31603d6d76cf10684d9a9e9f15694d4d3c4a"
+            },
+            {
+              "length": 40,
+              "selector": "p.t-m-product-grant-coin-modal__block-note",
+              "sha256": "98649908dd76774655d60146e7ef60dbcb3aaf1b0983cec70840b4a9f900680e"
+            }
+          ]
+        },
+        "clutter": [],
+        "headline_length": 25,
+        "headline_origin": "article h1",
+        "headline_sha256": "a761ab1b614e89fae246c16afe884dc724e034dc868192fd5375f0282b91e3cd"
+      }
+    },
+    "metadata_presence": {
+      "source": {
+        "author": false,
+        "date_published": false,
+        "lead_image": true
+      },
+      "rendered_html": {
+        "author": false,
+        "date_published": false,
+        "lead_image": true
+      },
+      "matches": {
+        "author": true,
+        "date_published": true,
+        "lead_image": true
+      }
+    },
+    "evidence_status": "historical; superseded by final_acceptance"
+  },
+  "final_acceptance": {
+    "capture": {
+      "captured_at": "2026-09-19T15:07:15.024358+00:00",
+      "content_type": "text/html; charset=UTF-8",
+      "encoding": {
+        "declared": "UTF-8",
+        "declared_by": "http-content-type",
+        "decoded_utf8_sha256": "ce2443eb8a77d321bb36934cd005684dcc237d17f946263a1673988977476ab8",
+        "strict_decode": true
+      },
+      "final_url": "https://bookwalker.jp/de2b8f78c6-f6bb-4da9-8d15-202e8c6c185b/",
+      "http_status": 200,
+      "raw_bytes": 348827,
+      "raw_sha256": "ce2443eb8a77d321bb36934cd005684dcc237d17f946263a1673988977476ab8",
+      "retained_decoded_path": "../hermes/bin/issue37-cohortA-correction/retained-nonmarkdown-v1/BookwalkerJpExtractor-ce2443eb8a77d321bb36934cd005684dcc237d17f946263a1673988977476ab8.utf8.html"
+    },
+    "definition": "definitions/bookwalker.jp.yaml",
+    "definition_sha256": "b93afd1311f212fb5214cf8c298992d169e732db9abe3fa098e38037bd098d6d",
+    "source": {
+      "root": "section.t-c-product-synopsis-main",
+      "exclusions_by_role": [
+        "button (expand control)",
+        "alternate synopsis copies outside the primary synopsis",
+        "cart, rewards and purchase controls outside the selected synopsis"
+      ],
+      "title": {
+        "length": 25,
+        "sha256": "a761ab1b614e89fae246c16afe884dc724e034dc868192fd5375f0282b91e3cd"
+      },
+      "author": {
+        "length": 5,
+        "sha256": "7741544af8726132f9dad3d23a5ea44290f218fad90b902c318f72dc57afbf68"
+      },
+      "date_published": "2019-03-05",
+      "lead_image_url": "https://c.bookwalker.jp/7775823/t_700x780.jpg",
+      "segments": [
+        {
+          "length": 31,
+          "sha256": "7db936892bcaf85d379dd7b1a9cdf6198dc9fd66c1ff47ec2b68e580f819e322"
+        },
+        {
+          "length": 445,
+          "sha256": "e143bcdc60e1d8ea44df6b93a0557c38227a040f0f469e199599d1ff6635b971"
+        },
+        {
+          "length": 19,
+          "sha256": "166580d264c314c67a5916dd4ae36f67aa5dd62f1b912143ef15f4903185a45d"
+        }
+      ],
+      "lead_image_source": "https://c.bookwalker.jp/7775823/t_700x780.jpg",
+      "clutter_markers": [
+        {
+          "length": 94,
+          "sha256": "6987c957ad8785dda2e1b69a55d6d61e059847ef52e4a5a9e422ee3616beea36"
+        }
+      ]
+    },
+    "formats": {
+      "html": {
+        "checks": {
+          "definition_bound": true,
+          "title": true,
+          "author": true,
+          "date_published": true,
+          "lead_image_url": true,
+          "body_segments": [
+            true,
+            true,
+            true
+          ],
+          "clutter_absent": [
+            true
+          ],
+          "cover": true
+        },
+        "content_sha256": "310016aaffd40222cff6b8d151ec5edd0b5f7219418075a73dcdf2d256aa47a9",
+        "visible_text": {
+          "length": 497,
+          "sha256": "ac0ead24888051e76e724bc100ffa12354fda9c1b9752052d7f724c35df80fa0"
+        },
+        "matched_segments": 3,
+        "segment_count": 3
+      },
+      "markdown": {
+        "checks": {
+          "definition_bound": true,
+          "title": true,
+          "author": true,
+          "date_published": true,
+          "lead_image_url": true,
+          "body_segments": [
+            true,
+            true,
+            true
+          ],
+          "clutter_absent": [
+            true
+          ],
+          "cover": true
+        },
+        "content_sha256": "3255c2907fc3cd7a8ae6ee84ec408a9c218d2b6ff90753108d5d6f235434103f",
+        "visible_text": {
+          "length": 497,
+          "sha256": "ac0ead24888051e76e724bc100ffa12354fda9c1b9752052d7f724c35df80fa0"
+        },
+        "matched_segments": 3,
+        "segment_count": 3
+      },
+      "text": {
+        "checks": {
+          "definition_bound": true,
+          "title": true,
+          "author": true,
+          "date_published": true,
+          "lead_image_url": true,
+          "body_segments": [
+            true,
+            true,
+            true
+          ],
+          "clutter_absent": [
+            true
+          ],
+          "cover": true
+        },
+        "content_sha256": "7804cc7646f2810deee61f1ba576b61bb0cbb9f6be20bc096fb9cb98743d06a0",
+        "visible_text": {
+          "length": 497,
+          "sha256": "ac0ead24888051e76e724bc100ffa12354fda9c1b9752052d7f724c35df80fa0"
+        },
+        "matched_segments": 3,
+        "segment_count": 3
+      }
+    },
+    "status": "repaired",
+    "artifact": "../hermes/bin/cohort37-parent-book-v2/proof.json",
+    "artifact_sha256": "682009115666c20d7cfcef8dc1b46b259945be3428947b899ed81ec92b1487ac",
+    "probe_sha256": "8ee29a6b877eed208cdb608d041bdc40bdbacba0f57455d4083bb38514aab1e2",
+    "normalizer_sha256": "9ae1c43595f9593fd8f547173cdc062d15b01d2c8bb268e42d8dbf6b3e146287",
+    "markdown_renderer_sha256": "280987c220bc8a3cbe788a1c634d2d31926ad78114e27d506d8429375b11c7e0",
+    "all_checks_passed": true,
+    "paired_no_fallback": {
+      "artifact": "../hermes/bin/parent-book-huff-paired-v1/proof.json",
+      "sha256": "83a9344e51379a361fc0283d61e5b02f7f0cb9601128bfd735611075a47b6416",
+      "current_sha256": "b93afd1311f212fb5214cf8c298992d169e732db9abe3fa098e38037bd098d6d",
+      "fixture": "fixtures/BookwalkerJpExtractor/BookwalkerJpExtractor-current-product.html",
+      "fixture_sha256": "5c9749951a70ab9b0ba4d10c1a61ea21f4d8f3ec80e56440674c036da78eb1e4",
+      "legacy_sha256": "6462d7488656311d21f7dfa64e49ec6458bd785ee26607b7f32bc40e5f223813",
+      "result": {
+        "content_type": "html",
+        "current": {
+          "contains": [
+            true,
+            true
+          ],
+          "content_empty": false,
+          "content_length": 803,
+          "excludes": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "extractor_used": "custom:bookwalker.jp"
+        },
+        "definitions_configured": true,
+        "fallback": false,
+        "legacy": {
+          "contains": [
+            false,
+            false
+          ],
+          "content_empty": true,
+          "content_length": 0,
+          "excludes": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "extractor_used": "custom:bookwalker.jp"
+        }
+      }
+    },
+    "conformance": {
+      "artifact": "../hermes/bin/parent-book-huff-conformance-v1/conformance-report.json",
+      "sha256": "d766df1f75174eefed918de99376a0c0d069db5db0ddee259d61834d5ac1eca3",
+      "manifest_sha256": "e3d82b95c4ebadce0fcee96a384fb9bf456eea599995dc8ccf6a7645ae06a11d",
+      "archive_sha256": "5b41328260272a96f421a608ddd361df16c1004f873e69f1fa57d779323eb1fe",
+      "engine_build_id": "fc9a29d2f3dbc140ddc8a72d2fd87e4828362cd25f03a3b9c2a97da8a231588d",
+      "site_case_format_runs": 9,
+      "passed": true
+    }
+  },
+  "historical_conformance": {
+    "before_final_cohort_reconciliation": {
+      "tested_engine": {
+        "contract": "hermes-local-definitions-v1",
+        "build_id": "f727851a7ca4123d73ce939f2830f2d9b35f8a8cc2293a94b6547b4b8d4f03b2",
+        "executable_sha256": "9245d570c9396867228f4e68e5f54c6e3e58610f947fa2027b683c40ada6d91c",
+        "receipt": "bin/issue33-current-candidate-final/engine.json"
+      },
+      "bundle": {
+        "version": "cohort37-pilot",
+        "scope": "pilot",
+        "spec": "evidence/cohorts/37-spec.json",
+        "manifest_sha256": "824558ce15a0c653f5545215ef2a61233596913a8990698e12237ce0e9fb69b7",
+        "archive_sha256": "732bc4f2d8018b11d01916897c87eef29fdb3e0ac567c8d0993688a6a675f933",
+        "case_format_runs": 141,
+        "http_operations": 0,
+        "offline_lookups": 282
+      }
+    }
+  }
+}

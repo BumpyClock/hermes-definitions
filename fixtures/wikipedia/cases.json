@@ -1,0 +1,50 @@
+{
+  "synthetic": true,
+  "source_commit": "d1db16178411f5a7f3b508047e37a2a216acb709",
+  "source_file": "BumpyClock/hermes/internal/extractors/custom/wikipedia_org.go",
+  "cases": [
+    {
+      "file": "article.html",
+      "seed": "Original synthetic Wikipedia infobox cleanup and citation exclusion",
+      "url": "https://en.wikipedia.org/wiki/Synthetic_article",
+      "title": "Synthetic Wikipedia article",
+      "exactly_once": ["Opening synthetic Wikipedia paragraph.", "Closing synthetic Wikipedia paragraph."],
+      "exclude": ["Edit", "Contents", "Navigation box"]
+    },
+    {
+      "file": "infobox.html",
+      "seed": "Original synthetic Wikipedia effective infobox rename branch",
+      "url": "https://en.wikipedia.org/wiki/Synthetic_infobox",
+      "title": "Synthetic Wikipedia infobox",
+      "exactly_once": ["Synthetic infobox caption."],
+      "exclude": ["Edit", "Contents", "Navigation box"]
+    },
+    {
+      "file": "current-section-paragraphs.html",
+      "seed": "Observed 2026 Wikipedia mw-parser-output section paragraph roots",
+      "url": "https://en.wikipedia.org/wiki/Synthetic_current_sections",
+      "title": "Synthetic current Wikipedia sections",
+      "exactly_once": ["Opening current Wikipedia paragraph.", "Middle current Wikipedia paragraph with", "Closing current Wikipedia paragraph."],
+      "contains": ["https://en.wikipedia.org/wiki/Target"],
+      "exclude": ["Edit", "Contents", "Navigation box"]
+    },
+    {
+      "file": "full-article-structure.html",
+      "seed": "Current Wikipedia full article structure preserves meaningful non-paragraph content",
+      "url": "https://en.wikipedia.org/wiki/Synthetic_full_structure",
+      "title": "Synthetic full Wikipedia structure",
+      "exactly_once": ["Opening full Wikipedia prose.", "Closing full Wikipedia prose."],
+      "contains": ["Meaningful section heading", "Meaningful list item", "Meaningful article table", "Meaningful figure caption"],
+      "exclude": ["Edit", "Contents", "Navigation box", "Reference wrapper"]
+    },
+    {
+      "file": "linked-article-list.html",
+      "seed": "Current Wikipedia direct section link-dense article list survives cleaner while navigation remains removed",
+      "url": "https://en.wikipedia.org/wiki/Synthetic_linked_article_list",
+      "title": "Synthetic linked Wikipedia list",
+      "exactly_once": ["Opening linked Wikipedia prose.", "Retained linked article list.", "Closing linked Wikipedia prose."],
+      "contains": ["https://en.wikipedia.org/wiki/Linked_A"],
+      "exclude": ["Navigation list item", "Navigation box"]
+    }
+  ]
+}

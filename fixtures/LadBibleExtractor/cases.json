@@ -1,0 +1,38 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_ladbible_com.go",
+  "cases": [
+    {
+      "file": "LadBibleExtractor-missing-optional.html",
+      "seed": "issue37 LadBibleExtractor missing optional metadata edge case",
+      "url": "https://www.ladbible.com/issue37/missing-optional",
+      "title": "Synthetic LadBibleExtractor headline",
+      "exactly_once": [
+        "LadBibleExtractor primary paragraph.",
+        "LadBibleExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_LadBibleExtractor",
+        "OUTSIDE_RELATED_LadBibleExtractor"
+      ]
+    },
+    {
+      "file": "LadBibleExtractor-synthetic-article.html",
+      "seed": "issue37 LadBibleExtractor synthetic article boundary",
+      "url": "https://www.ladbible.com/issue37/synthetic-article",
+      "title": "Synthetic LadBibleExtractor headline",
+      "exactly_once": [
+        "LadBibleExtractor primary paragraph.",
+        "LadBibleExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_LadBibleExtractor",
+        "OUTSIDE_RELATED_LadBibleExtractor"
+      ],
+      "author": "Synthetic LadBibleExtractor author",
+      "lead_image_url": "https://www.ladbible.com/assets/LadBibleExtractor.jpg",
+      "date_published": "2024-03-04"
+    }
+  ]
+}

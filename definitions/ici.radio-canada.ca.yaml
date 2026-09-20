@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "site": "ici.radio-canada.ca",
+  "hosts": [
+    "ici.radio-canada.ca"
+  ],
+  "metadata": {
+    "title": [
+      {
+        "text": "h1"
+      }
+    ],
+    "author": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"dc.creator\"]",
+          "name": "value"
+        }
+      }
+    ],
+    "date_published": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"dc.date.created\"]",
+          "name": "value"
+        }
+      }
+    ],
+    "lead_image_url": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"og:image\"]",
+          "name": "value"
+        }
+      }
+    ]
+  },
+  "content": {
+    "groups": [
+      [
+        "article"
+      ],
+      [
+        "section.document-content-style"
+      ],
+      [
+        ".main-multimedia-item",
+        ".news-story-content"
+      ]
+    ]
+  }
+}

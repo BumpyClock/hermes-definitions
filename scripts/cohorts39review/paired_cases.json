@@ -1,0 +1,42 @@
+[
+  {
+    "id": "GeniusExtractor",
+    "definition": "definitions/genius.com.yaml",
+    "fixture": "fixtures/GeniusExtractor/GeniusExtractor-synthetic-article.html",
+    "url": "https://genius.com/issue39/synthetic-article",
+    "contains": ["GeniusExtractor primary paragraph.", "GeniusExtractor closing paragraph."],
+    "excludes": ["OUTSIDE_NAV_GeniusExtractor", "DO_NOT_INCLUDE_GeniusExtractor"]
+  },
+  {
+    "id": "IciRadioCanadaCaExtractor",
+    "definition": "definitions/ici.radio-canada.ca.yaml",
+    "fixture": "fixtures/IciRadioCanadaCaExtractor/IciRadioCanadaCaExtractor-synthetic-article.html",
+    "url": "https://ici.radio-canada.ca/issue39/synthetic-article",
+    "contains": ["IciRadioCanadaCaExtractor primary paragraph.", "IciRadioCanadaCaExtractor closing paragraph."],
+    "excludes": ["OUTSIDE_NAV_IciRadioCanadaCaExtractor", "DO_NOT_INCLUDE_IciRadioCanadaCaExtractor"]
+  },
+  {
+    "id": "LittleThingsExtractor",
+    "definition": "definitions/www.littlethings.com.yaml",
+    "fixture": "fixtures/LittleThingsExtractor/LittleThingsExtractor-synthetic-article.html",
+    "url": "https://www.littlethings.com/issue39/synthetic-article",
+    "contains": ["LittleThingsExtractor primary paragraph.", "LittleThingsExtractor closing paragraph."],
+    "excludes": ["OUTSIDE_NAV_LittleThingsExtractor", "DO_NOT_INCLUDE_LittleThingsExtractor"]
+  },
+  {
+    "id": "SBNationExtractor",
+    "definition": "definitions/www.sbnation.com.yaml",
+    "fixture": "fixtures/SBNationExtractor/SBNationExtractor-synthetic-article.html",
+    "url": "https://www.sbnation.com/issue39/synthetic-article",
+    "contains": ["SBNationExtractor primary paragraph.", "SBNationExtractor closing paragraph."],
+    "excludes": ["OUTSIDE_NAV_SBNationExtractor", "DO_NOT_INCLUDE_SBNationExtractor"]
+  },
+  {
+    "id": "ThoughtCatalogExtractor",
+    "definition": "definitions/thoughtcatalog.com.yaml",
+    "fixture": "fixtures/ThoughtCatalogExtractor/ThoughtCatalogExtractor-synthetic-article.html",
+    "url": "https://thoughtcatalog.com/issue39/synthetic-article",
+    "contains": ["ThoughtCatalogExtractor primary paragraph.", "ThoughtCatalogExtractor closing paragraph."],
+    "excludes": ["OUTSIDE_NAV_ThoughtCatalogExtractor", "DO_NOT_INCLUDE_ThoughtCatalogExtractor"]
+  }
+]

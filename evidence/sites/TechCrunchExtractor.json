@@ -1,0 +1,326 @@
+{
+  "protocol": 1,
+  "id": "TechCrunchExtractor",
+  "cohort": "selector-string-4",
+  "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "definition": "definitions/techcrunch.com.yaml",
+  "live_capture": {
+    "attempted_at": "2026-09-19T12:07:51.695907+00:00",
+    "homepage_url": "https://techcrunch.com/",
+    "article_url": "https://techcrunch.com/2026/09/18/y-combinator-insurance-tech-alum-angle-health-hits-2-7b-valuation/",
+    "homepage": {
+      "status": 200,
+      "final_url": "https://techcrunch.com/",
+      "bytes": 451156,
+      "sha256": "238cf9fddbe03e567f02d33e7ece768870f57851b412f715871e9edb639c4d0c",
+      "content_type": "text/html; charset=UTF-8"
+    },
+    "article": {
+      "status": 200,
+      "final_url": "https://techcrunch.com/2026/09/18/y-combinator-insurance-tech-alum-angle-health-hits-2-7b-valuation/",
+      "bytes": 214183,
+      "sha256": "7cde7a659fe9195df871030179317cb66af53c48df23b1b93cdac78dbd3a269c",
+      "content_type": "text/html"
+    },
+    "status": "fresh-validated",
+    "observations": {
+      "titles": [
+        "Y Combinator insurance tech alum Angle Health hits $2.7B valuation"
+      ],
+      "media_element_count": 13,
+      "noise_class_observations": [
+        "newsletter",
+        "event-promo",
+        "ad-unit",
+        "navigation"
+      ],
+      "substantive_paragraph_hashes": [
+        {
+          "sha256": "efce805f3783e02481fd30c46780ce6d28bde6cc3ca30f4941ce6d87c42f51b2",
+          "length": 118
+        },
+        {
+          "sha256": "8ea2d6b78d840c2dd35457cdf8fd9eefe839211d400dfe0d86cfedaddabc8a5e",
+          "length": 120
+        }
+      ]
+    },
+    "errors": [],
+    "candidate_links": [
+      "https://techcrunch.com/2026/09/18/y-combinator-insurance-tech-alum-angle-health-hits-2-7b-valuation/",
+      "https://techcrunch.com/feed/",
+      "https://techcrunch.com/page/2/"
+    ],
+    "parser_probe": {
+      "entrypoint": "hermes.New(WithDefinitions).ParseHTML",
+      "title": "Y Combinator insurance tech alum Angle Health hits $2.7B valuation",
+      "author": "Julie Bort",
+      "date_published": "2026-09-18",
+      "lead_image_url": "https://techcrunch.com/wp-content/uploads/2021/11/GettyImages-1214954967.jpg?resize=1200,612",
+      "content_nonempty": false,
+      "content_marker_count": 2,
+      "content_length": 0,
+      "content_marker_observations": [
+        "These days, it’s rare to hear of a startup founded in 2019, or one not focused on AI agents, raising a hefty Series C.",
+        "Angle Health, a winter 2020 YC alum, helps small businesses obtain and manage what’s known as “level-funded health plans.”"
+      ]
+    }
+  },
+  "offline_cases": [
+    "TechCrunchExtractor-synthetic-article",
+    "TechCrunchExtractor-missing-metadata"
+  ],
+  "source_inventory": "inventory/sites/TechCrunchExtractor.json",
+  "legacy_audit": {
+    "omitted_or_unsupported": [
+      "Extend=null (no active behavior)",
+      "NextPageURL=null (no active behavior)"
+    ],
+    "evidence_source": "inventory/settings-audit.md and inventory/settings.json; isolated baseline differential probe recorded at inventory/settings-audit.md:16-21",
+    "effectiveness_evidence": {
+      "allowMultiple": "inventory/settings-audit.md: active definitions never set it true; customFieldValue always selects First and firstCustomField returns the first nonempty selector.",
+      "format_timezone": "inventory/settings-audit.md: no FieldExtractor.Format or timezone member reads; the isolated baseline probe found unchanged results and Japanese custom dates fail the fixed parser.",
+      "Extend": "inventory/settings-audit.md: no consumer; extraction constructs fixed results and public Result exposes no extension map.",
+      "NextPageURL": "inventory/settings-audit.md: no consumer; extraction does not set it and public Result does not expose pagination."
+    }
+  },
+  "representative_sample": {
+    "url": "https://techcrunch.com/2026/09/18/y-combinator-insurance-tech-alum-angle-health-hits-2-7b-valuation/",
+    "sha256": "7cde7a659fe9195df871030179317cb66af53c48df23b1b93cdac78dbd3a269c",
+    "bytes": 214183,
+    "stored_outside_repository": true,
+    "storage": "platform session-state capture area"
+  },
+  "fresh_validation": {
+    "source": {
+      "url": "https://techcrunch.com/2026/09/18/y-combinator-insurance-tech-alum-angle-health-hits-2-7b-valuation/",
+      "sha256": "7cde7a659fe9195df871030179317cb66af53c48df23b1b93cdac78dbd3a269c",
+      "bytes": 214183,
+      "headline": "Y Combinator insurance tech alum Angle Health hits $2.7B valuation",
+      "metadata_keys": [
+        "article:modified_time",
+        "article:published_time",
+        "article:publisher",
+        "author",
+        "description",
+        "generator",
+        "msapplication-tileimage",
+        "og:description",
+        "og:image",
+        "og:image:height",
+        "og:image:type",
+        "og:image:width",
+        "og:locale",
+        "og:site_name",
+        "og:title",
+        "og:type",
+        "og:url",
+        "parsely-author",
+        "parsely-image-url",
+        "parsely-link",
+        "parsely-metadata",
+        "parsely-pub-date",
+        "parsely-section",
+        "parsely-tags",
+        "parsely-title",
+        "parsely-type",
+        "robots",
+        "sailthru.author",
+        "sailthru.date",
+        "sailthru.description",
+        "sailthru.image.full",
+        "sailthru.image.thumb",
+        "sailthru.tags",
+        "sailthru.title",
+        "twitter:card",
+        "twitter:creator",
+        "twitter:data1",
+        "twitter:data2",
+        "twitter:label1",
+        "twitter:label2",
+        "twitter:site",
+        "viewport"
+      ],
+      "paragraph_boundaries": {
+        "count": 12,
+        "first": {
+          "present": true,
+          "sha256": "b058342140a8a0ffc54406eb5ec03d07ccb2cdc4baa97b83617668333eb0b98a",
+          "length": 98
+        },
+        "middle": {
+          "present": true,
+          "sha256": "2867d21de712411d1d39807663a7c7042cf6d7dd40ab795af9c5ed015876ef87",
+          "length": 46
+        },
+        "last": {
+          "present": true,
+          "sha256": "d51b15e2e7b59961735c5de66e64f2f47680a7e5723503b22ab6b1b58cae4304",
+          "length": 69
+        }
+      },
+      "clutter_markers_observed": [
+        "class=\" wp-block-navigation-item wp-block-navigation-link\"",
+        "class=\"ad-unit ad-unit--desktop ad-unit--edge-to-edge ad-unit--has-placeholder ad-unit--display wp-block-tc-ads-ad-slot\"",
+        "class=\"ad-unit ad-unit--desktop ad-unit--has-placeholder ad-unit--display wp-block-tc-ads-ad-slot\"",
+        "class=\"ad-unit ad-unit--desktop ad-unit--native wp-block-tc-ads-ad-slot\"",
+        "class=\"ad-unit ad-unit--desktop ad-unit--top-right ad-unit--has-placeholder ad-unit--display wp-block-tc-ads-ad-slot has-background has-gray-100-background-color\"",
+        "class=\"ad-unit ad-unit--mobile ad-unit--edge-to-edge ad-unit--has-placeholder ad-unit--display wp-block-tc-ads-ad-slot\"",
+        "class=\"ad-unit ad-unit--mobile ad-unit--has-placeholder ad-unit--display wp-block-tc-ads-ad-slot has-background has-gray-100-background-color\"",
+        "class=\"ad-unit__ad\"",
+        "class=\"has-body-2-font-size wp-block-navigation-item privacy-jurisdiction-placeholder wp-block-navigation-link\"",
+        "class=\"has-body-2-font-size wp-block-navigation-item wp-block-navigation-link\"",
+        "class=\"has-body-3-font-size wp-block-navigation-item wp-block-navigation-link\"",
+        "class=\"has-text-color has-white-color has-body-2-font-size  is-vertical wp-block-navigation is-layout-flex wp-container-core-navigation-is-layout-fe9cc265 wp-block-navigation-is-layout-flex\""
+      ],
+      "retained_outside_repository": true
+    },
+    "parser": {
+      "headline": "Y Combinator insurance tech alum Angle Health hits $2.7B valuation",
+      "author_present": true,
+      "date_present": true,
+      "lead_image_present": true,
+      "paragraph_boundaries": {
+        "count": 4,
+        "first": {
+          "present": true,
+          "sha256": "82388a1f86dd51dc814ba0612479e522f303d8ca97d8f328fd61584f583f71af",
+          "length": 160
+        },
+        "middle": {
+          "present": true,
+          "sha256": "e22723b23048c8dea013a11d24728c603a6e5759ba9807415c29f08804ae2ccd",
+          "length": 579
+        },
+        "last": {
+          "present": true,
+          "sha256": "375c88369c97e43535f4d80e367dd729a7e09a7c0ea1388b1fcf88a58b96f758",
+          "length": 276
+        }
+      },
+      "content_length": 1889,
+      "clutter_absent": true
+    },
+    "comparison": {
+      "headline_normalized_match": true,
+      "source_has_first_middle_last": true,
+      "parser_has_first_middle_last": true,
+      "actual_clutter_absent": true
+    }
+  },
+  "rich35_probe": {
+    "binary_sha256": "09386c379f2dac6d3d68f3827a22f2da330077fdd576859831274ae4901fc717",
+    "probe_json_sha256": "94f380b6712ddf5442c527ca8ad9cff43fa439500b27675e7434d324422cc5c9",
+    "source_capture_area": "platform session-state issue39-captures",
+    "formats": {
+      "html": {
+        "title": "Y Combinator insurance tech alum Angle Health hits $2.7B valuation",
+        "content_sha256": "fa0e85e96fb70943b143db1153c4a72c4811874146a11b9abdb08e48254a8ff6",
+        "content_length": 1889,
+        "word_count": 233,
+        "lead_image_url_present": true,
+        "clutter_markers": []
+      },
+      "markdown": {
+        "title": "Y Combinator insurance tech alum Angle Health hits $2.7B valuation",
+        "content_sha256": "52b33c35d2c7ac917eca823ea96b77071f791e63adaa500b833770216e4ea1ca",
+        "content_length": 1725,
+        "word_count": 233,
+        "lead_image_url_present": true,
+        "clutter_markers": []
+      },
+      "text": {
+        "title": "Y Combinator insurance tech alum Angle Health hits $2.7B valuation",
+        "content_sha256": "decdba9c0cec12a3479a3e712f238c657cec8cfc339a7425f90687248eb154df",
+        "content_length": 1472,
+        "word_count": 233,
+        "lead_image_url_present": true,
+        "clutter_markers": []
+      }
+    },
+    "http_operations": 0,
+    "memory_dns_only": true
+  },
+  "encoding_contract": {
+    "original_raw_sha256": "7cde7a659fe9195df871030179317cb66af53c48df23b1b93cdac78dbd3a269c",
+    "original_bytes": 214183,
+    "declared_encoding": "UTF-8",
+    "used_encoding": "utf-8",
+    "decoded_input_sha256": "7cde7a659fe9195df871030179317cb66af53c48df23b1b93cdac78dbd3a269c",
+    "transcoded": false,
+    "replacement_errors": false,
+    "probe_input_contract": "migration-probe received the strict UTF-8 decoded string"
+  },
+  "independent_capture_2026_09_19": {
+    "capture": {
+      "attempted_at": "2026-09-19T13:19:36.421532+00:00",
+      "http_status": 200,
+      "final_url": "https://techcrunch.com/2026/09/18/y-combinator-insurance-tech-alum-angle-health-hits-2-7b-valuation/",
+      "content_type": "text/html; charset=UTF-8",
+      "encoding": "UTF-8",
+      "raw_sha256": "7e4c8a9d29e6749931496be9278a3d7f6bdf2852c0f7b83d0c6617a5cf049529",
+      "decoded_utf8_sha256": "7e4c8a9d29e6749931496be9278a3d7f6bdf2852c0f7b83d0c6617a5cf049529"
+    },
+    "source": {
+      "headline": "Y Combinator insurance tech alum Angle Health hits $2.7B valuation",
+      "headline_sha256": "67ff667771a6101ded3d16f05089726bd7a5123e4a8368d2820a9368d5b44d83",
+      "headline_selector": "h1.wp-block-post-title",
+      "body_selector": ".entry-content",
+      "body_selector_reason": "entry-content contains article paragraphs; newsletter and event promotional modules are excluded by the definition.",
+      "body_kind": "paragraphs",
+      "paragraph_count": 3,
+      "paragraph_sha256": [
+        "0da1018c8ff24b5bc724fe66ccd1ef8c8f39523ea7e183640c1781024e3a8519",
+        "4e4c28c21d2934b468194f5c0f799b8b85532f29278ae44ddb3b96d73f96d30e",
+        "375c88369c97e43535f4d80e367dd729a7e09a7c0ea1388b1fcf88a58b96f758"
+      ],
+      "paragraph_lengths": [
+        584,
+        610,
+        276
+      ]
+    },
+    "parser": {
+      "formats": {
+        "html": {
+          "headline": "Y Combinator insurance tech alum Angle Health hits $2.7B valuation",
+          "headline_matches_source": true,
+          "content_sha256": "b52602678b5a5b604ce4e1fa99861acec45dc119243a4f5480e70c26cfe8f5b0",
+          "content_length": 1472,
+          "source_parts_present_anywhere": [
+            true,
+            true,
+            true
+          ]
+        },
+        "markdown": {
+          "headline": "Y Combinator insurance tech alum Angle Health hits $2.7B valuation",
+          "headline_matches_source": true,
+          "content_sha256": "b52602678b5a5b604ce4e1fa99861acec45dc119243a4f5480e70c26cfe8f5b0",
+          "content_length": 1472,
+          "source_parts_present_anywhere": [
+            true,
+            true,
+            true
+          ]
+        },
+        "text": {
+          "headline": "Y Combinator insurance tech alum Angle Health hits $2.7B valuation",
+          "headline_matches_source": true,
+          "content_sha256": "b52602678b5a5b604ce4e1fa99861acec45dc119243a4f5480e70c26cfe8f5b0",
+          "content_length": 1472,
+          "source_parts_present_anywhere": [
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    }
+  },
+  "fresh_validation_superseded": {
+    "replaced_by": "independent_capture_2026_09_19",
+    "reason": "The prior comparison recorded only source/parser field-presence booleans. It did not establish independently selected source-body retention in parser output.",
+    "historical_capture_preserved": true
+  }
+}

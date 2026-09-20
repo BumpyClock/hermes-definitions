@@ -1,0 +1,14 @@
+schema: 1
+site: "www.gruene.de"
+hosts: ["www.gruene.de"]
+metadata:
+  title:
+    - text: "header h1"
+  lead_image_url:
+    - attribute: {selector: "meta[name=\"og:image\"]", name: "value"}
+content:
+  groups:
+    - ["section header", "section h2", "section p", "section ol"]
+  remove:
+    - "figcaption"
+    - "p[class]"

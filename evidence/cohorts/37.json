@@ -1,0 +1,359 @@
+{
+  "protocol": 1,
+  "issue": 37,
+  "cohort": "selector-string-1",
+  "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "definition_revision": "8a2c997db78011cd41be6cae0fe4334b5a6f4119",
+  "sites": [
+    {
+      "id": "AOLExtractor",
+      "cohort": "selector-string-1",
+      "definition": "definitions/www.aol.com.yaml",
+      "cases": [
+        "fixtures/AOLExtractor/cases.json",
+        "fixtures/AOLExtractor/AOLExtractor-missing-optional.html",
+        "fixtures/AOLExtractor/AOLExtractor-synthetic-article.html"
+      ],
+      "status": "fresh-validated",
+      "evidence": "evidence/sites/AOLExtractor.json"
+    },
+    {
+      "id": "AsahiComExtractor",
+      "cohort": "selector-string-1",
+      "definition": "definitions/www.asahi.com.yaml",
+      "cases": [
+        "fixtures/AsahiComExtractor/cases.json",
+        "fixtures/AsahiComExtractor/AsahiComExtractor-missing-optional.html",
+        "fixtures/AsahiComExtractor/AsahiComExtractor-synthetic-article.html"
+      ],
+      "status": "fresh-validated",
+      "evidence": "evidence/sites/AsahiComExtractor.json"
+    },
+    {
+      "id": "BloggerExtractor",
+      "cohort": "selector-string-1",
+      "definition": "definitions/blogspot.com.yaml",
+      "cases": [
+        "fixtures/BloggerExtractor/cases.json",
+        "fixtures/BloggerExtractor/current-modern-post.html",
+        "fixtures/BloggerExtractor/current-host-metadata.html",
+        "fixtures/BloggerExtractor/sidebar-profile-author.html",
+        "fixtures/BloggerExtractor/BloggerExtractor-missing-optional.html",
+        "fixtures/BloggerExtractor/BloggerExtractor-synthetic-article.html"
+      ],
+      "status": "repaired",
+      "evidence": "evidence/sites/BloggerExtractor.json"
+    },
+    {
+      "id": "BookwalkerJpExtractor",
+      "cohort": "selector-string-1",
+      "definition": "definitions/bookwalker.jp.yaml",
+      "cases": [
+        "fixtures/BookwalkerJpExtractor/cases.json",
+        "fixtures/BookwalkerJpExtractor/BookwalkerJpExtractor-current-product.html",
+        "fixtures/BookwalkerJpExtractor/BookwalkerJpExtractor-missing-optional.html",
+        "fixtures/BookwalkerJpExtractor/BookwalkerJpExtractor-synthetic-article.html"
+      ],
+      "status": "repaired",
+      "evidence": "evidence/sites/BookwalkerJpExtractor.json"
+    },
+    {
+      "id": "CBSSportsExtractor",
+      "cohort": "selector-string-1",
+      "definition": "definitions/www.cbssports.com.yaml",
+      "cases": [
+        "fixtures/CBSSportsExtractor/cases.json",
+        "fixtures/CBSSportsExtractor/current-live-intro.html",
+        "fixtures/CBSSportsExtractor/CBSSportsExtractor-missing-optional.html",
+        "fixtures/CBSSportsExtractor/CBSSportsExtractor-synthetic-article.html"
+      ],
+      "status": "repaired",
+      "evidence": "evidence/sites/CBSSportsExtractor.json"
+    },
+    {
+      "id": "DMagazineExtractor",
+      "cohort": "selector-string-1",
+      "definition": "definitions/www.dmagazine.com.yaml",
+      "cases": [
+        "fixtures/DMagazineExtractor/cases.json",
+        "fixtures/DMagazineExtractor/DMagazineExtractor-missing-optional.html",
+        "fixtures/DMagazineExtractor/DMagazineExtractor-synthetic-article.html"
+      ],
+      "status": "current-layout-unverified",
+      "evidence": "evidence/sites/DMagazineExtractor.json"
+    },
+    {
+      "id": "GetnewsJpExtractor",
+      "cohort": "selector-string-1",
+      "definition": "definitions/getnews.jp.yaml",
+      "cases": [
+        "fixtures/GetnewsJpExtractor/cases.json",
+        "fixtures/GetnewsJpExtractor/GetnewsJpExtractor-missing-optional.html",
+        "fixtures/GetnewsJpExtractor/GetnewsJpExtractor-synthetic-article.html"
+      ],
+      "status": "fresh-validated",
+      "evidence": "evidence/sites/GetnewsJpExtractor.json"
+    },
+    {
+      "id": "InquisitrExtractor",
+      "cohort": "selector-string-1",
+      "definition": "definitions/www.inquisitr.com.yaml",
+      "cases": [
+        "fixtures/InquisitrExtractor/cases.json",
+        "fixtures/InquisitrExtractor/current-article.html",
+        "fixtures/InquisitrExtractor/InquisitrExtractor-missing-optional.html",
+        "fixtures/InquisitrExtractor/InquisitrExtractor-synthetic-article.html"
+      ],
+      "status": "repaired",
+      "evidence": "evidence/sites/InquisitrExtractor.json"
+    },
+    {
+      "id": "LadBibleExtractor",
+      "cohort": "selector-string-1",
+      "definition": "definitions/www.ladbible.com.yaml",
+      "cases": [
+        "fixtures/LadBibleExtractor/cases.json",
+        "fixtures/LadBibleExtractor/LadBibleExtractor-missing-optional.html",
+        "fixtures/LadBibleExtractor/LadBibleExtractor-synthetic-article.html"
+      ],
+      "status": "current-layout-unverified",
+      "evidence": "evidence/sites/LadBibleExtractor.json"
+    },
+    {
+      "id": "MSNExtractor",
+      "cohort": "selector-string-1",
+      "definition": "definitions/www.msn.com.yaml",
+      "cases": [
+        "fixtures/MSNExtractor/cases.json",
+        "fixtures/MSNExtractor/MSNExtractor-missing-optional.html",
+        "fixtures/MSNExtractor/MSNExtractor-synthetic-article.html"
+      ],
+      "status": "current-layout-unverified",
+      "evidence": "evidence/sites/MSNExtractor.json"
+    },
+    {
+      "id": "MashableComExtractor",
+      "cohort": "selector-string-1",
+      "definition": "definitions/mashable.com.yaml",
+      "cases": [
+        "fixtures/MashableComExtractor/cases.json",
+        "fixtures/MashableComExtractor/MashableComExtractor-missing-optional.html",
+        "fixtures/MashableComExtractor/MashableComExtractor-synthetic-article.html"
+      ],
+      "status": "fresh-validated",
+      "evidence": "evidence/sites/MashableComExtractor.json"
+    },
+    {
+      "id": "NBCNewsExtractor",
+      "cohort": "selector-string-1",
+      "definition": "definitions/www.nbcnews.com.yaml",
+      "cases": [
+        "fixtures/NBCNewsExtractor/cases.json",
+        "fixtures/NBCNewsExtractor/NBCNewsExtractor-missing-optional.html",
+        "fixtures/NBCNewsExtractor/NBCNewsExtractor-synthetic-article.html"
+      ],
+      "status": "current-layout-unverified",
+      "evidence": "evidence/sites/NBCNewsExtractor.json"
+    },
+    {
+      "id": "PeopleExtractor",
+      "cohort": "selector-string-1",
+      "definition": "definitions/people.com.yaml",
+      "cases": [
+        "fixtures/PeopleExtractor/cases.json",
+        "fixtures/PeopleExtractor/PeopleExtractor-missing-optional.html",
+        "fixtures/PeopleExtractor/PeopleExtractor-synthetic-article.html"
+      ],
+      "status": "current-layout-unverified",
+      "evidence": "evidence/sites/PeopleExtractor.json"
+    },
+    {
+      "id": "PopSugarExtractor",
+      "cohort": "selector-string-1",
+      "definition": "definitions/www.popsugar.com.yaml",
+      "cases": [
+        "fixtures/PopSugarExtractor/cases.json",
+        "fixtures/PopSugarExtractor/current-article.html",
+        "fixtures/PopSugarExtractor/PopSugarExtractor-missing-optional.html",
+        "fixtures/PopSugarExtractor/PopSugarExtractor-synthetic-article.html"
+      ],
+      "status": "repaired",
+      "evidence": "evidence/sites/PopSugarExtractor.json"
+    },
+    {
+      "id": "RawStoryExtractor",
+      "cohort": "selector-string-1",
+      "definition": "definitions/www.rawstory.com.yaml",
+      "cases": [
+        "fixtures/RawStoryExtractor/cases.json",
+        "fixtures/RawStoryExtractor/RawStoryExtractor-missing-optional.html",
+        "fixtures/RawStoryExtractor/RawStoryExtractor-synthetic-article.html"
+      ],
+      "status": "fresh-validated",
+      "evidence": "evidence/sites/RawStoryExtractor.json"
+    },
+    {
+      "id": "ReutersExtractor",
+      "cohort": "selector-string-1",
+      "definition": "definitions/www.reuters.com.yaml",
+      "cases": [
+        "fixtures/ReutersExtractor/cases.json",
+        "fixtures/ReutersExtractor/ReutersExtractor-missing-optional.html",
+        "fixtures/ReutersExtractor/ReutersExtractor-synthetic-article.html"
+      ],
+      "status": "current-layout-unverified",
+      "evidence": "evidence/sites/ReutersExtractor.json"
+    },
+    {
+      "id": "ScanNetsecurityNeJpExtractor",
+      "cohort": "selector-string-1",
+      "definition": "definitions/scan.netsecurity.ne.jp.yaml",
+      "cases": [
+        "fixtures/ScanNetsecurityNeJpExtractor/cases.json",
+        "fixtures/ScanNetsecurityNeJpExtractor/current-horizontal.html",
+        "fixtures/ScanNetsecurityNeJpExtractor/ScanNetsecurityNeJpExtractor-missing-optional.html",
+        "fixtures/ScanNetsecurityNeJpExtractor/ScanNetsecurityNeJpExtractor-synthetic-article.html"
+      ],
+      "status": "repaired",
+      "evidence": "evidence/sites/ScanNetsecurityNeJpExtractor.json"
+    },
+    {
+      "id": "SpektrumDeExtractor",
+      "cohort": "selector-string-1",
+      "definition": "definitions/www.spektrum.de.yaml",
+      "cases": [
+        "fixtures/SpektrumDeExtractor/cases.json",
+        "fixtures/SpektrumDeExtractor/SpektrumDeExtractor-missing-optional.html",
+        "fixtures/SpektrumDeExtractor/SpektrumDeExtractor-synthetic-article.html"
+      ],
+      "status": "current-layout-unverified",
+      "evidence": "evidence/sites/SpektrumDeExtractor.json"
+    },
+    {
+      "id": "TechlogIijAdJpExtractor",
+      "cohort": "selector-string-1",
+      "definition": "definitions/techlog.iij.ad.jp.yaml",
+      "cases": [
+        "fixtures/TechlogIijAdJpExtractor/cases.json",
+        "fixtures/TechlogIijAdJpExtractor/TechlogIijAdJpExtractor-missing-optional.html",
+        "fixtures/TechlogIijAdJpExtractor/TechlogIijAdJpExtractor-synthetic-article.html"
+      ],
+      "status": "fresh-validated",
+      "evidence": "evidence/sites/TechlogIijAdJpExtractor.json"
+    },
+    {
+      "id": "TimesofindiaExtractor",
+      "cohort": "selector-string-1",
+      "definition": "definitions/timesofindia.indiatimes.com.yaml",
+      "cases": [
+        "fixtures/TimesofindiaExtractor/cases.json",
+        "fixtures/TimesofindiaExtractor/current-article-br.html",
+        "fixtures/TimesofindiaExtractor/TimesofindiaExtractor-missing-optional.html",
+        "fixtures/TimesofindiaExtractor/TimesofindiaExtractor-synthetic-article.html"
+      ],
+      "status": "repaired",
+      "evidence": "evidence/sites/TimesofindiaExtractor.json"
+    },
+    {
+      "id": "WesternJournalismExtractor",
+      "cohort": "selector-string-1",
+      "definition": "definitions/www.westernjournalism.com.yaml",
+      "cases": [
+        "fixtures/WesternJournalismExtractor/cases.json",
+        "fixtures/WesternJournalismExtractor/current-single-post.html",
+        "fixtures/WesternJournalismExtractor/current-host-metadata.html",
+        "fixtures/WesternJournalismExtractor/WesternJournalismExtractor-missing-optional.html",
+        "fixtures/WesternJournalismExtractor/WesternJournalismExtractor-synthetic-article.html"
+      ],
+      "status": "repaired",
+      "evidence": "evidence/sites/WesternJournalismExtractor.json"
+    },
+    {
+      "id": "WwwIpaGoJpExtractor",
+      "cohort": "selector-string-1",
+      "definition": "definitions/www.ipa.go.jp.yaml",
+      "cases": [
+        "fixtures/WwwIpaGoJpExtractor/cases.json",
+        "fixtures/WwwIpaGoJpExtractor/current-main-content.html",
+        "fixtures/WwwIpaGoJpExtractor/WwwIpaGoJpExtractor-missing-optional.html",
+        "fixtures/WwwIpaGoJpExtractor/WwwIpaGoJpExtractor-synthetic-article.html"
+      ],
+      "status": "repaired",
+      "evidence": "evidence/sites/WwwIpaGoJpExtractor.json"
+    },
+    {
+      "id": "WwwRockpapershotgunComExtractor",
+      "cohort": "selector-string-1",
+      "definition": "definitions/www.rockpapershotgun.com.yaml",
+      "cases": [
+        "fixtures/WwwRockpapershotgunComExtractor/cases.json",
+        "fixtures/WwwRockpapershotgunComExtractor/WwwRockpapershotgunComExtractor-current-property-meta.html",
+        "fixtures/WwwRockpapershotgunComExtractor/rps-current-noise.html",
+        "fixtures/WwwRockpapershotgunComExtractor/WwwRockpapershotgunComExtractor-missing-optional.html",
+        "fixtures/WwwRockpapershotgunComExtractor/WwwRockpapershotgunComExtractor-synthetic-article.html",
+        "fixtures/WwwRockpapershotgunComExtractor/rps-prepared-meta.html"
+      ],
+      "status": "repaired",
+      "evidence": "evidence/sites/WwwRockpapershotgunComExtractor.json"
+    }
+  ],
+  "counts": {
+    "total": 23,
+    "fresh_validated": 6,
+    "repaired": 10,
+    "failed_current_layout": 0,
+    "current_layout_unverified": 7
+  },
+  "tested_engine": {
+    "contract": "hermes-local-definitions-v1",
+    "build_id": "64e66221884dbcff2b8ec9cd2e66ed8d8f6693f0a99d8ba63575d487ba6324ce",
+    "executable_sha256": "e09da3a4bd8e891409fe4602f51e0be532aaeab9f4d82bae4f765cc7b5f86172",
+    "receipt": "../hermes/bin/full-transition-acceptance-candidate-v3/engine.json",
+    "scope": "current canonical fixture conformance; individual public-capture proofs retain their own pinned probe identities"
+  },
+  "bundle": {
+    "version": "cohort37-acceptance-v3",
+    "scope": "pilot",
+    "spec": "evidence/cohorts/37-spec.json",
+    "manifest_sha256": "a297cfdfe5c361a478fddd0e30887cce8dfaa4765fc56e5e0c8c52ede1d50ac7",
+    "archive_sha256": "0ac90a5c384d88216890022edbc344819ce57083b634908014f4f0240398cee0",
+    "case_format_runs": 183,
+    "http_operations": 0,
+    "offline_lookups": 366,
+    "report": "../hermes/bin/cohort37-acceptance-v3/conformance-report.json",
+    "report_sha256": "d92c294f598c865bef843ee0de08118074242bef34fb96298f2210f2932a3d5d"
+  },
+  "production_approval": false,
+  "current_layout_gaps": [
+    {
+      "id": "DMagazineExtractor",
+      "evidence": "evidence/sites/DMagazineExtractor.json"
+    },
+    {
+      "id": "LadBibleExtractor",
+      "evidence": "evidence/sites/LadBibleExtractor.json"
+    },
+    {
+      "id": "MSNExtractor",
+      "evidence": "evidence/sites/MSNExtractor.json"
+    },
+    {
+      "id": "NBCNewsExtractor",
+      "evidence": "evidence/sites/NBCNewsExtractor.json"
+    },
+    {
+      "id": "PeopleExtractor",
+      "evidence": "evidence/sites/PeopleExtractor.json"
+    },
+    {
+      "id": "ReutersExtractor",
+      "evidence": "evidence/sites/ReutersExtractor.json"
+    },
+    {
+      "id": "SpektrumDeExtractor",
+      "evidence": "evidence/sites/SpektrumDeExtractor.json"
+    }
+  ],
+  "failed_current_layout": [],
+  "acceptance_status": "ready for independent final cohort review"
+}

@@ -1,0 +1,16 @@
+schema: 1
+site: "www.cbc.ca"
+hosts: ["www.cbc.ca"]
+metadata:
+  title:
+    - text: "h1"
+  author:
+    - text: ".authorText"
+    - text: ".bylineDetails"
+  date_published:
+    - attribute: {selector: ".timeStamp[datetime]", name: "datetime"}
+  lead_image_url:
+    - attribute: {selector: "meta[name=\"og:image\"]", name: "value"}
+content:
+  groups:
+    - [".story"]

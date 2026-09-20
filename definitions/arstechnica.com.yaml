@@ -1,0 +1,13 @@
+schema: 1
+site: arstechnica.com
+hosts: [arstechnica.com]
+metadata:
+  title: [{text: 'article h1'}, {text: h1}, {text: title}]
+  author: [{attribute: {selector: 'meta[name="author"]', name: value}}, {text: '*[rel="author"] *[itemprop="name"]'}]
+  date_published: [{attribute: {selector: 'meta[name="article:published_time"]', name: value}}, {attribute: {selector: '.byline time', name: datetime}}]
+  lead_image_url: [{attribute: {selector: 'meta[name="og:image"]', name: value}}]
+content:
+  groups: [[article], ['div[itemprop="articleBody"]']]
+  remove: ['article > header', 'figcaption .enlarge-link', 'figcaption .sep', 'figure.video', .gallery, aside, .sidebar]
+  preserve: [h2]
+  default_cleaner: true

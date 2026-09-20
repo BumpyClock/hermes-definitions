@@ -1,0 +1,25 @@
+schema: 1
+site: 'www.theguardian.com'
+hosts: ['www.theguardian.com']
+metadata:
+  title:
+    - text: 'h1'
+    - text: '.content__headline'
+  author:
+    - text: 'address[data-link-name="byline"]'
+    - text: 'p.byline'
+  date_published:
+    - attribute: {selector: 'meta[name="article:published_time"]', name: value}
+  lead_image_url:
+    - attribute: {selector: 'meta[name="og:image"]', name: value}
+content:
+  groups:
+    - ['#maincontent']
+    - ['.content__article-body']
+  remove:
+    - 'aside'
+    - '[data-gu-name="after-content"]'
+    - '[data-component="related-content"]'
+    - '.hide-on-mobile'
+    - '.inline-icon'
+  default_cleaner: true

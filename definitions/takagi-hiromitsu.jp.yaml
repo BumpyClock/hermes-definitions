@@ -1,0 +1,15 @@
+schema: 1
+site: 'takagi-hiromitsu.jp'
+hosts: ['takagi-hiromitsu.jp']
+metadata:
+  title:
+    - text: 'h3'
+  author:
+    - attribute: {selector: 'meta[name="author"]', name: value}
+  date_published:
+    - text: '.day > h2 .date'
+    - attribute: {selector: 'meta[http-equiv="Last-Modified"]', name: value}
+content:
+  groups:
+    - ['div.body']
+  default_cleaner: false

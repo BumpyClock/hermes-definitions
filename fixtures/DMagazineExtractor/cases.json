@@ -1,0 +1,37 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_dmagazine_com.go",
+  "cases": [
+    {
+      "file": "DMagazineExtractor-missing-optional.html",
+      "seed": "issue37 DMagazineExtractor missing optional metadata edge case",
+      "url": "https://www.dmagazine.com/issue37/missing-optional",
+      "title": "Synthetic DMagazineExtractor headline",
+      "exactly_once": [
+        "DMagazineExtractor primary paragraph.",
+        "DMagazineExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_DMagazineExtractor",
+        "OUTSIDE_RELATED_DMagazineExtractor"
+      ]
+    },
+    {
+      "file": "DMagazineExtractor-synthetic-article.html",
+      "seed": "issue37 DMagazineExtractor synthetic article boundary",
+      "url": "https://www.dmagazine.com/issue37/synthetic-article",
+      "title": "Synthetic DMagazineExtractor headline",
+      "exactly_once": [
+        "DMagazineExtractor primary paragraph.",
+        "DMagazineExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_DMagazineExtractor",
+        "OUTSIDE_RELATED_DMagazineExtractor"
+      ],
+      "author": "Synthetic DMagazineExtractor author",
+      "lead_image_url": "https://www.dmagazine.com/assets/DMagazineExtractor.jpg"
+    }
+  ]
+}

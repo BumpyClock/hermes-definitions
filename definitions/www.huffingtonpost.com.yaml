@@ -1,0 +1,32 @@
+schema: 1
+site: 'www.huffingtonpost.com'
+hosts: ['www.huffingtonpost.com', 'huffpost.com']
+metadata:
+  title:
+    - text: 'h1.headline'
+    - text: 'h1.headline__title'
+  author:
+    - text: 'span.author-card__details__name'
+    - text: '.entry__byline__author a span[aria-hidden="true"]'
+    - text: '.entry__byline__author'
+  date_published:
+    - attribute: {selector: 'meta[name="article:modified_time"]', name: value}
+    - attribute: {selector: 'meta[name="article:published_time"]', name: value}
+  lead_image_url:
+    - attribute: {selector: 'meta[name="og:image"]', name: value}
+content:
+  groups:
+    - ['article.entry__content section.js-entry-content']
+    - ['div.entry__body']
+  remove:
+    - '.cli-pullquote'
+    - '.advertisement'
+    - '.catch-up'
+    - 'form'
+    - '.pull-quote'
+    - '.tag-cloud'
+    - '.embed-asset'
+    - '.below-entry'
+    - '.entry-corrections'
+    - '#suggested-story'
+  default_cleaner: false

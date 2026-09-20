@@ -1,0 +1,84 @@
+{
+  "engine_build_id": "fc9a29d2f3dbc140ddc8a72d2fd87e4828362cd25f03a3b9c2a97da8a231588d",
+  "executable_sha256": "ac818f734c59613e63b4e7e76e4178ece56421fdf26d78e2624592ffaed4ddba",
+  "results": {
+    "BloggerExtractor": {
+      "result": {
+        "definitions_configured": true,
+        "fallback": false,
+        "content_type": "html",
+        "legacy": {
+          "content_empty": true,
+          "content_length": 0,
+          "extractor_used": "custom:blogspot.com",
+          "contains": [
+            false,
+            false
+          ],
+          "excludes": [
+            true,
+            true,
+            true
+          ]
+        },
+        "current": {
+          "content_empty": false,
+          "content_length": 158,
+          "extractor_used": "custom:blogspot.com",
+          "contains": [
+            true,
+            true
+          ],
+          "excludes": [
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "current_sha256": "467492ef3e068892278f3e44185653230499f7b95bb9ae5bf8438d411b2c5b9f",
+      "legacy_sha256": "825d982a28f8906d7a336d82215271b06031106433547506e02a07d80728da35",
+      "fixture": "fixtures/BloggerExtractor/current-host-metadata.html",
+      "fixture_sha256": "2a2fe6ecc7c3c01bbc8fca47248306b22e545dabcb625d8f5673d1499b4a45a8"
+    },
+    "WesternJournalismExtractor": {
+      "result": {
+        "definitions_configured": true,
+        "fallback": false,
+        "content_type": "html",
+        "legacy": {
+          "content_empty": true,
+          "content_length": 0,
+          "extractor_used": "custom:www.westernjournalism.com",
+          "contains": [
+            false,
+            false
+          ],
+          "excludes": [
+            true,
+            true,
+            true
+          ]
+        },
+        "current": {
+          "content_empty": false,
+          "content_length": 140,
+          "extractor_used": "custom:www.westernjournalism.com",
+          "contains": [
+            true,
+            true
+          ],
+          "excludes": [
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "current_sha256": "b0ee0d43c703ae071d14331dcb3cd4afbf4db12a71aac808e187f50180660901",
+      "legacy_sha256": "77d36f93e19cc8e8d9a5aad92ef59a10d1ab91564e95b8eaabcecfaceb00638a",
+      "fixture": "fixtures/WesternJournalismExtractor/current-host-metadata.html",
+      "fixture_sha256": "d92e83c422f3238393638f6b2359e9ebde1d676b121a9cbaa7436382170f338e"
+    }
+  }
+}

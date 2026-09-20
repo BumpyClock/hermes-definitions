@@ -1,0 +1,20 @@
+schema: 1
+site: www.aol.com
+hosts:
+  - www.aol.com
+metadata:
+  title:
+    - text: h1.p-article__title
+  author:
+    - attribute:
+        selector: 'meta[name="author"]'
+        name: value
+  date_published:
+    - text: .p-article__byline__date
+  lead_image_url:
+    - attribute:
+        selector: 'meta[name="og:image"]'
+        name: value
+content:
+  groups:
+    - [.article-content]

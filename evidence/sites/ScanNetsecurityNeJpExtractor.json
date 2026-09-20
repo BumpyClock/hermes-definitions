@@ -1,0 +1,798 @@
+{
+  "protocol": 1,
+  "id": "ScanNetsecurityNeJpExtractor",
+  "cohort": "selector-string-1",
+  "definition": "definitions/scan.netsecurity.ne.jp.yaml",
+  "source_pin": {
+    "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+    "inventory": "inventory/sites/ScanNetsecurityNeJpExtractor.json",
+    "extractor": "internal/extractors/custom/scan_netsecurity_ne_jp.go"
+  },
+  "case_paths": [
+    "fixtures/ScanNetsecurityNeJpExtractor/cases.json",
+    "fixtures/ScanNetsecurityNeJpExtractor/current-horizontal.html",
+    "fixtures/ScanNetsecurityNeJpExtractor/ScanNetsecurityNeJpExtractor-missing-optional.html",
+    "fixtures/ScanNetsecurityNeJpExtractor/ScanNetsecurityNeJpExtractor-synthetic-article.html"
+  ],
+  "attempts": [
+    {
+      "kind": "homepage",
+      "url": "https://scan.netsecurity.ne.jp/",
+      "attempted_at": "2026-09-19T13:06:51.719962+00:00",
+      "status": 200,
+      "final_url": "https://scan.netsecurity.ne.jp/",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 139822,
+      "original_html_sha256": "039ffb5a60ea7b5ded85b76ecd9d3a0a2aa957dd8e9e70d53e60e973c7c99129",
+      "error": null
+    },
+    {
+      "kind": "article-specific",
+      "url": "https://scan.netsecurity.ne.jp/article/2026/09/18/56275.html",
+      "attempted_at": "2026-09-19T13:09:39.170184+00:00",
+      "status": 200,
+      "final_url": "https://scan.netsecurity.ne.jp/article/2026/09/18/56275.html",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 48394,
+      "original_html_sha256": "deb556df4efb743b470a0cec128ca050e5d8333b905f12843e86db6298d15a43",
+      "error": null
+    }
+  ],
+  "status": "repaired",
+  "status_reason": "The source-owned current article roots, independently observed metadata and all article paragraphs pass in HTML, rendered Markdown and text. CBS retains the exact UTC publication instant; ScanNet retains its declared metadata precedence and genuinely absent byline. Paired custom-only regressions prove the old selectors miss these layouts while the current selectors exclude surrounding noise.",
+  "observations": {
+    "homepage_candidate_links": [
+      "https://scan.netsecurity.ne.jp/article/2026/09/18/56275.html",
+      "https://scan.netsecurity.ne.jp/article/2026/09/18/56274.html",
+      "https://scan.netsecurity.ne.jp/article/2026/09/18/56273.html",
+      "https://scan.netsecurity.ne.jp/article/2026/09/18/56272.html",
+      "https://scan.netsecurity.ne.jp/article/2026/09/18/56271.html"
+    ],
+    "titles": [
+      "\u5869\u5c3b\u8b66\u5bdf\u7f72\u3067\u500b\u4eba\u60c5\u5831\u304c\u8a18\u8f09\u3055\u308c\u305f\u300c\u4ea4\u901a\u5b89\u5168\u65bd\u8a2d\u640d\u58ca\u4e8b\u6848\u5831\u544a\u66f8\u300d\u7b49\u304c\u6240\u5728\u4e0d\u660e\u306b | ScanNetSecurity",
+      "\u5869\u5c3b\u8b66\u5bdf\u7f72\u3067\u500b\u4eba\u60c5\u5831\u304c\u8a18\u8f09\u3055\u308c\u305f\u300c\u4ea4\u901a\u5b89\u5168\u65bd\u8a2d\u640d\u58ca\u4e8b\u6848\u5831\u544a\u66f8\u300d\u7b49\u304c\u6240\u5728\u4e0d\u660e\u306b",
+      "\u4e00\u6b21\u60c5\u5831\u307e\u305f\u306f\u95a2\u9023\u30ea\u30f3\u30af",
+      "\u95a2\u9023\u8a18\u4e8b",
+      "facebook"
+    ],
+    "substantive_paragraph_hashes": [
+      {
+        "sha256": "962dda3f467d70357dc682d52e6caa25cbc35ef967ce41538fbf775e18099498",
+        "length": 164
+      },
+      {
+        "sha256": "e0ba562a4e3645f7684527d10573743b106c322f23dbe5f556aa5205ecf8cc15",
+        "length": 97
+      },
+      {
+        "sha256": "39c4e7a43502f1228ccf130694ee5e0ea9743c563f18e53b41b856f99b70e54b",
+        "length": 50
+      }
+    ],
+    "media_element_count": 20,
+    "noise_observations": [
+      "Publisher HTML was reviewed in session-state only; no raw publisher body is committed."
+    ]
+  },
+  "intentional_output_changes": {
+    "metadata": "Ordered typed title/author/date/image selectors preserve frozen alternatives; Dek/Excerpt are omitted because the legacy custom path does not publish them.",
+    "content": "Ordered groups, removals, default-cleaner state, and simple renames are represented in schema 1.",
+    "fresh_repairs": []
+  },
+  "dead_settings": {
+    "omitted": [
+      "allowMultiple",
+      "format",
+      "timezone",
+      "Extend",
+      "NextPageURL"
+    ],
+    "evidence": "inventory/settings-audit.md",
+    "consumer_evidence": {
+      "allowMultiple": "Frozen customFieldValue always selects First and firstCustomField returns the first nonempty selector; no active definition relies on multivalue output.",
+      "format_timezone": "Frozen extract_all_fields never reads FieldExtractor.Format or Timezone; parseDate uses fixed layouts, and the baseline differential probe found unchanged results when these settings vary.",
+      "Extend": "Frozen custom extraction constructs fixed public results and the public Result has no extension map; Extend is not consumed.",
+      "NextPageURL": "Frozen extraction does not set pagination and public Result does not expose it; no active pagination consumer exists."
+    }
+  },
+  "tested_engine": {
+    "contract": "hermes-local-definitions-v1",
+    "build_id": "64e66221884dbcff2b8ec9cd2e66ed8d8f6693f0a99d8ba63575d487ba6324ce",
+    "executable_sha256": "e09da3a4bd8e891409fe4602f51e0be532aaeab9f4d82bae4f765cc7b5f86172",
+    "receipt": "../hermes/bin/full-transition-acceptance-candidate-v3/engine.json",
+    "scope": "current canonical fixture conformance; individual public-capture proofs retain their own pinned probe identities"
+  },
+  "bundle": {
+    "version": "cohort37-acceptance-v3",
+    "scope": "pilot",
+    "spec": "evidence/cohorts/37-spec.json",
+    "manifest_sha256": "a297cfdfe5c361a478fddd0e30887cce8dfaa4765fc56e5e0c8c52ede1d50ac7",
+    "archive_sha256": "0ac90a5c384d88216890022edbc344819ce57083b634908014f4f0240398cee0",
+    "case_format_runs": 183,
+    "http_operations": 0,
+    "offline_lookups": 366,
+    "report": "../hermes/bin/cohort37-acceptance-v3/conformance-report.json",
+    "report_sha256": "d92c294f598c865bef843ee0de08118074242bef34fb96298f2210f2932a3d5d"
+  },
+  "source_inventory": "inventory/sites/ScanNetsecurityNeJpExtractor.json",
+  "parser_probe": {
+    "entrypoint": "hermes.New(WithDefinitions).ParseHTML",
+    "url": "https://scan.netsecurity.ne.jp/article/2026/09/18/56275.html",
+    "title": "\u5869\u5c3b\u8b66\u5bdf\u7f72\u3067\u500b\u4eba\u60c5\u5831\u304c\u8a18\u8f09\u3055\u308c\u305f\u300c\u4ea4\u901a\u5b89\u5168\u65bd\u8a2d\u640d\u58ca\u4e8b\u6848\u5831\u544a\u66f8\u300d\u7b49\u304c\u6240\u5728\u4e0d\u660e\u306b",
+    "author_present": false,
+    "date_published": "2026-09-18",
+    "lead_image_present": true,
+    "content_nonempty": true,
+    "content_length": 1357,
+    "content_sha256": "330bdb20924dc89b642ac2d2a0de8825505983f9994b8f9c8dba2d9919545fff",
+    "errors": "",
+    "evidence_status": "historical; superseded by final_acceptance"
+  },
+  "independent_source_parser": {
+    "source_capture": {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/09/18/56275.html",
+      "raw_file": "ScanNetsecurityNeJpExtractor-article.html",
+      "bytes": 48394,
+      "sha256": "deb556df4efb743b470a0cec128ca050e5d8333b905f12843e86db6298d15a43",
+      "retained_outside_repository": true,
+      "encoding": {
+        "original_raw_sha256": "deb556df4efb743b470a0cec128ca050e5d8333b905f12843e86db6298d15a43",
+        "declared_content_type": "text/html; charset=utf-8",
+        "decoded_input_encoding": "UTF-8",
+        "decoded_input_sha256": "deb556df4efb743b470a0cec128ca050e5d8333b905f12843e86db6298d15a43",
+        "transcoded": false,
+        "decoding_errors": false
+      }
+    },
+    "source_expected": {
+      "title_present": true,
+      "title_sha256": "877b3620ead19074f9a6fb2f77b90f1aebd4231d27da116529a3e58632d1aa33",
+      "author_present": false,
+      "date_present": true,
+      "lead_image_present": true,
+      "paragraphs": {
+        "count": 5,
+        "first": {
+          "present": true,
+          "length": 164,
+          "sha256": "962dda3f467d70357dc682d52e6caa25cbc35ef967ce41538fbf775e18099498"
+        },
+        "middle": {
+          "present": true,
+          "length": 50,
+          "sha256": "39c4e7a43502f1228ccf130694ee5e0ea9743c563f18e53b41b856f99b70e54b"
+        },
+        "last": {
+          "present": true,
+          "length": 106,
+          "sha256": "aecddfa61617bc8405d22a274a88515c2c322131df95877ea949b6b5202a2a36"
+        }
+      }
+    },
+    "parser_observed": {
+      "title_present": true,
+      "title_sha256": "877b3620ead19074f9a6fb2f77b90f1aebd4231d27da116529a3e58632d1aa33",
+      "author_present": false,
+      "date_present": true,
+      "lead_image_present": true,
+      "content_nonempty": true
+    },
+    "source_vs_parser": {
+      "headline_match": false,
+      "metadata_presence_match": {
+        "author": true,
+        "date": true,
+        "lead_image": true
+      },
+      "paragraph_boundaries": {
+        "source": {
+          "count": 5,
+          "first": {
+            "present": true,
+            "length": 164,
+            "sha256": "962dda3f467d70357dc682d52e6caa25cbc35ef967ce41538fbf775e18099498"
+          },
+          "middle": {
+            "present": true,
+            "length": 50,
+            "sha256": "39c4e7a43502f1228ccf130694ee5e0ea9743c563f18e53b41b856f99b70e54b"
+          },
+          "last": {
+            "present": true,
+            "length": 106,
+            "sha256": "aecddfa61617bc8405d22a274a88515c2c322131df95877ea949b6b5202a2a36"
+          }
+        },
+        "parser": {
+          "count": 4,
+          "first": {
+            "present": true,
+            "length": 164,
+            "sha256": "962dda3f467d70357dc682d52e6caa25cbc35ef967ce41538fbf775e18099498"
+          },
+          "middle": {
+            "present": true,
+            "length": 50,
+            "sha256": "39c4e7a43502f1228ccf130694ee5e0ea9743c563f18e53b41b856f99b70e54b"
+          },
+          "last": {
+            "present": true,
+            "length": 55,
+            "sha256": "c060017524b379b707235fcba1c0171feed7ec90a6403804dc9b0fdeaf658600"
+          }
+        },
+        "comparison": {
+          "first": {
+            "source_present": true,
+            "parser_present": true,
+            "hash_match": true,
+            "source_length": 164,
+            "parser_length": 164
+          },
+          "middle": {
+            "source_present": true,
+            "parser_present": true,
+            "hash_match": true,
+            "source_length": 50,
+            "parser_length": 50
+          },
+          "last": {
+            "source_present": true,
+            "parser_present": true,
+            "hash_match": false,
+            "source_length": 106,
+            "parser_length": 55
+          }
+        }
+      }
+    },
+    "actual_clutter_absence": [],
+    "evidence_status": "historical; superseded by final_acceptance"
+  },
+  "stable_rich35_probe": {
+    "binary_sha256": "09386c379f2dac6d3d68f3827a22f2da330077fdd576859831274ae4901fc717",
+    "binary": "bin/full-transition-rich35-probe/migration-probe",
+    "url": "https://scan.netsecurity.ne.jp/article/2026/09/18/56275.html",
+    "formats": {
+      "html": {
+        "title_present": true,
+        "title_sha256": "877b3620ead19074f9a6fb2f77b90f1aebd4231d27da116529a3e58632d1aa33",
+        "author_present": false,
+        "date_present": true,
+        "lead_image_present": true,
+        "content_nonempty": true,
+        "content_length": 489,
+        "content_sha256": "330bdb20924dc89b642ac2d2a0de8825505983f9994b8f9c8dba2d9919545fff",
+        "word_count": 6,
+        "paragraph_boundaries": {
+          "count": 4,
+          "first": {
+            "present": true,
+            "length": 164,
+            "sha256": "962dda3f467d70357dc682d52e6caa25cbc35ef967ce41538fbf775e18099498"
+          },
+          "middle": {
+            "present": true,
+            "length": 50,
+            "sha256": "39c4e7a43502f1228ccf130694ee5e0ea9743c563f18e53b41b856f99b70e54b"
+          },
+          "last": {
+            "present": true,
+            "length": 55,
+            "sha256": "c060017524b379b707235fcba1c0171feed7ec90a6403804dc9b0fdeaf658600"
+          }
+        }
+      },
+      "markdown": {
+        "title_present": true,
+        "title_sha256": "877b3620ead19074f9a6fb2f77b90f1aebd4231d27da116529a3e58632d1aa33",
+        "author_present": false,
+        "date_present": true,
+        "lead_image_present": true,
+        "content_nonempty": true,
+        "content_length": 451,
+        "content_sha256": "d3462af6ddaae2bd8f160783314248a6cd345dad434cb4a2a9bbba6af31a68f6",
+        "word_count": 6
+      },
+      "text": {
+        "title_present": true,
+        "title_sha256": "877b3620ead19074f9a6fb2f77b90f1aebd4231d27da116529a3e58632d1aa33",
+        "author_present": false,
+        "date_present": true,
+        "lead_image_present": true,
+        "content_nonempty": true,
+        "content_length": 446,
+        "content_sha256": "664ea9e93d52c97f10d3061cc60a1c86653386eaeb51a07665ef2041b0315a5e",
+        "word_count": 6
+      }
+    },
+    "source_vs_stable_probe": {
+      "paragraph_boundaries": {
+        "source": {
+          "count": 5,
+          "first": {
+            "present": true,
+            "length": 164,
+            "sha256": "962dda3f467d70357dc682d52e6caa25cbc35ef967ce41538fbf775e18099498"
+          },
+          "middle": {
+            "present": true,
+            "length": 50,
+            "sha256": "39c4e7a43502f1228ccf130694ee5e0ea9743c563f18e53b41b856f99b70e54b"
+          },
+          "last": {
+            "present": true,
+            "length": 106,
+            "sha256": "aecddfa61617bc8405d22a274a88515c2c322131df95877ea949b6b5202a2a36"
+          }
+        },
+        "probe_html": {
+          "count": 4,
+          "first": {
+            "present": true,
+            "length": 164,
+            "sha256": "962dda3f467d70357dc682d52e6caa25cbc35ef967ce41538fbf775e18099498"
+          },
+          "middle": {
+            "present": true,
+            "length": 50,
+            "sha256": "39c4e7a43502f1228ccf130694ee5e0ea9743c563f18e53b41b856f99b70e54b"
+          },
+          "last": {
+            "present": true,
+            "length": 55,
+            "sha256": "c060017524b379b707235fcba1c0171feed7ec90a6403804dc9b0fdeaf658600"
+          }
+        },
+        "comparison": {
+          "first": {
+            "source_present": true,
+            "probe_present": true,
+            "hash_match": true,
+            "source_length": 164,
+            "probe_length": 164
+          },
+          "middle": {
+            "source_present": true,
+            "probe_present": true,
+            "hash_match": true,
+            "source_length": 50,
+            "probe_length": 50
+          },
+          "last": {
+            "source_present": true,
+            "probe_present": true,
+            "hash_match": false,
+            "source_length": 106,
+            "probe_length": 55
+          }
+        }
+      },
+      "metadata_presence_match": {
+        "author_present": true,
+        "date_present": true,
+        "lead_image_present": true
+      },
+      "headline_exact_hash_match": true
+    },
+    "input_encoding": {
+      "original_raw_sha256": "deb556df4efb743b470a0cec128ca050e5d8333b905f12843e86db6298d15a43",
+      "declared_content_type": "text/html; charset=utf-8",
+      "decoded_input_encoding": "UTF-8",
+      "decoded_input_sha256": "deb556df4efb743b470a0cec128ca050e5d8333b905f12843e86db6298d15a43",
+      "transcoded": false,
+      "decoding_errors": false
+    },
+    "evidence_status": "historical; superseded by final_acceptance"
+  },
+  "superseded_2026_09_19": {
+    "reason": "The earlier positional paragraph/hash claim is not acceptance evidence after the corrected independent-oracle review.",
+    "correction": "correction_2026_09_19"
+  },
+  "correction_2026_09_19": {
+    "protocol": 1,
+    "capture_artifact": {
+      "path": "../hermes/bin/issue37-cohortA-correction/capture-report-v2.json",
+      "sha256": "e6d9d23d68ea6d1e24c4cc48078cd7c3c33ee7f5fa5b6965652bb7d0baca5d10"
+    },
+    "probe": {
+      "binary": "../hermes/bin/full-transition-structured41-probe/migration-probe",
+      "sha256": "e64c98838ebfde3e9be59de048eec7e41f19e46406b3e097d3ded964ebb179ac"
+    },
+    "independent_oracle": {
+      "capture": {
+        "captured_at": "2026-09-19T13:43:27.083829+00:00",
+        "content_type": "text/html; charset=utf-8",
+        "encoding": {
+          "declared": "utf-8",
+          "declared_by": "http-content-type",
+          "decoded_utf8_sha256": "aa4b4e5138587b897856e86d40e0a64a6123930503ff6d4eade6a997b1fc423c",
+          "strict_decode": true
+        },
+        "final_url": "https://scan.netsecurity.ne.jp/article/2026/09/18/56275.html",
+        "http_status": 200,
+        "raw_bytes": 48394,
+        "raw_sha256": "aa4b4e5138587b897856e86d40e0a64a6123930503ff6d4eade6a997b1fc423c"
+      },
+      "parser": {
+        "errors": [],
+        "formats": {
+          "html": {
+            "clutter": [],
+            "headline_matches_source": true,
+            "headline_sha256": "877b3620ead19074f9a6fb2f77b90f1aebd4231d27da116529a3e58632d1aa33",
+            "named_body_edges": {
+              "first": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "a330b031719a522dedc0bd8452a5f72f13782f71920b1fc5e5013f34f618652e",
+                "source_sha256": "f5da38a248787daf9164d29672e8c96c0cef1ec62dab99034c20b6fb229f556b"
+              },
+              "last": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "a330b031719a522dedc0bd8452a5f72f13782f71920b1fc5e5013f34f618652e",
+                "source_sha256": "c060017524b379b707235fcba1c0171feed7ec90a6403804dc9b0fdeaf658600"
+              },
+              "middle": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "a330b031719a522dedc0bd8452a5f72f13782f71920b1fc5e5013f34f618652e",
+                "source_sha256": "39c4e7a43502f1228ccf130694ee5e0ea9743c563f18e53b41b856f99b70e54b"
+              }
+            },
+            "rendered_visible_text_length": 446,
+            "rendered_visible_text_sha256": "a330b031719a522dedc0bd8452a5f72f13782f71920b1fc5e5013f34f618652e",
+            "source_body_exactly_contained": false
+          },
+          "markdown": {
+            "clutter": [],
+            "headline_matches_source": true,
+            "headline_sha256": "877b3620ead19074f9a6fb2f77b90f1aebd4231d27da116529a3e58632d1aa33",
+            "named_body_edges": {
+              "first": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "a330b031719a522dedc0bd8452a5f72f13782f71920b1fc5e5013f34f618652e",
+                "source_sha256": "f5da38a248787daf9164d29672e8c96c0cef1ec62dab99034c20b6fb229f556b"
+              },
+              "last": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "a330b031719a522dedc0bd8452a5f72f13782f71920b1fc5e5013f34f618652e",
+                "source_sha256": "c060017524b379b707235fcba1c0171feed7ec90a6403804dc9b0fdeaf658600"
+              },
+              "middle": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "a330b031719a522dedc0bd8452a5f72f13782f71920b1fc5e5013f34f618652e",
+                "source_sha256": "39c4e7a43502f1228ccf130694ee5e0ea9743c563f18e53b41b856f99b70e54b"
+              }
+            },
+            "rendered_visible_text_length": 446,
+            "rendered_visible_text_sha256": "a330b031719a522dedc0bd8452a5f72f13782f71920b1fc5e5013f34f618652e",
+            "source_body_exactly_contained": false
+          },
+          "text": {
+            "clutter": [],
+            "headline_matches_source": true,
+            "headline_sha256": "877b3620ead19074f9a6fb2f77b90f1aebd4231d27da116529a3e58632d1aa33",
+            "named_body_edges": {
+              "first": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "a330b031719a522dedc0bd8452a5f72f13782f71920b1fc5e5013f34f618652e",
+                "source_sha256": "f5da38a248787daf9164d29672e8c96c0cef1ec62dab99034c20b6fb229f556b"
+              },
+              "last": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "a330b031719a522dedc0bd8452a5f72f13782f71920b1fc5e5013f34f618652e",
+                "source_sha256": "c060017524b379b707235fcba1c0171feed7ec90a6403804dc9b0fdeaf658600"
+              },
+              "middle": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "a330b031719a522dedc0bd8452a5f72f13782f71920b1fc5e5013f34f618652e",
+                "source_sha256": "39c4e7a43502f1228ccf130694ee5e0ea9743c563f18e53b41b856f99b70e54b"
+              }
+            },
+            "rendered_visible_text_length": 446,
+            "rendered_visible_text_sha256": "a330b031719a522dedc0bd8452a5f72f13782f71920b1fc5e5013f34f618652e",
+            "source_body_exactly_contained": false
+          }
+        }
+      },
+      "source": {
+        "body": {
+          "body_exclusions": [],
+          "kind": "semantic-paragraphs",
+          "named_edges": {
+            "first": {
+              "length": 39,
+              "sha256": "f5da38a248787daf9164d29672e8c96c0cef1ec62dab99034c20b6fb229f556b"
+            },
+            "last": {
+              "length": 55,
+              "sha256": "c060017524b379b707235fcba1c0171feed7ec90a6403804dc9b0fdeaf658600"
+            },
+            "middle": {
+              "length": 50,
+              "sha256": "39c4e7a43502f1228ccf130694ee5e0ea9743c563f18e53b41b856f99b70e54b"
+            }
+          },
+          "normalized_length": 446,
+          "normalized_sha256": "6691420f60d43a0d7eb6df16f5558e8e48f54df3597f75cf149f85d772eddbe2",
+          "root": "article.arti-body.cf.cXenseParse.editor-revolution",
+          "segments": [
+            {
+              "length": 39,
+              "selector": "p",
+              "sha256": "f5da38a248787daf9164d29672e8c96c0cef1ec62dab99034c20b6fb229f556b"
+            },
+            {
+              "length": 164,
+              "selector": "p",
+              "sha256": "99f0291eb26a10ea090b565ba8d6bae88f91e45387860c54b48dc6ea84d7e10c"
+            },
+            {
+              "length": 97,
+              "selector": "p",
+              "sha256": "e0ba562a4e3645f7684527d10573743b106c322f23dbe5f556aa5205ecf8cc15"
+            },
+            {
+              "length": 50,
+              "selector": "p",
+              "sha256": "39c4e7a43502f1228ccf130694ee5e0ea9743c563f18e53b41b856f99b70e54b"
+            },
+            {
+              "length": 36,
+              "selector": "p",
+              "sha256": "8188785508dbfee4244e1106ad483ac11315401ddb9c910fa9c37780603e163d"
+            },
+            {
+              "length": 55,
+              "selector": "p",
+              "sha256": "c060017524b379b707235fcba1c0171feed7ec90a6403804dc9b0fdeaf658600"
+            }
+          ]
+        },
+        "clutter": [],
+        "headline_length": 38,
+        "headline_origin": "document h1",
+        "headline_sha256": "877b3620ead19074f9a6fb2f77b90f1aebd4231d27da116529a3e58632d1aa33"
+      }
+    },
+    "metadata_presence": {
+      "source": {
+        "author": false,
+        "date_published": true,
+        "lead_image": true
+      },
+      "rendered_html": {
+        "author": false,
+        "date_published": true,
+        "lead_image": true
+      },
+      "matches": {
+        "author": true,
+        "date_published": true,
+        "lead_image": true
+      }
+    },
+    "evidence_status": "historical; superseded by final_acceptance"
+  },
+  "final_acceptance": {
+    "capture": {
+      "captured_at": "2026-09-19T15:07:22.043484+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "encoding": {
+        "declared": "utf-8",
+        "declared_by": "http-content-type",
+        "decoded_utf8_sha256": "673b30861fd95af0b096ed92dbb8bc5b9e8c036c55c69643a0e8420e07ccce56",
+        "strict_decode": true
+      },
+      "final_url": "https://scan.netsecurity.ne.jp/article/2026/09/18/56275.html",
+      "http_status": 200,
+      "raw_bytes": 48394,
+      "raw_sha256": "673b30861fd95af0b096ed92dbb8bc5b9e8c036c55c69643a0e8420e07ccce56",
+      "retained_outside_repository": true
+    },
+    "definition": "definitions/scan.netsecurity.ne.jp.yaml",
+    "definition_sha256": "68e89bc46bf6490d11ed46cd2be16d7340445031fcd844991639532ba3036ca6",
+    "source": {
+      "root": "article.arti-body",
+      "exclusions_by_role": [
+        "aside.arti-giga promotion",
+        "no article byline present",
+        "legacy modified-time metadata priority retained"
+      ],
+      "title": {
+        "length": 38,
+        "sha256": "877b3620ead19074f9a6fb2f77b90f1aebd4231d27da116529a3e58632d1aa33"
+      },
+      "author": {
+        "length": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "date_published": "2026-09-18T08:05:14+09:00",
+      "lead_image_url": "https://scan.netsecurity.ne.jp/imgs/ogp_f/54859.jpg",
+      "segments": [
+        {
+          "length": 39,
+          "sha256": "f5da38a248787daf9164d29672e8c96c0cef1ec62dab99034c20b6fb229f556b"
+        },
+        {
+          "length": 164,
+          "sha256": "99f0291eb26a10ea090b565ba8d6bae88f91e45387860c54b48dc6ea84d7e10c"
+        },
+        {
+          "length": 97,
+          "sha256": "e0ba562a4e3645f7684527d10573743b106c322f23dbe5f556aa5205ecf8cc15"
+        },
+        {
+          "length": 50,
+          "sha256": "39c4e7a43502f1228ccf130694ee5e0ea9743c563f18e53b41b856f99b70e54b"
+        },
+        {
+          "length": 36,
+          "sha256": "8188785508dbfee4244e1106ad483ac11315401ddb9c910fa9c37780603e163d"
+        },
+        {
+          "length": 55,
+          "sha256": "c060017524b379b707235fcba1c0171feed7ec90a6403804dc9b0fdeaf658600"
+        }
+      ],
+      "lead_image_source": "https://scan.netsecurity.ne.jp/imgs/ogp_f/54859.jpg",
+      "clutter_markers": []
+    },
+    "formats": {
+      "html": {
+        "checks": {
+          "definition_bound": true,
+          "title": true,
+          "author": true,
+          "date_published": true,
+          "lead_image_url": true,
+          "body_segments": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "clutter_absent": [],
+          "cover": true
+        },
+        "content_sha256": "330bdb20924dc89b642ac2d2a0de8825505983f9994b8f9c8dba2d9919545fff",
+        "visible_text": {
+          "length": 446,
+          "sha256": "a330b031719a522dedc0bd8452a5f72f13782f71920b1fc5e5013f34f618652e"
+        },
+        "matched_segments": 6,
+        "segment_count": 6
+      },
+      "markdown": {
+        "checks": {
+          "definition_bound": true,
+          "title": true,
+          "author": true,
+          "date_published": true,
+          "lead_image_url": true,
+          "body_segments": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "clutter_absent": [],
+          "cover": true
+        },
+        "content_sha256": "d3462af6ddaae2bd8f160783314248a6cd345dad434cb4a2a9bbba6af31a68f6",
+        "visible_text": {
+          "length": 446,
+          "sha256": "a330b031719a522dedc0bd8452a5f72f13782f71920b1fc5e5013f34f618652e"
+        },
+        "matched_segments": 6,
+        "segment_count": 6
+      },
+      "text": {
+        "checks": {
+          "definition_bound": true,
+          "title": true,
+          "author": true,
+          "date_published": true,
+          "lead_image_url": true,
+          "body_segments": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "clutter_absent": [],
+          "cover": true
+        },
+        "content_sha256": "572d5651a12400bf62d27013d068f9e126c733ab487f9b84200b33191607bdad",
+        "visible_text": {
+          "length": 446,
+          "sha256": "a330b031719a522dedc0bd8452a5f72f13782f71920b1fc5e5013f34f618652e"
+        },
+        "matched_segments": 6,
+        "segment_count": 6
+      }
+    },
+    "status": "repaired",
+    "artifact": "../hermes/bin/cohort37-parent-cbs-scan-v4/proof.json",
+    "artifact_sha256": "ec90bfa5241f3cb6203d224df3919836084d9db8725cfa7382cd9a987080a4e3",
+    "probe_sha256": "1c14ff0821e9feebfffb1d80d8dd4bb8f51235a72994af7a752410e2eeb19279",
+    "normalizer_sha256": "9ae1c43595f9593fd8f547173cdc062d15b01d2c8bb268e42d8dbf6b3e146287",
+    "markdown_renderer_sha256": "280987c220bc8a3cbe788a1c634d2d31926ad78114e27d506d8429375b11c7e0",
+    "all_checks_passed": true,
+    "paired_no_fallback": {
+      "artifact": "../hermes/bin/parent-cbs-scan-paired-v3/proof.json",
+      "sha256": "8c45d573cda9d4f587407a072ca7f1803f5bd68fc67aa04502d7bc66d300f1a2",
+      "result": {
+        "definitions_configured": true,
+        "fallback": false,
+        "content_type": "html",
+        "legacy": {
+          "content_empty": true,
+          "content_length": 0,
+          "extractor_used": "custom:scan.netsecurity.ne.jp",
+          "contains": [
+            false,
+            false
+          ],
+          "excludes": [
+            true,
+            true,
+            true
+          ]
+        },
+        "current": {
+          "content_empty": false,
+          "content_length": 108,
+          "extractor_used": "custom:scan.netsecurity.ne.jp",
+          "contains": [
+            true,
+            true
+          ],
+          "excludes": [
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "current_sha256": "68e89bc46bf6490d11ed46cd2be16d7340445031fcd844991639532ba3036ca6",
+      "legacy_sha256": "35197677080f75e2580414d7c2bb9c293f924d66b8336f733e038421a351ae8a",
+      "fixture": "fixtures/ScanNetsecurityNeJpExtractor/current-horizontal.html",
+      "fixture_sha256": "933a54b9c593dfa55043cb0788486ba19801f941163d693497e7d89cb500b34a"
+    },
+    "conformance": {
+      "artifact": "../hermes/bin/cohort37-acceptance-v3/conformance-report.json",
+      "sha256": "d92c294f598c865bef843ee0de08118074242bef34fb96298f2210f2932a3d5d",
+      "manifest_sha256": "a297cfdfe5c361a478fddd0e30887cce8dfaa4765fc56e5e0c8c52ede1d50ac7",
+      "archive_sha256": "0ac90a5c384d88216890022edbc344819ce57083b634908014f4f0240398cee0",
+      "engine_build_id": "64e66221884dbcff2b8ec9cd2e66ed8d8f6693f0a99d8ba63575d487ba6324ce",
+      "site_case_format_runs": 9,
+      "passed": true
+    }
+  },
+  "historical_conformance": {
+    "before_final_cohort_reconciliation": {
+      "tested_engine": {
+        "contract": "hermes-local-definitions-v1",
+        "build_id": "f727851a7ca4123d73ce939f2830f2d9b35f8a8cc2293a94b6547b4b8d4f03b2",
+        "executable_sha256": "9245d570c9396867228f4e68e5f54c6e3e58610f947fa2027b683c40ada6d91c",
+        "receipt": "bin/issue33-current-candidate-final/engine.json"
+      },
+      "bundle": {
+        "version": "cohort37-pilot",
+        "scope": "pilot",
+        "spec": "evidence/cohorts/37-spec.json",
+        "manifest_sha256": "824558ce15a0c653f5545215ef2a61233596913a8990698e12237ce0e9fb69b7",
+        "archive_sha256": "732bc4f2d8018b11d01916897c87eef29fdb3e0ac567c8d0993688a6a675f933",
+        "case_format_runs": 141,
+        "http_operations": 0,
+        "offline_lookups": 282
+      }
+    }
+  }
+}

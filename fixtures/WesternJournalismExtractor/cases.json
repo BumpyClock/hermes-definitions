@@ -1,0 +1,71 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_westernjournalism_com.go",
+  "cases": [
+    {
+      "file": "current-single-post.html",
+      "seed": "issue37 WesternJournalismExtractor current single post boundary",
+      "url": "https://www.westernjournal.com/issue37/current-single-post",
+      "title": "Synthetic WesternJournalismExtractor headline",
+      "exactly_once": [
+        "WesternJournalismExtractor primary paragraph.",
+        "WesternJournalismExtractor closing paragraph."
+      ],
+      "exclude": [
+        "WESTERN_CURRENT_AD_NOISE",
+        "OUTSIDE_NAV_WesternJournalismExtractor",
+        "OUTSIDE_RELATED_WesternJournalismExtractor"
+      ]
+    },
+    {
+      "file": "current-host-metadata.html",
+      "seed": "issue37 WesternJournalismExtractor current alias metadata",
+      "url": "https://www.westernjournal.com/issue37/current-host-metadata",
+      "title": "Synthetic WesternJournalismExtractor current-host headline",
+      "author": "Synthetic WesternJournalismExtractor author",
+      "date_published": "2024-03-04",
+      "lead_image_url": "https://www.westernjournal.com/assets/current-host.jpg",
+      "exactly_once": [
+        "WesternJournalismExtractor current-host primary paragraph.",
+        "WesternJournalismExtractor current-host closing paragraph."
+      ],
+      "exclude": [
+        "WESTERN_CURRENT_AD_NOISE",
+        "OUTSIDE_NAV_WesternJournalismExtractor",
+        "OUTSIDE_RELATED_WesternJournalismExtractor"
+      ]
+    },
+    {
+      "file": "WesternJournalismExtractor-missing-optional.html",
+      "seed": "issue37 WesternJournalismExtractor missing optional metadata edge case",
+      "url": "https://www.westernjournalism.com/issue37/missing-optional",
+      "title": "Synthetic WesternJournalismExtractor headline",
+      "exactly_once": [
+        "WesternJournalismExtractor primary paragraph.",
+        "WesternJournalismExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_WesternJournalismExtractor",
+        "OUTSIDE_RELATED_WesternJournalismExtractor"
+      ]
+    },
+    {
+      "file": "WesternJournalismExtractor-synthetic-article.html",
+      "seed": "issue37 WesternJournalismExtractor synthetic article boundary",
+      "url": "https://www.westernjournalism.com/issue37/synthetic-article",
+      "title": "Synthetic WesternJournalismExtractor headline",
+      "exactly_once": [
+        "WesternJournalismExtractor primary paragraph.",
+        "WesternJournalismExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_WesternJournalismExtractor",
+        "OUTSIDE_RELATED_WesternJournalismExtractor"
+      ],
+      "author": "Synthetic WesternJournalismExtractor author",
+      "lead_image_url": "https://www.westernjournalism.com/assets/WesternJournalismExtractor.jpg",
+      "date_published": "2024-03-04"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+schema: 1
+site: www.buzzfeed.com
+hosts: [www.buzzfeed.com, www.buzzfeednews.com]
+metadata:
+  title: [{text: h1.embed-headline-title}]
+  author: [{text: 'a[data-action="user/username"]'}, {text: .byline__author}, {attribute: {selector: 'meta[name="author"]', name: value}}]
+  date_published: [{attribute: {selector: 'time[datetime]', name: datetime}}]
+  lead_image_url: [{attribute: {selector: 'meta[name="og:image"]', name: value}}]
+content:
+  groups: [[article], ['div[class^="featureimage_featureImageWrapper"]', .js-subbuzz-wrapper], [.js-subbuzz-wrapper]]
+  transforms:
+    - target: descendants
+      selector: div.longform_custom_header_media
+      when: [{descendant: {selector: img, present: false}}]
+      element.remove: {}
+    - target: descendants
+      selector: div.longform_custom_header_media
+      when: [{descendant: {selector: img, present: true}}]
+      element.rename: {tag: figure}
+    - target: descendants
+      selector: 'figure.longform_custom_header_media .longform_header_image_source'
+      element.rename: {tag: figcaption}
+    - target: descendants
+      selector: h2
+      element.rename: {tag: b}
+  remove: [.instapaper_ignore, .suplist_list_hide, .share-box, .print, .js-inline-share-bar, .js-ad-placement, '[class*="CommentsWrapper"]', '[class*="comments"]']
+  default_cleaner: false

@@ -1,0 +1,1 @@
+{"protocol":1,"registry_id":"RedditExtractor","cohort":"attribute-text-cleanup-43","definition":"definitions/www.reddit.com.yaml","fresh_exception":"evidence/cohorts/43.json#/fresh_exceptions/2","offline_cases":["redditextractor-cohort43","redditextractor-media-preview","redditextractor-malformed-background"]}

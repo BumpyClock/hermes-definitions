@@ -1,0 +1,18 @@
+schema: 1
+site: 'www.yahoo.com'
+hosts: ['www.yahoo.com']
+metadata:
+  title:
+    - text: 'header.canvas-header'
+  author:
+    - text: 'span.provider-name'
+  date_published:
+    - attribute: {selector: 'time.date[datetime]', name: datetime}
+  lead_image_url:
+    - attribute: {selector: 'meta[name="og:image"]', name: value}
+content:
+  groups:
+    - ['.content-canvas']
+  remove:
+    - '.figure-caption'
+  default_cleaner: true

@@ -1,0 +1,28 @@
+schema: 1
+site: daringfireball.net
+hosts: [daringfireball.net, www.daringfireball.net]
+metadata:
+  title: [{text: title}, {text: h1}, {text: h2.entry-title}, {text: h1.entry-title}]
+  author: [{text: "[name='author']"}, {text: .author}, {text: .byline}]
+  date_published: [{attribute: {selector: time, name: datetime}}, {attribute: {selector: '[datetime]', name: datetime}}, {text: 'p.smallprint em'}]
+  lead_image_url:
+    - attribute: {selector: 'meta[name="og:image"]', name: value}
+    - attribute: {selector: 'meta[name="twitter:image"]', name: value}
+    - attribute: {selector: 'meta[name="og:image"]', name: value}
+content:
+  groups: [['div#Main'], ['.main-content'], [main], [article], [body]]
+  remove: ['div#Banner', 'div#Sidebar', 'div#Footer', '#SidebarMartini', '.smallprint', script, style, noscript, '[href*="apps.apple.com"]', 'img[src*="/martini/"]', .ads, .advertisement, .sponsored]
+  default_cleaner: true
+  transforms:
+    - target: descendants
+      selector: p
+      when: [{text: {comparison: contains, value: '★'}}]
+      element.remove: {}
+    - target: descendants
+      selector: p
+      when: [{text: {comparison: contains, value: 'Display Preferences'}}]
+      element.remove: {}
+    - target: descendants
+      selector: p
+      when: [{text: {comparison: contains, value: Copyright}}]
+      element.remove: {}

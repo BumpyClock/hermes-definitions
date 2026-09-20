@@ -1,0 +1,153 @@
+{
+  "id": "PolygonExtractor",
+  "cohort": "dom-noscript-44",
+  "definition": "definitions/www.polygon.com.yaml",
+  "cases": [
+    "fixtures/PolygonExtractor/PolygonExtractor-synthetic.html"
+  ],
+  "sourcepin": {
+    "inventory_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+    "source_file": "internal/extractors/custom/www_polygon_com.go",
+    "source_sha256": "29d71cf1417414241d01ed28439837fc3ecff1e8fd164957ff9735277a36b54a"
+  },
+  "freshattempts": [
+    {
+      "source_url": "https://www.polygon.com/mtg-jace-multiverse-architect-breach-the-multiverse-art-controversy/",
+      "attempted_at": "2026-09-19",
+      "discovery": "One Polygon homepage request used only to select this dated article anchor; one article request followed. No navigation/homepage content was treated as article evidence.",
+      "response_body_retained": false,
+      "probe": {
+        "executable_sha256": "09386c379f2dac6d3d68f3827a22f2da330077fdd576859831274ae4901fc717",
+        "base_candidate_build_id": "a8c7ade4b6a6fd23a34e9c7a8f7592521fe45bc6c63fb30e4dc3c97f6c0c40e7",
+        "host_binding": "only the actual source hostname was mapped in memory; HTTP is denied by the probe"
+      },
+      "http_status": 200,
+      "final_url": "https://www.polygon.com/mtg-jace-multiverse-architect-breach-the-multiverse-art-controversy/",
+      "bytes": 467316,
+      "html_sha256": "8c412046b882728cb3e54db28d0c2b4356e7327ba78af457bf5f0a575d8810a2",
+      "independent_expected": {
+        "title": "Magic: The Gathering Officially Addresses Artist's Copying Accusation Over New Jace Card",
+        "meta": {
+          "og:title": "Magic: The Gathering Officially Addresses Artist's Copying Accusation Over New Jace Card",
+          "og:image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/jace-multiverse-architect-art-reality-fracture-commander-1-55cd03d9-2535-4cf3-a8b2-1418e1190f4a-art.jpg?w=1200&h=675&fit=crop",
+          "article:published_time": "2026-09-18T15:58:07Z"
+        },
+        "paragraph_normalization": "Source text and every rendered format use HTML entity decoding, Unicode NFKC, typography folding, and whitespace collapse. HTML is parsed by paragraph; Markdown is rendered with Goldmark 1.7.1 and parsed as visible text; text is normalized directly.",
+        "paragraph_sha256": [
+          "8fded9c0ea6bf25e64cfe711826a208c16331c4072bb054c7f9c197f5d0f585f",
+          "448b96bc26c48c0b4cbaebe56637c2674e5755c5b4c310ce621bb078554b07cf",
+          "a84c9b97318611b2b4d209d37bd9e7a58bf5e6261c39015ecc471f7ea92dee37"
+        ]
+      },
+      "yaml_parser": {
+        "entrypoint": "migration-probe ParseHTML with caller-supplied capture, actual source URL, and per-host in-memory DNS",
+        "formats": {
+          "html": {
+            "exit_code": 0,
+            "title": "Wizards responds after Magic artist accuses new Jace card of copying her work",
+            "author": "Corey Plante",
+            "date_published": "2026-09-18T15:58:07Z",
+            "lead_image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/jace-multiverse-architect-art-reality-fracture-commander-1-55cd03d9-2535-4cf3-a8b2-1418e1190f4a-art.jpg?w=1200&h=675&fit=crop",
+            "content_sha256": "6a7a669b253e385bc048a07ae9b548cd6dd0fcc8414bc314ef66179a94cc7d18",
+            "paragraph_sha256_match": [
+              true,
+              true,
+              true
+            ],
+            "clutter_markers_absent": true
+          },
+          "markdown": {
+            "exit_code": 0,
+            "title": "Wizards responds after Magic artist accuses new Jace card of copying her work",
+            "author": "Corey Plante",
+            "date_published": "2026-09-18T15:58:07Z",
+            "lead_image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/jace-multiverse-architect-art-reality-fracture-commander-1-55cd03d9-2535-4cf3-a8b2-1418e1190f4a-art.jpg?w=1200&h=675&fit=crop",
+            "content_sha256": "00eeeecfc35104514278ba979114de9d8961b7eda2627fe212356b92a5e8ae8a",
+            "paragraph_sha256_match": [
+              true,
+              true,
+              true
+            ],
+            "clutter_markers_absent": true
+          },
+          "text": {
+            "exit_code": 0,
+            "title": "Wizards responds after Magic artist accuses new Jace card of copying her work",
+            "author": "Corey Plante",
+            "date_published": "2026-09-18T15:58:07Z",
+            "lead_image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/jace-multiverse-architect-art-reality-fracture-commander-1-55cd03d9-2535-4cf3-a8b2-1418e1190f4a-art.jpg?w=1200&h=675&fit=crop",
+            "content_sha256": "1b86896546208c62c01eb9dcddf8a90293e2d07db8b33ce59c086988d603231c",
+            "paragraph_sha256_match": [
+              true,
+              true,
+              true
+            ],
+            "clutter_markers_absent": true
+          }
+        },
+        "comparison": "Presence, never paragraph index: each source first/middle/last article paragraph must occur in the corresponding parsed rendered output.",
+        "decoded_input": "The probe received the strict decoded UTF-8 capture. No replacement decoding is used."
+      },
+      "capture_encoding": {
+        "content_type": "text/html; charset=UTF-8",
+        "http_charset": "utf-8",
+        "meta_charset": "utf-8",
+        "declared_encoding": "utf-8",
+        "decoded_encoding": "utf-8",
+        "encoding_source": "http-content-type",
+        "raw_bytes": 467316,
+        "raw_sha256": "8c412046b882728cb3e54db28d0c2b4356e7327ba78af457bf5f0a575d8810a2",
+        "decoded_input_bytes": 467316,
+        "decoded_input_sha256": "8c412046b882728cb3e54db28d0c2b4356e7327ba78af457bf5f0a575d8810a2",
+        "transcoded": false
+      }
+    }
+  ],
+  "status": "fresh-validated",
+  "actualoutcome": {
+    "review": "Bounded public article capture passed HTML, Markdown, and text parsed-rendered paragraph retention checks. Source HTML was temporary and is not retained.",
+    "parser_evaluation": {
+      "entrypoint": "ParseHTML",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "fixture_backed": true,
+      "network": false
+    },
+    "repairs": [
+      "Typed DOM transform retains source nodes and removes only the declared structural noise."
+    ],
+    "noscript_recovery": {
+      "mode": "per-selected-noscript self replacement",
+      "images": [
+        "https://www.polygon.com/assets/recovered.jpg"
+      ],
+      "image_url_count": 1,
+      "noscript_count": 0,
+      "fixture": "fixtures/PolygonExtractor/PolygonExtractor-synthetic.html"
+    }
+  },
+  "known_changes": [
+    "Migrated effective scalar metadata and content selectors into schema-1 YAML.",
+    "Meta property/name lookups use the schema metadata attribute name/value form; legacy Attribute=content was normalized from actual DOM attribute access."
+  ],
+  "droppedsettings": [
+    "Format, timezone, AllowMultiple, Dek, Excerpt, Extend and NextPageURL have no applicable public schema-1 consumer; see inventory/settings-audit.md."
+  ],
+  "declared_aliases": [],
+  "canonical_domain": "www.polygon.com",
+  "hosts": [
+    "www.polygon.com"
+  ],
+  "testedengine": {
+    "probe": {
+      "path": "/Users/adityasharma/Projects/hermes/bin/full-transition-recovery-probe/migration-probe",
+      "executable_sha256": "3a57cdbfacb95d7882bae6ef23b23f2a00563410ac1d303fbca443781e7c2b64",
+      "base_candidate_build_id": "51f96517837f6a21b72936b8a3061f95b06d1fb1e6113ac83f4f4e307aedc754",
+      "purpose": "caller-supplied decoded UTF-8 HTML with actual host-only in-memory DNS and HTTP denial"
+    },
+    "parser_eval": "Recovery candidate ParseHTML source-shaped regression."
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "site": "weekly.ascii.jp",
+  "hosts": [
+    "weekly.ascii.jp"
+  ],
+  "metadata": {
+    "title": [
+      {
+        "text": "article h1"
+      },
+      {
+        "text": "h1[itemprop=\"headline\"]"
+      }
+    ],
+    "author": [
+      {
+        "text": "p.author"
+      }
+    ],
+    "date_published": [
+      {
+        "text": "p.date"
+      },
+      {
+        "attribute": {
+          "selector": "meta[name=\"odate\"]",
+          "name": "value"
+        }
+      }
+    ],
+    "lead_image_url": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"og:image\"]",
+          "name": "value"
+        }
+      }
+    ]
+  },
+  "content": {
+    "groups": [
+      [
+        "div#contents_detail"
+      ],
+      [
+        "div.article"
+      ]
+    ]
+  }
+}

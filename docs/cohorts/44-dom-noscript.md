@@ -1,0 +1,21 @@
+# Issue 44: DOM and noscript cohort
+
+This pilot migrates exactly the 14 frozen `dom-noscript-44` inventory identities. It adds canonical YAML, minimal synthetic fixtures, per-site evidence, and the explicit candidate specification only. It does not alter the frozen inventory, engine runtime, updater, publication path, or a complete-production gate.
+
+`WwwThevergeComExtractor` retains `definitions/theverge.yaml` and `fixtures/theverge/`; its original pilot remains the only Verge definition/fixture coverage. Its added current-duet case extends that fixture directory rather than duplicating a definition. The other cases are structural synthetic inputs rooted in legacy selectors. They assert metadata, article boundaries, recovered image URLs where the runtime can represent the legacy behavior, captions, prose, and declared noise exclusions in HTML, Markdown, and text. Twitter is HTML-only legacy markup coverage: no JavaScript fetch feature is asserted.
+
+The declarative programs use only the reviewed typed runtime: wrapper unwrap/retain/rename, conditional media removal, selected-descendant movement, and explicit `noscript.recover` placeholder replacement. CNET records the concrete repair: it moves image nodes before removing their source wrapper, preserving both image and caption rather than serializing an empty image wrapper. No unsafe embed is invented or retained; no publisher HTML/prose is stored.
+
+Eleven bounded public article captures passed HTML, Markdown, and text retention/noise checks through the reviewed `migration-probe`, which maps only the supplied source hostname in memory and denies HTTP. The evidence compares presence rather than paragraph index: each source first/middle/last article paragraph is normalized with entity decoding, NFKC, typography folding, and whitespace collapse; HTML is parsed by paragraph, Markdown is rendered through Goldmark 1.7.1 and parsed as visible text, and text is normalized directly. This avoids treating valid serialization syntax as prose loss. The Fool, CNET, and Vox capture review uses `scripts/migration/text_evidence.py` after first matching-group selection. Earlier mismatches were an oracle defect: non-visible source/style/script/template text was included. The retained coherent manifest records the exact raw/decoded capture identities and all three semantic rendered-body matches; links and emphasis remain intact.
+
+The recovery candidate supports per-selected-noscript self replacement. SI, NYMag, Fortinet, Polygon, Vox, and Verge use `target: descendants`, `selector: noscript`, and `source/target: {self: true}` with `position: replace`. `fixtures/theverge/runtime-gap-two-noscript.html` proves the source-shaped two-image case: both recovered URLs occur once and no `noscript` remains, without a fabricated placeholder.
+
+Current article-root repairs add observed `article`, `.article-body`, `.entry-content`, `.cmp-text`, and Verge duet-body selectors; each has a synthetic regression. Article links and emphasis remain intact.
+
+NDTV returned HTTP 403, Washington Post timed out, and X/Twitter returned a JavaScript shell with no article body. Those three remain `current-layout-unverified`; they are not attributed to an offline fixture resolver. Metadata reads normalize legacy `meta[property]` and `meta[name]` access to schema `attribute` entries with `name: value`; dead `Format`, timezone, `AllowMultiple`, `Dek`, `Excerpt`, `Extend`, and pagination declarations are omitted according to `inventory/settings-audit.md`.
+
+Use `evidence/cohorts/44-spec.json` with the immutable rich35 candidate described in `evidence/cohorts/44.json`. The output is a pilot only and must not be presented as a production-complete artifact.
+
+## Capture encoding
+
+Before each offline probe, the raw response is hashed and decoded strictly using its HTTP `charset` declaration, falling back to a meta declaration only when the header has none. If neither declares an encoding, strict UTF-8 is accepted only when valid; invalid undeclared bytes are an explicit probe failure, never replacement-decoded. The exact UTF-8 probe input is separately hashed. The current eleven validated captures all declared UTF-8 (one through its meta declaration), so their raw and decoded-input hashes are equal and no transcoding changed article content.

@@ -1,0 +1,21 @@
+schema: 1
+site: www.cnn.com
+hosts: [www.cnn.com]
+metadata:
+  title: [{text: h1.pg-headline}, {text: h1}]
+  author: [{attribute: {selector: 'meta[name="author"]', name: value}}]
+  date_published: [{attribute: {selector: 'meta[name="article:published_time"]', name: value}}]
+  lead_image_url: [{attribute: {selector: 'meta[name="og:image"]', name: value}}]
+content:
+  groups: [['.media__video--thumbnail', .zn-body-text], ['.zn-body-text'], ['div[itemprop="articleBody"]']]
+  default_cleaner: true
+  transforms:
+    - target: descendants
+      selector: '.zn-body__paragraph > a:only-child'
+      element.remove: {}
+    - target: descendants
+      selector: '.zn-body__paragraph, .el__leafmedia--sourced-paragraph'
+      element.rename: {tag: p}
+    - target: descendants
+      selector: .media__video--thumbnail
+      element.rename: {tag: figure}

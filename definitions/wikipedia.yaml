@@ -1,0 +1,17 @@
+schema: 1
+site: wikipedia
+hosts: [wikipedia.org, '*.wikipedia.org']
+metadata:
+  title: [{text: h2.title}]
+content:
+  groups: [['#mw-content-text .mw-parser-output'], ['#mw-content-text']]
+  remove: [.mw-editsection, 'figure tr, figure td, figure tbody', '#toc', .navbox, .mw-references-wrap]
+  preserve: [section > ul]
+  default_cleaner: false
+  transforms:
+    - target: descendants
+      selector: '.infobox caption'
+      element.rename: {tag: figcaption}
+    - target: descendants
+      selector: .infobox
+      element.rename: {tag: figure}

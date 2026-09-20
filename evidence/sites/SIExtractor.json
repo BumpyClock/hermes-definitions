@@ -1,0 +1,153 @@
+{
+  "id": "SIExtractor",
+  "cohort": "dom-noscript-44",
+  "definition": "definitions/www.si.com.yaml",
+  "cases": [
+    "fixtures/SIExtractor/SIExtractor-synthetic.html"
+  ],
+  "sourcepin": {
+    "inventory_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+    "source_file": "internal/extractors/custom/www_si_com.go",
+    "source_sha256": "675ecadbff5c0c1c61d292d72511a3888f3d24ceb7c151916346a3f7e9411125"
+  },
+  "freshattempts": [
+    {
+      "source_url": "https://www.si.com/nfl/2017/01/12/dallas-cowboys-stephen-jerry-jones",
+      "attempted_at": "2026-09-19",
+      "discovery": "Retained fixture canonical article URL; one bounded direct public request, no crawl.",
+      "response_body_retained": false,
+      "probe": {
+        "executable_sha256": "09386c379f2dac6d3d68f3827a22f2da330077fdd576859831274ae4901fc717",
+        "base_candidate_build_id": "a8c7ade4b6a6fd23a34e9c7a8f7592521fe45bc6c63fb30e4dc3c97f6c0c40e7",
+        "host_binding": "only the actual source hostname was mapped in memory; HTTP is denied by the probe"
+      },
+      "http_status": 200,
+      "final_url": "https://www.si.com/nfl/2017/01/12/dallas-cowboys-stephen-jerry-jones",
+      "bytes": 425335,
+      "html_sha256": "268576780e062cd5145c9dc70b0a3ea0e58050082fc7d8c4a7fc695df285e134",
+      "independent_expected": {
+        "title": "A Breath of Fresh Heir: Stephen Jones following in the shadow cast by his father Share on Facebook Share on X Share on Facebook Share on X",
+        "meta": {
+          "og:title": "A Breath of Fresh Heir: Stephen Jones following in the shadow cast by his father",
+          "og:image": "https://www.si.com/.image/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/MTY4MTA0MzMwMTAyMzg0MDAw/stephen-jerry-jones-dallas-cowboysjpg.jpg",
+          "article:published_time": "2017-01-12T15:10:14Z"
+        },
+        "paragraph_normalization": "Source text and every rendered format use HTML entity decoding, Unicode NFKC, typography folding, and whitespace collapse. HTML is parsed by paragraph; Markdown is rendered with Goldmark 1.7.1 and parsed as visible text; text is normalized directly.",
+        "paragraph_sha256": [
+          "2bbc431b88e179c2620912dd97c0dfdb8e87632255a7a806324404ad9fcf1321",
+          "53b6851beec2c679827adb77a2bb0ab18c57e48ee4e5220046e335e02797680e",
+          "1818cbfdd26927b1d31b782365d72e5d26fc1398a2ddfee81305aae1f17cd320"
+        ]
+      },
+      "yaml_parser": {
+        "entrypoint": "migration-probe ParseHTML with caller-supplied capture, actual source URL, and per-host in-memory DNS",
+        "formats": {
+          "html": {
+            "exit_code": 0,
+            "title": "A Breath of Fresh Heir: Stephen Jones following in the shadow cast by his father",
+            "author": "",
+            "date_published": "2017-01-12T15:10:14Z",
+            "lead_image_url": "https://www.si.com/.image/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/MTY4MTA0MzMwMTAyMzg0MDAw/stephen-jerry-jones-dallas-cowboysjpg.jpg",
+            "content_sha256": "adb2fb1746b12bf00c4a120ffe09e5a5210a6ce04099ad16f77131794fc8a187",
+            "paragraph_sha256_match": [
+              true,
+              true,
+              true
+            ],
+            "clutter_markers_absent": true
+          },
+          "markdown": {
+            "exit_code": 0,
+            "title": "A Breath of Fresh Heir: Stephen Jones following in the shadow cast by his father",
+            "author": "",
+            "date_published": "2017-01-12T15:10:14Z",
+            "lead_image_url": "https://www.si.com/.image/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/MTY4MTA0MzMwMTAyMzg0MDAw/stephen-jerry-jones-dallas-cowboysjpg.jpg",
+            "content_sha256": "99fe285fa6e55f16d0504f715a914fc67ce67838ae2a19a5faf5e7cbec7fa616",
+            "paragraph_sha256_match": [
+              true,
+              true,
+              true
+            ],
+            "clutter_markers_absent": true
+          },
+          "text": {
+            "exit_code": 0,
+            "title": "A Breath of Fresh Heir: Stephen Jones following in the shadow cast by his father",
+            "author": "",
+            "date_published": "2017-01-12T15:10:14Z",
+            "lead_image_url": "https://www.si.com/.image/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/MTY4MTA0MzMwMTAyMzg0MDAw/stephen-jerry-jones-dallas-cowboysjpg.jpg",
+            "content_sha256": "e1735b22e49a20755554508b3d1e1a0f5c0347098a862ad4ae0d027830649d9a",
+            "paragraph_sha256_match": [
+              true,
+              true,
+              true
+            ],
+            "clutter_markers_absent": true
+          }
+        },
+        "comparison": "Presence, never paragraph index: each source first/middle/last article paragraph must occur in the corresponding parsed rendered output.",
+        "decoded_input": "The probe received the strict decoded UTF-8 capture. No replacement decoding is used."
+      },
+      "capture_encoding": {
+        "content_type": "text/html",
+        "http_charset": null,
+        "meta_charset": "utf-8",
+        "declared_encoding": "utf-8",
+        "decoded_encoding": "utf-8",
+        "encoding_source": "meta-charset",
+        "raw_bytes": 425335,
+        "raw_sha256": "268576780e062cd5145c9dc70b0a3ea0e58050082fc7d8c4a7fc695df285e134",
+        "decoded_input_bytes": 425335,
+        "decoded_input_sha256": "268576780e062cd5145c9dc70b0a3ea0e58050082fc7d8c4a7fc695df285e134",
+        "transcoded": false
+      }
+    }
+  ],
+  "status": "fresh-validated",
+  "actualoutcome": {
+    "review": "Bounded public article capture passed HTML, Markdown, and text parsed-rendered paragraph retention checks. Source HTML was temporary and is not retained.",
+    "parser_evaluation": {
+      "entrypoint": "ParseHTML",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "fixture_backed": true,
+      "network": false
+    },
+    "repairs": [
+      "Typed DOM transform retains source nodes and removes only the declared structural noise."
+    ],
+    "noscript_recovery": {
+      "mode": "per-selected-noscript self replacement",
+      "images": [
+        "https://www.si.com/assets/recovered.jpg"
+      ],
+      "image_url_count": 1,
+      "noscript_count": 0,
+      "fixture": "fixtures/SIExtractor/SIExtractor-synthetic.html"
+    }
+  },
+  "known_changes": [
+    "Migrated effective scalar metadata and content selectors into schema-1 YAML.",
+    "Meta property/name lookups use the schema metadata attribute name/value form; legacy Attribute=content was normalized from actual DOM attribute access."
+  ],
+  "droppedsettings": [
+    "Format, timezone, AllowMultiple, Dek, Excerpt, Extend and NextPageURL have no applicable public schema-1 consumer; see inventory/settings-audit.md."
+  ],
+  "declared_aliases": [],
+  "canonical_domain": "www.si.com",
+  "hosts": [
+    "www.si.com"
+  ],
+  "testedengine": {
+    "probe": {
+      "path": "/Users/adityasharma/Projects/hermes/bin/full-transition-recovery-probe/migration-probe",
+      "executable_sha256": "3a57cdbfacb95d7882bae6ef23b23f2a00563410ac1d303fbca443781e7c2b64",
+      "base_candidate_build_id": "51f96517837f6a21b72936b8a3061f95b06d1fb1e6113ac83f4f4e307aedc754",
+      "purpose": "caller-supplied decoded UTF-8 HTML with actual host-only in-memory DNS and HTTP denial"
+    },
+    "parser_eval": "Recovery candidate ParseHTML source-shaped regression."
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/phpspot_org.go",
+  "cases": [
+    {
+      "file": "positive.html",
+      "seed": "issue38 PhpspotOrgExtractor positive",
+      "url": "https://phpspot.org/cohort-b/positive",
+      "exactly_once": [
+        "Positive PhpspotOrgExtractor body paragraph one."
+      ],
+      "exclude": [
+        "REMOVED_PhpspotOrgExtractor",
+        "SHOULD_NOT_SURVIVE_PhpspotOrgExtractor"
+      ],
+      "title": "phpspot-org cohort B article",
+      "date_published": "2026-09-19"
+    },
+    {
+      "file": "missing-metadata.html",
+      "seed": "issue38 PhpspotOrgExtractor missing-metadata",
+      "url": "https://phpspot.org/cohort-b/missing-metadata",
+      "exactly_once": [
+        "Positive PhpspotOrgExtractor body paragraph one."
+      ],
+      "exclude": [
+        "REMOVED_PhpspotOrgExtractor",
+        "SHOULD_NOT_SURVIVE_PhpspotOrgExtractor"
+      ]
+    }
+  ]
+}

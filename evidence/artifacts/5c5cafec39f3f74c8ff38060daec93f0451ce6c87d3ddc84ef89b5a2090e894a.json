@@ -1,0 +1,54 @@
+{
+  "current_definition_sha256": "d7c1559d7eb3753dafa22c8195c6ce255abc0fd0559005048ba8d8f48d0cc30a",
+  "engine_build_id": "7173d45309d26856a452dfddbafcfa1fbddc2eec734f9d6f4dfe5734540d5899",
+  "engine_source_sha256": "2bd09c3cd7c70eceb5d69ad214dc94d7c5d4b6a3d06ce2f22e62ceab2e3946a9",
+  "executable_sha256": "f434137ea420838767f90d1f39d811065bf53281454979fb5a8122d81a530405",
+  "fixture_sha256": "e96e96cf6ceaf701174d5ea16881dc24224af404382bea67b3882505c79da9ef",
+  "helper_sha256": "0c9daa6a75a78eee244fa5249ebc0faa03a9d96739ef11fc9509f92181de37be",
+  "legacy_definition_sha256": "540345e225deb59a856f868e7c4affa2ec354bcb65126c5781dd9b8a939d56dd",
+  "results": {
+    "USMagazineExtractor": {
+      "result": {
+        "content_type": "html",
+        "current": {
+          "contains": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "content_empty": false,
+          "content_length": 501,
+          "excludes": [
+            true,
+            true,
+            true
+          ],
+          "extractor_used": "custom:www.usmagazine.com"
+        },
+        "definitions_configured": true,
+        "fallback": false,
+        "legacy": {
+          "contains": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "content_empty": false,
+          "content_length": 495,
+          "excludes": [
+            false,
+            false,
+            false
+          ],
+          "extractor_used": "custom:www.usmagazine.com"
+        }
+      },
+      "current_sha256": "d7c1559d7eb3753dafa22c8195c6ce255abc0fd0559005048ba8d8f48d0cc30a",
+      "legacy_sha256": "540345e225deb59a856f868e7c4affa2ec354bcb65126c5781dd9b8a939d56dd",
+      "fixture": "fixtures/USMagazineExtractor/USMagazineExtractor-media-and-controls.html",
+      "fixture_sha256": "e96e96cf6ceaf701174d5ea16881dc24224af404382bea67b3882505c79da9ef"
+    }
+  }
+}

@@ -1,0 +1,340 @@
+{
+  "protocol": 1,
+  "issue": 39,
+  "cohort": "selector-string-4",
+  "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "definitions_revision": "8a2c997db78011cd41be6cae0fe4334b5a6f4119",
+  "validation": {
+    "command": "cd ../hermes && python3 ../hermes-definitions/scripts/bundle/bundle.py prepare --repository ../hermes-definitions --revision 8a2c997db78011cd41be6cae0fe4334b5a6f4119 --spec ../hermes-definitions/evidence/cohorts/39-spec.json --version issue39-cohortD-date-1 --scope pilot --engine bin/full-transition-date-candidate/definition-conformance --engine-receipt bin/full-transition-date-candidate/engine.json --output bin/issue39-cohortD-date-final",
+    "passed": true,
+    "case_format_runs": 87,
+    "http_operations": 0,
+    "offline_lookups": 174,
+    "manifest_sha256": "f6c45d4d571a784ad433c0bf048bd2ed478426a2ea1bbee2576b71f55cfa2722",
+    "archive_sha256": "1416988cd1fa6ec6e3f87a6ce580785690e637442b4223def3976d51dd58b51e",
+    "conformance_report_sha256": "ec9adfae7f669786b3160e18709feb0c21b729f556d08fc4fc66d86cbbbf5d89",
+    "engine_build_id": "cf0f4510869c9343a88f4a5f655d20dabe5957d4e9c1127cd305cfa9222cc9d6",
+    "engine_executable_sha256": "1cfade18dc648e1051dcaa03d4fab905c7f7c4a2ccc6e3014c6e2b69e496fde4",
+    "production_eligible": false,
+    "engine_source_sha256": "e6eef232bff995a187d5faa1db725c5384a9a7c94ae6c850769ff01a71789c1c",
+    "status": "verified-date-fixed-candidate",
+    "superseded_by_pending_date_parser_fix": true,
+    "note": "Prior structured41 pass used the pre-fix candidate; Phoronix synthetic sources now match the actual day-first DOM shape and require the refreshed candidate before revalidation.",
+    "status_note": "Date-fixed immutable candidate passed all 87 case-format runs; independent review remains pending."
+  },
+  "scope": [
+    "ABCNewsExtractor",
+    "AppleNewsroomExtractor",
+    "BloombergExtractor",
+    "BuzzapJpExtractor",
+    "ClinicaltrialsGovExtractor",
+    "GeniusExtractor",
+    "GothamistExtractor",
+    "IciRadioCanadaCaExtractor",
+    "JvndbJvnJpExtractor",
+    "LittleThingsExtractor",
+    "MoongiftJpExtractor",
+    "OssnewsJpExtractor",
+    "PastebinExtractor",
+    "PoliticoExtractor",
+    "QdailyExtractor",
+    "SBNationExtractor",
+    "SlateExtractor",
+    "TechCrunchExtractor",
+    "ThoughtCatalogExtractor",
+    "WeeklyAsciiJpExtractor",
+    "WwwInfoqComExtractor",
+    "WwwPhoronixComExtractor",
+    "YomiuriCoJpExtractor"
+  ],
+  "status_counts": {
+    "fresh-validated": 8,
+    "repaired": 8,
+    "current-layout-unverified": 7
+  },
+  "sites": [
+    {
+      "id": "ABCNewsExtractor",
+      "definition": "definitions/abcnews.go.com.yaml",
+      "fixture": "fixtures/ABCNewsExtractor/ABCNewsExtractor-synthetic-article.html",
+      "cases": "fixtures/ABCNewsExtractor/cases.json",
+      "evidence": "evidence/sites/ABCNewsExtractor.json",
+      "status": "current-layout-unverified"
+    },
+    {
+      "id": "AppleNewsroomExtractor",
+      "definition": "definitions/www.apple.com.yaml",
+      "fixture": "fixtures/AppleNewsroomExtractor/AppleNewsroomExtractor-synthetic-article.html",
+      "cases": "fixtures/AppleNewsroomExtractor/cases.json",
+      "evidence": "evidence/sites/AppleNewsroomExtractor.json",
+      "status": "fresh-validated"
+    },
+    {
+      "id": "BloombergExtractor",
+      "definition": "definitions/www.bloomberg.com.yaml",
+      "fixture": "fixtures/BloombergExtractor/BloombergExtractor-synthetic-article.html",
+      "cases": "fixtures/BloombergExtractor/cases.json",
+      "evidence": "evidence/sites/BloombergExtractor.json",
+      "status": "current-layout-unverified"
+    },
+    {
+      "id": "BuzzapJpExtractor",
+      "definition": "definitions/buzzap.jp.yaml",
+      "fixture": "fixtures/BuzzapJpExtractor/BuzzapJpExtractor-synthetic-article.html",
+      "cases": "fixtures/BuzzapJpExtractor/cases.json",
+      "evidence": "evidence/sites/BuzzapJpExtractor.json",
+      "status": "fresh-validated"
+    },
+    {
+      "id": "ClinicaltrialsGovExtractor",
+      "definition": "definitions/clinicaltrials.gov.yaml",
+      "fixture": "fixtures/ClinicaltrialsGovExtractor/ClinicaltrialsGovExtractor-synthetic-article.html",
+      "cases": "fixtures/ClinicaltrialsGovExtractor/cases.json",
+      "evidence": "evidence/sites/ClinicaltrialsGovExtractor.json",
+      "status": "current-layout-unverified"
+    },
+    {
+      "id": "GeniusExtractor",
+      "definition": "definitions/genius.com.yaml",
+      "fixture": "fixtures/GeniusExtractor/GeniusExtractor-synthetic-article.html",
+      "cases": "fixtures/GeniusExtractor/cases.json",
+      "evidence": "evidence/sites/GeniusExtractor.json",
+      "status": "repaired"
+    },
+    {
+      "id": "GothamistExtractor",
+      "definition": "definitions/gothamist.com.yaml",
+      "fixture": "fixtures/GothamistExtractor/GothamistExtractor-synthetic-article.html",
+      "cases": "fixtures/GothamistExtractor/cases.json",
+      "evidence": "evidence/sites/GothamistExtractor.json",
+      "status": "fresh-validated"
+    },
+    {
+      "id": "IciRadioCanadaCaExtractor",
+      "definition": "definitions/ici.radio-canada.ca.yaml",
+      "fixture": "fixtures/IciRadioCanadaCaExtractor/IciRadioCanadaCaExtractor-synthetic-article.html",
+      "cases": "fixtures/IciRadioCanadaCaExtractor/cases.json",
+      "evidence": "evidence/sites/IciRadioCanadaCaExtractor.json",
+      "status": "repaired"
+    },
+    {
+      "id": "JvndbJvnJpExtractor",
+      "definition": "definitions/jvndb.jvn.jp.yaml",
+      "fixture": "fixtures/JvndbJvnJpExtractor/JvndbJvnJpExtractor-synthetic-article.html",
+      "cases": "fixtures/JvndbJvnJpExtractor/cases.json",
+      "evidence": "evidence/sites/JvndbJvnJpExtractor.json",
+      "status": "fresh-validated"
+    },
+    {
+      "id": "LittleThingsExtractor",
+      "definition": "definitions/www.littlethings.com.yaml",
+      "fixture": "fixtures/LittleThingsExtractor/LittleThingsExtractor-synthetic-article.html",
+      "cases": "fixtures/LittleThingsExtractor/cases.json",
+      "evidence": "evidence/sites/LittleThingsExtractor.json",
+      "status": "repaired"
+    },
+    {
+      "id": "MoongiftJpExtractor",
+      "definition": "definitions/www.moongift.jp.yaml",
+      "fixture": "fixtures/MoongiftJpExtractor/MoongiftJpExtractor-synthetic-article.html",
+      "cases": "fixtures/MoongiftJpExtractor/cases.json",
+      "evidence": "evidence/sites/MoongiftJpExtractor.json",
+      "status": "current-layout-unverified"
+    },
+    {
+      "id": "OssnewsJpExtractor",
+      "definition": "definitions/www.ossnews.jp.yaml",
+      "fixture": "fixtures/OssnewsJpExtractor/OssnewsJpExtractor-synthetic-article.html",
+      "cases": "fixtures/OssnewsJpExtractor/cases.json",
+      "evidence": "evidence/sites/OssnewsJpExtractor.json",
+      "status": "current-layout-unverified"
+    },
+    {
+      "id": "PastebinExtractor",
+      "definition": "definitions/pastebin.com.yaml",
+      "fixture": "fixtures/PastebinExtractor/PastebinExtractor-synthetic-article.html",
+      "cases": "fixtures/PastebinExtractor/cases.json",
+      "evidence": "evidence/sites/PastebinExtractor.json",
+      "status": "fresh-validated"
+    },
+    {
+      "id": "PoliticoExtractor",
+      "definition": "definitions/www.politico.com.yaml",
+      "fixture": "fixtures/PoliticoExtractor/PoliticoExtractor-synthetic-article.html",
+      "cases": "fixtures/PoliticoExtractor/cases.json",
+      "evidence": "evidence/sites/PoliticoExtractor.json",
+      "status": "current-layout-unverified"
+    },
+    {
+      "id": "QdailyExtractor",
+      "definition": "definitions/www.qdaily.com.yaml",
+      "fixture": "fixtures/QdailyExtractor/QdailyExtractor-synthetic-article.html",
+      "cases": "fixtures/QdailyExtractor/cases.json",
+      "evidence": "evidence/sites/QdailyExtractor.json",
+      "status": "current-layout-unverified"
+    },
+    {
+      "id": "SBNationExtractor",
+      "definition": "definitions/www.sbnation.com.yaml",
+      "fixture": "fixtures/SBNationExtractor/SBNationExtractor-synthetic-article.html",
+      "cases": "fixtures/SBNationExtractor/cases.json",
+      "evidence": "evidence/sites/SBNationExtractor.json",
+      "status": "repaired"
+    },
+    {
+      "id": "SlateExtractor",
+      "definition": "definitions/www.slate.com.yaml",
+      "fixture": "fixtures/SlateExtractor/SlateExtractor-synthetic-article.html",
+      "cases": "fixtures/SlateExtractor/cases.json",
+      "evidence": "evidence/sites/SlateExtractor.json",
+      "status": "repaired"
+    },
+    {
+      "id": "TechCrunchExtractor",
+      "definition": "definitions/techcrunch.com.yaml",
+      "fixture": "fixtures/TechCrunchExtractor/TechCrunchExtractor-synthetic-article.html",
+      "cases": "fixtures/TechCrunchExtractor/cases.json",
+      "evidence": "evidence/sites/TechCrunchExtractor.json",
+      "status": "fresh-validated"
+    },
+    {
+      "id": "ThoughtCatalogExtractor",
+      "definition": "definitions/thoughtcatalog.com.yaml",
+      "fixture": "fixtures/ThoughtCatalogExtractor/ThoughtCatalogExtractor-synthetic-article.html",
+      "cases": "fixtures/ThoughtCatalogExtractor/cases.json",
+      "evidence": "evidence/sites/ThoughtCatalogExtractor.json",
+      "status": "repaired"
+    },
+    {
+      "id": "WeeklyAsciiJpExtractor",
+      "definition": "definitions/weekly.ascii.jp.yaml",
+      "fixture": "fixtures/WeeklyAsciiJpExtractor/WeeklyAsciiJpExtractor-synthetic-article.html",
+      "cases": "fixtures/WeeklyAsciiJpExtractor/cases.json",
+      "evidence": "evidence/sites/WeeklyAsciiJpExtractor.json",
+      "status": "fresh-validated"
+    },
+    {
+      "id": "WwwInfoqComExtractor",
+      "definition": "definitions/www.infoq.com.yaml",
+      "fixture": "fixtures/WwwInfoqComExtractor/WwwInfoqComExtractor-synthetic-article.html",
+      "cases": "fixtures/WwwInfoqComExtractor/cases.json",
+      "evidence": "evidence/sites/WwwInfoqComExtractor.json",
+      "status": "repaired"
+    },
+    {
+      "id": "WwwPhoronixComExtractor",
+      "definition": "definitions/www.phoronix.com.yaml",
+      "fixture": "fixtures/WwwPhoronixComExtractor/WwwPhoronixComExtractor-synthetic-article.html",
+      "cases": "fixtures/WwwPhoronixComExtractor/cases.json",
+      "evidence": "evidence/sites/WwwPhoronixComExtractor.json",
+      "status": "repaired"
+    },
+    {
+      "id": "YomiuriCoJpExtractor",
+      "definition": "definitions/www.yomiuri.co.jp.yaml",
+      "fixture": "fixtures/YomiuriCoJpExtractor/YomiuriCoJpExtractor-synthetic-article.html",
+      "cases": "fixtures/YomiuriCoJpExtractor/cases.json",
+      "evidence": "evidence/sites/YomiuriCoJpExtractor.json",
+      "status": "fresh-validated"
+    }
+  ],
+  "constraints": [
+    "No engine files changed",
+    "No shared bundle or baseline files changed",
+    "No authentication, paywall or botwall bypass",
+    "Synthetic fixtures retain structural selectors and short original markers only"
+  ],
+  "gap_log": [
+    {
+      "owner": "migration-evidence",
+      "site": "ClinicaltrialsGovExtractor",
+      "selector": "div:has(> span.term[data-term=\"Last Update Posted\"])",
+      "status": "preexisting-unsupported-selector",
+      "evidence": "evidence/sites/ClinicaltrialsGovExtractor.json",
+      "detail": "Frozen cascadia parse/query evidence shows zero matches and absent date; omission preserves old observed behavior. The current study remains JS-only and unverified."
+    },
+    {
+      "owner": "engine",
+      "site": "WwwPhoronixComExtractor",
+      "selector": ".author",
+      "status": "resolved-by-owned-yaml",
+      "evidence": "evidence/sites/WwwPhoronixComExtractor.json",
+      "detail": "metadata.text_capture date capture verified against actual 17 September 2026 source and day-first/current plus historical synthetic regressions under date-fixed candidate."
+    },
+    {
+      "owner": "definition",
+      "site": "SlateExtractor",
+      "status": "resolved-by-owned-yaml",
+      "evidence": "evidence/sites/SlateExtractor.json",
+      "detail": "Observed clutter was removed by current-layout selectors and verified against the obtained article plus synthetic exclusions."
+    },
+    {
+      "owner": "definition",
+      "site": "WwwInfoqComExtractor",
+      "status": "resolved-by-owned-yaml",
+      "evidence": "evidence/sites/WwwInfoqComExtractor.json",
+      "detail": "Observed clutter was removed by current-layout selectors and verified against the obtained article plus synthetic exclusions."
+    }
+  ],
+  "correction_validation": {
+    "command": "python3 scripts/bundle/bundle.py prepare --repository . --revision 8a2c997db78011cd41be6cae0fe4334b5a6f4119 --spec evidence/cohorts/39-spec.json --version issue39-cohortD-correction-3 --scope pilot --engine ../hermes/bin/full-transition-date-candidate/definition-conformance --engine-receipt ../hermes/bin/full-transition-date-candidate/engine.json --output bin/issue39-cohortD-correction-3-bundle",
+    "output": "bin/issue39-cohortD-correction-3-bundle",
+    "passed": true,
+    "case_format_runs": 87,
+    "failed_case_format_runs": 0,
+    "manifest_sha256": "52d11f863ee82472ea60eda103c0a3ec4dccdf96130b99d12766b9bcc38acd3c",
+    "archive_sha256": "605b478bbdb5d83d13754d3c28714924ce7799d710c00b48923bf1cbff342d0a",
+    "conformance_report_sha256": "c54fc9e8f47311da18efa7af3d82cebc2ac962109f45edf74911369cdd666232",
+    "source_state": "overlay",
+    "production_eligible": false,
+    "baseline_archive_sha256": "1416988cd1fa6ec6e3f87a6ce580785690e637442b4223def3976d51dd58b51e",
+    "baseline_report": "../hermes/bin/issue39-parent-verified/conformance-report.json"
+  },
+  "current_layout_gaps": [
+    {
+      "id": "ABCNewsExtractor",
+      "evidence": "evidence/sites/ABCNewsExtractor.json"
+    },
+    {
+      "id": "BloombergExtractor",
+      "evidence": "evidence/sites/BloombergExtractor.json"
+    },
+    {
+      "id": "ClinicaltrialsGovExtractor",
+      "evidence": "evidence/sites/ClinicaltrialsGovExtractor.json"
+    },
+    {
+      "id": "MoongiftJpExtractor",
+      "evidence": "evidence/sites/MoongiftJpExtractor.json"
+    },
+    {
+      "id": "OssnewsJpExtractor",
+      "evidence": "evidence/sites/OssnewsJpExtractor.json"
+    },
+    {
+      "id": "PoliticoExtractor",
+      "evidence": "evidence/sites/PoliticoExtractor.json"
+    },
+    {
+      "id": "QdailyExtractor",
+      "evidence": "evidence/sites/QdailyExtractor.json"
+    }
+  ],
+  "paired_repair_validation": {
+    "artifact": "bin/issue39-cohortD-paired-proof-v2/paired-results.json",
+    "artifact_sha256": "734d69e1f214a08117cf7e1428964be20e5175396f1133fef7e7471aa881b4c9",
+    "engine_source_copy": "bin/issue39-cohortD-paired-proof-v2-source",
+    "engine_source_sha256": "e6eef232bff995a187d5faa1db725c5384a9a7c94ae6c850769ff01a71789c1c",
+    "records": [
+      "GeniusExtractor",
+      "IciRadioCanadaCaExtractor",
+      "LittleThingsExtractor",
+      "SBNationExtractor",
+      "ThoughtCatalogExtractor"
+    ],
+    "definitions_configured": true,
+    "fallback": false,
+    "content_type": "html",
+    "outcome": "all five frozen legacy-equivalent definitions returned empty content; all five current definitions returned required positive markers and excluded noise."
+  }
+}

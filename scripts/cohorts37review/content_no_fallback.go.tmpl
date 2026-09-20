@@ -1,0 +1,57 @@
+package main
+
+import (
+	"context"
+	"encoding/json"
+	"flag"
+	"net/url"
+	"os"
+	"strings"
+
+	"github.com/BumpyClock/hermes/internal/definitionbundle/offline"
+	"github.com/BumpyClock/hermes/internal/definitions"
+	"github.com/BumpyClock/hermes/internal/parser"
+)
+
+type result struct {
+	DefinitionsConfigured bool `json:"definitions_configured"`
+	Fallback bool `json:"fallback"`
+	ContentEmpty bool `json:"content_empty"`
+	Contains []bool `json:"contains"`
+	Excludes []bool `json:"excludes"`
+}
+
+func run(directory, html, articleURL string, contains, excludes []string) (result, error) {
+	snapshot, err := definitions.LoadDirectory(directory)
+	if err != nil { return result{}, err }
+	parsed, err := parser.New().ParseHTMLWithContext(context.Background(), html, articleURL, &parser.ParserOptions{
+		Definitions: snapshot, DefinitionsConfigured: true, Fallback: false, ContentType: "html",
+	})
+	if err != nil { return result{}, err }
+	out := result{DefinitionsConfigured: true, Fallback: false, ContentEmpty: parsed.Content == "", Contains: make([]bool, len(contains)), Excludes: make([]bool, len(excludes))}
+	for i, value := range contains { out.Contains[i] = strings.Contains(parsed.Content, value) }
+	for i, value := range excludes { out.Excludes[i] = !strings.Contains(parsed.Content, value) }
+	return out, nil
+}
+
+func all(values []bool) bool { for _, value := range values { if !value { return false } }; return true }
+
+func main() {
+	currentDirectory := flag.String("current-definitions", "", "current definition directory")
+	legacyDirectory := flag.String("legacy-definitions", "", "legacy definition directory")
+	fixture := flag.String("fixture", "", "fixture")
+	articleURL := flag.String("url", "", "fixture URL")
+	containsCSV := flag.String("contains", "", "required content")
+	excludesCSV := flag.String("excludes", "", "forbidden content")
+	flag.Parse()
+	if *currentDirectory == "" || *legacyDirectory == "" || *fixture == "" || *articleURL == "" { os.Exit(2) }
+	parsedURL, err := url.Parse(*articleURL); if err != nil || parsedURL.Hostname() == "" { panic("invalid fixture URL") }
+	offline.Configure([]string{parsedURL.Hostname()})
+	html, err := os.ReadFile(*fixture); if err != nil { panic(err) }
+	contains, excludes := strings.Split(*containsCSV, ","), []string{}
+	if *excludesCSV != "" { excludes = strings.Split(*excludesCSV, ",") }
+	legacy, err := run(*legacyDirectory, string(html), *articleURL, contains, excludes); if err != nil { panic(err) }
+	current, err := run(*currentDirectory, string(html), *articleURL, contains, excludes); if err != nil { panic(err) }
+	if !legacy.ContentEmpty || current.ContentEmpty || !all(current.Contains) || !all(current.Excludes) { panic("no-fallback red/green assertion failed") }
+	json.NewEncoder(os.Stdout).Encode(map[string]result{"legacy": legacy, "current": current})
+}

@@ -1,0 +1,933 @@
+{
+  "protocol": 1,
+  "id": "RawStoryExtractor",
+  "cohort": "selector-string-1",
+  "definition": "definitions/www.rawstory.com.yaml",
+  "source_pin": {
+    "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+    "inventory": "inventory/sites/RawStoryExtractor.json",
+    "extractor": "internal/extractors/custom/www_rawstory_com.go"
+  },
+  "case_paths": [
+    "fixtures/RawStoryExtractor/cases.json",
+    "fixtures/RawStoryExtractor/RawStoryExtractor-missing-optional.html",
+    "fixtures/RawStoryExtractor/RawStoryExtractor-synthetic-article.html"
+  ],
+  "attempts": [
+    {
+      "kind": "homepage",
+      "url": "https://www.rawstory.com/",
+      "attempted_at": "2026-09-19T13:06:50.709177+00:00",
+      "status": 200,
+      "final_url": "https://www.rawstory.com/",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 462385,
+      "original_html_sha256": "50110a998f57101b0730649d0587977870f7843531d38dd06e9fb8499087265f",
+      "error": null
+    },
+    {
+      "kind": "article-specific",
+      "url": "https://www.rawstory.com/raw-investigates/i-will-punch-someone-in-the-face-republican-goes-berserk-over-heseth-impeachment-threat/",
+      "attempted_at": "2026-09-19T13:09:54.572329+00:00",
+      "status": 200,
+      "final_url": "https://www.rawstory.com/raw-investigates/i-will-punch-someone-in-the-face-republican-goes-berserk-over-heseth-impeachment-threat/",
+      "content_type": "text/html",
+      "bytes": 374369,
+      "original_html_sha256": "1a88ec1160bac165233ae0820b916d7ae2ca0b7f8616a85d9fd7f3a89c02b5a8",
+      "error": null
+    }
+  ],
+  "status": "fresh-validated",
+  "status_reason": "The actual hostname selects the intended YAML definition; independently selected article paragraphs and source headline/byline/date/image values pass in HTML, rendered Markdown and text. Timestamp instants and relative image URLs are compared after their documented normalization. Earlier source-oracle failures are historical.",
+  "observations": {
+    "homepage_candidate_links": [
+      "https://www.rawstory.com/raw-investigates/i-will-punch-someone-in-the-face-republican-goes-berserk-over-heseth-impeachment-threat/"
+    ],
+    "titles": [
+      "World - Raw Story",
+      "World",
+      "Hegseth 'set the stage' for killing 123 kids with cuts to 'woke' Biden program: report",
+      "US military chaos as AI chatbot 'almost started a war' inventing nuclear smuggling threat",
+      "Classified stealth tech lands in Hong Kong after bizarre Pentagon blunder: report"
+    ],
+    "substantive_paragraph_hashes": [
+      {
+        "sha256": "da6d4892d4224f69670de8031e59f4be86ab123512193bb46ad66f88026c259a",
+        "length": 189
+      },
+      {
+        "sha256": "b6cc36ff7de83467b9ece9a168b2cea7afc5273ff7f9ce75669886d035d3e958",
+        "length": 411
+      },
+      {
+        "sha256": "9cda7bc0a18bbeb9f21e20bced8233946043027cc5565b8c8ba58811c39ee8aa",
+        "length": 201
+      }
+    ],
+    "media_element_count": 8,
+    "noise_observations": [
+      "Publisher HTML was reviewed in session-state only; no raw publisher body is committed."
+    ]
+  },
+  "intentional_output_changes": {
+    "metadata": "Ordered typed title/author/date/image selectors preserve frozen alternatives; Dek/Excerpt are omitted because the legacy custom path does not publish them.",
+    "content": "Ordered groups, removals, default-cleaner state, and simple renames are represented in schema 1.",
+    "fresh_repairs": []
+  },
+  "dead_settings": {
+    "omitted": [
+      "allowMultiple",
+      "format",
+      "timezone",
+      "Extend",
+      "NextPageURL"
+    ],
+    "evidence": "inventory/settings-audit.md",
+    "consumer_evidence": {
+      "allowMultiple": "Frozen customFieldValue always selects First and firstCustomField returns the first nonempty selector; no active definition relies on multivalue output.",
+      "format_timezone": "Frozen extract_all_fields never reads FieldExtractor.Format or Timezone; parseDate uses fixed layouts, and the baseline differential probe found unchanged results when these settings vary.",
+      "Extend": "Frozen custom extraction constructs fixed public results and the public Result has no extension map; Extend is not consumed.",
+      "NextPageURL": "Frozen extraction does not set pagination and public Result does not expose it; no active pagination consumer exists."
+    }
+  },
+  "tested_engine": {
+    "contract": "hermes-local-definitions-v1",
+    "build_id": "64e66221884dbcff2b8ec9cd2e66ed8d8f6693f0a99d8ba63575d487ba6324ce",
+    "executable_sha256": "e09da3a4bd8e891409fe4602f51e0be532aaeab9f4d82bae4f765cc7b5f86172",
+    "receipt": "../hermes/bin/full-transition-acceptance-candidate-v3/engine.json",
+    "scope": "current canonical fixture conformance; individual public-capture proofs retain their own pinned probe identities"
+  },
+  "bundle": {
+    "version": "cohort37-acceptance-v3",
+    "scope": "pilot",
+    "spec": "evidence/cohorts/37-spec.json",
+    "manifest_sha256": "a297cfdfe5c361a478fddd0e30887cce8dfaa4765fc56e5e0c8c52ede1d50ac7",
+    "archive_sha256": "0ac90a5c384d88216890022edbc344819ce57083b634908014f4f0240398cee0",
+    "case_format_runs": 183,
+    "http_operations": 0,
+    "offline_lookups": 366,
+    "report": "../hermes/bin/cohort37-acceptance-v3/conformance-report.json",
+    "report_sha256": "d92c294f598c865bef843ee0de08118074242bef34fb96298f2210f2932a3d5d"
+  },
+  "source_inventory": "inventory/sites/RawStoryExtractor.json",
+  "parser_probe": {
+    "entrypoint": "hermes.New(WithDefinitions).ParseHTML",
+    "url": "https://www.rawstory.com/raw-investigates/i-will-punch-someone-in-the-face-republican-goes-berserk-over-heseth-impeachment-threat/",
+    "title": "'I will punch someone in the face!' Republican goes berserk over Hegseth impeachment move",
+    "author_present": true,
+    "date_published": "2026-09-17",
+    "lead_image_present": true,
+    "content_nonempty": true,
+    "content_length": 4945,
+    "content_sha256": "6f5cbefc24f51f62ae4fdb467aa54239287cdd67c9d11fa159798245f9239dea",
+    "errors": "",
+    "evidence_status": "historical; superseded by final_acceptance"
+  },
+  "independent_source_parser": {
+    "source_capture": {
+      "url": "https://www.rawstory.com/raw-investigates/i-will-punch-someone-in-the-face-republican-goes-berserk-over-heseth-impeachment-threat/",
+      "raw_file": "RawStoryExtractor-article.html",
+      "bytes": 374369,
+      "sha256": "1a88ec1160bac165233ae0820b916d7ae2ca0b7f8616a85d9fd7f3a89c02b5a8",
+      "retained_outside_repository": true,
+      "encoding": {
+        "original_raw_sha256": "1a88ec1160bac165233ae0820b916d7ae2ca0b7f8616a85d9fd7f3a89c02b5a8",
+        "declared_content_type": "text/html; charset=utf-8",
+        "decoded_input_encoding": "UTF-8",
+        "decoded_input_sha256": "1a88ec1160bac165233ae0820b916d7ae2ca0b7f8616a85d9fd7f3a89c02b5a8",
+        "transcoded": false,
+        "decoding_errors": false
+      }
+    },
+    "source_expected": {
+      "title_present": true,
+      "title_sha256": "fa254853068b355a69223ffc0a293792368e93d8d865b695e48a051d9f2f7c06",
+      "author_present": true,
+      "date_present": true,
+      "lead_image_present": true,
+      "paragraphs": {
+        "count": 21,
+        "first": {
+          "present": true,
+          "length": 233,
+          "sha256": "cba5c35936a7059750438463d378e11a76979a91d4363bdb6113ddd270af2e1e"
+        },
+        "middle": {
+          "present": true,
+          "length": 181,
+          "sha256": "c5fff9abcd03316ea8934fc96a7267e449a349b4de9aaed9bc3a0f03a9711abc"
+        },
+        "last": {
+          "present": true,
+          "length": 231,
+          "sha256": "7d2289d325af0412a025a93fbfc5f0956d5338cdf0bc2fb2b6657cd3a7e9a046"
+        }
+      }
+    },
+    "parser_observed": {
+      "title_present": true,
+      "title_sha256": "fa254853068b355a69223ffc0a293792368e93d8d865b695e48a051d9f2f7c06",
+      "author_present": true,
+      "date_present": true,
+      "lead_image_present": true,
+      "content_nonempty": true
+    },
+    "source_vs_parser": {
+      "headline_match": true,
+      "metadata_presence_match": {
+        "author": true,
+        "date": true,
+        "lead_image": true
+      },
+      "paragraph_boundaries": {
+        "source": {
+          "count": 21,
+          "first": {
+            "present": true,
+            "length": 233,
+            "sha256": "cba5c35936a7059750438463d378e11a76979a91d4363bdb6113ddd270af2e1e"
+          },
+          "middle": {
+            "present": true,
+            "length": 181,
+            "sha256": "c5fff9abcd03316ea8934fc96a7267e449a349b4de9aaed9bc3a0f03a9711abc"
+          },
+          "last": {
+            "present": true,
+            "length": 231,
+            "sha256": "7d2289d325af0412a025a93fbfc5f0956d5338cdf0bc2fb2b6657cd3a7e9a046"
+          }
+        },
+        "parser": {
+          "count": 19,
+          "first": {
+            "present": true,
+            "length": 233,
+            "sha256": "cba5c35936a7059750438463d378e11a76979a91d4363bdb6113ddd270af2e1e"
+          },
+          "middle": {
+            "present": true,
+            "length": 125,
+            "sha256": "6fb601470a11a5691f35646ef4403439ec120d795509c0216ef0b149b83a8d54"
+          },
+          "last": {
+            "present": true,
+            "length": 177,
+            "sha256": "d9cc9dc4f4f4141f8a479943e7e237fa535975f01a29b8a0cdd8dff7f78e6b7f"
+          }
+        },
+        "comparison": {
+          "first": {
+            "source_present": true,
+            "parser_present": true,
+            "hash_match": true,
+            "source_length": 233,
+            "parser_length": 233
+          },
+          "middle": {
+            "source_present": true,
+            "parser_present": true,
+            "hash_match": false,
+            "source_length": 181,
+            "parser_length": 125
+          },
+          "last": {
+            "source_present": true,
+            "parser_present": true,
+            "hash_match": false,
+            "source_length": 231,
+            "parser_length": 177
+          }
+        }
+      }
+    },
+    "actual_clutter_absence": [],
+    "evidence_status": "historical; superseded by final_acceptance"
+  },
+  "stable_rich35_probe": {
+    "binary_sha256": "09386c379f2dac6d3d68f3827a22f2da330077fdd576859831274ae4901fc717",
+    "binary": "bin/full-transition-rich35-probe/migration-probe",
+    "url": "https://www.rawstory.com/raw-investigates/i-will-punch-someone-in-the-face-republican-goes-berserk-over-heseth-impeachment-threat/",
+    "formats": {
+      "html": {
+        "title_present": true,
+        "title_sha256": "fa254853068b355a69223ffc0a293792368e93d8d865b695e48a051d9f2f7c06",
+        "author_present": true,
+        "date_present": true,
+        "lead_image_present": true,
+        "content_nonempty": true,
+        "content_length": 4848,
+        "content_sha256": "6f5cbefc24f51f62ae4fdb467aa54239287cdd67c9d11fa159798245f9239dea",
+        "word_count": 564,
+        "paragraph_boundaries": {
+          "count": 19,
+          "first": {
+            "present": true,
+            "length": 233,
+            "sha256": "cba5c35936a7059750438463d378e11a76979a91d4363bdb6113ddd270af2e1e"
+          },
+          "middle": {
+            "present": true,
+            "length": 125,
+            "sha256": "6fb601470a11a5691f35646ef4403439ec120d795509c0216ef0b149b83a8d54"
+          },
+          "last": {
+            "present": true,
+            "length": 177,
+            "sha256": "d9cc9dc4f4f4141f8a479943e7e237fa535975f01a29b8a0cdd8dff7f78e6b7f"
+          }
+        }
+      },
+      "markdown": {
+        "title_present": true,
+        "title_sha256": "fa254853068b355a69223ffc0a293792368e93d8d865b695e48a051d9f2f7c06",
+        "author_present": true,
+        "date_present": true,
+        "lead_image_present": true,
+        "content_nonempty": true,
+        "content_length": 3979,
+        "content_sha256": "10beae425b805a446065447f75e5b442df2354c225b3ec395a8bbef235ca5537",
+        "word_count": 574
+      },
+      "text": {
+        "title_present": true,
+        "title_sha256": "fa254853068b355a69223ffc0a293792368e93d8d865b695e48a051d9f2f7c06",
+        "author_present": true,
+        "date_present": true,
+        "lead_image_present": true,
+        "content_nonempty": true,
+        "content_length": 3595,
+        "content_sha256": "72d14161eaa386c797cccaf10112fcb37514b016cfe5639143382f473addbbbd",
+        "word_count": 564
+      }
+    },
+    "source_vs_stable_probe": {
+      "paragraph_boundaries": {
+        "source": {
+          "count": 21,
+          "first": {
+            "present": true,
+            "length": 233,
+            "sha256": "cba5c35936a7059750438463d378e11a76979a91d4363bdb6113ddd270af2e1e"
+          },
+          "middle": {
+            "present": true,
+            "length": 181,
+            "sha256": "c5fff9abcd03316ea8934fc96a7267e449a349b4de9aaed9bc3a0f03a9711abc"
+          },
+          "last": {
+            "present": true,
+            "length": 231,
+            "sha256": "7d2289d325af0412a025a93fbfc5f0956d5338cdf0bc2fb2b6657cd3a7e9a046"
+          }
+        },
+        "probe_html": {
+          "count": 19,
+          "first": {
+            "present": true,
+            "length": 233,
+            "sha256": "cba5c35936a7059750438463d378e11a76979a91d4363bdb6113ddd270af2e1e"
+          },
+          "middle": {
+            "present": true,
+            "length": 125,
+            "sha256": "6fb601470a11a5691f35646ef4403439ec120d795509c0216ef0b149b83a8d54"
+          },
+          "last": {
+            "present": true,
+            "length": 177,
+            "sha256": "d9cc9dc4f4f4141f8a479943e7e237fa535975f01a29b8a0cdd8dff7f78e6b7f"
+          }
+        },
+        "comparison": {
+          "first": {
+            "source_present": true,
+            "probe_present": true,
+            "hash_match": true,
+            "source_length": 233,
+            "probe_length": 233
+          },
+          "middle": {
+            "source_present": true,
+            "probe_present": true,
+            "hash_match": false,
+            "source_length": 181,
+            "probe_length": 125
+          },
+          "last": {
+            "source_present": true,
+            "probe_present": true,
+            "hash_match": false,
+            "source_length": 231,
+            "probe_length": 177
+          }
+        }
+      },
+      "metadata_presence_match": {
+        "author_present": true,
+        "date_present": true,
+        "lead_image_present": true
+      },
+      "headline_exact_hash_match": true
+    },
+    "input_encoding": {
+      "original_raw_sha256": "1a88ec1160bac165233ae0820b916d7ae2ca0b7f8616a85d9fd7f3a89c02b5a8",
+      "declared_content_type": "text/html; charset=utf-8",
+      "decoded_input_encoding": "UTF-8",
+      "decoded_input_sha256": "1a88ec1160bac165233ae0820b916d7ae2ca0b7f8616a85d9fd7f3a89c02b5a8",
+      "transcoded": false,
+      "decoding_errors": false
+    },
+    "evidence_status": "historical; superseded by final_acceptance"
+  },
+  "superseded_2026_09_19": {
+    "reason": "The earlier positional paragraph/hash claim is not acceptance evidence after the corrected independent-oracle review.",
+    "correction": "correction_2026_09_19"
+  },
+  "correction_2026_09_19": {
+    "protocol": 1,
+    "capture_artifact": {
+      "path": "../hermes/bin/issue37-cohortA-correction/capture-report-v2.json",
+      "sha256": "e6d9d23d68ea6d1e24c4cc48078cd7c3c33ee7f5fa5b6965652bb7d0baca5d10"
+    },
+    "probe": {
+      "binary": "../hermes/bin/full-transition-structured41-probe/migration-probe",
+      "sha256": "e64c98838ebfde3e9be59de048eec7e41f19e46406b3e097d3ded964ebb179ac"
+    },
+    "independent_oracle": {
+      "capture": {
+        "captured_at": "2026-09-19T13:43:26.406854+00:00",
+        "content_type": "text/html; charset=utf-8",
+        "encoding": {
+          "declared": "utf-8",
+          "declared_by": "http-content-type",
+          "decoded_utf8_sha256": "8bf4d2808c3411524f39199dbc169dd087ccc037c001ea9038d74affac308213",
+          "strict_decode": true
+        },
+        "final_url": "https://www.rawstory.com/raw-investigates/i-will-punch-someone-in-the-face-republican-goes-berserk-over-heseth-impeachment-threat/",
+        "http_status": 200,
+        "raw_bytes": 374369,
+        "raw_sha256": "8bf4d2808c3411524f39199dbc169dd087ccc037c001ea9038d74affac308213"
+      },
+      "parser": {
+        "errors": [],
+        "formats": {
+          "html": {
+            "clutter": [],
+            "headline_matches_source": true,
+            "headline_sha256": "fa254853068b355a69223ffc0a293792368e93d8d865b695e48a051d9f2f7c06",
+            "named_body_edges": {
+              "first": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "72d14161eaa386c797cccaf10112fcb37514b016cfe5639143382f473addbbbd",
+                "source_sha256": "cba5c35936a7059750438463d378e11a76979a91d4363bdb6113ddd270af2e1e"
+              },
+              "last": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "72d14161eaa386c797cccaf10112fcb37514b016cfe5639143382f473addbbbd",
+                "source_sha256": "d9cc9dc4f4f4141f8a479943e7e237fa535975f01a29b8a0cdd8dff7f78e6b7f"
+              },
+              "middle": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "72d14161eaa386c797cccaf10112fcb37514b016cfe5639143382f473addbbbd",
+                "source_sha256": "c5fff9abcd03316ea8934fc96a7267e449a349b4de9aaed9bc3a0f03a9711abc"
+              }
+            },
+            "rendered_visible_text_length": 3595,
+            "rendered_visible_text_sha256": "72d14161eaa386c797cccaf10112fcb37514b016cfe5639143382f473addbbbd",
+            "source_body_exactly_contained": false
+          },
+          "markdown": {
+            "clutter": [],
+            "headline_matches_source": true,
+            "headline_sha256": "fa254853068b355a69223ffc0a293792368e93d8d865b695e48a051d9f2f7c06",
+            "named_body_edges": {
+              "first": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "8eaa2fcd99130e053ac264cba3cd3b682c0328cfb1fcb5b9a8d509ade2b39526",
+                "source_sha256": "cba5c35936a7059750438463d378e11a76979a91d4363bdb6113ddd270af2e1e"
+              },
+              "last": {
+                "contained_anywhere": false,
+                "rendered_visible_text_sha256": "8eaa2fcd99130e053ac264cba3cd3b682c0328cfb1fcb5b9a8d509ade2b39526",
+                "source_sha256": "d9cc9dc4f4f4141f8a479943e7e237fa535975f01a29b8a0cdd8dff7f78e6b7f"
+              },
+              "middle": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "8eaa2fcd99130e053ac264cba3cd3b682c0328cfb1fcb5b9a8d509ade2b39526",
+                "source_sha256": "c5fff9abcd03316ea8934fc96a7267e449a349b4de9aaed9bc3a0f03a9711abc"
+              }
+            },
+            "rendered_visible_text_length": 3610,
+            "rendered_visible_text_sha256": "8eaa2fcd99130e053ac264cba3cd3b682c0328cfb1fcb5b9a8d509ade2b39526",
+            "source_body_exactly_contained": false
+          },
+          "text": {
+            "clutter": [],
+            "headline_matches_source": true,
+            "headline_sha256": "fa254853068b355a69223ffc0a293792368e93d8d865b695e48a051d9f2f7c06",
+            "named_body_edges": {
+              "first": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "72d14161eaa386c797cccaf10112fcb37514b016cfe5639143382f473addbbbd",
+                "source_sha256": "cba5c35936a7059750438463d378e11a76979a91d4363bdb6113ddd270af2e1e"
+              },
+              "last": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "72d14161eaa386c797cccaf10112fcb37514b016cfe5639143382f473addbbbd",
+                "source_sha256": "d9cc9dc4f4f4141f8a479943e7e237fa535975f01a29b8a0cdd8dff7f78e6b7f"
+              },
+              "middle": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "72d14161eaa386c797cccaf10112fcb37514b016cfe5639143382f473addbbbd",
+                "source_sha256": "c5fff9abcd03316ea8934fc96a7267e449a349b4de9aaed9bc3a0f03a9711abc"
+              }
+            },
+            "rendered_visible_text_length": 3595,
+            "rendered_visible_text_sha256": "72d14161eaa386c797cccaf10112fcb37514b016cfe5639143382f473addbbbd",
+            "source_body_exactly_contained": false
+          }
+        }
+      },
+      "source": {
+        "body": {
+          "body_exclusions": [],
+          "kind": "semantic-paragraphs",
+          "named_edges": {
+            "first": {
+              "length": 233,
+              "sha256": "cba5c35936a7059750438463d378e11a76979a91d4363bdb6113ddd270af2e1e"
+            },
+            "last": {
+              "length": 177,
+              "sha256": "d9cc9dc4f4f4141f8a479943e7e237fa535975f01a29b8a0cdd8dff7f78e6b7f"
+            },
+            "middle": {
+              "length": 181,
+              "sha256": "c5fff9abcd03316ea8934fc96a7267e449a349b4de9aaed9bc3a0f03a9711abc"
+            }
+          },
+          "normalized_length": 3233,
+          "normalized_sha256": "19e9c361e14465473bc227e66257ce9dabc36d414e6b5d71311e6452d68890e6",
+          "root": "article.clearfix.image-article.sm-mb-1.quality-SD.post-2677874600",
+          "segments": [
+            {
+              "length": 233,
+              "selector": "p",
+              "sha256": "cba5c35936a7059750438463d378e11a76979a91d4363bdb6113ddd270af2e1e"
+            },
+            {
+              "length": 145,
+              "selector": "p",
+              "sha256": "29d64a4fcc863299f5b28ea35c7b03e092e3ed6d9544ae8f0dd9a08a3491eda1"
+            },
+            {
+              "length": 235,
+              "selector": "p",
+              "sha256": "0e5663aa8a3a5cbe75ebae8cb894e569b0c5113a9a0756de3a14ed280a605ff9"
+            },
+            {
+              "length": 58,
+              "selector": "p",
+              "sha256": "208738e1aae93fdfa53e0026d9161aa0ba72a76c3dc2c1e1b3d15786812ca500"
+            },
+            {
+              "length": 118,
+              "selector": "p",
+              "sha256": "3d8c22401b340e53d6ea19d34692d512fef535d6d6d7366e0f3775118775b065"
+            },
+            {
+              "length": 142,
+              "selector": "p",
+              "sha256": "1e2af78b036fa47d2850fc88a6c0ae3762bcab8a810c8ab981712f47406836f6"
+            },
+            {
+              "length": 288,
+              "selector": "p",
+              "sha256": "ce6fd97e695ae98606ba95b7c1e7eea9dcfef34d8289f79fc83bb96684f65351"
+            },
+            {
+              "length": 204,
+              "selector": "p",
+              "sha256": "df48f92d85dd33d91ce546f28f543af7c354b53bd5418b16ded18abffacb3c6e"
+            },
+            {
+              "length": 331,
+              "selector": "p",
+              "sha256": "f05d9286e8bbb65efdc44c17776473b74ebdd5585c96d590d6cb47b72684d5f6"
+            },
+            {
+              "length": 125,
+              "selector": "p",
+              "sha256": "6fb601470a11a5691f35646ef4403439ec120d795509c0216ef0b149b83a8d54"
+            },
+            {
+              "length": 181,
+              "selector": "p",
+              "sha256": "c5fff9abcd03316ea8934fc96a7267e449a349b4de9aaed9bc3a0f03a9711abc"
+            },
+            {
+              "length": 129,
+              "selector": "p",
+              "sha256": "5abca45f6cc26f5f3bb9744dcb83050947250c9932f94464c561117009bbbbc5"
+            },
+            {
+              "length": 143,
+              "selector": "p",
+              "sha256": "1853a24ebe43823520860aa69ebbb545ded33b615fe5494f2e010cc796319d25"
+            },
+            {
+              "length": 128,
+              "selector": "p",
+              "sha256": "91af6caada75f4cf9e146fb74da8390e12e66f847b8880dcb7bbd71bf6b78fcb"
+            },
+            {
+              "length": 91,
+              "selector": "p",
+              "sha256": "9faf3652107a5bb9d26c2503955be68006a52e0e1bd63307c59737bc9300368f"
+            },
+            {
+              "length": 215,
+              "selector": "p",
+              "sha256": "28521e55b08534a52c3aacbfa776da8bac5b55a79a3ea0d3a036d82b04046563"
+            },
+            {
+              "length": 113,
+              "selector": "p",
+              "sha256": "7d50d225fb646bb3f0eec2d101e330bc63a540e997428620e2aeb253dbe83941"
+            },
+            {
+              "length": 33,
+              "selector": "p",
+              "sha256": "13d0e375bea5b9dd044f6ef4c2596e43c2370c4f1734088006c55b76c77bfc6a"
+            },
+            {
+              "length": 91,
+              "selector": "p",
+              "sha256": "a9b5e7c2849cf6e0d34456c2748003a3af06ed3e629ed6999479ba27ed3a77b8"
+            },
+            {
+              "length": 33,
+              "selector": "p",
+              "sha256": "13d0e375bea5b9dd044f6ef4c2596e43c2370c4f1734088006c55b76c77bfc6a"
+            },
+            {
+              "length": 177,
+              "selector": "p",
+              "sha256": "d9cc9dc4f4f4141f8a479943e7e237fa535975f01a29b8a0cdd8dff7f78e6b7f"
+            }
+          ]
+        },
+        "clutter": [],
+        "headline_length": 89,
+        "headline_origin": "article h1",
+        "headline_sha256": "fa254853068b355a69223ffc0a293792368e93d8d865b695e48a051d9f2f7c06"
+      }
+    },
+    "metadata_presence": {
+      "source": {
+        "author": true,
+        "date_published": true,
+        "lead_image": true
+      },
+      "rendered_html": {
+        "author": true,
+        "date_published": true,
+        "lead_image": true
+      },
+      "matches": {
+        "author": true,
+        "date_published": true,
+        "lead_image": true
+      }
+    },
+    "evidence_status": "historical; superseded by final_acceptance"
+  },
+  "final_acceptance": {
+    "capture": {
+      "captured_at": "2026-09-19T14:50:02.415487+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "encoding": {
+        "declared": "utf-8",
+        "declared_by": "http-content-type",
+        "decoded_utf8_sha256": "8bf4d2808c3411524f39199dbc169dd087ccc037c001ea9038d74affac308213",
+        "strict_decode": true
+      },
+      "final_url": "https://www.rawstory.com/raw-investigates/i-will-punch-someone-in-the-face-republican-goes-berserk-over-heseth-impeachment-threat/",
+      "http_status": 200,
+      "raw_bytes": 374369,
+      "raw_sha256": "8bf4d2808c3411524f39199dbc169dd087ccc037c001ea9038d74affac308213",
+      "retained_decoded_path": "../hermes/bin/issue37-cohortA-correction/retained-markdown-v1/RawStoryExtractor-8bf4d2808c3411524f39199dbc169dd087ccc037c001ea9038d74affac308213.utf8.html"
+    },
+    "definition": "definitions/www.rawstory.com.yaml",
+    "definition_sha256": "7fec208830c86d191c35c8712b67e89c7f447cf7966fc9808fa04e070b05eaf1",
+    "source": {
+      "root": "div.article-body.post-body",
+      "exclusions_by_role": [
+        "nonvisible script/style/template text",
+        "site author/social controls outside the article region"
+      ],
+      "title": {
+        "length": 89,
+        "sha256": "fa254853068b355a69223ffc0a293792368e93d8d865b695e48a051d9f2f7c06"
+      },
+      "author": {
+        "length": 10,
+        "sha256": "23ac361ac9bd994cd10728b8fd43523f5b52d6ddbd7b42dfe7c365031d6caed9"
+      },
+      "date_published": "2026-09-17T17:02:24+00:00",
+      "lead_image_url": "https://www.rawstory.com/media-library/image.jpg?id=66874518&width=1200&height=600&coordinates=0%2C166%2C0%2C167",
+      "segments": [
+        {
+          "length": 233,
+          "sha256": "cba5c35936a7059750438463d378e11a76979a91d4363bdb6113ddd270af2e1e"
+        },
+        {
+          "length": 145,
+          "sha256": "29d64a4fcc863299f5b28ea35c7b03e092e3ed6d9544ae8f0dd9a08a3491eda1"
+        },
+        {
+          "length": 235,
+          "sha256": "0e5663aa8a3a5cbe75ebae8cb894e569b0c5113a9a0756de3a14ed280a605ff9"
+        },
+        {
+          "length": 58,
+          "sha256": "208738e1aae93fdfa53e0026d9161aa0ba72a76c3dc2c1e1b3d15786812ca500"
+        },
+        {
+          "length": 118,
+          "sha256": "3d8c22401b340e53d6ea19d34692d512fef535d6d6d7366e0f3775118775b065"
+        },
+        {
+          "length": 142,
+          "sha256": "1e2af78b036fa47d2850fc88a6c0ae3762bcab8a810c8ab981712f47406836f6"
+        },
+        {
+          "length": 288,
+          "sha256": "ce6fd97e695ae98606ba95b7c1e7eea9dcfef34d8289f79fc83bb96684f65351"
+        },
+        {
+          "length": 204,
+          "sha256": "df48f92d85dd33d91ce546f28f543af7c354b53bd5418b16ded18abffacb3c6e"
+        },
+        {
+          "length": 331,
+          "sha256": "f05d9286e8bbb65efdc44c17776473b74ebdd5585c96d590d6cb47b72684d5f6"
+        },
+        {
+          "length": 125,
+          "sha256": "6fb601470a11a5691f35646ef4403439ec120d795509c0216ef0b149b83a8d54"
+        },
+        {
+          "length": 181,
+          "sha256": "c5fff9abcd03316ea8934fc96a7267e449a349b4de9aaed9bc3a0f03a9711abc"
+        },
+        {
+          "length": 129,
+          "sha256": "5abca45f6cc26f5f3bb9744dcb83050947250c9932f94464c561117009bbbbc5"
+        },
+        {
+          "length": 143,
+          "sha256": "1853a24ebe43823520860aa69ebbb545ded33b615fe5494f2e010cc796319d25"
+        },
+        {
+          "length": 128,
+          "sha256": "91af6caada75f4cf9e146fb74da8390e12e66f847b8880dcb7bbd71bf6b78fcb"
+        },
+        {
+          "length": 91,
+          "sha256": "9faf3652107a5bb9d26c2503955be68006a52e0e1bd63307c59737bc9300368f"
+        },
+        {
+          "length": 215,
+          "sha256": "28521e55b08534a52c3aacbfa776da8bac5b55a79a3ea0d3a036d82b04046563"
+        },
+        {
+          "length": 113,
+          "sha256": "7d50d225fb646bb3f0eec2d101e330bc63a540e997428620e2aeb253dbe83941"
+        },
+        {
+          "length": 33,
+          "sha256": "13d0e375bea5b9dd044f6ef4c2596e43c2370c4f1734088006c55b76c77bfc6a"
+        },
+        {
+          "length": 91,
+          "sha256": "a9b5e7c2849cf6e0d34456c2748003a3af06ed3e629ed6999479ba27ed3a77b8"
+        },
+        {
+          "length": 33,
+          "sha256": "13d0e375bea5b9dd044f6ef4c2596e43c2370c4f1734088006c55b76c77bfc6a"
+        },
+        {
+          "length": 177,
+          "sha256": "d9cc9dc4f4f4141f8a479943e7e237fa535975f01a29b8a0cdd8dff7f78e6b7f"
+        }
+      ],
+      "lead_image_source": "https://www.rawstory.com/media-library/image.jpg?id=66874518&width=1200&height=600&coordinates=0%2C166%2C0%2C167",
+      "clutter_markers": [
+        {
+          "length": 999,
+          "sha256": "ac2bf1b57577d82391afb3d851a80e25104cdeb9d7eb4249f0fce793ac50b3e4"
+        }
+      ]
+    },
+    "formats": {
+      "html": {
+        "checks": {
+          "definition_bound": true,
+          "title": true,
+          "author": true,
+          "date_published": true,
+          "lead_image_url": true,
+          "body_segments": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "clutter_absent": [
+            true
+          ],
+          "cover": true
+        },
+        "content_sha256": "6f5cbefc24f51f62ae4fdb467aa54239287cdd67c9d11fa159798245f9239dea",
+        "visible_text": {
+          "length": 3605,
+          "sha256": "921d28144b7ba04eb2fa440225f5383043adae530867e7c431b5f36bc1d10cb8"
+        },
+        "matched_segments": 21,
+        "segment_count": 21
+      },
+      "markdown": {
+        "checks": {
+          "definition_bound": true,
+          "title": true,
+          "author": true,
+          "date_published": true,
+          "lead_image_url": true,
+          "body_segments": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "clutter_absent": [
+            true
+          ],
+          "cover": true
+        },
+        "content_sha256": "12ffd0a28ad11795be9dfdbfd574b645b62ffa2f8539eca7622f1cda50f10b9c",
+        "visible_text": {
+          "length": 3605,
+          "sha256": "921d28144b7ba04eb2fa440225f5383043adae530867e7c431b5f36bc1d10cb8"
+        },
+        "matched_segments": 21,
+        "segment_count": 21
+      },
+      "text": {
+        "checks": {
+          "definition_bound": true,
+          "title": true,
+          "author": true,
+          "date_published": true,
+          "lead_image_url": true,
+          "body_segments": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "clutter_absent": [
+            true
+          ],
+          "cover": true
+        },
+        "content_sha256": "72d14161eaa386c797cccaf10112fcb37514b016cfe5639143382f473addbbbd",
+        "visible_text": {
+          "length": 3595,
+          "sha256": "72d14161eaa386c797cccaf10112fcb37514b016cfe5639143382f473addbbbd"
+        },
+        "matched_segments": 21,
+        "segment_count": 21
+      }
+    },
+    "status": "fresh-validated",
+    "artifact": "../hermes/bin/cohort37-parent-raw-tech-v2/proof.json",
+    "artifact_sha256": "eefda707ef74859a7fc735818eb4f7d2c0e0903b75a9dc57ab1a32642d2612f5",
+    "probe_sha256": "4d6dd1ec744710e7b0dc7d17405ef1039e040220c0716983300e258c8ea36d0a",
+    "normalizer_sha256": "9ae1c43595f9593fd8f547173cdc062d15b01d2c8bb268e42d8dbf6b3e146287",
+    "markdown_renderer_sha256": "280987c220bc8a3cbe788a1c634d2d31926ad78114e27d506d8429375b11c7e0",
+    "all_checks_passed": true
+  },
+  "historical_conformance": {
+    "before_final_cohort_reconciliation": {
+      "tested_engine": {
+        "contract": "hermes-local-definitions-v1",
+        "build_id": "f727851a7ca4123d73ce939f2830f2d9b35f8a8cc2293a94b6547b4b8d4f03b2",
+        "executable_sha256": "9245d570c9396867228f4e68e5f54c6e3e58610f947fa2027b683c40ada6d91c",
+        "receipt": "bin/issue33-current-candidate-final/engine.json"
+      },
+      "bundle": {
+        "version": "cohort37-pilot",
+        "scope": "pilot",
+        "spec": "evidence/cohorts/37-spec.json",
+        "manifest_sha256": "824558ce15a0c653f5545215ef2a61233596913a8990698e12237ce0e9fb69b7",
+        "archive_sha256": "732bc4f2d8018b11d01916897c87eef29fdb3e0ac567c8d0993688a6a675f933",
+        "case_format_runs": 141,
+        "http_operations": 0,
+        "offline_lookups": 282
+      }
+    }
+  }
+}

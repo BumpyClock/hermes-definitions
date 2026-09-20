@@ -1,0 +1,70 @@
+{
+  "id": "TwitterExtractor",
+  "cohort": "dom-noscript-44",
+  "definition": "definitions/twitter.com.yaml",
+  "cases": [
+    "fixtures/TwitterExtractor/TwitterExtractor-synthetic.html"
+  ],
+  "sourcepin": {
+    "inventory_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+    "source_file": "internal/extractors/custom/twitter_com.go",
+    "source_sha256": "67fb2dfe5579dcad89312839633f8e5b0d523ee4f2fb704e1ba38df99099a07e"
+  },
+  "freshattempts": [
+    {
+      "source_url": "https://twitter.com/kingbeyoncestan/status/745276948213968896",
+      "attempted_at": "2026-09-19",
+      "discovery": "Retained fixture canonical article URL; one bounded direct public request, no crawl.",
+      "response_body_retained": false,
+      "probe": {
+        "executable_sha256": "09386c379f2dac6d3d68f3827a22f2da330077fdd576859831274ae4901fc717",
+        "base_candidate_build_id": "a8c7ade4b6a6fd23a34e9c7a8f7592521fe45bc6c63fb30e4dc3c97f6c0c40e7",
+        "host_binding": "only the actual source hostname was mapped in memory; HTTP is denied by the probe"
+      },
+      "http_status": 200,
+      "final_url": "https://x.com/kingbeyoncestan/status/745276948213968896",
+      "bytes": 48366,
+      "html_sha256": "a12e84f384da309754839c7714419ef4b3030d8d4bc1e673f96860080a42a119",
+      "error": "RuntimeError: no qualified article paragraph trio in public HTML"
+    }
+  ],
+  "status": "current-layout-unverified",
+  "actualoutcome": {
+    "review": "The public URL redirected to X and returned a JavaScript shell with no article body. The legacy HTML fixture remains offline-only; no JavaScript fetch feature was added.",
+    "parser_evaluation": {
+      "entrypoint": "ParseHTML",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "fixture_backed": true,
+      "network": false,
+      "live_probe": "Not evaluated because no qualifying HTML article capture was available."
+    },
+    "repairs": [
+      "Typed DOM transform retains source nodes and removes only the declared structural noise."
+    ]
+  },
+  "known_changes": [
+    "Migrated effective scalar metadata and content selectors into schema-1 YAML.",
+    "Meta property/name lookups use the schema metadata attribute name/value form; legacy Attribute=content was normalized from actual DOM attribute access."
+  ],
+  "droppedsettings": [
+    "Format, timezone, AllowMultiple, Dek, Excerpt, Extend and NextPageURL have no applicable public schema-1 consumer; see inventory/settings-audit.md."
+  ],
+  "declared_aliases": [],
+  "canonical_domain": "twitter.com",
+  "hosts": [
+    "twitter.com"
+  ],
+  "testedengine": {
+    "probe": {
+      "path": "/Users/adityasharma/Projects/hermes/bin/full-transition-rich35-probe/migration-probe",
+      "executable_sha256": "09386c379f2dac6d3d68f3827a22f2da330077fdd576859831274ae4901fc717",
+      "base_candidate_build_id": "a8c7ade4b6a6fd23a34e9c7a8f7592521fe45bc6c63fb30e4dc3c97f6c0c40e7",
+      "purpose": "caller-supplied public HTML only; actual hostname mapped in memory; HTTP denied"
+    },
+    "parser_eval": "migration-probe executed ParseHTML against the caller-supplied capture and actual source URL for each available HTML format."
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "protocol": 1,
+  "generic_fallback": false,
+  "results": {
+    "TimesofindiaExtractor": {
+      "current": {
+        "definitions_configured": true,
+        "fallback": false,
+        "content_empty": false,
+        "contains": [
+          true,
+          true
+        ],
+        "excludes": [
+          true
+        ]
+      },
+      "legacy": {
+        "definitions_configured": true,
+        "fallback": false,
+        "content_empty": true,
+        "contains": [
+          false,
+          false
+        ],
+        "excludes": [
+          true
+        ]
+      }
+    },
+    "PopSugarExtractor": {
+      "current": {
+        "definitions_configured": true,
+        "fallback": false,
+        "content_empty": false,
+        "contains": [
+          true,
+          true
+        ],
+        "excludes": []
+      },
+      "legacy": {
+        "definitions_configured": true,
+        "fallback": false,
+        "content_empty": true,
+        "contains": [
+          false,
+          false
+        ],
+        "excludes": []
+      }
+    },
+    "InquisitrExtractor": {
+      "current": {
+        "definitions_configured": true,
+        "fallback": false,
+        "content_empty": false,
+        "contains": [
+          true,
+          true
+        ],
+        "excludes": []
+      },
+      "legacy": {
+        "definitions_configured": true,
+        "fallback": false,
+        "content_empty": true,
+        "contains": [
+          false,
+          false
+        ],
+        "excludes": []
+      }
+    },
+    "ScanNetsecurityNeJpExtractor": {
+      "current": {
+        "definitions_configured": true,
+        "fallback": false,
+        "content_empty": false,
+        "contains": [
+          true,
+          true
+        ],
+        "excludes": [
+          true
+        ]
+      },
+      "legacy": {
+        "definitions_configured": true,
+        "fallback": false,
+        "content_empty": true,
+        "contains": [
+          false,
+          false
+        ],
+        "excludes": [
+          true
+        ]
+      }
+    },
+    "WwwIpaGoJpExtractor": {
+      "current": {
+        "definitions_configured": true,
+        "fallback": false,
+        "content_empty": false,
+        "contains": [
+          true,
+          true
+        ],
+        "excludes": [
+          true
+        ]
+      },
+      "legacy": {
+        "definitions_configured": true,
+        "fallback": false,
+        "content_empty": true,
+        "contains": [
+          false,
+          false
+        ],
+        "excludes": [
+          true
+        ]
+      }
+    },
+    "WesternJournalismExtractor": {
+      "current": {
+        "definitions_configured": true,
+        "fallback": false,
+        "content_empty": false,
+        "contains": [
+          true,
+          true
+        ],
+        "excludes": [
+          true
+        ]
+      },
+      "legacy": {
+        "definitions_configured": true,
+        "fallback": false,
+        "content_empty": true,
+        "contains": [
+          false,
+          false
+        ],
+        "excludes": [
+          true
+        ]
+      }
+    }
+  }
+}

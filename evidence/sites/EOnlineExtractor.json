@@ -1,0 +1,338 @@
+{
+  "id": "EOnlineExtractor",
+  "cohort": "selector-string-2",
+  "definition": "definitions/www.eonline.com.yaml",
+  "cases": [
+    "fixtures/EOnlineExtractor/positive.html",
+    "fixtures/EOnlineExtractor/missing-metadata.html"
+  ],
+  "sourcepin": {
+    "inventory_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+    "source_file": "internal/extractors/custom/www_eonline_com.go",
+    "source_sha256": "52035afc28717669fc9f46a5b592d214a294d1812bf586854cc40eb7f941399f"
+  },
+  "freshattempts": [
+    {
+      "source_url": "https://www.eonline.com/news/814222/ryan-gosling-s-feelings-about-fatherhood-will-make-your-heart-sing",
+      "attempted_at": "2026-09-19",
+      "http_status": 200,
+      "final_url": "https://www.eonline.com/news/814222/ryan-gosling-s-feelings-about-fatherhood-will-make-your-heart-sing",
+      "bytes": 88749,
+      "html_sha256": "52d6947c462db5c8fc136458359c0a2203891cc7837b7b0aa6b739d7bdb6a376",
+      "response_body_retained": false,
+      "title_seen": "Ryan Gosling's Feelings About Fatherhood Will Make Your Heart Sing"
+    }
+  ],
+  "status": "fresh-capture-only",
+  "actualoutcome": {
+    "review": "Fresh article HTML was reviewed in memory for title, substantive body, media/noise signals and the listed selector anchors; upstream HTML was not retained and this is not a production compatibility claim.",
+    "selector_signals": [
+      ".article-detail__main-content",
+      "h1.article-detail__title",
+      "meta[name=\"article:published_time\"]"
+    ],
+    "title_seen": "Ryan Gosling's Feelings About Fatherhood Will Make Your Heart Sing",
+    "parser_evaluation": {
+      "entrypoint": "ParseHTML",
+      "formats": {
+        "html": {
+          "author_present": true,
+          "content_bytes": 5942,
+          "date_present": true,
+          "lead_image_present": true,
+          "nonempty": true,
+          "paragraphs": {
+            "count": 15,
+            "first": {
+              "sha256": "e53014936372b7e299b7651772fae450c6537655eea44ca73692df61e5b59ff9",
+              "length": 70,
+              "present": true
+            },
+            "middle": {
+              "sha256": "cc25c69a1beb0987857355f88695c0f6294e4fa4f0b61b2e524a5d9e83a90377",
+              "length": 199,
+              "present": true
+            },
+            "last": {
+              "sha256": "6ed6082057081014804a48c854fb3d16b50c8096bc452ce9868f0151b64402a7",
+              "length": 60,
+              "present": true
+            },
+            "parser_matches": {
+              "first": true,
+              "last": true,
+              "middle": true
+            },
+            "parser_contains": {
+              "first": true,
+              "last": true,
+              "middle": true
+            }
+          },
+          "title": "Ryan Gosling's Feelings About Fatherhood Will Make Your Heart Sing",
+          "word_count": 776
+        },
+        "markdown": {
+          "author_present": true,
+          "content_bytes": 4544,
+          "date_present": true,
+          "lead_image_present": true,
+          "nonempty": true,
+          "paragraphs": {
+            "count": 0,
+            "first": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "middle": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "last": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "parser_matches": {},
+            "parser_contains": {}
+          },
+          "title": "Ryan Gosling's Feelings About Fatherhood Will Make Your Heart Sing",
+          "word_count": 784
+        },
+        "text": {
+          "author_present": true,
+          "content_bytes": 4324,
+          "date_present": true,
+          "lead_image_present": true,
+          "nonempty": true,
+          "paragraphs": {
+            "count": 0,
+            "first": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "middle": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "last": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "parser_matches": {},
+            "parser_contains": {}
+          },
+          "title": "Ryan Gosling's Feelings About Fatherhood Will Make Your Heart Sing",
+          "word_count": 776
+        }
+      },
+      "substantive_body_observed": true,
+      "upstream_body_retained": false
+    },
+    "noise_review": {},
+    "paragraph_retention": {
+      "first_middle_last": {
+        "first": true,
+        "last": true,
+        "middle": true
+      },
+      "source_paragraph_count": 15,
+      "evidence": "SHA-256/length/presence flags only; no paragraph quotations retained."
+    }
+  },
+  "known_changes": [
+    "Typed schema migration of effective selectors, ordered content groups, removals and default-cleaner state.",
+    "Ordered child-before-parent element renames preserve both legacy simple-tag transforms under the typed executor."
+  ],
+  "droppedsettings": [
+    "allowMultiple",
+    "format",
+    "timezone",
+    "Extend",
+    "NextPageURL",
+    "unsupported Dek/Excerpt outputs"
+  ],
+  "testedengine": {
+    "build_id": "f727851a7ca4123d73ce939f2830f2d9b35f8a8cc2293a94b6547b4b8d4f03b2",
+    "source_revision": "d1db16178411f5a7f3b508047e37a2a216acb709",
+    "executable_sha256": "9245d570c9396867228f4e68e5f54c6e3e58610f947fa2027b683c40ada6d91c",
+    "parser_eval": "Hermes ParseHTML via current worktree LoadDefinitions; three output formats, no network during parser evaluation."
+  },
+  "bundledigests": {
+    "base_revision": "8a2c997db78011cd41be6cae0fe4334b5a6f4119",
+    "manifest_sha256": "d71e87b9d9aa381e96867e22a43a51051a3d59c5fe80cf11d95e20993627af0c",
+    "archive_sha256": "5a0734a0db330b81ff8dfb26dc1696364447ef30e5502aaf384b96ada98e6869",
+    "version": "cohort-b-38"
+  },
+  "canonical_domain": "www.eonline.com",
+  "hosts": [
+    "www.eonline.com"
+  ],
+  "declared_aliases": [],
+  "alias_semantics": "Exact source-declared hosts with engine exact/www normalization; no aliases beyond frozen configuration.",
+  "source_vs_parser": {
+    "expected_source": {
+      "metadata": {
+        "author": {
+          "source": "Zach Johnson",
+          "actual": "Zach Johnson",
+          "match": true,
+          "present": true
+        },
+        "date": {
+          "source": "2016-12-12T14:00:00.000Z",
+          "actual": "2016-12-12",
+          "match": true,
+          "present": true
+        },
+        "lead_image_url": {
+          "source": "https://akns-images.eonline.com/eol_images/Entire_Site/2016117/rs_600x600-161207101544-600.ryan-gosling-gq.12716.jpg?fit=around%7C1200:1200&output-quality=90&crop=1200:1200;center,top",
+          "actual": "https://akns-images.eonline.com/eol_images/Entire_Site/2016117/rs_600x600-161207101544-600.ryan-gosling-gq.12716.jpg?fit=around%7C1200:1200&output-quality=90&crop=1200:1200;center,top",
+          "match": true,
+          "present": true
+        },
+        "title": {
+          "source": "Ryan Gosling's Feelings About Fatherhood Will Make Your Heart Sing",
+          "actual": "Ryan Gosling's Feelings About Fatherhood Will Make Your Heart Sing",
+          "match": true,
+          "present": true
+        }
+      },
+      "paragraphs": {
+        "count": 15,
+        "first": {
+          "sha256": "e53014936372b7e299b7651772fae450c6537655eea44ca73692df61e5b59ff9",
+          "length": 70,
+          "present": true
+        },
+        "middle": {
+          "sha256": "cc25c69a1beb0987857355f88695c0f6294e4fa4f0b61b2e524a5d9e83a90377",
+          "length": 199,
+          "present": true
+        },
+        "last": {
+          "sha256": "6ed6082057081014804a48c854fb3d16b50c8096bc452ce9868f0151b64402a7",
+          "length": 60,
+          "present": true
+        },
+        "parser_matches": {},
+        "parser_contains": {}
+      },
+      "root": ".article-detail__main-content section"
+    },
+    "actual_parser": {
+      "html": {
+        "author_present": true,
+        "content_bytes": 5942,
+        "date_present": true,
+        "lead_image_present": true,
+        "nonempty": true,
+        "paragraphs": {
+          "count": 15,
+          "first": {
+            "sha256": "e53014936372b7e299b7651772fae450c6537655eea44ca73692df61e5b59ff9",
+            "length": 70,
+            "present": true
+          },
+          "middle": {
+            "sha256": "cc25c69a1beb0987857355f88695c0f6294e4fa4f0b61b2e524a5d9e83a90377",
+            "length": 199,
+            "present": true
+          },
+          "last": {
+            "sha256": "6ed6082057081014804a48c854fb3d16b50c8096bc452ce9868f0151b64402a7",
+            "length": 60,
+            "present": true
+          },
+          "parser_matches": {
+            "first": true,
+            "last": true,
+            "middle": true
+          },
+          "parser_contains": {
+            "first": true,
+            "last": true,
+            "middle": true
+          }
+        },
+        "title": "Ryan Gosling's Feelings About Fatherhood Will Make Your Heart Sing",
+        "word_count": 776
+      },
+      "markdown": {
+        "author_present": true,
+        "content_bytes": 4544,
+        "date_present": true,
+        "lead_image_present": true,
+        "nonempty": true,
+        "paragraphs": {
+          "count": 0,
+          "first": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "middle": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "last": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "parser_matches": {},
+          "parser_contains": {}
+        },
+        "title": "Ryan Gosling's Feelings About Fatherhood Will Make Your Heart Sing",
+        "word_count": 784
+      },
+      "text": {
+        "author_present": true,
+        "content_bytes": 4324,
+        "date_present": true,
+        "lead_image_present": true,
+        "nonempty": true,
+        "paragraphs": {
+          "count": 0,
+          "first": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "middle": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "last": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "parser_matches": {},
+          "parser_contains": {}
+        },
+        "title": "Ryan Gosling's Feelings About Fatherhood Will Make Your Heart Sing",
+        "word_count": 776
+      }
+    },
+    "actual_clutter_absence": {},
+    "retained_prose": false
+  },
+  "droppedsettings_evidence": {
+    "source": "inventory/settings-audit.md",
+    "facts": {
+      "AllowMultiple": "No active true values; customFieldValue/custom field extraction takes the first result.",
+      "Format/Timezone": "No member reads; configured hints are ineffective and fixed date parsing remains the consumer.",
+      "Extend": "No consumer; public Result has no extension map.",
+      "NextPageURL": "No active configuration/traversal consumer and no public pagination field.",
+      "Dek/Excerpt": "Not read by tryCustomExtractor as site-specific outputs; generic fallback/result-derived behavior is separate."
+    }
+  }
+}

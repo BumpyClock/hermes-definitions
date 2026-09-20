@@ -1,0 +1,364 @@
+{
+  "protocol": 1,
+  "definitions": [
+    "definitions/247sports.com.yaml",
+    "definitions/biorxiv.org.yaml",
+    "definitions/epaper.zeit.de.yaml",
+    "definitions/japan.cnet.com.yaml",
+    "definitions/pitchfork.com.yaml",
+    "definitions/sect.iij.ad.jp.yaml",
+    "definitions/takagi-hiromitsu.jp.yaml",
+    "definitions/www.americanow.com.yaml",
+    "definitions/www.bustle.com.yaml",
+    "definitions/www.chicagotribune.com.yaml",
+    "definitions/www.engadget.com.yaml",
+    "definitions/www.fastcompany.com.yaml",
+    "definitions/www.huffingtonpost.com.yaml",
+    "definitions/www.linkedin.com.yaml",
+    "definitions/www.macrumors.com.yaml",
+    "definitions/www.miamiherald.com.yaml",
+    "definitions/www.newyorker.com.yaml",
+    "definitions/www.opposingviews.com.yaml",
+    "definitions/www.publickey1.jp.yaml",
+    "definitions/www.rollingstone.com.yaml",
+    "definitions/www.theguardian.com.yaml",
+    "definitions/www.usmagazine.com.yaml",
+    "definitions/www.yahoo.com.yaml"
+  ],
+  "case_sources": [
+    {
+      "definition": "definitions/247sports.com.yaml",
+      "path": "fixtures/247SportsExtractor/cases.json",
+      "prefix": "247sportsextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/www.americanow.com.yaml",
+      "path": "fixtures/AmericanowExtractor/cases.json",
+      "prefix": "americanowextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/biorxiv.org.yaml",
+      "path": "fixtures/BiorxivOrgExtractor/cases.json",
+      "prefix": "biorxivorgextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/www.bustle.com.yaml",
+      "path": "fixtures/BustleExtractor/cases.json",
+      "prefix": "bustleextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/www.chicagotribune.com.yaml",
+      "path": "fixtures/ChicagoTribuneExtractor/cases.json",
+      "prefix": "chicagotribuneextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/epaper.zeit.de.yaml",
+      "path": "fixtures/EpaperZeitDeExtractor/cases.json",
+      "prefix": "epaperzeitdeextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/www.fastcompany.com.yaml",
+      "path": "fixtures/FastCompanyExtractor/cases.json",
+      "prefix": "fastcompanyextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/www.huffingtonpost.com.yaml",
+      "path": "fixtures/HuffingtonPostExtractor/cases.json",
+      "prefix": "huffingtonpostextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/japan.cnet.com.yaml",
+      "path": "fixtures/JapanCnetComExtractor/cases.json",
+      "prefix": "japancnetcomextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/www.linkedin.com.yaml",
+      "path": "fixtures/LinkedInExtractor/cases.json",
+      "prefix": "linkedinextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/www.miamiherald.com.yaml",
+      "path": "fixtures/MiamiHeraldExtractor/cases.json",
+      "prefix": "miamiheraldextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/www.newyorker.com.yaml",
+      "path": "fixtures/NewYorkerExtractor/cases.json",
+      "prefix": "newyorkerextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/www.opposingviews.com.yaml",
+      "path": "fixtures/OpposingViewsExtractor/cases.json",
+      "prefix": "opposingviewsextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/pitchfork.com.yaml",
+      "path": "fixtures/PitchforkExtractor/cases.json",
+      "prefix": "pitchforkextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/www.publickey1.jp.yaml",
+      "path": "fixtures/Publickey1JpExtractor/cases.json",
+      "prefix": "publickey1jpextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/www.rollingstone.com.yaml",
+      "path": "fixtures/RollingStoneExtractor/cases.json",
+      "prefix": "rollingstoneextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/sect.iij.ad.jp.yaml",
+      "path": "fixtures/SectIijAdJpExtractor/cases.json",
+      "prefix": "sectiijadjpextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/takagi-hiromitsu.jp.yaml",
+      "path": "fixtures/TakagihiromitsuJpExtractor/cases.json",
+      "prefix": "takagihiromitsujpextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/www.theguardian.com.yaml",
+      "path": "fixtures/TheGuardianExtractor/cases.json",
+      "prefix": "theguardianextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/www.usmagazine.com.yaml",
+      "path": "fixtures/USMagazineExtractor/cases.json",
+      "prefix": "usmagazineextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/www.engadget.com.yaml",
+      "path": "fixtures/WwwEngadgetComExtractor/cases.json",
+      "prefix": "wwwengadgetcomextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/www.macrumors.com.yaml",
+      "path": "fixtures/WwwMacrumorsComExtractor/cases.json",
+      "prefix": "wwwmacrumorscomextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/www.yahoo.com.yaml",
+      "path": "fixtures/YahooExtractor/cases.json",
+      "prefix": "yahooextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    }
+  ],
+  "operations": [
+    "content.default_cleaner",
+    "content.groups",
+    "content.preserve",
+    "content.remove",
+    "hosts.exact-www",
+    "metadata.attribute",
+    "metadata.text",
+    "metadata.text_capture",
+    "transform.element.rename"
+  ],
+  "algorithms": []
+}

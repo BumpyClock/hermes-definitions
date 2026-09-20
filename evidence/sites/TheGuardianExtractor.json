@@ -1,0 +1,894 @@
+{
+  "protocol": 1,
+  "registry_id": "TheGuardianExtractor",
+  "cohort": "selector-string-3",
+  "cohort_issue": 40,
+  "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "definition": "definitions/www.theguardian.com.yaml",
+  "source_file": "internal/extractors/custom/www_theguardian_com.go",
+  "canonical_domain": "www.theguardian.com",
+  "hosts": [
+    "www.theguardian.com"
+  ],
+  "declared_aliases": [],
+  "alias_semantics": "exact canonical host with reviewed www normalization; no additional aliases declared in frozen inventory",
+  "migrated": {
+    "metadata": [
+      "title",
+      "author",
+      "date_published",
+      "lead_image_url"
+    ],
+    "content_groups": [
+      [
+        "#maincontent"
+      ],
+      [
+        ".content__article-body"
+      ]
+    ],
+    "remove": [
+      "aside",
+      "[data-gu-name=\"after-content\"]",
+      "[data-component=\"related-content\"]",
+      ".hide-on-mobile",
+      ".inline-icon"
+    ],
+    "default_cleaner": true,
+    "tag_renames": {}
+  },
+  "omitted_or_unsupported": [
+    {
+      "setting": "Dek",
+      "value": {
+        "allowMultiple": false,
+        "format": "",
+        "selectors": [
+          {
+            "Attribute": "",
+            "Selector": "div[data-gu-name=\"standfirst\"]"
+          },
+          {
+            "Attribute": "",
+            "Selector": ".content__standfirst"
+          }
+        ],
+        "timezone": ""
+      },
+      "reason": "Frozen CustomExtractor.Dek is populated in the registry but the custom execution path does not read it; current output uses GenericDekExtractor instead. No site-specific declarative equivalent is claimed; the runtime consumer gap is recorded.",
+      "status": "site-selector-unused-by-current-parser"
+    }
+  ],
+  "offline_cases": [
+    "TheGuardianExtractor-synthetic-article"
+  ],
+  "fresh": {
+    "attempts": [
+      {
+        "requested_at_utc": "2026-09-19T12:10:17.482654+00:00",
+        "status": 200,
+        "final_url": "https://www.theguardian.com/us-news/2016/nov/29/standing-rock-protest-north-dakota-shutdown-evacuation",
+        "redirects": [],
+        "bytes": 358993,
+        "html_sha256": "c7e13d9a4828cab9bda4e234ef6c828724595e2a474bed74a4e0319922b9b034",
+        "content_type": "text/html; charset=UTF-8",
+        "error": null
+      }
+    ],
+    "observations": {
+      "titles": [
+        "Standing Rock protesters hold out against extraordinary police violence | Dakota Access pipeline | The Guardian"
+      ],
+      "media_element_count": 29,
+      "metadata_names": [
+        "AdmiralScript",
+        "AlreadyVisited",
+        "BrazeMessaging",
+        "DirectoryPageNav",
+        "FocusStyles",
+        "FooterLabel",
+        "FooterReaderRevenueLinks",
+        "GoogleOneTap",
+        "LightboxHash",
+        "LightboxLayout",
+        "Metrics",
+        "MostViewedFooterData",
+        "MostViewedRightWithAd",
+        "OnwardsUpper",
+        "PrivacySettingsLink",
+        "ReaderRevenueDev",
+        "RichLinkComponent",
+        "SetABTests",
+        "SetAdTargeting",
+        "ShareButton",
+        "SlotBodyEnd",
+        "StickyBottomBanner",
+        "SubNav",
+        "Titlepiece",
+        "TopBar",
+        "al:ios:app_name",
+        "al:ios:app_store_id",
+        "al:ios:url",
+        "article:author",
+        "article:modified_time",
+        "article:published_time",
+        "article:publisher",
+        "article:section",
+        "article:tag",
+        "as_sitesearch",
+        "description",
+        "fb:app_id",
+        "more",
+        "og:description",
+        "og:image"
+      ],
+      "noise_class_observations": [
+        "class=\"ad-slot-container dcr-174zwgl\"",
+        "class=\"ad-slot-container dcr-1ddb4fq\"",
+        "class=\"ad-slot-container dcr-1x1v077\"",
+        "class=\"ad-slot-container dcr-8nxf9v\"",
+        "class=\"ad-slot-container undefined dcr-0\"",
+        "class=\"content-footer dcr-1lnbocu\"",
+        "class=\"dcr-12acad9\"",
+        "class=\"dcr-9j2uad\"",
+        "class=\"js-ad-slot ad-slot ad-slot--merchandising dcr-u307rf\"",
+        "class=\"js-ad-slot ad-slot ad-slot--merchandising-high dcr-u307rf\"",
+        "class=\"js-ad-slot ad-slot ad-slot--mostpop ad-slot--mpu-banner-ad ad-slot--rendered dcr-1f5azjt\"",
+        "class=\"js-ad-slot ad-slot ad-slot--right ad-slot--mpu-banner-ad ad-slot--rendered js-sticky-mpu dcr-fuaa0g\"",
+        "class=\"js-ad-slot ad-slot ad-slot--survey dcr-1h8t9q4\"",
+        "class=\"js-ad-slot ad-slot ad-slot--top-above-nav ad-slot--mpu-banner-ad ad-slot--rendered\"",
+        "class=\"top-banner-ad-container dcr-1p3ry8q\""
+      ],
+      "selector_marker_checks": [],
+      "substantive_paragraphs_summary": [
+        {
+          "sha256": "2b1b010c6a40fa38bc4b11ca4f9d03ebd9950e5bfb82e2b79c4436eed9b6f07e",
+          "chars": 161,
+          "words": 26
+        },
+        {
+          "sha256": "4036b70bb1652852a0798c8274fcb15372d28a435cc381a198a0e4d1d4096c6f",
+          "chars": 200,
+          "words": 31
+        },
+        {
+          "sha256": "9f1079fd0646d4eceae80f3e688f8c47762a02f1a4675e51a06cae5f348819ad",
+          "chars": 240,
+          "words": 36
+        },
+        {
+          "sha256": "8e34bddc6ed304ff69dfd6921733719c749c6a9ce065d1519c0744e5cd2fc0ed",
+          "chars": 240,
+          "words": 39
+        },
+        {
+          "sha256": "208f30e1e2f38e1e61271ccacda932c7584937c0e89ae9f641ac23cc3561265b",
+          "chars": 140,
+          "words": 23
+        },
+        {
+          "sha256": "5223e6865dd481ee8b4dc06a4d7d0ddaa449be1e090679ac9ff2e1f5878ffbca",
+          "chars": 240,
+          "words": 43
+        },
+        {
+          "sha256": "8f39b0723ed0f0fcdda727d65353a2ac62ee07b129f4eca44a706238cd451108",
+          "chars": 240,
+          "words": 34
+        },
+        {
+          "sha256": "89aed25e33a0e25535d2f7e5e65ef01bdd7c6560546b4d44b5906418a593a761",
+          "chars": 170,
+          "words": 26
+        }
+      ]
+    },
+    "reviewed_expectations": {
+      "metadata": [
+        "title",
+        "author",
+        "date_published",
+        "lead_image_url"
+      ],
+      "body": [
+        "substantive article paragraphs"
+      ],
+      "media": "lead image URL selector where declared",
+      "noise": [
+        "aside",
+        "[data-gu-name=\"after-content\"]",
+        "[data-component=\"related-content\"]",
+        ".hide-on-mobile",
+        ".inline-icon"
+      ]
+    },
+    "status": "fresh-validated",
+    "validation_note": "Real Hermes parser evaluated the obtained public article using the issue40 candidate definitions; metadata and body hashes/counts are recorded without retaining publisher HTML.",
+    "yaml_repairs": [],
+    "repair_status": "no selector repair accepted; no safe failing-before/passing-after evidence",
+    "article_link_discovery": {
+      "source": "frozen fixture articleURL/og:url hint or site permalink",
+      "filtering": "article/content permalink only; feeds, static assets, fonts, manifests, navigation, privacy, index and listing URLs excluded",
+      "sample_kind": "representative public article"
+    },
+    "historical_probes": {
+      "pre_final_review_assertions": {
+        "reviewed_expected": {
+          "headline": "Standing Rock protesters hold out against extraordinary police violence",
+          "source_metadata": {
+            "source_author_candidates": [
+              "Julia Carrie Wong and Sam Levin",
+              "https://www.theguardian.com/profile/julia-carrie-wong,https://www.theguardian.com/profile/sam-levin"
+            ],
+            "source_date_candidates": [
+              "2016-11-29T20:26:06.000Z"
+            ],
+            "parser_author": "Julia Carrie Wong and Sam Levin",
+            "parser_date_published": "2016-11-29T20:26:06Z",
+            "author_matches_source": true,
+            "date_matches_source": true
+          },
+          "body_assertions": {
+            "source_edges": {
+              "first": {
+                "sha256": "2b1b010c6a40fa38bc4b11ca4f9d03ebd9950e5bfb82e2b79c4436eed9b6f07e",
+                "chars": 161,
+                "words": 26
+              },
+              "middle": {
+                "sha256": "57b9d8a315fc38ecf9bb51b49e7ac1b32fa6543770887e1ca9ee0b3f1c791ec2",
+                "chars": 286,
+                "words": 42
+              },
+              "last": {
+                "sha256": "a40192a802d19c7b1db7875fb6e37a0f275bd9d33b0ddbfd5f0aff2c04a0d12f",
+                "chars": 107,
+                "words": 19
+              }
+            },
+            "output_presence": {
+              "first": {
+                "source": {
+                  "sha256": "2b1b010c6a40fa38bc4b11ca4f9d03ebd9950e5bfb82e2b79c4436eed9b6f07e",
+                  "chars": 161,
+                  "words": 26
+                },
+                "present_in_output": false
+              },
+              "middle": {
+                "source": {
+                  "sha256": "57b9d8a315fc38ecf9bb51b49e7ac1b32fa6543770887e1ca9ee0b3f1c791ec2",
+                  "chars": 286,
+                  "words": 42
+                },
+                "present_in_output": true
+              },
+              "last": {
+                "source": {
+                  "sha256": "a40192a802d19c7b1db7875fb6e37a0f275bd9d33b0ddbfd5f0aff2c04a0d12f",
+                  "chars": 107,
+                  "words": 19
+                },
+                "present_in_output": true
+              }
+            },
+            "substantive_output_count": 36
+          },
+          "noise_assertions": [
+            {
+              "selector": "aside",
+              "source_present": true,
+              "output_present": false,
+              "expected_absent": true
+            },
+            {
+              "selector": "[data-gu-name=\"after-content\"]",
+              "source_present": false,
+              "output_present": false,
+              "expected_absent": false
+            },
+            {
+              "selector": "[data-component=\"related-content\"]",
+              "source_present": false,
+              "output_present": false,
+              "expected_absent": false
+            },
+            {
+              "selector": ".hide-on-mobile",
+              "source_present": false,
+              "output_present": false,
+              "expected_absent": false
+            },
+            {
+              "selector": ".inline-icon",
+              "source_present": false,
+              "output_present": false,
+              "expected_absent": false
+            }
+          ],
+          "finding": "independent source-markup versus parser-output comparison; publisher body prose retained only as hashes/lengths"
+        },
+        "source_output_comparison": {
+          "source_html_sha256": "4704453cbcb46fc504811645c769d0109179c84bbe9b482ff65c77610c95dd6c",
+          "source_html_bytes": 358993,
+          "headline": {
+            "source_markup": {
+              "sha256": "f1cf5192eac844152a8d08eae7aad1227047b7320738bb05391abf6e384d011b",
+              "chars": 71,
+              "value": "Standing Rock protesters hold out against extraordinary police violence"
+            },
+            "parser_output": {
+              "sha256": "f1cf5192eac844152a8d08eae7aad1227047b7320738bb05391abf6e384d011b",
+              "chars": 71,
+              "value": "Standing Rock protesters hold out against extraordinary police violence"
+            },
+            "output_matches_source": true
+          },
+          "body": {
+            "source_substantive_count": 37,
+            "source_edges": {
+              "first": {
+                "sha256": "2b1b010c6a40fa38bc4b11ca4f9d03ebd9950e5bfb82e2b79c4436eed9b6f07e",
+                "chars": 161,
+                "words": 26
+              },
+              "middle": {
+                "sha256": "57b9d8a315fc38ecf9bb51b49e7ac1b32fa6543770887e1ca9ee0b3f1c791ec2",
+                "chars": 286,
+                "words": 42
+              },
+              "last": {
+                "sha256": "a40192a802d19c7b1db7875fb6e37a0f275bd9d33b0ddbfd5f0aff2c04a0d12f",
+                "chars": 107,
+                "words": 19
+              }
+            },
+            "output_substantive_count": 36,
+            "output_edges": {
+              "first": {
+                "sha256": "4036b70bb1652852a0798c8274fcb15372d28a435cc381a198a0e4d1d4096c6f",
+                "chars": 200,
+                "words": 31
+              },
+              "middle": {
+                "sha256": "bd2f738a3296671bf90af7256b67992205f6e27cd194303892c0b6b6008b4278",
+                "chars": 290,
+                "words": 43
+              },
+              "last": {
+                "sha256": "a40192a802d19c7b1db7875fb6e37a0f275bd9d33b0ddbfd5f0aff2c04a0d12f",
+                "chars": 107,
+                "words": 19
+              }
+            },
+            "source_edge_presence_in_output": {
+              "first": {
+                "source": {
+                  "sha256": "2b1b010c6a40fa38bc4b11ca4f9d03ebd9950e5bfb82e2b79c4436eed9b6f07e",
+                  "chars": 161,
+                  "words": 26
+                },
+                "present_in_output": false
+              },
+              "middle": {
+                "source": {
+                  "sha256": "57b9d8a315fc38ecf9bb51b49e7ac1b32fa6543770887e1ca9ee0b3f1c791ec2",
+                  "chars": 286,
+                  "words": 42
+                },
+                "present_in_output": true
+              },
+              "last": {
+                "source": {
+                  "sha256": "a40192a802d19c7b1db7875fb6e37a0f275bd9d33b0ddbfd5f0aff2c04a0d12f",
+                  "chars": 107,
+                  "words": 19
+                },
+                "present_in_output": true
+              }
+            }
+          },
+          "noise": {
+            "configured_removals": [
+              {
+                "selector": "aside",
+                "source_present": true,
+                "output_present": false,
+                "expected_absent": true
+              },
+              {
+                "selector": "[data-gu-name=\"after-content\"]",
+                "source_present": false,
+                "output_present": false,
+                "expected_absent": false
+              },
+              {
+                "selector": "[data-component=\"related-content\"]",
+                "source_present": false,
+                "output_present": false,
+                "expected_absent": false
+              },
+              {
+                "selector": ".hide-on-mobile",
+                "source_present": false,
+                "output_present": false,
+                "expected_absent": false
+              },
+              {
+                "selector": ".inline-icon",
+                "source_present": false,
+                "output_present": false,
+                "expected_absent": false
+              }
+            ],
+            "generic_clutter_class_count": {
+              "source": 29,
+              "output": 0
+            }
+          },
+          "findings": {
+            "headline_present": true,
+            "substantive_body_present": true,
+            "known_configured_noise_absent": true
+          },
+          "metadata": {
+            "source_author_candidates": [
+              "Julia Carrie Wong and Sam Levin",
+              "https://www.theguardian.com/profile/julia-carrie-wong,https://www.theguardian.com/profile/sam-levin"
+            ],
+            "source_date_candidates": [
+              "2016-11-29T20:26:06.000Z"
+            ],
+            "parser_author": "Julia Carrie Wong and Sam Levin",
+            "parser_date_published": "2016-11-29T20:26:06Z",
+            "author_matches_source": true,
+            "date_matches_source": true
+          }
+        },
+        "parser_evaluation": {
+          "parser": "bin/hermes",
+          "definitions": "bin/issue40-cohortC-candidate/loaded-definitions",
+          "url": "https://www.theguardian.com/us-news/2016/nov/29/standing-rock-protest-north-dakota-shutdown-evacuation",
+          "validation_scope": "real parser evaluation of obtained public article; content retained only as hashes/counts",
+          "exit_code": 0,
+          "stderr": "",
+          "parsed": true,
+          "result": {
+            "url": "https://www.theguardian.com/us-news/2016/nov/29/standing-rock-protest-north-dakota-shutdown-evacuation",
+            "title": "Standing Rock protesters hold out against extraordinary police violence",
+            "author": "Julia Carrie Wong and Sam Levin",
+            "date_published": "2016-11-29T20:26:06Z",
+            "lead_image_url": "https://i.guim.co.uk/img/media/fc64982c5ab7b3ea7d5d38f3f74483c84c60b372/0_225_3500_2100/master/3500.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctYWdlLTIwMTYucG5n&enable=upscale&s=67a2ef81145f584046c413ecc4de7f01",
+            "word_count": 1282
+          },
+          "content_observation": {
+            "html_sha256": "5f78222cac515d1379e0dd18a64f8c027a4dada757656f08364a33e4ba059e14",
+            "text_sha256": "fd801668a8d82b68218f1d270f2da43f128be99994303ebae789592edc68dbd3",
+            "html_chars": 11718,
+            "text_chars": 8503,
+            "word_count": 1330
+          },
+          "final_candidate": {
+            "exit_code": 0,
+            "parsed": true,
+            "result": {
+              "title": "Standing Rock protesters hold out against extraordinary police violence",
+              "author": "Julia Carrie Wong and Sam Levin",
+              "date_published": "2016-11-29T20:26:06Z",
+              "lead_image_url": "https://i.guim.co.uk/img/media/fc64982c5ab7b3ea7d5d38f3f74483c84c60b372/0_225_3500_2100/master/3500.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctYWdlLTIwMTYucG5n&enable=upscale&s=67a2ef81145f584046c413ecc4de7f01"
+            },
+            "content": {
+              "html_sha256": "5f78222cac515d1379e0dd18a64f8c027a4dada757656f08364a33e4ba059e14",
+              "text_sha256": "fd801668a8d82b68218f1d270f2da43f128be99994303ebae789592edc68dbd3",
+              "html_chars": 11718,
+              "text_chars": 8503,
+              "word_count": 1330
+            },
+            "archive_sha256": "8da04b8731d5ded52d56246712f6ebfa8c1b271cc3341e2548b345749597fc12"
+          }
+        }
+      }
+    },
+    "authoritative_evidence": "source_output_reconciliation_2026_09_19"
+  },
+  "consumer_audit": {
+    "CustomExtractor.Dek": "not consumed by custom path; generic GenericDekExtractor supplies current Dek behavior",
+    "CustomExtractor.Excerpt": "not consumed by custom path; Excerpt is derived from content",
+    "CustomExtractor.Extend": "no current consumer or public Result field; known unused"
+  },
+  "source_output_reconciliation_2026_09_19": {
+    "captured_article_reconciliation": {
+      "capture": {
+        "captured_at": "2026-09-19T15:51:32.815967+00:00",
+        "requested_url": "https://www.theguardian.com/us-news/2016/nov/29/standing-rock-protest-north-dakota-shutdown-evacuation",
+        "final_url": "https://www.theguardian.com/us-news/2016/nov/29/standing-rock-protest-north-dakota-shutdown-evacuation",
+        "status": 200,
+        "content_type": "text/html; charset=UTF-8",
+        "encoding": "UTF-8",
+        "raw_sha256": "c68fa7e45c07063b1464549010979ea7d8d6edb3a19b92d8453c4255e405812a",
+        "decoded_utf8_sha256": "c68fa7e45c07063b1464549010979ea7d8d6edb3a19b92d8453c4255e405812a",
+        "raw_bytes": 358993,
+        "decoded_utf8_bytes": 358993
+      },
+      "source": {
+        "editorial_root": ".article-body-commercial-selector",
+        "role_exclusions": [
+          "aside",
+          "[data-gu-name=\"after-content\"]",
+          "[data-component=\"related-content\"]",
+          ".hide-on-mobile",
+          ".inline-icon"
+        ],
+        "paragraph_count": 36,
+        "paragraph_sha256": [
+          "4036b70bb1652852a0798c8274fcb15372d28a435cc381a198a0e4d1d4096c6f",
+          "a8911c48b9a65c7db2b6d2bd00863b3fd4b159a3fdcef2e72d549a38563add0b",
+          "759f214f017c476ec31d32a510fd1ff2027032aa19cf5565af9f3e5ee38e4894",
+          "208f30e1e2f38e1e61271ccacda932c7584937c0e89ae9f641ac23cc3561265b",
+          "434007ce4b95ad29ca0f90e7ad81151ce0b6560017a18b2c19cdd28d16c82025",
+          "ca065da9ccb2b450e161eb484b93e59c428dc416dd3ff7dc4bf66cc119ffc3dd",
+          "89aed25e33a0e25535d2f7e5e65ef01bdd7c6560546b4d44b5906418a593a761",
+          "a8966683d219048d161d87960bde44dbf290235ec9036ef1f3f625097a40c790",
+          "dd97666994db0b9cbc56abd92647f0dded33964aeea2819c2a94f604dbb1ffec",
+          "2ec4f321ec51797a5352df28ade6d93d2d49f28ae6ac3b89804398a262d1e84f",
+          "283062bcb39d66556c559b23ccb8ee64e4040f6634066907ac46c04d4035b474",
+          "912ce5c806de7fabe9a4b0bf05343d1eb7eea85b88530722c4daf8f6bcd6999a",
+          "1055967e30d552ec7f8d1c681ddeac5d757022cb3c5cc3c4c2f0e1f8c07958c5",
+          "8adbb401de528ac969d93bbcff63e0656d9af3ba179ae8a2c0581ae176527816",
+          "13bb1a7df52d76fa27e7cef8039e5e9697f8758ed3098e6a86fb56a0697a0c46",
+          "2cefa13f8e030fd48501586ebc13a501b83c9bb9fe81a5ffb84baedb63e61cde",
+          "25acb8be3e858e58df8a6e7efd13da8962ae2dcb0844fe6b650e955f541de3ae",
+          "57b9d8a315fc38ecf9bb51b49e7ac1b32fa6543770887e1ca9ee0b3f1c791ec2",
+          "bd2f738a3296671bf90af7256b67992205f6e27cd194303892c0b6b6008b4278",
+          "424d0657ec0542af74b5d9dc1135a3fed6b8a1f8304eb24ae5ac93f661cfeb62",
+          "b3473d0144aaf6000c771441522fab7ef60d23b361533b2b5a81978ba95878fd",
+          "a3576e17d7c0917d48ff0aacd4a502b4641cb5b1feb3c58ecaaa9860259890ea",
+          "0ae3d6d3f345dc8829d040432c197c304d401c51a8b0868d81cb9f4c58b993b1",
+          "dc7e8f9711ffe91afa77a661100b88047c2c410b19596225330ab7ab515db36c",
+          "12f37cbad8e5c1df14fb70bba60e9a05aa7e150170e2c520179ab0cdc0bbfcf8",
+          "b905a535124fa35c326e669e899ab810b74d215c4134f796675cb5e109aea832",
+          "153363da857a646a4e4cce3b09696bd3464c5a19be45f03d3ca0b60444680c99",
+          "bd1315c12ba1f2c51c8e0ef16551e2b7af38decbf2136ca795d1bc284d91eb58",
+          "19d8fc6ab526e1a7bf80a1494056e6995712eb4c5c86a6144fae64ebb73d5bf7",
+          "8d9c1171ccf76a40958eb426b77007b08dbd303f71391b8a87d89e7dee8ca572",
+          "2e930cab61776bd683d2c031fa3de7330f9021fa587287ed4a975f9c6391da25",
+          "4c9a4cdd67d3c113f16340db19f3a2e0743bd77d340550b3330d144a70e60559",
+          "01009795bb822bb01cd62647cb46951f3a852c2fb1751bedc830bf27c2b71729",
+          "ee50eef0df5f7e6cfafb43eac3cb236011c7aea9ca60f9ae5216c05d94eef927",
+          "4cfee2596506a41785361cda995f7663d85f39af113d13c64ffcf3f5d4da2c40",
+          "a40192a802d19c7b1db7875fb6e37a0f275bd9d33b0ddbfd5f0aff2c04a0d12f"
+        ],
+        "heading_count": 3,
+        "heading_sha256": [
+          "8861c27120598103f76d167ef6e7ed624822bd120ef7b5cfc7e80657ca3dca63",
+          "3a0e37c8af0a18ac79d8ba5d0d4cbfab4e2039bda636c15044d4a794f24fc7bb",
+          "d587c054f0fd1b6f8b386efd54640c6e94672dd9c0b0145b504bce15732a684f"
+        ],
+        "inline_image_count": 3,
+        "metadata": {
+          "title": {
+            "selector": "h1",
+            "sha256": "f1cf5192eac844152a8d08eae7aad1227047b7320738bb05391abf6e384d011b",
+            "length": 71,
+            "present": true
+          },
+          "author": {
+            "selector": "address[data-link-name=\"byline\"]",
+            "sha256": "f2e9acd1a6285156023da99040575de397d42334eb5e97045f8b163317d9a678",
+            "length": 31,
+            "present": true
+          },
+          "date": {
+            "selector": "meta[property=\"article:published_time\"]",
+            "sha256": "811344a42aab4d332441225d7aecaf66327cb3435bf816042cde55486663342e",
+            "length": 25,
+            "present": true
+          },
+          "image": {
+            "selector": "meta[property=\"og:image\"]",
+            "sha256": "aba296e283ba00c95f0aa962f602c940008f6a8aa149c43fee8bfafb470c203f",
+            "length": 353,
+            "present": true
+          }
+        }
+      },
+      "formats": {
+        "html": {
+          "content_sha256": "1201efa431144823aadfdc4762a853cadd42f9f59d4b9855f08862ae4410217e",
+          "content_length": 8496,
+          "source_paragraphs_matched": 36,
+          "source_paragraphs_total": 36,
+          "source_paragraph_sha256": [
+            "4036b70bb1652852a0798c8274fcb15372d28a435cc381a198a0e4d1d4096c6f",
+            "a8911c48b9a65c7db2b6d2bd00863b3fd4b159a3fdcef2e72d549a38563add0b",
+            "759f214f017c476ec31d32a510fd1ff2027032aa19cf5565af9f3e5ee38e4894",
+            "208f30e1e2f38e1e61271ccacda932c7584937c0e89ae9f641ac23cc3561265b",
+            "434007ce4b95ad29ca0f90e7ad81151ce0b6560017a18b2c19cdd28d16c82025",
+            "ca065da9ccb2b450e161eb484b93e59c428dc416dd3ff7dc4bf66cc119ffc3dd",
+            "89aed25e33a0e25535d2f7e5e65ef01bdd7c6560546b4d44b5906418a593a761",
+            "a8966683d219048d161d87960bde44dbf290235ec9036ef1f3f625097a40c790",
+            "dd97666994db0b9cbc56abd92647f0dded33964aeea2819c2a94f604dbb1ffec",
+            "2ec4f321ec51797a5352df28ade6d93d2d49f28ae6ac3b89804398a262d1e84f",
+            "283062bcb39d66556c559b23ccb8ee64e4040f6634066907ac46c04d4035b474",
+            "912ce5c806de7fabe9a4b0bf05343d1eb7eea85b88530722c4daf8f6bcd6999a",
+            "1055967e30d552ec7f8d1c681ddeac5d757022cb3c5cc3c4c2f0e1f8c07958c5",
+            "8adbb401de528ac969d93bbcff63e0656d9af3ba179ae8a2c0581ae176527816",
+            "13bb1a7df52d76fa27e7cef8039e5e9697f8758ed3098e6a86fb56a0697a0c46",
+            "2cefa13f8e030fd48501586ebc13a501b83c9bb9fe81a5ffb84baedb63e61cde",
+            "25acb8be3e858e58df8a6e7efd13da8962ae2dcb0844fe6b650e955f541de3ae",
+            "57b9d8a315fc38ecf9bb51b49e7ac1b32fa6543770887e1ca9ee0b3f1c791ec2",
+            "bd2f738a3296671bf90af7256b67992205f6e27cd194303892c0b6b6008b4278",
+            "424d0657ec0542af74b5d9dc1135a3fed6b8a1f8304eb24ae5ac93f661cfeb62",
+            "b3473d0144aaf6000c771441522fab7ef60d23b361533b2b5a81978ba95878fd",
+            "a3576e17d7c0917d48ff0aacd4a502b4641cb5b1feb3c58ecaaa9860259890ea",
+            "0ae3d6d3f345dc8829d040432c197c304d401c51a8b0868d81cb9f4c58b993b1",
+            "dc7e8f9711ffe91afa77a661100b88047c2c410b19596225330ab7ab515db36c",
+            "12f37cbad8e5c1df14fb70bba60e9a05aa7e150170e2c520179ab0cdc0bbfcf8",
+            "b905a535124fa35c326e669e899ab810b74d215c4134f796675cb5e109aea832",
+            "153363da857a646a4e4cce3b09696bd3464c5a19be45f03d3ca0b60444680c99",
+            "bd1315c12ba1f2c51c8e0ef16551e2b7af38decbf2136ca795d1bc284d91eb58",
+            "19d8fc6ab526e1a7bf80a1494056e6995712eb4c5c86a6144fae64ebb73d5bf7",
+            "8d9c1171ccf76a40958eb426b77007b08dbd303f71391b8a87d89e7dee8ca572",
+            "2e930cab61776bd683d2c031fa3de7330f9021fa587287ed4a975f9c6391da25",
+            "4c9a4cdd67d3c113f16340db19f3a2e0743bd77d340550b3330d144a70e60559",
+            "01009795bb822bb01cd62647cb46951f3a852c2fb1751bedc830bf27c2b71729",
+            "ee50eef0df5f7e6cfafb43eac3cb236011c7aea9ca60f9ae5216c05d94eef927",
+            "4cfee2596506a41785361cda995f7663d85f39af113d13c64ffcf3f5d4da2c40",
+            "a40192a802d19c7b1db7875fb6e37a0f275bd9d33b0ddbfd5f0aff2c04a0d12f"
+          ],
+          "source_headings_matched": 3,
+          "source_headings_total": 3,
+          "source_image_count": 3,
+          "rendered_image_count": 0,
+          "metadata": {
+            "title": {
+              "sha256": "f1cf5192eac844152a8d08eae7aad1227047b7320738bb05391abf6e384d011b",
+              "length": 71,
+              "present": true,
+              "matches_source": true
+            },
+            "author": {
+              "sha256": "f2e9acd1a6285156023da99040575de397d42334eb5e97045f8b163317d9a678",
+              "length": 31,
+              "present": true,
+              "matches_source": true
+            },
+            "date": {
+              "sha256": "811344a42aab4d332441225d7aecaf66327cb3435bf816042cde55486663342e",
+              "length": 25,
+              "present": true,
+              "matches_source": true
+            },
+            "image": {
+              "sha256": "aba296e283ba00c95f0aa962f602c940008f6a8aa149c43fee8bfafb470c203f",
+              "length": 353,
+              "present": true,
+              "matches_source": true
+            }
+          }
+        },
+        "markdown": {
+          "content_sha256": "1201efa431144823aadfdc4762a853cadd42f9f59d4b9855f08862ae4410217e",
+          "content_length": 8496,
+          "source_paragraphs_matched": 36,
+          "source_paragraphs_total": 36,
+          "source_paragraph_sha256": [
+            "4036b70bb1652852a0798c8274fcb15372d28a435cc381a198a0e4d1d4096c6f",
+            "a8911c48b9a65c7db2b6d2bd00863b3fd4b159a3fdcef2e72d549a38563add0b",
+            "759f214f017c476ec31d32a510fd1ff2027032aa19cf5565af9f3e5ee38e4894",
+            "208f30e1e2f38e1e61271ccacda932c7584937c0e89ae9f641ac23cc3561265b",
+            "434007ce4b95ad29ca0f90e7ad81151ce0b6560017a18b2c19cdd28d16c82025",
+            "ca065da9ccb2b450e161eb484b93e59c428dc416dd3ff7dc4bf66cc119ffc3dd",
+            "89aed25e33a0e25535d2f7e5e65ef01bdd7c6560546b4d44b5906418a593a761",
+            "a8966683d219048d161d87960bde44dbf290235ec9036ef1f3f625097a40c790",
+            "dd97666994db0b9cbc56abd92647f0dded33964aeea2819c2a94f604dbb1ffec",
+            "2ec4f321ec51797a5352df28ade6d93d2d49f28ae6ac3b89804398a262d1e84f",
+            "283062bcb39d66556c559b23ccb8ee64e4040f6634066907ac46c04d4035b474",
+            "912ce5c806de7fabe9a4b0bf05343d1eb7eea85b88530722c4daf8f6bcd6999a",
+            "1055967e30d552ec7f8d1c681ddeac5d757022cb3c5cc3c4c2f0e1f8c07958c5",
+            "8adbb401de528ac969d93bbcff63e0656d9af3ba179ae8a2c0581ae176527816",
+            "13bb1a7df52d76fa27e7cef8039e5e9697f8758ed3098e6a86fb56a0697a0c46",
+            "2cefa13f8e030fd48501586ebc13a501b83c9bb9fe81a5ffb84baedb63e61cde",
+            "25acb8be3e858e58df8a6e7efd13da8962ae2dcb0844fe6b650e955f541de3ae",
+            "57b9d8a315fc38ecf9bb51b49e7ac1b32fa6543770887e1ca9ee0b3f1c791ec2",
+            "bd2f738a3296671bf90af7256b67992205f6e27cd194303892c0b6b6008b4278",
+            "424d0657ec0542af74b5d9dc1135a3fed6b8a1f8304eb24ae5ac93f661cfeb62",
+            "b3473d0144aaf6000c771441522fab7ef60d23b361533b2b5a81978ba95878fd",
+            "a3576e17d7c0917d48ff0aacd4a502b4641cb5b1feb3c58ecaaa9860259890ea",
+            "0ae3d6d3f345dc8829d040432c197c304d401c51a8b0868d81cb9f4c58b993b1",
+            "dc7e8f9711ffe91afa77a661100b88047c2c410b19596225330ab7ab515db36c",
+            "12f37cbad8e5c1df14fb70bba60e9a05aa7e150170e2c520179ab0cdc0bbfcf8",
+            "b905a535124fa35c326e669e899ab810b74d215c4134f796675cb5e109aea832",
+            "153363da857a646a4e4cce3b09696bd3464c5a19be45f03d3ca0b60444680c99",
+            "bd1315c12ba1f2c51c8e0ef16551e2b7af38decbf2136ca795d1bc284d91eb58",
+            "19d8fc6ab526e1a7bf80a1494056e6995712eb4c5c86a6144fae64ebb73d5bf7",
+            "8d9c1171ccf76a40958eb426b77007b08dbd303f71391b8a87d89e7dee8ca572",
+            "2e930cab61776bd683d2c031fa3de7330f9021fa587287ed4a975f9c6391da25",
+            "4c9a4cdd67d3c113f16340db19f3a2e0743bd77d340550b3330d144a70e60559",
+            "01009795bb822bb01cd62647cb46951f3a852c2fb1751bedc830bf27c2b71729",
+            "ee50eef0df5f7e6cfafb43eac3cb236011c7aea9ca60f9ae5216c05d94eef927",
+            "4cfee2596506a41785361cda995f7663d85f39af113d13c64ffcf3f5d4da2c40",
+            "a40192a802d19c7b1db7875fb6e37a0f275bd9d33b0ddbfd5f0aff2c04a0d12f"
+          ],
+          "source_headings_matched": 3,
+          "source_headings_total": 3,
+          "source_image_count": 3,
+          "rendered_image_count": 0,
+          "metadata": {
+            "title": {
+              "sha256": "f1cf5192eac844152a8d08eae7aad1227047b7320738bb05391abf6e384d011b",
+              "length": 71,
+              "present": true,
+              "matches_source": true
+            },
+            "author": {
+              "sha256": "f2e9acd1a6285156023da99040575de397d42334eb5e97045f8b163317d9a678",
+              "length": 31,
+              "present": true,
+              "matches_source": true
+            },
+            "date": {
+              "sha256": "811344a42aab4d332441225d7aecaf66327cb3435bf816042cde55486663342e",
+              "length": 25,
+              "present": true,
+              "matches_source": true
+            },
+            "image": {
+              "sha256": "aba296e283ba00c95f0aa962f602c940008f6a8aa149c43fee8bfafb470c203f",
+              "length": 353,
+              "present": true,
+              "matches_source": true
+            }
+          }
+        },
+        "text": {
+          "content_sha256": "a33f85f970d6c8dfeb6355613eac4d2e52b8373e0c6179c84a448d2dcec4a23a",
+          "content_length": 8455,
+          "source_paragraphs_matched": 36,
+          "source_paragraphs_total": 36,
+          "source_paragraph_sha256": [
+            "4036b70bb1652852a0798c8274fcb15372d28a435cc381a198a0e4d1d4096c6f",
+            "a8911c48b9a65c7db2b6d2bd00863b3fd4b159a3fdcef2e72d549a38563add0b",
+            "759f214f017c476ec31d32a510fd1ff2027032aa19cf5565af9f3e5ee38e4894",
+            "208f30e1e2f38e1e61271ccacda932c7584937c0e89ae9f641ac23cc3561265b",
+            "434007ce4b95ad29ca0f90e7ad81151ce0b6560017a18b2c19cdd28d16c82025",
+            "ca065da9ccb2b450e161eb484b93e59c428dc416dd3ff7dc4bf66cc119ffc3dd",
+            "89aed25e33a0e25535d2f7e5e65ef01bdd7c6560546b4d44b5906418a593a761",
+            "a8966683d219048d161d87960bde44dbf290235ec9036ef1f3f625097a40c790",
+            "dd97666994db0b9cbc56abd92647f0dded33964aeea2819c2a94f604dbb1ffec",
+            "2ec4f321ec51797a5352df28ade6d93d2d49f28ae6ac3b89804398a262d1e84f",
+            "283062bcb39d66556c559b23ccb8ee64e4040f6634066907ac46c04d4035b474",
+            "912ce5c806de7fabe9a4b0bf05343d1eb7eea85b88530722c4daf8f6bcd6999a",
+            "1055967e30d552ec7f8d1c681ddeac5d757022cb3c5cc3c4c2f0e1f8c07958c5",
+            "8adbb401de528ac969d93bbcff63e0656d9af3ba179ae8a2c0581ae176527816",
+            "13bb1a7df52d76fa27e7cef8039e5e9697f8758ed3098e6a86fb56a0697a0c46",
+            "2cefa13f8e030fd48501586ebc13a501b83c9bb9fe81a5ffb84baedb63e61cde",
+            "25acb8be3e858e58df8a6e7efd13da8962ae2dcb0844fe6b650e955f541de3ae",
+            "57b9d8a315fc38ecf9bb51b49e7ac1b32fa6543770887e1ca9ee0b3f1c791ec2",
+            "bd2f738a3296671bf90af7256b67992205f6e27cd194303892c0b6b6008b4278",
+            "424d0657ec0542af74b5d9dc1135a3fed6b8a1f8304eb24ae5ac93f661cfeb62",
+            "b3473d0144aaf6000c771441522fab7ef60d23b361533b2b5a81978ba95878fd",
+            "a3576e17d7c0917d48ff0aacd4a502b4641cb5b1feb3c58ecaaa9860259890ea",
+            "0ae3d6d3f345dc8829d040432c197c304d401c51a8b0868d81cb9f4c58b993b1",
+            "dc7e8f9711ffe91afa77a661100b88047c2c410b19596225330ab7ab515db36c",
+            "12f37cbad8e5c1df14fb70bba60e9a05aa7e150170e2c520179ab0cdc0bbfcf8",
+            "b905a535124fa35c326e669e899ab810b74d215c4134f796675cb5e109aea832",
+            "153363da857a646a4e4cce3b09696bd3464c5a19be45f03d3ca0b60444680c99",
+            "bd1315c12ba1f2c51c8e0ef16551e2b7af38decbf2136ca795d1bc284d91eb58",
+            "19d8fc6ab526e1a7bf80a1494056e6995712eb4c5c86a6144fae64ebb73d5bf7",
+            "8d9c1171ccf76a40958eb426b77007b08dbd303f71391b8a87d89e7dee8ca572",
+            "2e930cab61776bd683d2c031fa3de7330f9021fa587287ed4a975f9c6391da25",
+            "4c9a4cdd67d3c113f16340db19f3a2e0743bd77d340550b3330d144a70e60559",
+            "01009795bb822bb01cd62647cb46951f3a852c2fb1751bedc830bf27c2b71729",
+            "ee50eef0df5f7e6cfafb43eac3cb236011c7aea9ca60f9ae5216c05d94eef927",
+            "4cfee2596506a41785361cda995f7663d85f39af113d13c64ffcf3f5d4da2c40",
+            "a40192a802d19c7b1db7875fb6e37a0f275bd9d33b0ddbfd5f0aff2c04a0d12f"
+          ],
+          "source_headings_matched": 3,
+          "source_headings_total": 3,
+          "source_image_count": 3,
+          "rendered_image_count": 0,
+          "metadata": {
+            "title": {
+              "sha256": "f1cf5192eac844152a8d08eae7aad1227047b7320738bb05391abf6e384d011b",
+              "length": 71,
+              "present": true,
+              "matches_source": true
+            },
+            "author": {
+              "sha256": "f2e9acd1a6285156023da99040575de397d42334eb5e97045f8b163317d9a678",
+              "length": 31,
+              "present": true,
+              "matches_source": true
+            },
+            "date": {
+              "sha256": "811344a42aab4d332441225d7aecaf66327cb3435bf816042cde55486663342e",
+              "length": 25,
+              "present": true,
+              "matches_source": true
+            },
+            "image": {
+              "sha256": "aba296e283ba00c95f0aa962f602c940008f6a8aa149c43fee8bfafb470c203f",
+              "length": 353,
+              "present": true,
+              "matches_source": true
+            }
+          }
+        }
+      }
+    },
+    "custom_body_no_fallback": {
+      "artifact": "bin/issue40-four-custom-body-proof-v2/current-no-fallback.json",
+      "artifact_sha256": "07c2bc39b20598c18b238874234f1c56b4548ffa0d32cef445b44cb63053389d",
+      "result": {
+        "definitions_configured": true,
+        "fallback": false,
+        "content_type": "html",
+        "extractor_used": "custom:www.theguardian.com",
+        "content_sha256": "1201efa431144823aadfdc4762a853cadd42f9f59d4b9855f08862ae4410217e",
+        "content_length": 8496,
+        "source_paragraphs_total": 36,
+        "source_paragraphs_matched": 36,
+        "source_paragraph_sha256": [
+          "4036b70bb1652852a0798c8274fcb15372d28a435cc381a198a0e4d1d4096c6f",
+          "a8911c48b9a65c7db2b6d2bd00863b3fd4b159a3fdcef2e72d549a38563add0b",
+          "759f214f017c476ec31d32a510fd1ff2027032aa19cf5565af9f3e5ee38e4894",
+          "208f30e1e2f38e1e61271ccacda932c7584937c0e89ae9f641ac23cc3561265b",
+          "434007ce4b95ad29ca0f90e7ad81151ce0b6560017a18b2c19cdd28d16c82025",
+          "ca065da9ccb2b450e161eb484b93e59c428dc416dd3ff7dc4bf66cc119ffc3dd",
+          "89aed25e33a0e25535d2f7e5e65ef01bdd7c6560546b4d44b5906418a593a761",
+          "a8966683d219048d161d87960bde44dbf290235ec9036ef1f3f625097a40c790",
+          "dd97666994db0b9cbc56abd92647f0dded33964aeea2819c2a94f604dbb1ffec",
+          "2ec4f321ec51797a5352df28ade6d93d2d49f28ae6ac3b89804398a262d1e84f",
+          "283062bcb39d66556c559b23ccb8ee64e4040f6634066907ac46c04d4035b474",
+          "912ce5c806de7fabe9a4b0bf05343d1eb7eea85b88530722c4daf8f6bcd6999a",
+          "1055967e30d552ec7f8d1c681ddeac5d757022cb3c5cc3c4c2f0e1f8c07958c5",
+          "8adbb401de528ac969d93bbcff63e0656d9af3ba179ae8a2c0581ae176527816",
+          "13bb1a7df52d76fa27e7cef8039e5e9697f8758ed3098e6a86fb56a0697a0c46",
+          "2cefa13f8e030fd48501586ebc13a501b83c9bb9fe81a5ffb84baedb63e61cde",
+          "25acb8be3e858e58df8a6e7efd13da8962ae2dcb0844fe6b650e955f541de3ae",
+          "57b9d8a315fc38ecf9bb51b49e7ac1b32fa6543770887e1ca9ee0b3f1c791ec2",
+          "bd2f738a3296671bf90af7256b67992205f6e27cd194303892c0b6b6008b4278",
+          "424d0657ec0542af74b5d9dc1135a3fed6b8a1f8304eb24ae5ac93f661cfeb62",
+          "b3473d0144aaf6000c771441522fab7ef60d23b361533b2b5a81978ba95878fd",
+          "a3576e17d7c0917d48ff0aacd4a502b4641cb5b1feb3c58ecaaa9860259890ea",
+          "0ae3d6d3f345dc8829d040432c197c304d401c51a8b0868d81cb9f4c58b993b1",
+          "dc7e8f9711ffe91afa77a661100b88047c2c410b19596225330ab7ab515db36c",
+          "12f37cbad8e5c1df14fb70bba60e9a05aa7e150170e2c520179ab0cdc0bbfcf8",
+          "b905a535124fa35c326e669e899ab810b74d215c4134f796675cb5e109aea832",
+          "153363da857a646a4e4cce3b09696bd3464c5a19be45f03d3ca0b60444680c99",
+          "bd1315c12ba1f2c51c8e0ef16551e2b7af38decbf2136ca795d1bc284d91eb58",
+          "19d8fc6ab526e1a7bf80a1494056e6995712eb4c5c86a6144fae64ebb73d5bf7",
+          "8d9c1171ccf76a40958eb426b77007b08dbd303f71391b8a87d89e7dee8ca572",
+          "2e930cab61776bd683d2c031fa3de7330f9021fa587287ed4a975f9c6391da25",
+          "4c9a4cdd67d3c113f16340db19f3a2e0743bd77d340550b3330d144a70e60559",
+          "01009795bb822bb01cd62647cb46951f3a852c2fb1751bedc830bf27c2b71729",
+          "ee50eef0df5f7e6cfafb43eac3cb236011c7aea9ca60f9ae5216c05d94eef927",
+          "4cfee2596506a41785361cda995f7663d85f39af113d13c64ffcf3f5d4da2c40",
+          "a40192a802d19c7b1db7875fb6e37a0f275bd9d33b0ddbfd5f0aff2c04a0d12f"
+        ]
+      },
+      "definitions_configured": true,
+      "fallback": false,
+      "source_copy": "bin/issue40-rolling-paired-proof-v1-source",
+      "engine_source": "../hermes/bin/full-transition-acceptance-candidate-v1/source"
+    },
+    "disposition": "fresh-validated",
+    "historical_probe_note": "fresh.source_output_comparison remains an unmodified historical edge-only probe. Its false edge flags are not accepted as source-to-output proof.",
+    "fixture_bound_assertions": {
+      "artifact": "bin/issue40-four-fixture-bound-v2.json",
+      "artifact_sha256": "b27b8023af4add9737913578c959884f023ea9b28049af8a6e9c59e1b6681a14",
+      "passed_case_format_runs": 3,
+      "fallback": "bound probe only; custom-root proof is recorded separately with Fallback=false"
+    },
+    "pinned_engine": {
+      "candidate": "../hermes/bin/full-transition-acceptance-candidate-v1/definition-conformance",
+      "build_id": "fc9a29d2f3dbc140ddc8a72d2fd87e4828362cd25f03a3b9c2a97da8a231588d",
+      "executable_sha256": "353fe469e7789bd0bbb7e6edcde2fe2c1919de4f3afb9334c289c7fb5780782e",
+      "source_sha256": "b27deacf1455712b793b7d37a11f909779c60f88ee8a43703df44f04b1ea648d",
+      "bound_probe": "../hermes/bin/full-transition-acceptance-bound-probe-v1/migration-probe",
+      "bound_probe_sha256": "8ee29a6b877eed208cdb608d041bdc40bdbacba0f57455d4083bb38514aab1e2"
+    }
+  },
+  "status": "fresh-validated"
+}

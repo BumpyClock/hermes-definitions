@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "site": "www.cbssports.com",
+  "hosts": [
+    "www.cbssports.com"
+  ],
+  "metadata": {
+    "title": [
+      {
+        "text": ".Article-headline"
+      },
+      {
+        "text": ".article-headline"
+      }
+    ],
+    "author": [
+      {
+        "text": ".ArticleAuthor-nameText"
+      },
+      {
+        "text": ".author-name"
+      }
+    ],
+    "date_published": [
+      {
+        "attribute": {
+          "selector": "time.TimeStamp",
+          "name": "datetime"
+        }
+      },
+      {
+        "attribute": {
+          "selector": "meta[itemprop=\"datePublished\"]",
+          "name": "value"
+        }
+      }
+    ],
+    "lead_image_url": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"og:image\"]",
+          "name": "value"
+        }
+      }
+    ]
+  },
+  "content": {
+    "groups": [
+      [
+        "div#content.LiveBlogIntro"
+      ],
+      [
+        ".article"
+      ]
+    ]
+  }
+}

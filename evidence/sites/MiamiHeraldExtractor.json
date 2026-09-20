@@ -1,0 +1,105 @@
+{
+  "protocol": 1,
+  "registry_id": "MiamiHeraldExtractor",
+  "cohort": "selector-string-3",
+  "cohort_issue": 40,
+  "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "definition": "definitions/www.miamiherald.com.yaml",
+  "source_file": "internal/extractors/custom/www_miamiherald_com.go",
+  "canonical_domain": "www.miamiherald.com",
+  "hosts": [
+    "www.miamiherald.com"
+  ],
+  "declared_aliases": [],
+  "alias_semantics": "exact canonical host with reviewed www normalization; no additional aliases declared in frozen inventory",
+  "migrated": {
+    "metadata": [
+      "title",
+      "date_published",
+      "lead_image_url"
+    ],
+    "content_groups": [
+      [
+        "div.dateline-storybody"
+      ]
+    ],
+    "remove": [],
+    "default_cleaner": true,
+    "tag_renames": {}
+  },
+  "omitted_or_unsupported": [],
+  "offline_cases": [
+    "MiamiHeraldExtractor-synthetic-article"
+  ],
+  "fresh": {
+    "attempts": [
+      {
+        "requested_at_utc": "2026-09-19T12:09:47.416459+00:00",
+        "status": null,
+        "final_url": null,
+        "redirects": [],
+        "bytes": 0,
+        "html_sha256": null,
+        "content_type": "",
+        "error": "TimeoutError: The read operation timed out"
+      },
+      {
+        "requested_at_utc": "2026-09-19T12:10:32.945170+00:00",
+        "status": null,
+        "final_url": null,
+        "redirects": [],
+        "bytes": 0,
+        "html_sha256": null,
+        "content_type": "",
+        "error": "TimeoutError: The read operation timed out"
+      }
+    ],
+    "observations": {
+      "selector_marker_checks": []
+    },
+    "reviewed_expectations": {
+      "metadata": [
+        "title",
+        "author",
+        "date_published",
+        "lead_image_url"
+      ],
+      "body": [
+        "substantive article paragraphs"
+      ],
+      "media": "lead image URL selector where declared",
+      "noise": []
+    },
+    "status": "current-layout-unverified",
+    "validation_note": "No representative article body was obtained after article-specific attempts; homepage/login/blocked/timeout results are not treated as article validation. Offline synthetic coverage remains required.",
+    "homepage_attempt": {
+      "requested_at_utc": "2026-09-19T12:10:32.945170+00:00",
+      "status": null,
+      "final_url": null,
+      "redirects": [],
+      "bytes": 0,
+      "html_sha256": null,
+      "content_type": "",
+      "error": "TimeoutError: The read operation timed out"
+    },
+    "reasonable_attempts_note": "Article URL was unavailable or blocked; one polite homepage fallback was attempted without treating homepage success as article validation.",
+    "parser_evaluation": {
+      "parser": "not-run",
+      "reason": "no obtainable representative article response; homepage/login/blocked/timeout only",
+      "validation_scope": "not treated as parser success"
+    },
+    "yaml_repairs": [],
+    "repair_status": "no selector repair accepted; no safe failing-before/passing-after evidence",
+    "article_link_discovery": {
+      "source": "frozen fixture articleURL/og:url hint or site permalink",
+      "filtering": "article/content permalink only; feeds, static assets, fonts, manifests, navigation, privacy, index and listing URLs excluded",
+      "sample_kind": "no obtainable representative article"
+    }
+  },
+  "consumer_audit": {
+    "CustomExtractor.Dek": "not consumed by custom path; generic GenericDekExtractor supplies current Dek behavior",
+    "CustomExtractor.Excerpt": "not consumed by custom path; Excerpt is derived from content",
+    "CustomExtractor.Extend": "no current consumer or public Result field; known unused"
+  },
+  "status": "current-layout-unverified"
+}

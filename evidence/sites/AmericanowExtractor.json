@@ -1,0 +1,174 @@
+{
+  "protocol": 1,
+  "registry_id": "AmericanowExtractor",
+  "cohort": "selector-string-3",
+  "cohort_issue": 40,
+  "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "definition": "definitions/www.americanow.com.yaml",
+  "source_file": "internal/extractors/custom/www_americanow_com.go",
+  "canonical_domain": "www.americanow.com",
+  "hosts": [
+    "www.americanow.com"
+  ],
+  "declared_aliases": [],
+  "alias_semantics": "exact canonical host with reviewed www normalization; no additional aliases declared in frozen inventory",
+  "migrated": {
+    "metadata": [
+      "title",
+      "author",
+      "date_published",
+      "lead_image_url"
+    ],
+    "content_groups": [
+      [
+        ".article-content",
+        ".image",
+        ".body"
+      ],
+      [
+        ".body"
+      ]
+    ],
+    "remove": [
+      ".article-video-wrapper",
+      ".show-for-small-only"
+    ],
+    "default_cleaner": true,
+    "tag_renames": {}
+  },
+  "omitted_or_unsupported": [],
+  "offline_cases": [
+    "AmericanowExtractor-synthetic-article"
+  ],
+  "fresh": {
+    "attempts": [
+      {
+        "requested_at_utc": "2026-09-19T12:09:35.061162+00:00",
+        "status": 404,
+        "final_url": "https://americanow.com/trump-names-kellyanne-conway-counselor-president/",
+        "redirects": [
+          {
+            "status": 301,
+            "url": "https://www.americanow.com/story/politics/2016/12/22/trump-names-kellyanne-conway-counselor-president",
+            "location": "https://americanow.com/story/politics/2016/12/22/trump-names-kellyanne-conway-counselor-president"
+          },
+          {
+            "status": 301,
+            "url": "https://americanow.com/story/politics/2016/12/22/trump-names-kellyanne-conway-counselor-president",
+            "location": "https://americanow.com/trump-names-kellyanne-conway-counselor-president/"
+          }
+        ],
+        "bytes": 23655,
+        "html_sha256": "f1c026b61f0bdc8c7c4b870b44ff804e831eac9c2f6af602093a2a6ae6df1e09",
+        "content_type": "text/html; charset=UTF-8",
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "requested_at_utc": "2026-09-19T12:10:31.150663+00:00",
+        "status": 200,
+        "final_url": "https://americanow.com/",
+        "redirects": [
+          {
+            "status": 301,
+            "url": "https://www.americanow.com/",
+            "location": "https://americanow.com/"
+          }
+        ],
+        "bytes": 36790,
+        "html_sha256": "0e66bc3ae1dd3b2b63f24a9763ffd5bd6a970398ef48f725b753ef2bece3609b",
+        "content_type": "text/html; charset=UTF-8",
+        "error": null
+      }
+    ],
+    "observations": {
+      "titles": [
+        "Page not found - America Now"
+      ],
+      "media_element_count": 0,
+      "metadata_names": [
+        "generator",
+        "og:locale",
+        "og:site_name",
+        "og:title",
+        "robots",
+        "s",
+        "viewport"
+      ],
+      "noise_class_observations": [
+        "class=\"footer-col\"",
+        "class=\"footer-copy\"",
+        "class=\"footer-inner\"",
+        "class=\"header-search\"",
+        "class=\"nav-links\"",
+        "class=\"site-footer\"",
+        "class=\"top-nav\""
+      ],
+      "selector_marker_checks": [],
+      "substantive_paragraphs_summary": [
+        {
+          "sha256": "83e56c78780210674dd5dc73830a3ece2b2fa0d5273bd4f9c3d994b43aa289c2",
+          "chars": 65,
+          "words": 12
+        },
+        {
+          "sha256": "6cc4abacda92fea12c9cf79e643a470f5bda8efb5d0c57d041ded0232fd59cc5",
+          "chars": 170,
+          "words": 27
+        }
+      ]
+    },
+    "reviewed_expectations": {
+      "metadata": [
+        "title",
+        "author",
+        "date_published",
+        "lead_image_url"
+      ],
+      "body": [
+        "substantive article paragraphs"
+      ],
+      "media": "lead image URL selector where declared",
+      "noise": [
+        ".article-video-wrapper",
+        ".show-for-small-only"
+      ]
+    },
+    "status": "current-layout-unverified",
+    "validation_note": "No representative article body was obtained after article-specific attempts; homepage/login/blocked/timeout results are not treated as article validation. Offline synthetic coverage remains required.",
+    "homepage_attempt": {
+      "requested_at_utc": "2026-09-19T12:10:31.150663+00:00",
+      "status": 200,
+      "final_url": "https://americanow.com/",
+      "redirects": [
+        {
+          "status": 301,
+          "url": "https://www.americanow.com/",
+          "location": "https://americanow.com/"
+        }
+      ],
+      "bytes": 36790,
+      "html_sha256": "0e66bc3ae1dd3b2b63f24a9763ffd5bd6a970398ef48f725b753ef2bece3609b",
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    "reasonable_attempts_note": "Article URL was unavailable or blocked; one polite homepage fallback was attempted without treating homepage success as article validation.",
+    "parser_evaluation": {
+      "parser": "not-run",
+      "reason": "no obtainable representative article response; homepage/login/blocked/timeout only",
+      "validation_scope": "not treated as parser success"
+    },
+    "yaml_repairs": [],
+    "repair_status": "no selector repair accepted; no safe failing-before/passing-after evidence",
+    "article_link_discovery": {
+      "source": "frozen fixture articleURL/og:url hint or site permalink",
+      "filtering": "article/content permalink only; feeds, static assets, fonts, manifests, navigation, privacy, index and listing URLs excluded",
+      "sample_kind": "no obtainable representative article"
+    }
+  },
+  "consumer_audit": {
+    "CustomExtractor.Dek": "not consumed by custom path; generic GenericDekExtractor supplies current Dek behavior",
+    "CustomExtractor.Excerpt": "not consumed by custom path; Excerpt is derived from content",
+    "CustomExtractor.Extend": "no current consumer or public Result field; known unused"
+  },
+  "status": "current-layout-unverified"
+}

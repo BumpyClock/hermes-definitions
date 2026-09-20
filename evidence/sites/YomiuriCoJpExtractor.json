@@ -1,0 +1,287 @@
+{
+  "protocol": 1,
+  "id": "YomiuriCoJpExtractor",
+  "cohort": "selector-string-4",
+  "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "definition": "definitions/www.yomiuri.co.jp.yaml",
+  "live_capture": {
+    "attempted_at": "2026-09-19T12:07:59.228888+00:00",
+    "homepage_url": "https://www.yomiuri.co.jp/",
+    "article_url": "https://www.yomiuri.co.jp/local/kyushu/news/20260919-GYS1T00117/",
+    "homepage": {
+      "status": 200,
+      "final_url": "https://www.yomiuri.co.jp/",
+      "bytes": 447464,
+      "sha256": "2bfcd546fd4e9c44bc42370c7afb8583a11cbb62f96f7789aec4ea00e250b0ee",
+      "content_type": "text/html; charset=UTF-8"
+    },
+    "article": {
+      "status": 200,
+      "final_url": "https://www.yomiuri.co.jp/local/kyushu/news/20260919-GYS1T00117/",
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "30c9d68f6e68dbe8c7afae0a94dac60edd89d43c01e589efd21ccfa82f279940",
+      "bytes": 216648
+    },
+    "status": "fresh-validated",
+    "observations": {
+      "content_score": 20,
+      "title_or_h1_present": true,
+      "substantive_paragraph_count": 4,
+      "media_element_count": 102
+    },
+    "errors": [],
+    "candidate_links": [
+      "https://www.yomiuri.co.jp/local/kyushu/news/20260919-GYS1T00117/",
+      "https://www.yomiuri.co.jp/local/toyama/news/20260917-GYTNT00343/",
+      "https://www.yomiuri.co.jp/local/saga/news/20260917-GYTNT00181/"
+    ],
+    "discovery_method": "homepage anchor scoring with article/card text, dated/permalink paths, and content-shape validation; max 3 candidates",
+    "candidate_attempts": [
+      {
+        "url": "https://www.yomiuri.co.jp/local/kyushu/news/20260919-GYS1T00117/",
+        "status": 200,
+        "final_url": "https://www.yomiuri.co.jp/local/kyushu/news/20260919-GYS1T00117/",
+        "content_type": "text/html; charset=UTF-8",
+        "content_score": 20
+      },
+      {
+        "url": "https://www.yomiuri.co.jp/local/toyama/news/20260917-GYTNT00343/",
+        "status": 200,
+        "final_url": "https://www.yomiuri.co.jp/local/toyama/news/20260917-GYTNT00343/",
+        "content_type": "text/html; charset=UTF-8",
+        "content_score": 20
+      },
+      {
+        "url": "https://www.yomiuri.co.jp/local/saga/news/20260917-GYTNT00181/",
+        "status": 200,
+        "final_url": "https://www.yomiuri.co.jp/local/saga/news/20260917-GYTNT00181/",
+        "content_type": "text/html; charset=UTF-8",
+        "content_score": 20
+      }
+    ],
+    "representative_candidate_shape": true,
+    "parser_probe": {
+      "url": "https://www.yomiuri.co.jp/local/kyushu/news/20260919-GYS1T00117/",
+      "title": "幕末の大阪の庶民は高級魚を食べていた…「梅田墓」の歯石分析、タイ・サケ・大阪湾でとれない魚介「天下の台所」うかがえる研究結果",
+      "author": "",
+      "date": "2026-09-19",
+      "lead_image_url": "https://www.yomiuri.co.jp/media/2026/09/20260919-GYS1I00122-1.jpg?type=ogpw",
+      "content_nonempty": true,
+      "content_length": 1577,
+      "content_marker_observations": []
+    }
+  },
+  "offline_cases": [
+    "YomiuriCoJpExtractor-synthetic-article"
+  ],
+  "source_inventory": "inventory/sites/YomiuriCoJpExtractor.json",
+  "legacy_audit": {
+    "omitted_or_unsupported": [
+      "Extend=null (no active behavior)",
+      "NextPageURL=null (no active behavior)"
+    ],
+    "evidence_source": "inventory/settings-audit.md and inventory/settings.json; isolated baseline differential probe recorded at inventory/settings-audit.md:16-21",
+    "effectiveness_evidence": {
+      "allowMultiple": "inventory/settings-audit.md: active definitions never set it true; customFieldValue always selects First and firstCustomField returns the first nonempty selector.",
+      "format_timezone": "inventory/settings-audit.md: no FieldExtractor.Format or timezone member reads; the isolated baseline probe found unchanged results and Japanese custom dates fail the fixed parser.",
+      "Extend": "inventory/settings-audit.md: no consumer; extraction constructs fixed results and public Result exposes no extension map.",
+      "NextPageURL": "inventory/settings-audit.md: no consumer; extraction does not set it and public Result does not expose pagination."
+    }
+  },
+  "representative_sample": {
+    "url": "https://www.yomiuri.co.jp/local/kyushu/news/20260919-GYS1T00117/",
+    "sha256": "30c9d68f6e68dbe8c7afae0a94dac60edd89d43c01e589efd21ccfa82f279940",
+    "bytes": 216648,
+    "storage": "platform session-state capture area"
+  },
+  "fresh_validation": {
+    "source": {
+      "url": "https://www.yomiuri.co.jp/local/kyushu/news/20260919-GYS1T00117/",
+      "sha256": "30c9d68f6e68dbe8c7afae0a94dac60edd89d43c01e589efd21ccfa82f279940",
+      "bytes": 216648,
+      "headline": "幕末の大阪の庶民は高級魚を食べていた…「梅田墓」の歯石分析、タイ・サケ・大阪湾でとれない魚介「天下の台所」うかがえる研究結果",
+      "metadata_keys": [
+        "article:modified_time",
+        "article:published_time",
+        "description",
+        "fb:app_id",
+        "og:description",
+        "og:image",
+        "og:site_name",
+        "og:title",
+        "og:type",
+        "og:url",
+        "robots",
+        "theme-color",
+        "twitter:card",
+        "twitter:description",
+        "twitter:site",
+        "twitter:title",
+        "twitter:url",
+        "viewport"
+      ],
+      "paragraph_boundaries": {
+        "count": 28,
+        "first": {
+          "present": true,
+          "sha256": "9f164988dcf230beb6b21f33903aa1a051bccb6a58ef138ecfc3bfd2ccc6a68d",
+          "length": 182
+        },
+        "middle": {
+          "present": true,
+          "sha256": "7e0bc874c936232c22eb2adc3d1367cbd4485de4315e9ff68b167b827cd5e2dd",
+          "length": 60
+        },
+        "last": {
+          "present": true,
+          "sha256": "a5fa11ce3bc8f0ebc817b676ba2e01bad0d6f2ca5f7ef610bc9130f2e462bfce",
+          "length": 60
+        }
+      },
+      "clutter_markers_observed": [
+        "class=\"ad_inview\"",
+        "class=\"ads_inview\"",
+        "class=\"article-header\"",
+        "class=\"c-article-header-date\"",
+        "class=\"ca_profitx_ad\"",
+        "class=\"ca_profitx_ad_container ca_profitx_mediaid_5798 ca_profitx_pageid_38679\"",
+        "class=\"ca_profitx_ad_container ca_profitx_mediaid_5798 ca_profitx_pageid_38682\"",
+        "class=\"ev-article-manual-related__article-inline\"",
+        "class=\"fn-sidebar-headlines p-sidebar-headlines\"",
+        "class=\"globalnav-all\"",
+        "class=\"globalnav-belt\"",
+        "class=\"item p-ad-infeed ads-hide-sp\""
+      ],
+      "retained_outside_repository": true
+    },
+    "parser": {
+      "headline": "幕末の大阪の庶民は高級魚を食べていた…「梅田墓」の歯石分析、タイ・サケ・大阪湾でとれない魚介「天下の台所」うかがえる研究結果",
+      "author_present": false,
+      "date_present": true,
+      "lead_image_present": true,
+      "paragraph_boundaries": {
+        "count": 4,
+        "first": {
+          "present": true,
+          "sha256": "9f164988dcf230beb6b21f33903aa1a051bccb6a58ef138ecfc3bfd2ccc6a68d",
+          "length": 182
+        },
+        "middle": {
+          "present": true,
+          "sha256": "a0d59d28ccab8b6b198649a9509f58e8f4bc8512579e99a6fe556c7029408caf",
+          "length": 115
+        },
+        "last": {
+          "present": true,
+          "sha256": "d60469cf7bb4a55bd6bb5e302f6544ffe613b570cee3436462108c9b2c8c8dee",
+          "length": 126
+        }
+      },
+      "content_length": 1577,
+      "clutter_absent": true
+    },
+    "comparison": {
+      "headline_normalized_match": true,
+      "source_has_first_middle_last": true,
+      "parser_has_first_middle_last": true,
+      "actual_clutter_absent": true
+    }
+  },
+  "encoding_contract": {
+    "original_raw_sha256": "30c9d68f6e68dbe8c7afae0a94dac60edd89d43c01e589efd21ccfa82f279940",
+    "original_bytes": 216648,
+    "declared_encoding": "UTF-8",
+    "used_encoding": "utf-8",
+    "decoded_input_sha256": "30c9d68f6e68dbe8c7afae0a94dac60edd89d43c01e589efd21ccfa82f279940",
+    "transcoded": false,
+    "replacement_errors": false,
+    "probe_input_contract": "migration-probe received the strict UTF-8 decoded string"
+  },
+  "independent_capture_2026_09_19": {
+    "capture": {
+      "attempted_at": "2026-09-19T13:19:38.932875+00:00",
+      "http_status": 200,
+      "final_url": "https://www.yomiuri.co.jp/local/kyushu/news/20260919-GYS1T00117/",
+      "content_type": "text/html; charset=UTF-8",
+      "encoding": "UTF-8",
+      "raw_sha256": "30c9d68f6e68dbe8c7afae0a94dac60edd89d43c01e589efd21ccfa82f279940",
+      "decoded_utf8_sha256": "30c9d68f6e68dbe8c7afae0a94dac60edd89d43c01e589efd21ccfa82f279940"
+    },
+    "source": {
+      "headline": "幕末の大阪の庶民は高級魚を食べていた…「梅田墓」の歯石分析、タイ・サケ・大阪湾でとれない魚介「天下の台所」うかがえる研究結果",
+      "headline_sha256": "6766380806c63278109fdac4a08fd380cf3abc7a21bf023148a54e2f6fb14a47",
+      "headline_selector": "h1.title-article",
+      "body_selector": ".p-main-contents",
+      "body_selector_reason": "p-main-contents is the article's prose container; the sidebar and related links are sibling sections.",
+      "body_kind": "paragraphs",
+      "paragraph_count": 6,
+      "paragraph_sha256": [
+        "9f164988dcf230beb6b21f33903aa1a051bccb6a58ef138ecfc3bfd2ccc6a68d",
+        "b390f031efca7a8e902c5be8bcb431f16afc627676dc8564d365e2c18c456ebd",
+        "a0d59d28ccab8b6b198649a9509f58e8f4bc8512579e99a6fe556c7029408caf",
+        "d60469cf7bb4a55bd6bb5e302f6544ffe613b570cee3436462108c9b2c8c8dee",
+        "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+        "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35"
+      ],
+      "paragraph_lengths": [
+        182,
+        54,
+        115,
+        126,
+        1,
+        1
+      ]
+    },
+    "parser": {
+      "formats": {
+        "html": {
+          "headline": "幕末の大阪の庶民は高級魚を食べていた…「梅田墓」の歯石分析、タイ・サケ・大阪湾でとれない魚介「天下の台所」うかがえる研究結果",
+          "headline_matches_source": true,
+          "content_sha256": "7a282f1f8802c554b867d597a5375613c52d86a59c4ecd74c20630d0e2562c4d",
+          "content_length": 521,
+          "source_parts_present_anywhere": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "markdown": {
+          "headline": "幕末の大阪の庶民は高級魚を食べていた…「梅田墓」の歯石分析、タイ・サケ・大阪湾でとれない魚介「天下の台所」うかがえる研究結果",
+          "headline_matches_source": true,
+          "content_sha256": "d91ad4c905d595e5c868ea476647cd531366665fd084bb4d809de7bcdd2bb87a",
+          "content_length": 566,
+          "source_parts_present_anywhere": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "text": {
+          "headline": "幕末の大阪の庶民は高級魚を食べていた…「梅田墓」の歯石分析、タイ・サケ・大阪湾でとれない魚介「天下の台所」うかがえる研究結果",
+          "headline_matches_source": true,
+          "content_sha256": "4f86b3be68d21ef3d94fed6326b68cd19db04696ef5d78280b316606dc3d914e",
+          "content_length": 525,
+          "source_parts_present_anywhere": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    }
+  },
+  "fresh_validation_superseded": {
+    "replaced_by": "independent_capture_2026_09_19",
+    "reason": "The prior comparison recorded only source/parser field-presence booleans. It did not establish independently selected source-body retention in parser output.",
+    "historical_capture_preserved": true
+  }
+}

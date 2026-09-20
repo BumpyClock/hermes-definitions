@@ -1,0 +1,235 @@
+{
+  "protocol": 1,
+  "definitions": [
+    "definitions/deadline.com.yaml",
+    "definitions/www.latimes.com.yaml",
+    "definitions/www.washingtonpost.com.yaml",
+    "definitions/www.buzzfeed.com.yaml",
+    "definitions/www.cnet.com.yaml",
+    "definitions/www.fool.com.yaml",
+    "definitions/www.ndtv.com.yaml",
+    "definitions/twitter.com.yaml",
+    "definitions/theverge.yaml",
+    "definitions/www.si.com.yaml",
+    "definitions/nymag.com.yaml",
+    "definitions/www.fortinet.com.yaml",
+    "definitions/www.polygon.com.yaml",
+    "definitions/www.vox.com.yaml"
+  ],
+  "case_sources": [
+    {
+      "definition": "definitions/deadline.com.yaml",
+      "path": "fixtures/DeadlineExtractor/cases.json",
+      "prefix": "deadlineextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/www.latimes.com.yaml",
+      "path": "fixtures/LATimesExtractor/cases.json",
+      "prefix": "latimesextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/www.washingtonpost.com.yaml",
+      "path": "fixtures/WashingtonPostExtractor/cases.json",
+      "prefix": "washingtonpostextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/www.buzzfeed.com.yaml",
+      "path": "fixtures/BuzzFeedExtractor/cases.json",
+      "prefix": "buzzfeedextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/www.cnet.com.yaml",
+      "path": "fixtures/WwwCnetComExtractor/cases.json",
+      "prefix": "wwwcnetcomextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/www.fool.com.yaml",
+      "path": "fixtures/FoolExtractor/cases.json",
+      "prefix": "foolextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/www.ndtv.com.yaml",
+      "path": "fixtures/NDTVExtractor/cases.json",
+      "prefix": "ndtvextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/twitter.com.yaml",
+      "path": "fixtures/TwitterExtractor/cases.json",
+      "prefix": "twitterextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/theverge.yaml",
+      "path": "fixtures/theverge/cases.json",
+      "prefix": "theverge",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/www.si.com.yaml",
+      "path": "fixtures/SIExtractor/cases.json",
+      "prefix": "siextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/nymag.com.yaml",
+      "path": "fixtures/NYMagExtractor/cases.json",
+      "prefix": "nymagextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/www.fortinet.com.yaml",
+      "path": "fixtures/WwwFortinetComExtractor/cases.json",
+      "prefix": "wwwfortinetcomextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/www.polygon.com.yaml",
+      "path": "fixtures/PolygonExtractor/cases.json",
+      "prefix": "polygonextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/www.vox.com.yaml",
+      "path": "fixtures/VoxExtractor/cases.json",
+      "prefix": "voxextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    }
+  ],
+  "operations": [
+    "condition.descendant",
+    "content.default_cleaner",
+    "content.groups",
+    "content.preserve",
+    "content.remove",
+    "hosts.exact-www",
+    "metadata.attribute",
+    "metadata.text",
+    "transform.element.move",
+    "transform.element.remove",
+    "transform.element.rename",
+    "transform.element.retain",
+    "transform.element.unwrap",
+    "transform.noscript.recover",
+    "transform.noscript.recover.self"
+  ],
+  "algorithms": []
+}

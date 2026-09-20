@@ -1,0 +1,362 @@
+{
+  "protocol": 1,
+  "definitions": [
+    "definitions/www.al.com.yaml",
+    "definitions/www.androidcentral.com.yaml",
+    "definitions/bbc.yaml",
+    "definitions/www.broadwayworld.com.yaml",
+    "definitions/www.cbc.ca.yaml",
+    "definitions/www.eonline.com.yaml",
+    "definitions/fandom.wikia.com.yaml",
+    "definitions/www.gruene.de.yaml",
+    "definitions/www.itmedia.co.jp.yaml",
+    "definitions/www.jnsa.org.yaml",
+    "definitions/www.lemonde.fr.yaml",
+    "definitions/www.mentalfloss.com.yaml",
+    "definitions/www.npr.org.yaml",
+    "definitions/www.nydailynews.com.yaml",
+    "definitions/phpspot.org.yaml",
+    "definitions/www.prospectmagazine.co.uk.yaml",
+    "definitions/www.rbbtoday.com.yaml",
+    "definitions/sciencefly.com.yaml",
+    "definitions/www.theatlantic.com.yaml",
+    "definitions/www.tmz.com.yaml",
+    "definitions/www.today.com.yaml",
+    "definitions/uproxx.com.yaml",
+    "definitions/www.wired.com.yaml"
+  ],
+  "case_sources": [
+    {
+      "definition": "definitions/www.al.com.yaml",
+      "path": "fixtures/AlComExtractor/cases.json",
+      "prefix": "alcomextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/bbc.yaml",
+      "path": "fixtures/bbc/cases.json",
+      "prefix": "bbc",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/www.broadwayworld.com.yaml",
+      "path": "fixtures/BroadwayWorldExtractor/cases.json",
+      "prefix": "broadwayworldextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/www.cbc.ca.yaml",
+      "path": "fixtures/CbcCaExtractor/cases.json",
+      "prefix": "cbccaextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/www.eonline.com.yaml",
+      "path": "fixtures/EOnlineExtractor/cases.json",
+      "prefix": "eonlineextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/fandom.wikia.com.yaml",
+      "path": "fixtures/FandomWikiaExtractor/cases.json",
+      "prefix": "fandomwikiaextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/www.gruene.de.yaml",
+      "path": "fixtures/GrueneDeExtractor/cases.json",
+      "prefix": "gruenedeextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/www.itmedia.co.jp.yaml",
+      "path": "fixtures/ItmediaCoJpExtractor/cases.json",
+      "prefix": "itmediacojpextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/www.lemonde.fr.yaml",
+      "path": "fixtures/LemondeFrExtractor/cases.json",
+      "prefix": "lemondefrextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/www.mentalfloss.com.yaml",
+      "path": "fixtures/MentalFlossExtractor/cases.json",
+      "prefix": "mentalflossextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/www.npr.org.yaml",
+      "path": "fixtures/NPRExtractor/cases.json",
+      "prefix": "nprextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/www.nydailynews.com.yaml",
+      "path": "fixtures/NYDailyNewsExtractor/cases.json",
+      "prefix": "nydailynewsextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/phpspot.org.yaml",
+      "path": "fixtures/PhpspotOrgExtractor/cases.json",
+      "prefix": "phpspotorgextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/www.prospectmagazine.co.uk.yaml",
+      "path": "fixtures/ProspectMagazineCoUkExtractor/cases.json",
+      "prefix": "prospectmagazinecoukextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/www.rbbtoday.com.yaml",
+      "path": "fixtures/RbbtodayComExtractor/cases.json",
+      "prefix": "rbbtodaycomextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/sciencefly.com.yaml",
+      "path": "fixtures/ScienceflyComExtractor/cases.json",
+      "prefix": "scienceflycomextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/www.tmz.com.yaml",
+      "path": "fixtures/TMZExtractor/cases.json",
+      "prefix": "tmzextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/www.theatlantic.com.yaml",
+      "path": "fixtures/TheAtlanticExtractor/cases.json",
+      "prefix": "theatlanticextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/www.today.com.yaml",
+      "path": "fixtures/TodayExtractor/cases.json",
+      "prefix": "todayextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/uproxx.com.yaml",
+      "path": "fixtures/UproxxExtractor/cases.json",
+      "prefix": "uproxxextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/www.androidcentral.com.yaml",
+      "path": "fixtures/WwwAndroidcentralComExtractor/cases.json",
+      "prefix": "wwwandroidcentralcomextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/www.jnsa.org.yaml",
+      "path": "fixtures/WwwJnsaOrgExtractor/cases.json",
+      "prefix": "wwwjnsaorgextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    },
+    {
+      "definition": "definitions/www.wired.com.yaml",
+      "path": "fixtures/WwwWiredComExtractor/cases.json",
+      "prefix": "wwwwiredcomextractor",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "contains_formats": [
+        "html",
+        "markdown"
+      ]
+    }
+  ],
+  "operations": [
+    "content.default_cleaner",
+    "content.groups",
+    "content.remove",
+    "hosts.exact-www",
+    "metadata.attribute",
+    "metadata.text",
+    "transform.element.rename"
+  ],
+  "algorithms": []
+}

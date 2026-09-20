@@ -1,0 +1,24 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/thoughtcatalog_com.go",
+  "cases": [
+    {
+      "file": "ThoughtCatalogExtractor-synthetic-article.html",
+      "seed": "issue39 ThoughtCatalogExtractor selector-string-4 synthetic article boundary",
+      "url": "https://thoughtcatalog.com/issue39/synthetic-article",
+      "title": "Synthetic ThoughtCatalogExtractor headline",
+      "exactly_once": [
+        "ThoughtCatalogExtractor primary paragraph.",
+        "ThoughtCatalogExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_ThoughtCatalogExtractor",
+        "DO_NOT_INCLUDE_ThoughtCatalogExtractor"
+      ],
+      "author": "Ada Reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://thoughtcatalog.com/assets/ThoughtCatalogExtractor.jpg"
+    }
+  ]
+}

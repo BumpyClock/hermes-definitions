@@ -1,0 +1,746 @@
+{
+  "protocol": 1,
+  "registry_id": "WwwEngadgetComExtractor",
+  "cohort": "selector-string-3",
+  "cohort_issue": 40,
+  "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "definition": "definitions/www.engadget.com.yaml",
+  "source_file": "internal/extractors/custom/www_engadget_com.go",
+  "canonical_domain": "www.engadget.com",
+  "hosts": [
+    "www.engadget.com"
+  ],
+  "declared_aliases": [],
+  "alias_semantics": "exact canonical host with reviewed www normalization; no additional aliases declared in frozen inventory",
+  "migrated": {
+    "metadata": [
+      "title",
+      "author",
+      "date_published",
+      "lead_image_url"
+    ],
+    "content_groups": [
+      [
+        "div[data-article-body=\"true\"]"
+      ],
+      [
+        "article"
+      ]
+    ],
+    "remove": [
+      ".productModule",
+      ".commerce",
+      "[class*=\"Advertisement\"]",
+      "nav",
+      "footer"
+    ],
+    "default_cleaner": true,
+    "tag_renames": {}
+  },
+  "omitted_or_unsupported": [
+    {
+      "setting": "Dek",
+      "value": {
+        "allowMultiple": false,
+        "format": "",
+        "selectors": [
+          {
+            "Attribute": "value",
+            "Selector": "meta[name=\"og:description\"]"
+          },
+          {
+            "Attribute": "value",
+            "Selector": "meta[name=\"description\"]"
+          }
+        ],
+        "timezone": ""
+      },
+      "reason": "Frozen CustomExtractor.Dek is populated in the registry but the custom execution path does not read it; current output uses GenericDekExtractor instead. No site-specific declarative equivalent is claimed; the runtime consumer gap is recorded.",
+      "status": "site-selector-unused-by-current-parser"
+    }
+  ],
+  "offline_cases": [
+    "WwwEngadgetComExtractor-synthetic-article",
+    "WwwEngadgetComExtractor-fallback-selector"
+  ],
+  "fresh": {
+    "attempts": [
+      {
+        "requested_at_utc": "2026-09-19T12:10:19.570829+00:00",
+        "status": 200,
+        "final_url": "https://www.engadget.com/lyft-extends-free-scooter-rides-for-critical-workers-184144961.html",
+        "redirects": [],
+        "bytes": 57935,
+        "html_sha256": "4ee9aa064d7fc5abf3511b1c723a7d9796ce5954a90785561418d60006eb8b56",
+        "content_type": "text/html;charset=UTF-8",
+        "error": null
+      }
+    ],
+    "observations": {
+      "titles": [
+        "Lyft extends free scooter rides for critical workers through May"
+      ],
+      "media_element_count": 6,
+      "metadata_names": [
+        "article:author",
+        "article:modified_time",
+        "article:published_time",
+        "description",
+        "mrf:tags",
+        "og:description",
+        "og:image",
+        "og:site_name",
+        "og:title",
+        "og:type",
+        "og:url",
+        "robots",
+        "thumbnail",
+        "twitter:card",
+        "twitter:description",
+        "twitter:image",
+        "twitter:site",
+        "twitter:title",
+        "viewport"
+      ],
+      "noise_class_observations": [
+        "class=\"add-on-google-btn\"",
+        "class=\"add-on-google-buttons-row\"",
+        "class=\"add-on-google-heading\"",
+        "class=\"add-on-google-widget\"",
+        "class=\"breadcrumbs\"",
+        "class=\"google-ad-placeholder clear placeholder placeholder-1-1\"",
+        "class=\"hamburger nav-opener\"",
+        "class=\"loading-more\"",
+        "class=\"loading-spinner\"",
+        "class=\"main-nav\"",
+        "class=\"nav-bottom\"",
+        "class=\"nav-drop\"",
+        "class=\"nav-opener close\"",
+        "class=\"nav-top\"",
+        "class=\"navlink navlink-best-tech\"",
+        "class=\"navlink navlink-big-tech\"",
+        "class=\"navlink navlink-cybersecurity\"",
+        "class=\"navlink navlink-entertainment\"",
+        "class=\"navlink navlink-gaming\"",
+        "class=\"navlink navlink-latest\""
+      ],
+      "selector_marker_checks": [],
+      "substantive_paragraphs_summary": [
+        {
+          "sha256": "b38002ef74c00188524fecfdc139b0af402dc31aea80449e998423e8b508fb52",
+          "chars": 60,
+          "words": 9
+        },
+        {
+          "sha256": "02331a1555602b7c868ec79ecb55cea5cc5d4a49551c2e4572431f47a7c1503c",
+          "chars": 240,
+          "words": 41
+        },
+        {
+          "sha256": "5898197d7fb50ff3f446174971fda8abc59e83b59d9c8dedc854bab253c79a51",
+          "chars": 214,
+          "words": 34
+        },
+        {
+          "sha256": "558dfb5880b59a4dcf778a74a270a3541bbd4b564097f074f2d8e8847c7ca47d",
+          "chars": 240,
+          "words": 40
+        }
+      ]
+    },
+    "reviewed_expectations": {
+      "metadata": [
+        "title",
+        "author",
+        "date_published",
+        "lead_image_url"
+      ],
+      "body": [
+        "substantive article paragraphs"
+      ],
+      "media": "lead image URL selector where declared",
+      "noise": [
+        ".productModule",
+        ".commerce",
+        "[class*=\"Advertisement\"]",
+        "nav",
+        "footer"
+      ]
+    },
+    "status": "fresh-validated",
+    "validation_note": "Real Hermes parser evaluated the obtained public article using the issue40 candidate definitions; metadata and body hashes/counts are recorded without retaining publisher HTML.",
+    "yaml_repairs": [
+      {
+        "field": "author",
+        "selector": ".byline-author",
+        "reason": "fresh article byline selector was absent from frozen rule; parser comparison passed with fallback regression"
+      }
+    ],
+    "repair_status": "fresh-parser-driven selector addition with a dedicated fallback regression",
+    "article_link_discovery": {
+      "source": "frozen fixture articleURL/og:url hint or site permalink",
+      "filtering": "article/content permalink only; feeds, static assets, fonts, manifests, navigation, privacy, index and listing URLs excluded",
+      "sample_kind": "representative public article"
+    },
+    "fallback_regression": {
+      "fixture": "fixtures/WwwEngadgetComExtractor/WwwEngadgetComExtractor-fallback-selector.html",
+      "new_selectors_exercised": [
+        ".byline-author"
+      ],
+      "expected_metadata": {
+        "author": "Fallback Reporter",
+        "date_published": "2026-09-19"
+      },
+      "expected_body": [
+        "fallback substantive paragraph one",
+        "fallback substantive paragraph two"
+      ],
+      "negative_noise": [
+        "Fallback noise 0",
+        "Fallback noise 1",
+        "Fallback noise 2",
+        "Fallback noise 3",
+        "Fallback noise 4"
+      ],
+      "before": {
+        "actual_parser_result": {
+          "author": "",
+          "content": true,
+          "date": "2026-09-19T12:00:00Z",
+          "title": "Fallback Engadget headline",
+          "word_count": 7
+        },
+        "frozen_only_missing_repaired_fields": true,
+        "definitions": "synthetic before copy with only the frozen selectors"
+      },
+      "after": {
+        "actual_parser_result": {
+          "author": "Fallback Reporter",
+          "content": true,
+          "date": "2026-09-19T12:00:00Z",
+          "title": "Fallback Engadget headline",
+          "word_count": 7
+        },
+        "candidate_conformance": "passed",
+        "definitions": "final issue40 candidate"
+      }
+    },
+    "historical_probes": {
+      "pre_final_review_assertions": {
+        "reviewed_expected": {
+          "headline": "Lyft extends free scooter rides for critical workers through May",
+          "source_metadata": {
+            "source_author_candidates": [
+              "By",
+              "Jon Fingas",
+              "April 24, 2020 2:41 pm EST"
+            ],
+            "source_date_candidates": [
+              "2020-04-24T18:41:46+00:00"
+            ],
+            "parser_author": "Jon Fingas",
+            "parser_date_published": "2020-04-24T18:41:46Z",
+            "author_matches_source": true,
+            "date_matches_source": true
+          },
+          "body_assertions": {
+            "source_edges": {
+              "first": {
+                "sha256": "b38002ef74c00188524fecfdc139b0af402dc31aea80449e998423e8b508fb52",
+                "chars": 60,
+                "words": 9
+              },
+              "middle": {
+                "sha256": "5898197d7fb50ff3f446174971fda8abc59e83b59d9c8dedc854bab253c79a51",
+                "chars": 214,
+                "words": 34
+              },
+              "last": {
+                "sha256": "6cbca5a5a14ca80bd069053cee9e523604c02d360b1efe43eeddb3477505b3e6",
+                "chars": 392,
+                "words": 67
+              }
+            },
+            "output_presence": {
+              "first": {
+                "source": {
+                  "sha256": "b38002ef74c00188524fecfdc139b0af402dc31aea80449e998423e8b508fb52",
+                  "chars": 60,
+                  "words": 9
+                },
+                "present_in_output": false
+              },
+              "middle": {
+                "source": {
+                  "sha256": "5898197d7fb50ff3f446174971fda8abc59e83b59d9c8dedc854bab253c79a51",
+                  "chars": 214,
+                  "words": 34
+                },
+                "present_in_output": true
+              },
+              "last": {
+                "source": {
+                  "sha256": "6cbca5a5a14ca80bd069053cee9e523604c02d360b1efe43eeddb3477505b3e6",
+                  "chars": 392,
+                  "words": 67
+                },
+                "present_in_output": false
+              }
+            },
+            "substantive_output_count": 4
+          },
+          "noise_assertions": [
+            {
+              "selector": ".productModule",
+              "source_present": false,
+              "output_present": false,
+              "expected_absent": false
+            },
+            {
+              "selector": ".commerce",
+              "source_present": false,
+              "output_present": false,
+              "expected_absent": false
+            },
+            {
+              "selector": "[class*=\"Advertisement\"]",
+              "source_present": false,
+              "output_present": false,
+              "expected_absent": false
+            },
+            {
+              "selector": "nav",
+              "source_present": true,
+              "output_present": false,
+              "expected_absent": true
+            },
+            {
+              "selector": "footer",
+              "source_present": false,
+              "output_present": false,
+              "expected_absent": false
+            }
+          ],
+          "finding": "independent source-markup versus parser-output comparison; publisher body prose retained only as hashes/lengths"
+        },
+        "source_output_comparison": {
+          "source_html_sha256": "4ee9aa064d7fc5abf3511b1c723a7d9796ce5954a90785561418d60006eb8b56",
+          "source_html_bytes": 57935,
+          "headline": {
+            "source_markup": {
+              "sha256": "d3697d5eeb2438f8b108626e72576f1d01c72999ee006d8a7bfce41f7080afa2",
+              "chars": 64,
+              "value": "Lyft extends free scooter rides for critical workers through May"
+            },
+            "parser_output": {
+              "sha256": "d3697d5eeb2438f8b108626e72576f1d01c72999ee006d8a7bfce41f7080afa2",
+              "chars": 64,
+              "value": "Lyft extends free scooter rides for critical workers through May"
+            },
+            "output_matches_source": true
+          },
+          "body": {
+            "source_substantive_count": 4,
+            "source_edges": {
+              "first": {
+                "sha256": "b38002ef74c00188524fecfdc139b0af402dc31aea80449e998423e8b508fb52",
+                "chars": 60,
+                "words": 9
+              },
+              "middle": {
+                "sha256": "5898197d7fb50ff3f446174971fda8abc59e83b59d9c8dedc854bab253c79a51",
+                "chars": 214,
+                "words": 34
+              },
+              "last": {
+                "sha256": "6cbca5a5a14ca80bd069053cee9e523604c02d360b1efe43eeddb3477505b3e6",
+                "chars": 392,
+                "words": 67
+              }
+            },
+            "output_substantive_count": 4,
+            "output_edges": {
+              "first": {
+                "sha256": "b38002ef74c00188524fecfdc139b0af402dc31aea80449e998423e8b508fb52",
+                "chars": 60,
+                "words": 9
+              },
+              "middle": {
+                "sha256": "5898197d7fb50ff3f446174971fda8abc59e83b59d9c8dedc854bab253c79a51",
+                "chars": 214,
+                "words": 34
+              },
+              "last": {
+                "sha256": "6cbca5a5a14ca80bd069053cee9e523604c02d360b1efe43eeddb3477505b3e6",
+                "chars": 392,
+                "words": 67
+              }
+            },
+            "source_edge_presence_in_output": {
+              "first": {
+                "source": {
+                  "sha256": "b38002ef74c00188524fecfdc139b0af402dc31aea80449e998423e8b508fb52",
+                  "chars": 60,
+                  "words": 9
+                },
+                "present_in_output": false
+              },
+              "middle": {
+                "source": {
+                  "sha256": "5898197d7fb50ff3f446174971fda8abc59e83b59d9c8dedc854bab253c79a51",
+                  "chars": 214,
+                  "words": 34
+                },
+                "present_in_output": true
+              },
+              "last": {
+                "source": {
+                  "sha256": "6cbca5a5a14ca80bd069053cee9e523604c02d360b1efe43eeddb3477505b3e6",
+                  "chars": 392,
+                  "words": 67
+                },
+                "present_in_output": false
+              }
+            }
+          },
+          "noise": {
+            "configured_removals": [
+              {
+                "selector": ".productModule",
+                "source_present": false,
+                "output_present": false,
+                "expected_absent": false
+              },
+              {
+                "selector": ".commerce",
+                "source_present": false,
+                "output_present": false,
+                "expected_absent": false
+              },
+              {
+                "selector": "[class*=\"Advertisement\"]",
+                "source_present": false,
+                "output_present": false,
+                "expected_absent": false
+              },
+              {
+                "selector": "nav",
+                "source_present": true,
+                "output_present": false,
+                "expected_absent": true
+              },
+              {
+                "selector": "footer",
+                "source_present": false,
+                "output_present": false,
+                "expected_absent": false
+              }
+            ],
+            "generic_clutter_class_count": {
+              "source": 143,
+              "output": 5
+            }
+          },
+          "findings": {
+            "headline_present": true,
+            "substantive_body_present": true,
+            "known_configured_noise_absent": true
+          },
+          "metadata": {
+            "source_author_candidates": [
+              "By",
+              "Jon Fingas",
+              "April 24, 2020 2:41 pm EST"
+            ],
+            "source_date_candidates": [
+              "2020-04-24T18:41:46+00:00"
+            ],
+            "parser_author": "Jon Fingas",
+            "parser_date_published": "2020-04-24T18:41:46Z",
+            "author_matches_source": true,
+            "date_matches_source": true
+          }
+        },
+        "parser_evaluation": {
+          "parser": "bin/hermes",
+          "definitions": "bin/issue40-cohortC-candidate/loaded-definitions",
+          "url": "https://www.engadget.com/lyft-extends-free-scooter-rides-for-critical-workers-184144961.html",
+          "validation_scope": "real parser evaluation of obtained public article; content retained only as hashes/counts",
+          "exit_code": 0,
+          "stderr": "",
+          "parsed": true,
+          "result": {
+            "url": "https://www.engadget.com/lyft-extends-free-scooter-rides-for-critical-workers-184144961.html",
+            "title": "Lyft extends free scooter rides for critical workers through May",
+            "author": "Jon Fingas",
+            "date_published": "2020-04-24T18:41:46Z",
+            "lead_image_url": "https://www.engadget.com/engadget/lyft-extends-free-scooter-rides-for-critical-workers-184144961/7e5e3a50-8658-11ea-befb-f52e76d9e7b2.jpg",
+            "word_count": 220
+          },
+          "content_observation": {
+            "html_sha256": "b7ce71dd49cbc4667c4f212120045d9a49a8947109feb99592d2e43b03ab5173",
+            "text_sha256": "36c81b2d438d86d76f13b7e6944a4f9bd37a4844c14ee3488b65bbd423c17bd9",
+            "html_chars": 3438,
+            "text_chars": 1351,
+            "word_count": 220
+          },
+          "final_candidate": {
+            "exit_code": 0,
+            "parsed": true,
+            "result": {
+              "title": "Lyft extends free scooter rides for critical workers through May",
+              "author": "Jon Fingas",
+              "date_published": "2020-04-24T18:41:46Z",
+              "lead_image_url": "https://www.engadget.com/engadget/lyft-extends-free-scooter-rides-for-critical-workers-184144961/7e5e3a50-8658-11ea-befb-f52e76d9e7b2.jpg"
+            },
+            "content": {
+              "html_sha256": "b7ce71dd49cbc4667c4f212120045d9a49a8947109feb99592d2e43b03ab5173",
+              "text_sha256": "36c81b2d438d86d76f13b7e6944a4f9bd37a4844c14ee3488b65bbd423c17bd9",
+              "html_chars": 3438,
+              "text_chars": 1351,
+              "word_count": 220
+            },
+            "archive_sha256": "8da04b8731d5ded52d56246712f6ebfa8c1b271cc3341e2548b345749597fc12"
+          }
+        }
+      }
+    },
+    "authoritative_evidence": "source_output_reconciliation_2026_09_19"
+  },
+  "consumer_audit": {
+    "CustomExtractor.Dek": "not consumed by custom path; generic GenericDekExtractor supplies current Dek behavior",
+    "CustomExtractor.Excerpt": "not consumed by custom path; Excerpt is derived from content",
+    "CustomExtractor.Extend": "no current consumer or public Result field; known unused"
+  },
+  "source_output_reconciliation_2026_09_19": {
+    "captured_article_reconciliation": {
+      "capture": {
+        "captured_at": "2026-09-19T15:51:32.997555+00:00",
+        "requested_url": "https://www.engadget.com/lyft-extends-free-scooter-rides-for-critical-workers-184144961.html",
+        "final_url": "https://www.engadget.com/lyft-extends-free-scooter-rides-for-critical-workers-184144961.html",
+        "status": 200,
+        "content_type": "text/html;charset=UTF-8",
+        "encoding": "UTF-8",
+        "raw_sha256": "4ee9aa064d7fc5abf3511b1c723a7d9796ce5954a90785561418d60006eb8b56",
+        "decoded_utf8_sha256": "4ee9aa064d7fc5abf3511b1c723a7d9796ce5954a90785561418d60006eb8b56",
+        "raw_bytes": 57935,
+        "decoded_utf8_bytes": 57935
+      },
+      "source": {
+        "editorial_root": "article.news-post",
+        "role_exclusions": [
+          "nav",
+          "footer",
+          ".productModule",
+          ".commerce",
+          "[class*=\"Advertisement\"]"
+        ],
+        "paragraph_count": 4,
+        "paragraph_sha256": [
+          "b38002ef74c00188524fecfdc139b0af402dc31aea80449e998423e8b508fb52",
+          "425889a7d5220af223be901278682fbebd58275ac363d963d6d457a492086d86",
+          "5898197d7fb50ff3f446174971fda8abc59e83b59d9c8dedc854bab253c79a51",
+          "6cbca5a5a14ca80bd069053cee9e523604c02d360b1efe43eeddb3477505b3e6"
+        ],
+        "heading_count": 0,
+        "heading_sha256": [],
+        "inline_image_count": 1,
+        "metadata": {
+          "title": {
+            "selector": "h1",
+            "sha256": "d3697d5eeb2438f8b108626e72576f1d01c72999ee006d8a7bfce41f7080afa2",
+            "length": 64,
+            "present": true
+          },
+          "author": {
+            "selector": "a.byline-author",
+            "sha256": "dc3a1d9f9a82553cc8f7c2a4df41e4593adde2df4d25c2fe18e2223b9439d522",
+            "length": 10,
+            "present": true
+          },
+          "date": {
+            "selector": "meta[property=\"article:published_time\"]",
+            "sha256": "283ff240f4121c6d615ff6abf78a92394cc8881fffad42ff69fbf7b0ceaa1ac2",
+            "length": 25,
+            "present": true
+          },
+          "image": {
+            "selector": "meta[property=\"og:image\"]",
+            "sha256": "ddc4b3016e37e1ab3d1c3000917532dee89426f5ccb849efe3d9610e0339abbe",
+            "length": 137,
+            "present": true
+          }
+        }
+      },
+      "formats": {
+        "html": {
+          "content_sha256": "36c81b2d438d86d76f13b7e6944a4f9bd37a4844c14ee3488b65bbd423c17bd9",
+          "content_length": 1351,
+          "source_paragraphs_matched": 4,
+          "source_paragraphs_total": 4,
+          "source_paragraph_sha256": [
+            "b38002ef74c00188524fecfdc139b0af402dc31aea80449e998423e8b508fb52",
+            "425889a7d5220af223be901278682fbebd58275ac363d963d6d457a492086d86",
+            "5898197d7fb50ff3f446174971fda8abc59e83b59d9c8dedc854bab253c79a51",
+            "6cbca5a5a14ca80bd069053cee9e523604c02d360b1efe43eeddb3477505b3e6"
+          ],
+          "source_headings_matched": 0,
+          "source_headings_total": 0,
+          "source_image_count": 1,
+          "rendered_image_count": 1,
+          "metadata": {
+            "title": {
+              "sha256": "d3697d5eeb2438f8b108626e72576f1d01c72999ee006d8a7bfce41f7080afa2",
+              "length": 64,
+              "present": true,
+              "matches_source": true
+            },
+            "author": {
+              "sha256": "dc3a1d9f9a82553cc8f7c2a4df41e4593adde2df4d25c2fe18e2223b9439d522",
+              "length": 10,
+              "present": true,
+              "matches_source": true
+            },
+            "date": {
+              "sha256": "283ff240f4121c6d615ff6abf78a92394cc8881fffad42ff69fbf7b0ceaa1ac2",
+              "length": 25,
+              "present": true,
+              "matches_source": true
+            },
+            "image": {
+              "sha256": "ddc4b3016e37e1ab3d1c3000917532dee89426f5ccb849efe3d9610e0339abbe",
+              "length": 137,
+              "present": true,
+              "matches_source": true
+            }
+          }
+        },
+        "markdown": {
+          "content_sha256": "36c81b2d438d86d76f13b7e6944a4f9bd37a4844c14ee3488b65bbd423c17bd9",
+          "content_length": 1351,
+          "source_paragraphs_matched": 4,
+          "source_paragraphs_total": 4,
+          "source_paragraph_sha256": [
+            "b38002ef74c00188524fecfdc139b0af402dc31aea80449e998423e8b508fb52",
+            "425889a7d5220af223be901278682fbebd58275ac363d963d6d457a492086d86",
+            "5898197d7fb50ff3f446174971fda8abc59e83b59d9c8dedc854bab253c79a51",
+            "6cbca5a5a14ca80bd069053cee9e523604c02d360b1efe43eeddb3477505b3e6"
+          ],
+          "source_headings_matched": 0,
+          "source_headings_total": 0,
+          "source_image_count": 1,
+          "rendered_image_count": 1,
+          "metadata": {
+            "title": {
+              "sha256": "d3697d5eeb2438f8b108626e72576f1d01c72999ee006d8a7bfce41f7080afa2",
+              "length": 64,
+              "present": true,
+              "matches_source": true
+            },
+            "author": {
+              "sha256": "dc3a1d9f9a82553cc8f7c2a4df41e4593adde2df4d25c2fe18e2223b9439d522",
+              "length": 10,
+              "present": true,
+              "matches_source": true
+            },
+            "date": {
+              "sha256": "283ff240f4121c6d615ff6abf78a92394cc8881fffad42ff69fbf7b0ceaa1ac2",
+              "length": 25,
+              "present": true,
+              "matches_source": true
+            },
+            "image": {
+              "sha256": "ddc4b3016e37e1ab3d1c3000917532dee89426f5ccb849efe3d9610e0339abbe",
+              "length": 137,
+              "present": true,
+              "matches_source": true
+            }
+          }
+        },
+        "text": {
+          "content_sha256": "36c81b2d438d86d76f13b7e6944a4f9bd37a4844c14ee3488b65bbd423c17bd9",
+          "content_length": 1351,
+          "source_paragraphs_matched": 4,
+          "source_paragraphs_total": 4,
+          "source_paragraph_sha256": [
+            "b38002ef74c00188524fecfdc139b0af402dc31aea80449e998423e8b508fb52",
+            "425889a7d5220af223be901278682fbebd58275ac363d963d6d457a492086d86",
+            "5898197d7fb50ff3f446174971fda8abc59e83b59d9c8dedc854bab253c79a51",
+            "6cbca5a5a14ca80bd069053cee9e523604c02d360b1efe43eeddb3477505b3e6"
+          ],
+          "source_headings_matched": 0,
+          "source_headings_total": 0,
+          "source_image_count": 1,
+          "rendered_image_count": 0,
+          "metadata": {
+            "title": {
+              "sha256": "d3697d5eeb2438f8b108626e72576f1d01c72999ee006d8a7bfce41f7080afa2",
+              "length": 64,
+              "present": true,
+              "matches_source": true
+            },
+            "author": {
+              "sha256": "dc3a1d9f9a82553cc8f7c2a4df41e4593adde2df4d25c2fe18e2223b9439d522",
+              "length": 10,
+              "present": true,
+              "matches_source": true
+            },
+            "date": {
+              "sha256": "283ff240f4121c6d615ff6abf78a92394cc8881fffad42ff69fbf7b0ceaa1ac2",
+              "length": 25,
+              "present": true,
+              "matches_source": true
+            },
+            "image": {
+              "sha256": "ddc4b3016e37e1ab3d1c3000917532dee89426f5ccb849efe3d9610e0339abbe",
+              "length": 137,
+              "present": true,
+              "matches_source": true
+            }
+          }
+        }
+      }
+    },
+    "custom_body_no_fallback": {
+      "artifact": "bin/issue40-four-custom-body-proof-v2/current-no-fallback.json",
+      "artifact_sha256": "07c2bc39b20598c18b238874234f1c56b4548ffa0d32cef445b44cb63053389d",
+      "result": {
+        "definitions_configured": true,
+        "fallback": false,
+        "content_type": "html",
+        "extractor_used": "custom:www.engadget.com",
+        "content_sha256": "36c81b2d438d86d76f13b7e6944a4f9bd37a4844c14ee3488b65bbd423c17bd9",
+        "content_length": 1351,
+        "source_paragraphs_total": 4,
+        "source_paragraphs_matched": 4,
+        "source_paragraph_sha256": [
+          "b38002ef74c00188524fecfdc139b0af402dc31aea80449e998423e8b508fb52",
+          "425889a7d5220af223be901278682fbebd58275ac363d963d6d457a492086d86",
+          "5898197d7fb50ff3f446174971fda8abc59e83b59d9c8dedc854bab253c79a51",
+          "6cbca5a5a14ca80bd069053cee9e523604c02d360b1efe43eeddb3477505b3e6"
+        ]
+      },
+      "definitions_configured": true,
+      "fallback": false,
+      "source_copy": "bin/issue40-rolling-paired-proof-v1-source",
+      "engine_source": "../hermes/bin/full-transition-acceptance-candidate-v1/source"
+    },
+    "disposition": "fresh-validated",
+    "historical_probe_note": "fresh.source_output_comparison remains an unmodified historical edge-only probe. Its false edge flags are not accepted as source-to-output proof.",
+    "fixture_bound_assertions": {
+      "artifact": "bin/issue40-four-fixture-bound-v2.json",
+      "artifact_sha256": "b27b8023af4add9737913578c959884f023ea9b28049af8a6e9c59e1b6681a14",
+      "passed_case_format_runs": 6,
+      "fallback": "bound probe only; custom-root proof is recorded separately with Fallback=false"
+    },
+    "pinned_engine": {
+      "candidate": "../hermes/bin/full-transition-acceptance-candidate-v1/definition-conformance",
+      "build_id": "fc9a29d2f3dbc140ddc8a72d2fd87e4828362cd25f03a3b9c2a97da8a231588d",
+      "executable_sha256": "353fe469e7789bd0bbb7e6edcde2fe2c1919de4f3afb9334c289c7fb5780782e",
+      "source_sha256": "b27deacf1455712b793b7d37a11f909779c60f88ee8a43703df44f04b1ea648d",
+      "bound_probe": "../hermes/bin/full-transition-acceptance-bound-probe-v1/migration-probe",
+      "bound_probe_sha256": "8ee29a6b877eed208cdb608d041bdc40bdbacba0f57455d4083bb38514aab1e2"
+    }
+  },
+  "status": "fresh-validated"
+}

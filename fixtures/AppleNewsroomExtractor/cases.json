@@ -1,0 +1,36 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_apple_com.go",
+  "cases": [
+    {
+      "file": "AppleNewsroomExtractor-synthetic-article.html",
+      "seed": "issue39 AppleNewsroomExtractor selector-string-4 synthetic article boundary",
+      "url": "https://www.apple.com/issue39/synthetic-article",
+      "title": "Synthetic AppleNewsroomExtractor headline",
+      "exactly_once": [
+        "AppleNewsroomExtractor primary paragraph.",
+        "AppleNewsroomExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_AppleNewsroomExtractor",
+        "DO_NOT_INCLUDE_AppleNewsroomExtractor"
+      ],
+      "lead_image_url": "https://www.apple.com/assets/AppleNewsroomExtractor.jpg"
+    },
+    {
+      "file": "AppleNewsroomExtractor-missing-image.html",
+      "seed": "issue39 AppleNewsroomExtractor missing optional metadata edge case",
+      "url": "https://www.apple.com/issue39/missing-metadata",
+      "title": "Synthetic AppleNewsroomExtractor headline",
+      "exactly_once": [
+        "AppleNewsroomExtractor primary paragraph.",
+        "AppleNewsroomExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_AppleNewsroomExtractor",
+        "DO_NOT_INCLUDE_AppleNewsroomExtractor"
+      ]
+    }
+  ]
+}

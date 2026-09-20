@@ -1,0 +1,63 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/bookwalker_jp.go",
+  "cases": [
+    {
+      "file": "BookwalkerJpExtractor-current-product.html",
+      "seed": "Original product-layout regression: primary synopsis, cover, author, release date, duplicate synopsis and purchase controls",
+      "url": "https://bookwalker.jp/issue37/current-product",
+      "title": "Synthetic mountain cookbook",
+      "author": "Ada Writer",
+      "date_published": "2019-03-05",
+      "lead_image_url": "https://bookwalker.jp/images/synthetic-cover.jpg",
+      "exactly_once": [
+        "An original guide to cooking at a mountain observatory.",
+        "The first chapter explains how the researchers prepare their shared evening meal.",
+        "The middle chapter follows their experiments with simple seasonal ingredients.",
+        "The closing chapter records a successful dinner after a long night of observations."
+      ],
+      "contains": [
+        "https://bookwalker.jp/images/synthetic-cover.jpg"
+      ],
+      "exclude": [
+        "OUTSIDE_CURRENT_BOOK_NAVIGATION",
+        "UNWANTED_EXPAND_CONTROL",
+        "DUPLICATE_SECOND_SYNOPSIS",
+        "UNWANTED_CART_AND_REWARD_CONTROLS",
+        "loading.png"
+      ]
+    },
+    {
+      "file": "BookwalkerJpExtractor-missing-optional.html",
+      "seed": "issue37 BookwalkerJpExtractor missing optional metadata edge case",
+      "url": "https://bookwalker.jp/issue37/missing-optional",
+      "title": "Synthetic BookwalkerJpExtractor headline",
+      "exactly_once": [
+        "BookwalkerJpExtractor primary paragraph.",
+        "BookwalkerJpExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_BookwalkerJpExtractor",
+        "OUTSIDE_RELATED_BookwalkerJpExtractor"
+      ]
+    },
+    {
+      "file": "BookwalkerJpExtractor-synthetic-article.html",
+      "seed": "issue37 BookwalkerJpExtractor synthetic article boundary",
+      "url": "https://bookwalker.jp/issue37/synthetic-article",
+      "title": "Synthetic BookwalkerJpExtractor headline",
+      "exactly_once": [
+        "BookwalkerJpExtractor primary paragraph.",
+        "BookwalkerJpExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_BookwalkerJpExtractor",
+        "OUTSIDE_RELATED_BookwalkerJpExtractor"
+      ],
+      "author": "Synthetic BookwalkerJpExtractor author",
+      "lead_image_url": "https://bookwalker.jp/assets/BookwalkerJpExtractor.jpg",
+      "date_published": "2024-03-04"
+    }
+  ]
+}

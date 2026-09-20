@@ -1,0 +1,234 @@
+{
+  "protocol": 1,
+  "id": "PastebinExtractor",
+  "cohort": "selector-string-4",
+  "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "definition": "definitions/pastebin.com.yaml",
+  "live_capture": {
+    "attempted_at": "2026-09-19T12:07:42.536056+00:00",
+    "homepage_url": "https://pastebin.com/",
+    "article_url": "https://pastebin.com/6tNkAtgN?source=public_pastes",
+    "homepage": {
+      "status": 200,
+      "final_url": "https://pastebin.com/",
+      "bytes": 43014,
+      "sha256": "2c5fa5d396ca6131e80941bd8f308d2b108b7e9626ea944d91612b8dc23cd81a",
+      "content_type": "text/html; charset=UTF-8"
+    },
+    "article": {
+      "status": 200,
+      "final_url": "https://pastebin.com/6tNkAtgN?source=public_pastes",
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "a73905085b7affa36163f9bb3aba9eb5fe2fbb81e046eb39b9dca996f4bd983a",
+      "bytes": 23052
+    },
+    "status": "fresh-validated",
+    "observations": {
+      "content_score": 8,
+      "title_or_h1_present": true,
+      "substantive_paragraph_count": 0,
+      "media_element_count": 2
+    },
+    "errors": [],
+    "candidate_links": [
+      "https://pastebin.com/6tNkAtgN?source=public_pastes",
+      "https://pastebin.com/XH6WfubL?source=public_pastes"
+    ],
+    "discovery_method": "homepage anchor scoring with article/card text, dated/permalink paths, and content-shape validation; max 3 candidates",
+    "candidate_attempts": [
+      {
+        "url": "https://pastebin.com/6tNkAtgN?source=public_pastes",
+        "status": 200,
+        "final_url": "https://pastebin.com/6tNkAtgN?source=public_pastes",
+        "content_type": "text/html; charset=UTF-8",
+        "content_score": 8
+      },
+      {
+        "url": "https://pastebin.com/XH6WfubL?source=public_pastes",
+        "status": 200,
+        "final_url": "https://pastebin.com/XH6WfubL?source=public_pastes",
+        "content_type": "text/html; charset=UTF-8",
+        "content_score": 8
+      }
+    ],
+    "representative_candidate_shape": true,
+    "parser_probe": {
+      "url": "https://pastebin.com/6tNkAtgN?source=public_pastes",
+      "title": "fe7 rando settings for importing (requires yune 9.4 preview 4 build)",
+      "author": "yojimbos_law",
+      "date": "",
+      "lead_image_url": "https://pastebin.com/i/facebook.png",
+      "content_nonempty": true,
+      "content_length": 3896,
+      "content_marker_observations": []
+    }
+  },
+  "offline_cases": [
+    "PastebinExtractor-synthetic-article"
+  ],
+  "source_inventory": "inventory/sites/PastebinExtractor.json",
+  "legacy_audit": {
+    "omitted_or_unsupported": [
+      "Extend=null (no active behavior)",
+      "NextPageURL=null (no active behavior)"
+    ],
+    "evidence_source": "inventory/settings-audit.md and inventory/settings.json; isolated baseline differential probe recorded at inventory/settings-audit.md:16-21",
+    "effectiveness_evidence": {
+      "allowMultiple": "inventory/settings-audit.md: active definitions never set it true; customFieldValue always selects First and firstCustomField returns the first nonempty selector.",
+      "format_timezone": "inventory/settings-audit.md: no FieldExtractor.Format or timezone member reads; the isolated baseline probe found unchanged results and Japanese custom dates fail the fixed parser.",
+      "Extend": "inventory/settings-audit.md: no consumer; extraction constructs fixed results and public Result exposes no extension map.",
+      "NextPageURL": "inventory/settings-audit.md: no consumer; extraction does not set it and public Result does not expose pagination."
+    }
+  },
+  "representative_sample": {
+    "url": "https://pastebin.com/6tNkAtgN?source=public_pastes",
+    "sha256": "a73905085b7affa36163f9bb3aba9eb5fe2fbb81e046eb39b9dca996f4bd983a",
+    "bytes": 23052,
+    "storage": "platform session-state capture area"
+  },
+  "live_field_gaps": [
+    "DatePublished selector alternatives produced no value on current representative page"
+  ],
+  "fresh_validation": {
+    "source": {
+      "url": "https://pastebin.com/6tNkAtgN?source=public_pastes",
+      "sha256": "a73905085b7affa36163f9bb3aba9eb5fe2fbb81e046eb39b9dca996f4bd983a",
+      "bytes": 23052,
+      "headline": "fe7 rando settings for importing (requires yune 9.4 preview 4 build)",
+      "metadata_keys": [
+        "csrf-param",
+        "csrf-token",
+        "description",
+        "fb:app_id",
+        "google-site-verification",
+        "og:description",
+        "og:image",
+        "og:site_name",
+        "og:title",
+        "og:type",
+        "og:url",
+        "viewport"
+      ],
+      "paragraph_boundaries": {
+        "count": 0,
+        "first": {
+          "present": false
+        },
+        "middle": {
+          "present": false
+        },
+        "last": {
+          "present": false
+        }
+      },
+      "clutter_markers_observed": [
+        "class=\"adsbyvli\"",
+        "class=\"content__text -no-padding\"",
+        "class=\"cookie-button js-close-cookies\"",
+        "class=\"header\"",
+        "class=\"header__btn\"",
+        "class=\"header__container\"",
+        "class=\"header__left\"",
+        "class=\"header__links h_1024\"",
+        "class=\"header__logo\"",
+        "class=\"header__right\"",
+        "class=\"header__search\"",
+        "class=\"header_sign\""
+      ],
+      "retained_outside_repository": true
+    },
+    "parser": {
+      "headline": "fe7 rando settings for importing (requires yune 9.4 preview 4 build)",
+      "author_present": true,
+      "date_present": false,
+      "lead_image_present": true,
+      "paragraph_boundaries": {
+        "count": 0,
+        "first": {
+          "present": false
+        },
+        "middle": {
+          "present": false
+        },
+        "last": {
+          "present": false
+        }
+      },
+      "content_length": 3896,
+      "clutter_absent": true
+    },
+    "comparison": {
+      "headline_normalized_match": true,
+      "source_has_first_middle_last": false,
+      "parser_has_first_middle_last": false,
+      "actual_clutter_absent": true
+    }
+  },
+  "encoding_contract": {
+    "original_raw_sha256": "a73905085b7affa36163f9bb3aba9eb5fe2fbb81e046eb39b9dca996f4bd983a",
+    "original_bytes": 23052,
+    "declared_encoding": "UTF-8",
+    "used_encoding": "utf-8",
+    "decoded_input_sha256": "a73905085b7affa36163f9bb3aba9eb5fe2fbb81e046eb39b9dca996f4bd983a",
+    "transcoded": false,
+    "replacement_errors": false,
+    "probe_input_contract": "migration-probe received the strict UTF-8 decoded string"
+  },
+  "independent_capture_2026_09_19": {
+    "capture": {
+      "attempted_at": "2026-09-19T13:19:35.154337+00:00",
+      "http_status": 200,
+      "final_url": "https://pastebin.com/6tNkAtgN?source=public_pastes",
+      "content_type": "text/html; charset=UTF-8",
+      "encoding": "UTF-8",
+      "raw_sha256": "b5e01d6b9648e4e84850aea7432dd3faca5670863a6c93c882a3ac880fe32a75",
+      "decoded_utf8_sha256": "b5e01d6b9648e4e84850aea7432dd3faca5670863a6c93c882a3ac880fe32a75"
+    },
+    "source": {
+      "headline": "fe7 rando settings for importing (requires yune 9.4 preview 4 build)",
+      "headline_sha256": "f6408486971f37cbb4cea154ad1c711463c38e8be1bbc9dadea940560af60c57",
+      "headline_selector": "h1",
+      "body_selector": ".source",
+      "body_selector_reason": "Pastebin publishes source text, not paragraphs, in .source.",
+      "body_kind": "normalized-body-text",
+      "normalized_body_sha256": "914b006eed65a27ef996b92367f19221350b11aba6d64901c7608f18ee116ef0",
+      "normalized_body_length": 2602
+    },
+    "parser": {
+      "formats": {
+        "html": {
+          "headline": "fe7 rando settings for importing (requires yune 9.4 preview 4 build)",
+          "headline_matches_source": true,
+          "content_sha256": "f72862a38434d5c9d9e0109249f120ea08c3d1ef24966d134956d59ecf4260ff",
+          "content_length": 2602,
+          "source_parts_present_anywhere": [
+            true
+          ]
+        },
+        "markdown": {
+          "headline": "fe7 rando settings for importing (requires yune 9.4 preview 4 build)",
+          "headline_matches_source": true,
+          "content_sha256": "f4e3c7ced1a1fbd450c1bc040a0b7375015ca15defd6c56c1ed32bd952d3bcb0",
+          "content_length": 2612,
+          "source_parts_present_anywhere": [
+            false
+          ]
+        },
+        "text": {
+          "headline": "fe7 rando settings for importing (requires yune 9.4 preview 4 build)",
+          "headline_matches_source": true,
+          "content_sha256": "f72862a38434d5c9d9e0109249f120ea08c3d1ef24966d134956d59ecf4260ff",
+          "content_length": 2602,
+          "source_parts_present_anywhere": [
+            true
+          ]
+        }
+      }
+    }
+  },
+  "fresh_validation_superseded": {
+    "replaced_by": "independent_capture_2026_09_19",
+    "reason": "The prior comparison recorded only source/parser field-presence booleans. It did not establish independently selected source-body retention in parser output.",
+    "historical_capture_preserved": true
+  }
+}

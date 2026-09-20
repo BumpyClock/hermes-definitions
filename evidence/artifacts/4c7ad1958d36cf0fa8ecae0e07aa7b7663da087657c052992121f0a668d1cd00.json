@@ -1,0 +1,764 @@
+{
+  "protocol": 1,
+  "probe": "/Users/adityasharma/Projects/hermes/bin/full-transition-acceptance-bound-probe-v5/migration-probe",
+  "probe_sha256": "fabd50b34eeafbc80ca661b84a07264fc380336857ba577ed37a4184ab42354f",
+  "normalizer_sha256": "9ae1c43595f9593fd8f547173cdc062d15b01d2c8bb268e42d8dbf6b3e146287",
+  "markdown_renderer_sha256": "280987c220bc8a3cbe788a1c634d2d31926ad78114e27d506d8429375b11c7e0",
+  "sites": {
+    "247SportsExtractor": {
+      "capture": {
+        "status": 200,
+        "url": "https://247sports.com/Article/houston-cougars-hire-major-applewhite-as-head-coach-49676932/",
+        "content_type": "text/html; charset=utf-8",
+        "raw_sha256": "bd90302ca0f9c41f53673b4f1c2c1831006203bdf2003f15daaa8c1cf90921a7",
+        "final_url": "https://247sports.com/Article/houston-cougars-hire-major-applewhite-as-head-coach-49676932/",
+        "retained_decoded_path": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/research/cohort40-four/247SportsExtractor.html",
+        "encoding": {
+          "decoded_utf8_sha256": "bd90302ca0f9c41f53673b4f1c2c1831006203bdf2003f15daaa8c1cf90921a7",
+          "strict_decode": true
+        }
+      },
+      "definition": "definitions/247sports.com.yaml",
+      "definition_sha256": "b9ba02e9ecdebf8d323bfe6ecdadf9014c117ef4babe8dc9d8c337597d6d10ed",
+      "source": {
+        "root": ".article-body",
+        "exclusions_by_role": [
+          "page navigation and related content outside the independently selected article root"
+        ],
+        "title": {
+          "length": 54,
+          "sha256": "30c0dc28d936c625da60e594bb0052052ff4da55e99a6f6689a18f6b282f8162"
+        },
+        "author": {
+          "length": 12,
+          "sha256": "8422091908f5595db28e11f5e1a7c29ff25c9caeee8f57183dc3793478d13e95"
+        },
+        "date_published": "2016-12-09T15:13:00Z",
+        "lead_image_url": "https://s3media.247sports.com/Uploads/Assets/149/971/4971149.jpg?width=1200&height=628&crop=1.91:1&fit=cover",
+        "segments": [
+          {
+            "length": 136,
+            "sha256": "80426f404c22983648f89b263dceba53fe882e0194c800475ea68901a35a96e8"
+          },
+          {
+            "length": 130,
+            "sha256": "749e77c029c95b975fe9b59804f42023ed1147e8c5aeb57216c595a97ea543c9"
+          },
+          {
+            "length": 259,
+            "sha256": "c8ba84a1d6c07cec8ac696a887ec1833eff44418a74bf735f99d3e943403c1fa"
+          },
+          {
+            "length": 248,
+            "sha256": "c0cdac77b234ad6b904f167e0b255f2bb80a52245f64490ab00b2e804117498d"
+          },
+          {
+            "length": 224,
+            "sha256": "06787501a92d98e3b1806a0887b85f3d8fda51d42ecbe387431ee043a1d8de59"
+          },
+          {
+            "length": 159,
+            "sha256": "6ffe65ac8c3c61ad9dc581a7a49310459ac5d1f83770e3c4367a2bd5244dad01"
+          }
+        ],
+        "lead_image_source": "https://s3media.247sports.com/Uploads/Assets/149/971/4971149.jpg?width=1200&height=628&crop=1.91:1&fit=cover",
+        "clutter_markers": []
+      },
+      "formats": {
+        "html": {
+          "checks": {
+            "definition_bound": true,
+            "title": true,
+            "author": true,
+            "date_published": true,
+            "lead_image_url": true,
+            "body_segments": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "clutter_absent": [],
+            "cover": true
+          },
+          "content_sha256": "9cbf1ec77711d979e9dc61a0bc75e14d61314560e455526f97d869cc4293eea8",
+          "visible_text": {
+            "length": 1200,
+            "sha256": "4be5f3e8bda4b1ca3ee117c4ecf812119588d5e1eba46248ff5dd083d4500085"
+          },
+          "matched_segments": 6,
+          "segment_count": 6,
+          "command": [
+            "/Users/adityasharma/Projects/hermes/bin/full-transition-acceptance-bound-probe-v5/migration-probe",
+            "--definitions",
+            "/Users/adityasharma/Projects/hermes/bin/cohort40-parent-three-v5/247SportsExtractor/definitions",
+            "--html",
+            "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/research/cohort40-four/247SportsExtractor.html",
+            "--url",
+            "https://247sports.com/Article/houston-cougars-hire-major-applewhite-as-head-coach-49676932/",
+            "--site",
+            "247sports.com",
+            "--format",
+            "html"
+          ]
+        },
+        "markdown": {
+          "checks": {
+            "definition_bound": true,
+            "title": true,
+            "author": true,
+            "date_published": true,
+            "lead_image_url": true,
+            "body_segments": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "clutter_absent": [],
+            "cover": true
+          },
+          "content_sha256": "63996b81add28c72ef507f77e6b116f9e539c7c55039f4130cd73d8afc94ebdd",
+          "visible_text": {
+            "length": 1200,
+            "sha256": "4be5f3e8bda4b1ca3ee117c4ecf812119588d5e1eba46248ff5dd083d4500085"
+          },
+          "matched_segments": 6,
+          "segment_count": 6,
+          "command": [
+            "/Users/adityasharma/Projects/hermes/bin/full-transition-acceptance-bound-probe-v5/migration-probe",
+            "--definitions",
+            "/Users/adityasharma/Projects/hermes/bin/cohort40-parent-three-v5/247SportsExtractor/definitions",
+            "--html",
+            "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/research/cohort40-four/247SportsExtractor.html",
+            "--url",
+            "https://247sports.com/Article/houston-cougars-hire-major-applewhite-as-head-coach-49676932/",
+            "--site",
+            "247sports.com",
+            "--format",
+            "markdown"
+          ]
+        },
+        "text": {
+          "checks": {
+            "definition_bound": true,
+            "title": true,
+            "author": true,
+            "date_published": true,
+            "lead_image_url": true,
+            "body_segments": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "clutter_absent": [],
+            "cover": true
+          },
+          "content_sha256": "4be5f3e8bda4b1ca3ee117c4ecf812119588d5e1eba46248ff5dd083d4500085",
+          "visible_text": {
+            "length": 1200,
+            "sha256": "4be5f3e8bda4b1ca3ee117c4ecf812119588d5e1eba46248ff5dd083d4500085"
+          },
+          "matched_segments": 6,
+          "segment_count": 6,
+          "command": [
+            "/Users/adityasharma/Projects/hermes/bin/full-transition-acceptance-bound-probe-v5/migration-probe",
+            "--definitions",
+            "/Users/adityasharma/Projects/hermes/bin/cohort40-parent-three-v5/247SportsExtractor/definitions",
+            "--html",
+            "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/research/cohort40-four/247SportsExtractor.html",
+            "--url",
+            "https://247sports.com/Article/houston-cougars-hire-major-applewhite-as-head-coach-49676932/",
+            "--site",
+            "247sports.com",
+            "--format",
+            "text"
+          ]
+        }
+      }
+    },
+    "BustleExtractor": {
+      "capture": {
+        "status": 200,
+        "url": "https://www.bustle.com/articles/194709-13-ways-to-compliment-women-in-the-most-empowering-transformative-way-possible",
+        "content_type": "text/html; charset=utf-8",
+        "raw_sha256": "7f53c77d232bf66da452dd8b1ecf6318d4da927b16a9150ef69e19c2b1655392",
+        "final_url": "https://www.bustle.com/articles/194709-13-ways-to-compliment-women-in-the-most-empowering-transformative-way-possible",
+        "retained_decoded_path": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/research/cohort40-four/BustleExtractor.html",
+        "encoding": {
+          "decoded_utf8_sha256": "7f53c77d232bf66da452dd8b1ecf6318d4da927b16a9150ef69e19c2b1655392",
+          "strict_decode": true
+        }
+      },
+      "definition": "definitions/www.bustle.com.yaml",
+      "definition_sha256": "0878e579a837a0fd6f36e9fa4465b8d9470337270fde7837da4f30fa7322f31b",
+      "source": {
+        "root": "article",
+        "exclusions_by_role": [
+          "page navigation and related content outside the independently selected article root"
+        ],
+        "title": {
+          "length": 48,
+          "sha256": "219097db3cb5871987ca6beb64ca5154c12419c089196ef8266ffbeb75761885"
+        },
+        "author": {
+          "length": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "date_published": "2016-12-02T18:28:24.000Z",
+        "lead_image_url": "https://imgix.bustle.com/rehost/2016/12/12/e2e85084-7022-487b-87ea-8b4e826e1fb8.jpg?w=1200&h=630&fit=crop&crop=faces&fm=jpg",
+        "segments": [
+          {
+            "length": 7,
+            "sha256": "00d20d0632f5e1ef354e41b97ff4eb34c1db8e987af11dac9408b184f79d1297"
+          },
+          {
+            "length": 508,
+            "sha256": "453ded63b1b4e182d9f4955ab88df47f6b87e374dc148cf9930f3ae135b8cdca"
+          },
+          {
+            "length": 514,
+            "sha256": "623d4a0cafb7ac4174776dca8dc7686ccbf893b543dec9a2c6207391cfc00cd4"
+          },
+          {
+            "length": 787,
+            "sha256": "140dd7975113f845388156b11be687e4f43582c69a94c2a014746448a575685e"
+          },
+          {
+            "length": 389,
+            "sha256": "2148329f2f80bfd2c2150cb21555d9a8aad3bd62ab40c360aead1bc3ba952369"
+          },
+          {
+            "length": 513,
+            "sha256": "0fee953b43fbac760cb47a90df7ec42e587aa1c1cb816fb325a7a619ce62faa3"
+          },
+          {
+            "length": 536,
+            "sha256": "37004e172118cae5da3ac7c0e65821d17e324fa32ce6e48b0a75cf07a6ff6a5f"
+          },
+          {
+            "length": 567,
+            "sha256": "7a9f42f69d0649b39f7db46f35abd28692af1cc0b764e2d17aad8c96588ec426"
+          },
+          {
+            "length": 449,
+            "sha256": "a0c405b676f758281a18d018a4f4039b4b8765d1123cd6fbf4a18df046c5463c"
+          },
+          {
+            "length": 359,
+            "sha256": "de142dfe7ec639f6fccf63eccbfb3ac6ed71d4c1dad913d697083969143c1c35"
+          },
+          {
+            "length": 1143,
+            "sha256": "8bc24c42872ca42b1cf0325cd538ba4482b3780f94f21f16b72f9e92b70e3bf5"
+          },
+          {
+            "length": 762,
+            "sha256": "fe5fddba428668ab7b8acadb7f7e9a1becd118c724e973492666d09991912571"
+          },
+          {
+            "length": 953,
+            "sha256": "32962fb97510653784928725860c6bef75aca6399f1aac35763fc167ea2f7fb4"
+          },
+          {
+            "length": 820,
+            "sha256": "7e83ac67148cd19e4ff8ae8ab8f571df4c0fa729a374985253a3f042b0773890"
+          },
+          {
+            "length": 858,
+            "sha256": "179c9025d97cb0740fe8845e0bfc5ca9f19da61a93e5940340b88cbb0299f3ab"
+          },
+          {
+            "length": 576,
+            "sha256": "a7c09346929d70e964ecf890a80e06d290016634e60678fa08e30e513d5996e2"
+          },
+          {
+            "length": 446,
+            "sha256": "f29923cc883d4f62fb33f3191ffa019c434100165c7ac0ad0a8391d5eb2b2261"
+          },
+          {
+            "length": 707,
+            "sha256": "3ac728b9280d0000526eb717fda6cfa45c5c3613b5d2ce04d19242d73faa84c9"
+          },
+          {
+            "length": 505,
+            "sha256": "56be9fe45bb7c0043d85a4681a15ba27f2778ae5cddd6d91978f057dda320e7f"
+          },
+          {
+            "length": 830,
+            "sha256": "67ba0e8fa55a28616451d192e251832d32cf77917363c95bf99d58cff1de97cc"
+          },
+          {
+            "length": 686,
+            "sha256": "65cfac864b2df4ba97db560ecb68f40f92d38aface7b2087b9c3c8a8b9b67a7b"
+          },
+          {
+            "length": 526,
+            "sha256": "e1f4cccae72b06316b07283ed8405b7c977d43d1a55bbf499e8b2a04014819de"
+          },
+          {
+            "length": 100,
+            "sha256": "008152fa6fed4d2a32a66005f349fd80700f78bed167d03413d8ea98e0b61e99"
+          }
+        ],
+        "lead_image_source": "https://imgix.bustle.com/rehost/2016/12/12/e2e85084-7022-487b-87ea-8b4e826e1fb8.jpg?w=1200&h=630&fit=crop&crop=faces&fm=jpg",
+        "clutter_markers": []
+      },
+      "formats": {
+        "html": {
+          "checks": {
+            "definition_bound": true,
+            "title": true,
+            "author": true,
+            "date_published": true,
+            "lead_image_url": true,
+            "body_segments": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "clutter_absent": [],
+            "cover": true
+          },
+          "content_sha256": "dbe8ca5a092f5b7a294725fc8c4d2a8cdf6506a6a12e8e2738f17737cf178455",
+          "visible_text": {
+            "length": 14604,
+            "sha256": "689797c69b0b48dcc9a17be4fc4162c6ec3209bf4b54ad8a53f0bbbbb965524d"
+          },
+          "matched_segments": 23,
+          "segment_count": 23,
+          "command": [
+            "/Users/adityasharma/Projects/hermes/bin/full-transition-acceptance-bound-probe-v5/migration-probe",
+            "--definitions",
+            "/Users/adityasharma/Projects/hermes/bin/cohort40-parent-three-v5/BustleExtractor/definitions",
+            "--html",
+            "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/research/cohort40-four/BustleExtractor.html",
+            "--url",
+            "https://www.bustle.com/articles/194709-13-ways-to-compliment-women-in-the-most-empowering-transformative-way-possible",
+            "--site",
+            "www.bustle.com",
+            "--format",
+            "html"
+          ]
+        },
+        "markdown": {
+          "checks": {
+            "definition_bound": true,
+            "title": true,
+            "author": true,
+            "date_published": true,
+            "lead_image_url": true,
+            "body_segments": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "clutter_absent": [],
+            "cover": true
+          },
+          "content_sha256": "493cd064a71e3563ca97401a06ceccd20b1d1fa8842229c741096dd3f85da46e",
+          "visible_text": {
+            "length": 14604,
+            "sha256": "689797c69b0b48dcc9a17be4fc4162c6ec3209bf4b54ad8a53f0bbbbb965524d"
+          },
+          "matched_segments": 23,
+          "segment_count": 23,
+          "command": [
+            "/Users/adityasharma/Projects/hermes/bin/full-transition-acceptance-bound-probe-v5/migration-probe",
+            "--definitions",
+            "/Users/adityasharma/Projects/hermes/bin/cohort40-parent-three-v5/BustleExtractor/definitions",
+            "--html",
+            "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/research/cohort40-four/BustleExtractor.html",
+            "--url",
+            "https://www.bustle.com/articles/194709-13-ways-to-compliment-women-in-the-most-empowering-transformative-way-possible",
+            "--site",
+            "www.bustle.com",
+            "--format",
+            "markdown"
+          ]
+        },
+        "text": {
+          "checks": {
+            "definition_bound": true,
+            "title": true,
+            "author": true,
+            "date_published": true,
+            "lead_image_url": true,
+            "body_segments": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "clutter_absent": [],
+            "cover": true
+          },
+          "content_sha256": "689797c69b0b48dcc9a17be4fc4162c6ec3209bf4b54ad8a53f0bbbbb965524d",
+          "visible_text": {
+            "length": 14604,
+            "sha256": "689797c69b0b48dcc9a17be4fc4162c6ec3209bf4b54ad8a53f0bbbbb965524d"
+          },
+          "matched_segments": 23,
+          "segment_count": 23,
+          "command": [
+            "/Users/adityasharma/Projects/hermes/bin/full-transition-acceptance-bound-probe-v5/migration-probe",
+            "--definitions",
+            "/Users/adityasharma/Projects/hermes/bin/cohort40-parent-three-v5/BustleExtractor/definitions",
+            "--html",
+            "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/research/cohort40-four/BustleExtractor.html",
+            "--url",
+            "https://www.bustle.com/articles/194709-13-ways-to-compliment-women-in-the-most-empowering-transformative-way-possible",
+            "--site",
+            "www.bustle.com",
+            "--format",
+            "text"
+          ]
+        }
+      }
+    },
+    "ChicagoTribuneExtractor": {
+      "capture": {
+        "status": 200,
+        "url": "https://www.chicagotribune.com/2016/12/13/energy-department-rejects-trumps-request-to-name-climate-change-workers-who-remain-worried/",
+        "content_type": "text/html; charset=utf-8",
+        "raw_sha256": "339f121257948d1365469ed7e5cc306016096e4dd4e379a38a1b22e32acd2350",
+        "final_url": "https://www.chicagotribune.com/2016/12/13/energy-department-rejects-trumps-request-to-name-climate-change-workers-who-remain-worried/",
+        "retained_decoded_path": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/research/cohort40-four/ChicagoTribuneExtractor.html",
+        "encoding": {
+          "decoded_utf8_sha256": "339f121257948d1365469ed7e5cc306016096e4dd4e379a38a1b22e32acd2350",
+          "strict_decode": true
+        }
+      },
+      "definition": "definitions/www.chicagotribune.com.yaml",
+      "definition_sha256": "2ebe946810cc6cc6e8c9c21dab348fd4280bb0b0f8b25d1b6083bf06faa0b0a5",
+      "source": {
+        "root": "article#post-4198062",
+        "exclusions_by_role": [
+          "page navigation and related content outside the independently selected article root"
+        ],
+        "title": {
+          "length": 92,
+          "sha256": "25a93bce2abd8dc20bd2305fc0b00bb684bee798f92ce09400d5707b98cc5fd2"
+        },
+        "author": {
+          "length": 15,
+          "sha256": "56f3c772d27955bec66ac9374275b83baf17ae8f3d0521407343da08de37685b"
+        },
+        "date_published": "2016-12-13T16:45:00+00:00",
+        "lead_image_url": "https://www.chicagotribune.com/wp-content/uploads/migration/2016/12/13/LNQKCWO2SFHNLEVJV7AIVSBPWA.jpg?w=1200&h=785",
+        "segments": [
+          {
+            "length": 31,
+            "sha256": "2cd15138b5ce695aa03c0003fb4aa6b019e258d9bee57a2fc74ff77799be96ee"
+          },
+          {
+            "length": 42,
+            "sha256": "7fc7c8f606f31f87bb5709328b1980429a9d4aaf775b85cc9cb10aa3cb0b2602"
+          },
+          {
+            "length": 226,
+            "sha256": "617022c1f5f8da126e1ea822590ed16c269c08f00ffeaddc31de89ca8f67aaa4"
+          },
+          {
+            "length": 333,
+            "sha256": "e6d1130af67008713cf626f3725727ac8890aff35e3f5e99d10915c78bb65080"
+          },
+          {
+            "length": 269,
+            "sha256": "331a46985b452ad1d147b0a0fd61c98dc34bfc84a91c5f45c2522e7d83823560"
+          },
+          {
+            "length": 441,
+            "sha256": "09ee044b638925faa635e916084ce9429e0f2e24f2d2664828a44c70dca2ce49"
+          },
+          {
+            "length": 373,
+            "sha256": "a7b8f47c955f5ee229f3c9cdfbe800df33a335f18d9c9ccd7e3369adff82864c"
+          },
+          {
+            "length": 473,
+            "sha256": "d37b7d867c4141bf03be92e377486f53a80193e45737fa923babbe9765b0e1fb"
+          },
+          {
+            "length": 111,
+            "sha256": "6032191636460f9f37e2a04771f8fd8d2023237a9278fe4407150eef7136060f"
+          },
+          {
+            "length": 647,
+            "sha256": "81a6b7846d7b56c2ebc6ffae4591ca7297bc044696d28c936ba65c7ef3783ffb"
+          },
+          {
+            "length": 233,
+            "sha256": "dc571ea806f4badc5dd85dcfc4666b470854f7ab885bb0b00606da1a193eb8f1"
+          },
+          {
+            "length": 86,
+            "sha256": "10c8d50ddf6d3afc1e46df8ec2426d76ef58989217fbed04315907c475b0af66"
+          },
+          {
+            "length": 412,
+            "sha256": "28964812d1e09b1304aae4473291198bf4ba4ab0393f9db4c07a7bd89ceb0b5c"
+          },
+          {
+            "length": 492,
+            "sha256": "b69221bbe5a1409206afa2ce3188cd365c666ce2dcfc490badc32a37e6cb1408"
+          },
+          {
+            "length": 43,
+            "sha256": "754310a4549865d61766784955be24f971fec314b692c3fb5ebf9930e1dfd5ae"
+          },
+          {
+            "length": 109,
+            "sha256": "80e813110ced9b79a6fcec0ee22d51b9491dc175f19f8c2a01da3b5914572381"
+          },
+          {
+            "length": 297,
+            "sha256": "f8eaa238493a8abe7d101b73eaba308421c7359800c1094aa209d911d5784e4d"
+          },
+          {
+            "length": 169,
+            "sha256": "b4fa936079f9c90bf07e5051ec1978590ac2b1f11565030092f7ea3b4f759cdc"
+          },
+          {
+            "length": 152,
+            "sha256": "9da465bf4edaf4e2588b512f4e2d544380c448298f5b32c885659be1e73857b5"
+          },
+          {
+            "length": 26,
+            "sha256": "da8ac2d489323b6e32af07c1e20c29c88b7ee443e89e54ba6f3805b48715ba51"
+          }
+        ],
+        "lead_image_source": "https://www.chicagotribune.com/wp-content/uploads/migration/2016/12/13/LNQKCWO2SFHNLEVJV7AIVSBPWA.jpg?w=1200&h=785",
+        "clutter_markers": []
+      },
+      "formats": {
+        "html": {
+          "checks": {
+            "definition_bound": true,
+            "title": true,
+            "author": true,
+            "date_published": true,
+            "lead_image_url": true,
+            "body_segments": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "clutter_absent": [],
+            "cover": true
+          },
+          "content_sha256": "950d38d6f99d3010c9e70a6a91704959a596261ed9c86c18acb945c0f1bb0edb",
+          "visible_text": {
+            "length": 5231,
+            "sha256": "ca87508ca701f5d09bc5cf9534b1a26771e1be697db79895a00ad6660f518a6d"
+          },
+          "matched_segments": 20,
+          "segment_count": 20,
+          "command": [
+            "/Users/adityasharma/Projects/hermes/bin/full-transition-acceptance-bound-probe-v5/migration-probe",
+            "--definitions",
+            "/Users/adityasharma/Projects/hermes/bin/cohort40-parent-three-v5/ChicagoTribuneExtractor/definitions",
+            "--html",
+            "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/research/cohort40-four/ChicagoTribuneExtractor.html",
+            "--url",
+            "https://www.chicagotribune.com/2016/12/13/energy-department-rejects-trumps-request-to-name-climate-change-workers-who-remain-worried/",
+            "--site",
+            "www.chicagotribune.com",
+            "--format",
+            "html"
+          ]
+        },
+        "markdown": {
+          "checks": {
+            "definition_bound": true,
+            "title": true,
+            "author": true,
+            "date_published": true,
+            "lead_image_url": true,
+            "body_segments": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "clutter_absent": [],
+            "cover": true
+          },
+          "content_sha256": "274df4b1642691f889c307558fbe1da6a4eee1f9060b17148c32b5930967e9a8",
+          "visible_text": {
+            "length": 5231,
+            "sha256": "ca87508ca701f5d09bc5cf9534b1a26771e1be697db79895a00ad6660f518a6d"
+          },
+          "matched_segments": 20,
+          "segment_count": 20,
+          "command": [
+            "/Users/adityasharma/Projects/hermes/bin/full-transition-acceptance-bound-probe-v5/migration-probe",
+            "--definitions",
+            "/Users/adityasharma/Projects/hermes/bin/cohort40-parent-three-v5/ChicagoTribuneExtractor/definitions",
+            "--html",
+            "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/research/cohort40-four/ChicagoTribuneExtractor.html",
+            "--url",
+            "https://www.chicagotribune.com/2016/12/13/energy-department-rejects-trumps-request-to-name-climate-change-workers-who-remain-worried/",
+            "--site",
+            "www.chicagotribune.com",
+            "--format",
+            "markdown"
+          ]
+        },
+        "text": {
+          "checks": {
+            "definition_bound": true,
+            "title": true,
+            "author": true,
+            "date_published": true,
+            "lead_image_url": true,
+            "body_segments": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "clutter_absent": [],
+            "cover": true
+          },
+          "content_sha256": "2da39822f0d22176696e90d7c8c92f9aeabf9acccc88c5b725c356f8c1797f54",
+          "visible_text": {
+            "length": 5231,
+            "sha256": "ca87508ca701f5d09bc5cf9534b1a26771e1be697db79895a00ad6660f518a6d"
+          },
+          "matched_segments": 20,
+          "segment_count": 20,
+          "command": [
+            "/Users/adityasharma/Projects/hermes/bin/full-transition-acceptance-bound-probe-v5/migration-probe",
+            "--definitions",
+            "/Users/adityasharma/Projects/hermes/bin/cohort40-parent-three-v5/ChicagoTribuneExtractor/definitions",
+            "--html",
+            "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/research/cohort40-four/ChicagoTribuneExtractor.html",
+            "--url",
+            "https://www.chicagotribune.com/2016/12/13/energy-department-rejects-trumps-request-to-name-climate-change-workers-who-remain-worried/",
+            "--site",
+            "www.chicagotribune.com",
+            "--format",
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "passed": true
+}

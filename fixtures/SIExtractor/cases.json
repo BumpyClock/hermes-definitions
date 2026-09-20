@@ -1,0 +1,35 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_si_com.go",
+  "cases": [
+    {
+      "file": "SIExtractor-synthetic.html",
+      "seed": "issue44 SIExtractor synthetic DOM/noscript migration regression; original synthetic article content",
+      "url": "https://www.si.com/issue44/siextractor-synthetic",
+      "title": "Sports Illustrated migrated headline",
+      "author": "Hal SI",
+      "exactly_once": [
+        "SIExtractor opening article paragraph.",
+        "SIExtractor closing article paragraph."
+      ],
+      "exclude": [
+        "Placeholder image",
+        "Advertisement noise",
+        "Related noise",
+        "Footer noise",
+        "Button noise",
+        "Share noise",
+        "Newsletter noise",
+        "Pitch noise",
+        "Description noise",
+        "<noscript"
+      ],
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.si.com/assets/lead.jpg",
+      "contains": [
+        "https://www.si.com/assets/recovered.jpg"
+      ]
+    }
+  ]
+}

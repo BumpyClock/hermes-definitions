@@ -1,0 +1,54 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_cbssports_com.go",
+  "cases": [
+    {
+      "file": "current-live-intro.html",
+      "seed": "issue37 CBSSportsExtractor current live intro UTC timestamp",
+      "url": "https://www.cbssports.com/issue37/current-live-intro",
+      "title": "Synthetic CBSSportsExtractor headline",
+      "author": "Synthetic CBSSportsExtractor author",
+      "date_published": "2026-09-19",
+      "exactly_once": [
+        "CBSSportsExtractor primary paragraph.",
+        "CBSSportsExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_CBSSportsExtractor",
+        "OUTSIDE_RELATED_CBSSportsExtractor"
+      ]
+    },
+    {
+      "file": "CBSSportsExtractor-missing-optional.html",
+      "seed": "issue37 CBSSportsExtractor missing optional metadata edge case",
+      "url": "https://www.cbssports.com/issue37/missing-optional",
+      "title": "Synthetic CBSSportsExtractor headline",
+      "exactly_once": [
+        "CBSSportsExtractor primary paragraph.",
+        "CBSSportsExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_CBSSportsExtractor",
+        "OUTSIDE_RELATED_CBSSportsExtractor"
+      ]
+    },
+    {
+      "file": "CBSSportsExtractor-synthetic-article.html",
+      "seed": "issue37 CBSSportsExtractor synthetic article boundary",
+      "url": "https://www.cbssports.com/issue37/synthetic-article",
+      "title": "Synthetic CBSSportsExtractor headline",
+      "exactly_once": [
+        "CBSSportsExtractor primary paragraph.",
+        "CBSSportsExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_CBSSportsExtractor",
+        "OUTSIDE_RELATED_CBSSportsExtractor"
+      ],
+      "author": "Synthetic CBSSportsExtractor author",
+      "lead_image_url": "https://www.cbssports.com/assets/CBSSportsExtractor.jpg",
+      "date_published": "2024-03-04"
+    }
+  ]
+}

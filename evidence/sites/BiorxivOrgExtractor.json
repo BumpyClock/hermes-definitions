@@ -1,0 +1,423 @@
+{
+  "protocol": 1,
+  "registry_id": "BiorxivOrgExtractor",
+  "cohort": "selector-string-3",
+  "cohort_issue": 40,
+  "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "definition": "definitions/biorxiv.org.yaml",
+  "source_file": "internal/extractors/custom/biorxiv_org.go",
+  "canonical_domain": "biorxiv.org",
+  "hosts": [
+    "biorxiv.org"
+  ],
+  "declared_aliases": [],
+  "alias_semantics": "exact canonical host with reviewed www normalization; no additional aliases declared in frozen inventory",
+  "migrated": {
+    "metadata": [
+      "title",
+      "author"
+    ],
+    "content_groups": [
+      [
+        "div#abstract-1"
+      ]
+    ],
+    "remove": [],
+    "default_cleaner": true,
+    "tag_renames": {}
+  },
+  "omitted_or_unsupported": [],
+  "offline_cases": [
+    "BiorxivOrgExtractor-synthetic-article"
+  ],
+  "fresh": {
+    "attempts": [
+      {
+        "requested_at_utc": "2026-09-19T12:09:36.930388+00:00",
+        "status": 200,
+        "final_url": "https://www.biorxiv.org/content/10.1101/696633v1.full",
+        "redirects": [],
+        "bytes": 263379,
+        "html_sha256": "f6a32848764ea40ffef8433eab1451f905799f5f190ff9d4f93dc993edee5fd6",
+        "content_type": "text/html; charset=utf-8",
+        "error": null
+      }
+    ],
+    "observations": {
+      "titles": [
+        "Sub-nucleosomal organization in urine cell-free DNA | bioRxiv"
+      ],
+      "media_element_count": 25,
+      "metadata_names": [
+        "DC.AccessRights",
+        "DC.Contributor",
+        "DC.Date",
+        "DC.Description",
+        "DC.Format",
+        "DC.Identifier",
+        "DC.Language",
+        "DC.Publisher",
+        "DC.Rights",
+        "DC.Title",
+        "HW.identifier",
+        "HW.pisa",
+        "article:published_time",
+        "article:section",
+        "article_thumbnail",
+        "captcha_response",
+        "captcha_sid",
+        "captcha_token",
+        "category",
+        "citation_abstract",
+        "citation_abstract_html_url",
+        "citation_article_type",
+        "citation_author",
+        "citation_author_email",
+        "citation_author_institution",
+        "citation_author_orcid",
+        "citation_date",
+        "citation_doi",
+        "citation_firstpage",
+        "citation_full_html_url",
+        "citation_id",
+        "citation_journal_title",
+        "citation_mjid",
+        "citation_num_pages",
+        "citation_pdf_url",
+        "citation_public_url",
+        "citation_publication_date",
+        "citation_publisher",
+        "citation_reference",
+        "citation_section"
+      ],
+      "noise_class_observations": [
+        "class=\"cit-metadata\"",
+        "class=\"download-fig first\"",
+        "class=\"highwire-cite-metadata\"",
+        "class=\"highwire-cite-metadata-doi highwire-cite-metadata\"",
+        "class=\"highwire-cite-metadata-journal highwire-cite-metadata\"",
+        "class=\"highwire-cite-metadata-pages highwire-cite-metadata\"",
+        "class=\"highwire-embed lazyload\"",
+        "class=\"highwire-figure-link highwire-figure-link-download\"",
+        "class=\"highwire-fragment fragment-image lazyload\"",
+        "class=\"highwire-fragment fragment-images colorbox-load\"",
+        "class=\"highwire-responsive-lazyload\"",
+        "class=\"hw-download-citation-link\"",
+        "class=\"loading\"",
+        "class=\"menubar-nav\"",
+        "class=\"page clearfix page-box-shadows footer-borders panels-page panels-layout-jcore_2col\"",
+        "class=\"panel-pane pane-custom pane-2 advanced-search-link\"",
+        "class=\"panels-ajax-tab-loading\"",
+        "class=\"related-urls\"",
+        "class=\"section section-header\"",
+        "class=\"zone zone-header clearfix container-30\""
+      ],
+      "selector_marker_checks": [],
+      "substantive_paragraphs_summary": [
+        {
+          "sha256": "9290732f4543347cff989aaccf7a5fa9fbf6360dbd9afcdb80c285bb7674833c",
+          "chars": 240,
+          "words": 33
+        },
+        {
+          "sha256": "570ea4649f63d6c6a0f1347eafc8c93b731fcb9a21cadd60773dad530edfa79f",
+          "chars": 239,
+          "words": 34
+        },
+        {
+          "sha256": "f0b81dcff1e2fe68dd7cbf998adff7a53af860fd642f516d6be87b5eeb05a3d1",
+          "chars": 240,
+          "words": 36
+        },
+        {
+          "sha256": "b36c6ccb85f3a49bd422ec7148518984b9424368da1c3b444a94728a276451b0",
+          "chars": 239,
+          "words": 33
+        },
+        {
+          "sha256": "b931f8126c927ffe6b5425248e0fdb211b682057a0a7bf5e2516ebef22949a63",
+          "chars": 240,
+          "words": 35
+        },
+        {
+          "sha256": "1d39b77e19527cfb45d2d7a40bb1dc23d5daf31474e4ea44817d52927fdba6b1",
+          "chars": 240,
+          "words": 37
+        },
+        {
+          "sha256": "dd16fd72c451d3a13c73a10d22ed8694f9daa55035042283976ad7e68348d421",
+          "chars": 240,
+          "words": 40
+        },
+        {
+          "sha256": "62732a953d0d2669e76540323b4c664fcfb09eca09041d593c95bd3f259a8e0f",
+          "chars": 240,
+          "words": 38
+        }
+      ]
+    },
+    "reviewed_expectations": {
+      "metadata": [
+        "title",
+        "author",
+        "date_published",
+        "lead_image_url"
+      ],
+      "body": [
+        "substantive article paragraphs"
+      ],
+      "media": "lead image URL selector where declared",
+      "noise": []
+    },
+    "status": "current-layout-unverified",
+    "validation_note": "Fresh direct public request returned HTTP 429. It was not retried or bypassed; prior supplied-capture proof remains historical and unverified for current layout.",
+    "parser_evaluation": {
+      "parser": "bin/hermes",
+      "definitions": "bin/issue40-cohortC-candidate/loaded-definitions",
+      "url": "https://www.biorxiv.org/content/10.1101/696633v1.full",
+      "validation_scope": "real parser evaluation of obtained public article; content retained only as hashes/counts",
+      "exit_code": 0,
+      "stderr": "",
+      "parsed": true,
+      "result": {
+        "url": "https://www.biorxiv.org/content/10.1101/696633v1.full",
+        "title": "Sub-nucleosomal organization in urine cell-free DNA",
+        "author": "Havell Markus, Jun Zhao, Tania Contente-Cuomo, View ORCID ProfileElizabeth Raupach, Ahuva Odenheimer-Bergman, Sydney Connor, Bradon R. McDonald, Elizabeth Hutchins, Marissa McGilvery, Michelina C. de la Maza, Kendall Van Keuren-Jensen, Patrick Pirrotte, Ajay Goel, Carlos Becerra, Daniel D. Von Hoff, Scott A. Celinski, Pooja Hingorani, View ORCID ProfileMuhammed Murtaza",
+        "date_published": "2019-07-11T07:00:00Z",
+        "word_count": 148
+      },
+      "content_observation": {
+        "html_sha256": "20e38d90f6af82d4c2ea945081b30b97625f02b9717ad55ef2e5aa0227494e0e",
+        "text_sha256": "d71be8c99a0f08d5e0ecd8a4ba56541c5ada500b0282d4924d77088efb606cfa",
+        "html_chars": 1078,
+        "text_chars": 1071,
+        "word_count": 148
+      },
+      "final_candidate": {
+        "exit_code": 0,
+        "parsed": true,
+        "result": {
+          "title": "Sub-nucleosomal organization in urine cell-free DNA",
+          "author": "Havell Markus, Jun Zhao, Tania Contente-Cuomo, View ORCID ProfileElizabeth Raupach, Ahuva Odenheimer-Bergman, Sydney Connor, Bradon R. McDonald, Elizabeth Hutchins, Marissa McGilvery, Michelina C. de la Maza, Kendall Van Keuren-Jensen, Patrick Pirrotte, Ajay Goel, Carlos Becerra, Daniel D. Von Hoff, Scott A. Celinski, Pooja Hingorani, View ORCID ProfileMuhammed Murtaza",
+          "date_published": "2019-07-11T07:00:00Z",
+          "lead_image_url": null
+        },
+        "content": {
+          "html_sha256": "20e38d90f6af82d4c2ea945081b30b97625f02b9717ad55ef2e5aa0227494e0e",
+          "text_sha256": "d71be8c99a0f08d5e0ecd8a4ba56541c5ada500b0282d4924d77088efb606cfa",
+          "html_chars": 1078,
+          "text_chars": 1071,
+          "word_count": 148
+        },
+        "archive_sha256": "8da04b8731d5ded52d56246712f6ebfa8c1b271cc3341e2548b345749597fc12"
+      }
+    },
+    "reviewed_expected": {
+      "headline": "Sub-nucleosomal organization in urine cell-free DNA",
+      "author_expected": "Havell Markus, Jun Zhao, Tania Contente-Cuomo, View ORCID ProfileElizabeth Raupach, Ahuva Odenheimer-Bergman, Sydney Connor, Bradon R. McDonald, Elizabeth Hutchins, Marissa McGilvery, Michelina C. de la Maza, Kendall Van Keuren-Jensen, Patrick Pirrotte, Ajay Goel, Carlos Becerra, Daniel D. Von Hoff, Scott A. Celinski, Pooja Hingorani, View ORCID ProfileMuhammed Murtaza",
+      "date_expected": "2019-07-11T07:00:00Z",
+      "body_assertions": {
+        "source_edges": {
+          "first": {
+            "sha256": "d71be8c99a0f08d5e0ecd8a4ba56541c5ada500b0282d4924d77088efb606cfa",
+            "chars": 1071,
+            "words": 148
+          },
+          "middle": {
+            "sha256": "35785150da035205509f25d6ce77e31a718bacc6a5b635c9fc07aef9918d5031",
+            "chars": 244,
+            "words": 50
+          },
+          "last": {
+            "sha256": "b98b9f89fd482f8f6dfe3921931c4673d97dada67eb3a7ede3cac9fcdfeac1ef",
+            "chars": 91,
+            "words": 16
+          }
+        },
+        "output_presence": {
+          "first": {
+            "source": {
+              "sha256": "d71be8c99a0f08d5e0ecd8a4ba56541c5ada500b0282d4924d77088efb606cfa",
+              "chars": 1071,
+              "words": 148
+            },
+            "present_in_output": true
+          },
+          "middle": {
+            "source": {
+              "sha256": "35785150da035205509f25d6ce77e31a718bacc6a5b635c9fc07aef9918d5031",
+              "chars": 244,
+              "words": 50
+            },
+            "present_in_output": false
+          },
+          "last": {
+            "source": {
+              "sha256": "b98b9f89fd482f8f6dfe3921931c4673d97dada67eb3a7ede3cac9fcdfeac1ef",
+              "chars": 91,
+              "words": 16
+            },
+            "present_in_output": false
+          }
+        },
+        "substantive_output_count": 1
+      },
+      "noise_assertions": [],
+      "finding": "independent source-markup versus parser-output comparison; publisher body prose retained only as hashes/lengths",
+      "source_metadata": {
+        "source_author_candidates": [
+          "Havell",
+          "Markus",
+          "Jun",
+          "Tania",
+          "View ORCID Profile",
+          "Elizabeth",
+          "Ahuva",
+          "Sydney",
+          "Bradon R.",
+          "Marissa",
+          "Michelina C.",
+          "Kendall"
+        ],
+        "source_date_candidates": [],
+        "parser_author": "Havell Markus, Jun Zhao, Tania Contente-Cuomo, View ORCID ProfileElizabeth Raupach, Ahuva Odenheimer-Bergman, Sydney Connor, Bradon R. McDonald, Elizabeth Hutchins, Marissa McGilvery, Michelina C. de la Maza, Kendall Van Keuren-Jensen, Patrick Pirrotte, Ajay Goel, Carlos Becerra, Daniel D. Von Hoff, Scott A. Celinski, Pooja Hingorani, View ORCID ProfileMuhammed Murtaza",
+        "parser_date_published": "2019-07-11T07:00:00Z",
+        "author_matches_source": true,
+        "date_matches_source": true
+      }
+    },
+    "yaml_repairs": [],
+    "repair_status": "no selector repair accepted; no safe failing-before/passing-after evidence",
+    "article_link_discovery": {
+      "source": "frozen fixture articleURL/og:url hint or site permalink",
+      "filtering": "article/content permalink only; feeds, static assets, fonts, manifests, navigation, privacy, index and listing URLs excluded",
+      "sample_kind": "representative public article"
+    },
+    "source_output_comparison": {
+      "source_html_sha256": "929ab3f377594036b6bdd3ecd15e1fdcaec0f1c95c9e8c4c2540c9a4000d65a1",
+      "source_html_bytes": 263379,
+      "headline": {
+        "source_markup": {
+          "sha256": "b6957d871ab21f3e3c2479ec38b0e9d5cc563677341fc7c69865b3ff98ef6561",
+          "chars": 51,
+          "value": "Sub-nucleosomal organization in urine cell-free DNA"
+        },
+        "parser_output": {
+          "sha256": "b6957d871ab21f3e3c2479ec38b0e9d5cc563677341fc7c69865b3ff98ef6561",
+          "chars": 51,
+          "value": "Sub-nucleosomal organization in urine cell-free DNA"
+        },
+        "output_matches_source": true
+      },
+      "body": {
+        "source_substantive_count": 80,
+        "source_edges": {
+          "first": {
+            "sha256": "d71be8c99a0f08d5e0ecd8a4ba56541c5ada500b0282d4924d77088efb606cfa",
+            "chars": 1071,
+            "words": 148
+          },
+          "middle": {
+            "sha256": "35785150da035205509f25d6ce77e31a718bacc6a5b635c9fc07aef9918d5031",
+            "chars": 244,
+            "words": 50
+          },
+          "last": {
+            "sha256": "b98b9f89fd482f8f6dfe3921931c4673d97dada67eb3a7ede3cac9fcdfeac1ef",
+            "chars": 91,
+            "words": 16
+          }
+        },
+        "output_substantive_count": 1,
+        "output_edges": {
+          "first": {
+            "sha256": "d71be8c99a0f08d5e0ecd8a4ba56541c5ada500b0282d4924d77088efb606cfa",
+            "chars": 1071,
+            "words": 148
+          },
+          "middle": {
+            "sha256": "d71be8c99a0f08d5e0ecd8a4ba56541c5ada500b0282d4924d77088efb606cfa",
+            "chars": 1071,
+            "words": 148
+          },
+          "last": {
+            "sha256": "d71be8c99a0f08d5e0ecd8a4ba56541c5ada500b0282d4924d77088efb606cfa",
+            "chars": 1071,
+            "words": 148
+          }
+        },
+        "source_edge_presence_in_output": {
+          "first": {
+            "source": {
+              "sha256": "d71be8c99a0f08d5e0ecd8a4ba56541c5ada500b0282d4924d77088efb606cfa",
+              "chars": 1071,
+              "words": 148
+            },
+            "present_in_output": true
+          },
+          "middle": {
+            "source": {
+              "sha256": "35785150da035205509f25d6ce77e31a718bacc6a5b635c9fc07aef9918d5031",
+              "chars": 244,
+              "words": 50
+            },
+            "present_in_output": false
+          },
+          "last": {
+            "source": {
+              "sha256": "b98b9f89fd482f8f6dfe3921931c4673d97dada67eb3a7ede3cac9fcdfeac1ef",
+              "chars": 91,
+              "words": 16
+            },
+            "present_in_output": false
+          }
+        }
+      },
+      "noise": {
+        "configured_removals": [],
+        "generic_clutter_class_count": {
+          "source": 88,
+          "output": 0
+        }
+      },
+      "findings": {
+        "headline_present": true,
+        "substantive_body_present": true,
+        "known_configured_noise_absent": true
+      },
+      "metadata": {
+        "source_author_candidates": [
+          "Havell",
+          "Markus",
+          "Jun",
+          "Tania",
+          "View ORCID Profile",
+          "Elizabeth",
+          "Ahuva",
+          "Sydney",
+          "Bradon R.",
+          "Marissa",
+          "Michelina C.",
+          "Kendall"
+        ],
+        "source_date_candidates": [],
+        "parser_author": "Havell Markus, Jun Zhao, Tania Contente-Cuomo, View ORCID ProfileElizabeth Raupach, Ahuva Odenheimer-Bergman, Sydney Connor, Bradon R. McDonald, Elizabeth Hutchins, Marissa McGilvery, Michelina C. de la Maza, Kendall Van Keuren-Jensen, Patrick Pirrotte, Ajay Goel, Carlos Becerra, Daniel D. Von Hoff, Scott A. Celinski, Pooja Hingorani, View ORCID ProfileMuhammed Murtaza",
+        "parser_date_published": "2019-07-11T07:00:00Z",
+        "author_matches_source": true,
+        "date_matches_source": true
+      }
+    },
+    "rate_limit": {
+      "status": 429,
+      "action": "no retry, no bypass",
+      "retained_capture_available": false
+    },
+    "status_reason": "Current public capture returned HTTP 429. No retry or bypass was attempted; prior contradictory capture evidence is unverified, not a fresh success."
+  },
+  "consumer_audit": {
+    "CustomExtractor.Dek": "not consumed by custom path; generic GenericDekExtractor supplies current Dek behavior",
+    "CustomExtractor.Excerpt": "not consumed by custom path; Excerpt is derived from content",
+    "CustomExtractor.Extend": "no current consumer or public Result field; known unused"
+  },
+  "status": "current-layout-unverified"
+}

@@ -1,0 +1,45 @@
+schema: 1
+site: nytimes
+hosts: [nytimes.com]
+metadata:
+  title:
+    - text: 'h1[data-testid="headline"]'
+    - text: h1.g-headline
+    - text: 'h1[itemprop="headline"]'
+    - text: h1.headline
+    - text: h1 .balancedHeadline
+  author:
+    - attribute: {selector: 'meta[name="author"]', name: value}
+    - text: .g-byline
+    - text: .byline
+    - attribute: {selector: 'meta[name="byl"]', name: value}
+  date_published:
+    - attribute: {selector: 'meta[name="article:published_time"]', name: value}
+    - attribute: {selector: 'meta[name="article:published"]', name: value}
+  lead_image_url:
+    - attribute: {selector: 'meta[name="og:image"]', name: value}
+content:
+  groups:
+    - [div.g-blocks]
+    - ['section[name="articleBody"]']
+    - [article#story]
+  transforms:
+    - target: descendants
+      selector: img.g-lazy
+      string.replace:
+        attribute: src
+        old: '{{size}}'
+        new: '640'
+  remove:
+    - .ad
+    - header#story-header
+    - .story-body-1 .lede.video
+    - .visually-hidden
+    - '#newsletter-promo'
+    - .promo
+    - .comments-button
+    - .hidden
+    - .comments
+    - .supplemental
+    - .nocontent
+    - .story-footer-links

@@ -1,0 +1,284 @@
+{
+  "protocol": 1,
+  "id": "BuzzapJpExtractor",
+  "cohort": "selector-string-4",
+  "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "definition": "definitions/buzzap.jp.yaml",
+  "live_capture": {
+    "attempted_at": "2026-09-19T12:07:31.282557+00:00",
+    "homepage_url": "https://buzzap.jp/",
+    "article_url": "https://buzzap.jp/news/20260918-uqmobile-sharp-aquos-sense10-15400yen/",
+    "homepage": {
+      "status": 200,
+      "final_url": "https://buzzap.jp/",
+      "bytes": 74635,
+      "sha256": "e7c722f2182fe55b4aadc8f189966eb7279075081251eac9ecb8a41c958f05ed",
+      "content_type": "text/html; charset=UTF-8"
+    },
+    "article": {
+      "status": 200,
+      "final_url": "https://buzzap.jp/news/20260918-uqmobile-sharp-aquos-sense10-15400yen/",
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "3bcc920d9c66f80ac845c3f9221d853daf01689f0a973634aeb72d97b09225ea",
+      "bytes": 70603
+    },
+    "status": "fresh-validated",
+    "observations": {
+      "content_score": 8,
+      "title_or_h1_present": true,
+      "substantive_paragraph_count": 0,
+      "media_element_count": 18
+    },
+    "errors": [],
+    "candidate_links": [
+      "https://buzzap.jp/news/20260918-uqmobile-sharp-aquos-sense10-15400yen/",
+      "https://buzzap.jp/news/20260919-xiaomi-15t-pro-flagship-ultimate-price-down/",
+      "https://buzzap.jp/news/20260918-xiaomi-poco-x8/"
+    ],
+    "discovery_method": "homepage anchor scoring with article/card text, dated/permalink paths, and content-shape validation; max 3 candidates",
+    "candidate_attempts": [
+      {
+        "url": "https://buzzap.jp/news/20260918-uqmobile-sharp-aquos-sense10-15400yen/",
+        "status": 200,
+        "final_url": "https://buzzap.jp/news/20260918-uqmobile-sharp-aquos-sense10-15400yen/",
+        "content_type": "text/html; charset=UTF-8",
+        "content_score": 8
+      },
+      {
+        "url": "https://buzzap.jp/news/20260919-xiaomi-15t-pro-flagship-ultimate-price-down/",
+        "status": 200,
+        "final_url": "https://buzzap.jp/news/20260919-xiaomi-15t-pro-flagship-ultimate-price-down/",
+        "content_type": "text/html; charset=UTF-8",
+        "content_score": 8
+      },
+      {
+        "url": "https://buzzap.jp/news/20260918-xiaomi-poco-x8/",
+        "status": 200,
+        "final_url": "https://buzzap.jp/news/20260918-xiaomi-poco-x8/",
+        "content_type": "text/html; charset=UTF-8",
+        "content_score": 8
+      }
+    ],
+    "representative_candidate_shape": true,
+    "parser_probe": {
+      "url": "https://buzzap.jp/news/20260918-uqmobile-sharp-aquos-sense10-15400yen/",
+      "title": "UQ mobile「AQUOS sense10」一括1万5400円で捨て売り、240Hz有機ELや本格カメラ搭載で通話も快適なシニアも安心の1台",
+      "author": "shishimaru",
+      "date": "2026-09-18",
+      "lead_image_url": "https://buzzap.net/images/2026/09/18/sense10/PA310911.jpg",
+      "content_nonempty": true,
+      "content_length": 7331,
+      "content_marker_observations": []
+    }
+  },
+  "offline_cases": [
+    "BuzzapJpExtractor-synthetic-article"
+  ],
+  "source_inventory": "inventory/sites/BuzzapJpExtractor.json",
+  "legacy_audit": {
+    "omitted_or_unsupported": [
+      "Extend=null (no active behavior)",
+      "NextPageURL=null (no active behavior)"
+    ],
+    "evidence_source": "inventory/settings-audit.md and inventory/settings.json; isolated baseline differential probe recorded at inventory/settings-audit.md:16-21",
+    "effectiveness_evidence": {
+      "allowMultiple": "inventory/settings-audit.md: active definitions never set it true; customFieldValue always selects First and firstCustomField returns the first nonempty selector.",
+      "format_timezone": "inventory/settings-audit.md: no FieldExtractor.Format or timezone member reads; the isolated baseline probe found unchanged results and Japanese custom dates fail the fixed parser.",
+      "Extend": "inventory/settings-audit.md: no consumer; extraction constructs fixed results and public Result exposes no extension map.",
+      "NextPageURL": "inventory/settings-audit.md: no consumer; extraction does not set it and public Result does not expose pagination."
+    }
+  },
+  "representative_sample": {
+    "url": "https://buzzap.jp/news/20260918-uqmobile-sharp-aquos-sense10-15400yen/",
+    "sha256": "3bcc920d9c66f80ac845c3f9221d853daf01689f0a973634aeb72d97b09225ea",
+    "bytes": 70603,
+    "storage": "platform session-state capture area"
+  },
+  "fresh_validation": {
+    "source": {
+      "url": "https://buzzap.jp/news/20260918-uqmobile-sharp-aquos-sense10-15400yen/",
+      "sha256": "3bcc920d9c66f80ac845c3f9221d853daf01689f0a973634aeb72d97b09225ea",
+      "bytes": 70603,
+      "headline": "UQ mobile「AQUOS sense10」一括1万5400円で捨て売り、240Hz有機ELや本格カメラ搭載で通話も快適なシニアも安心の1台",
+      "metadata_keys": [
+        "article:modified_time",
+        "article:published_time",
+        "article:publisher",
+        "author",
+        "description",
+        "fb:admins",
+        "fb:app_id",
+        "generator",
+        "msapplication-tileimage",
+        "og:description",
+        "og:image",
+        "og:image:secure_url",
+        "og:locale",
+        "og:site_name",
+        "og:title",
+        "og:type",
+        "og:url",
+        "robots",
+        "twitter:card",
+        "twitter:creator",
+        "twitter:description",
+        "twitter:image",
+        "twitter:site",
+        "twitter:title",
+        "viewport"
+      ],
+      "paragraph_boundaries": {
+        "count": 5,
+        "first": {
+          "present": true,
+          "sha256": "325536a4a61b858eb1e9a280ae5678dac7617d22bda640193d99fb9361f8e239",
+          "length": 848
+        },
+        "middle": {
+          "present": true,
+          "sha256": "7e770368f70ffd5c4937532123a095209ddbc4bb1eac6b537e0cd672c13f842c",
+          "length": 151
+        },
+        "last": {
+          "present": true,
+          "sha256": "8d4cf0cdb27874484dd4a18206b34049874624b291bb910e229ad04e6c2eb786",
+          "length": 46
+        }
+      },
+      "clutter_markers_observed": [
+        "class=\"adsbygoogle\"",
+        "class=\"entry-header\"",
+        "class=\"headercmtbtn ul-bgc\"",
+        "class=\"headersharebtn fb-bgc\"",
+        "class=\"headersharebtn hb-bgc\"",
+        "class=\"headersharebtn li-bgc\"",
+        "class=\"headersharebtn tw-bgc\"",
+        "class=\"headersharebtn xc-bgc\"",
+        "class=\"leftsharebtn fb-bgc\"",
+        "class=\"leftsharebtn hb-bgc\"",
+        "class=\"leftsharebtn li-bgc\"",
+        "class=\"leftsharebtn tw-bgc\""
+      ],
+      "retained_outside_repository": true
+    },
+    "parser": {
+      "headline": "UQ mobile「AQUOS sense10」一括1万5400円で捨て売り、240Hz有機ELや本格カメラ搭載で通話も快適なシニアも安心の1台",
+      "author_present": true,
+      "date_present": true,
+      "lead_image_present": true,
+      "paragraph_boundaries": {
+        "count": 13,
+        "first": {
+          "present": true,
+          "sha256": "37e720ea102aa4c4add5cddf83bc0c0e5ea9e6f1f51b841f5087d49349359534",
+          "length": 49
+        },
+        "middle": {
+          "present": true,
+          "sha256": "c3535fcef5c006965cd013525e0ed7eeac4b11048cbfd865168bc7d7e4cd0349",
+          "length": 75
+        },
+        "last": {
+          "present": true,
+          "sha256": "149206be169ca7d50342b218d44f0df07c210bbee602ace9b0e3e12f7257ff8c",
+          "length": 77
+        }
+      },
+      "content_length": 7331,
+      "clutter_absent": true
+    },
+    "comparison": {
+      "headline_normalized_match": true,
+      "source_has_first_middle_last": true,
+      "parser_has_first_middle_last": true,
+      "actual_clutter_absent": true
+    }
+  },
+  "encoding_contract": {
+    "original_raw_sha256": "3bcc920d9c66f80ac845c3f9221d853daf01689f0a973634aeb72d97b09225ea",
+    "original_bytes": 70603,
+    "declared_encoding": "UTF-8",
+    "used_encoding": "utf-8",
+    "decoded_input_sha256": "3bcc920d9c66f80ac845c3f9221d853daf01689f0a973634aeb72d97b09225ea",
+    "transcoded": false,
+    "replacement_errors": false,
+    "probe_input_contract": "migration-probe received the strict UTF-8 decoded string"
+  },
+  "independent_capture_2026_09_19": {
+    "capture": {
+      "attempted_at": "2026-09-19T13:19:30.764524+00:00",
+      "http_status": 200,
+      "final_url": "https://buzzap.jp/news/20260918-uqmobile-sharp-aquos-sense10-15400yen/",
+      "content_type": "text/html; charset=UTF-8",
+      "encoding": "UTF-8",
+      "raw_sha256": "98debeed9e5318f881c895d593f80415178c94babaa30b57f92c6864df4e7710",
+      "decoded_utf8_sha256": "98debeed9e5318f881c895d593f80415178c94babaa30b57f92c6864df4e7710"
+    },
+    "source": {
+      "headline": "UQ mobile「AQUOS sense10」一括1万5400円で捨て売り、240Hz有機ELや本格カメラ搭載で通話も快適なシニアも安心の1台",
+      "headline_sha256": "9132614ad37d972f6e90e2b3e45819606701dc7945da2ace50f6d61a42c6a36d",
+      "headline_selector": "h1.entry-title",
+      "body_selector": "div.ctiframe",
+      "body_selector_reason": "ctiframe contains the published post paragraphs; navigation and WordPress widgets are siblings.",
+      "body_kind": "paragraphs",
+      "paragraph_count": 4,
+      "paragraph_sha256": [
+        "cabea6024a0e777bc2457dd1cec2483fafd2db92abeddb377d97f3d006973fad",
+        "03d3cb815c5e6dd0a0901cdd98d9ddf986d82d91c8e082be02cb094d1a45a642",
+        "1115e38fafef0576b009a700d718c50da3c032619c9a9fac65c000308456e541",
+        "32498c8fd850b60ea5c7fcd359ad797aed1d6d7d12d5582fa9f8ee544aa094d3"
+      ],
+      "paragraph_lengths": [
+        842,
+        121,
+        147,
+        175
+      ]
+    },
+    "parser": {
+      "formats": {
+        "html": {
+          "headline": "UQ mobile「AQUOS sense10」一括1万5400円で捨て売り、240Hz有機ELや本格カメラ搭載で通話も快適なシニアも安心の1台",
+          "headline_matches_source": true,
+          "content_sha256": "135177e1ec8642e569dae96672cc7549646c4b83128fa1d7cc4ee11e0477a0e0",
+          "content_length": 1352,
+          "source_parts_present_anywhere": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "markdown": {
+          "headline": "UQ mobile「AQUOS sense10」一括1万5400円で捨て売り、240Hz有機ELや本格カメラ搭載で通話も快適なシニアも安心の1台",
+          "headline_matches_source": true,
+          "content_sha256": "252ae8067ee3c8dcd7e3a13c3cff010e5d132cfccc1dc9bf2574a61aea947cc7",
+          "content_length": 3160,
+          "source_parts_present_anywhere": [
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        "text": {
+          "headline": "UQ mobile「AQUOS sense10」一括1万5400円で捨て売り、240Hz有機ELや本格カメラ搭載で通話も快適なシニアも安心の1台",
+          "headline_matches_source": true,
+          "content_sha256": "c48d7f4e5238406d3dde05a3294f4a068fee043ca80e716dc0a76e17365d87ee",
+          "content_length": 1355,
+          "source_parts_present_anywhere": [
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    }
+  },
+  "fresh_validation_superseded": {
+    "replaced_by": "independent_capture_2026_09_19",
+    "reason": "The prior comparison recorded only source/parser field-presence booleans. It did not establish independently selected source-body retention in parser output.",
+    "historical_capture_preserved": true
+  }
+}

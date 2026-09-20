@@ -1,0 +1,28 @@
+schema: 1
+site: "www.theatlantic.com"
+hosts: ["www.theatlantic.com"]
+metadata:
+  title:
+    - text: "h1"
+    - text: ".c-article-header__hed"
+  author:
+    - attribute: {selector: "meta[name=\"author\"]", name: "value"}
+    - text: ".c-byline__author"
+  date_published:
+    - attribute: {selector: "time[itemprop=\"datePublished\"]", name: "datetime"}
+  lead_image_url:
+    - attribute: {selector: "meta[name=\"og:image\"]", name: "value"}
+content:
+  groups:
+    - ["article"]
+    - [".article-body"]
+  remove:
+    - ".partner-box"
+    - ".callout"
+    - ".c-article-writer__image"
+    - ".c-article-writer__content"
+    - ".c-letters-cta__text"
+    - ".c-footer__logo"
+    - ".c-recirculation-link"
+    - ".twitter-tweet"
+  default_cleaner: true

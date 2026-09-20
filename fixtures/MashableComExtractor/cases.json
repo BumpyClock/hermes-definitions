@@ -1,0 +1,41 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/mashable_com.go",
+  "cases": [
+    {
+      "file": "MashableComExtractor-missing-optional.html",
+      "seed": "issue37 MashableComExtractor missing optional metadata edge case",
+      "url": "https://mashable.com/issue37/missing-optional",
+      "title": "Synthetic MashableComExtractor headline",
+      "exactly_once": [
+        "MashableComExtractor primary paragraph.",
+        "MashableComExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_MashableComExtractor",
+        "OUTSIDE_RELATED_MashableComExtractor"
+      ]
+    },
+    {
+      "file": "MashableComExtractor-synthetic-article.html",
+      "seed": "issue37 MashableComExtractor synthetic article boundary",
+      "url": "https://mashable.com/issue37/synthetic-article",
+      "title": "Synthetic MashableComExtractor headline",
+      "exactly_once": [
+        "MashableComExtractor primary paragraph.",
+        "MashableComExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_MashableComExtractor",
+        "OUTSIDE_RELATED_MashableComExtractor"
+      ],
+      "author": "Synthetic MashableComExtractor author",
+      "lead_image_url": "https://mashable.com/assets/MashableComExtractor.jpg",
+      "date_published": "2024-03-04",
+      "contains": [
+        "credit"
+      ]
+    }
+  ]
+}

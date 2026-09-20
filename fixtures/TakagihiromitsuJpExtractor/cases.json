@@ -1,0 +1,35 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/takagi_hiromitsu_jp.go",
+  "cases": [
+    {
+      "file": "TakagihiromitsuJpExtractor-synthetic-article.html",
+      "seed": "issue40 TakagihiromitsuJpExtractor selector-string-3 synthetic article boundary",
+      "url": "https://takagi-hiromitsu.jp/issue40/synthetic-article",
+      "title": "Synthetic TakagihiromitsuJpExtractor headline",
+      "exactly_once": [
+        "Main article paragraph one.",
+        "Main article paragraph two."
+      ],
+      "exclude": [
+        "Noise marker outside article"
+      ],
+      "author": "Ada Reporter",
+      "date_published": "2026-09-19"
+    },
+    {
+      "file": "visible-heading-date.html",
+      "exclude": [],
+      "seed": "Observed Takagi day heading date separate from the article title",
+      "url": "https://takagi-hiromitsu.jp/diary/20190211.html",
+      "title": "Synthetic Takagi visible date article",
+      "author": "Ada Reporter",
+      "date_published": "2019-02-11",
+      "exactly_once": [
+        "Visible Takagi date opening.",
+        "Visible Takagi date closing."
+      ]
+    }
+  ]
+}

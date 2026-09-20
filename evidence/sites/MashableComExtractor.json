@@ -1,0 +1,914 @@
+{
+  "protocol": 1,
+  "id": "MashableComExtractor",
+  "cohort": "selector-string-1",
+  "definition": "definitions/mashable.com.yaml",
+  "source_pin": {
+    "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+    "inventory": "inventory/sites/MashableComExtractor.json",
+    "extractor": "internal/extractors/custom/mashable_com.go"
+  },
+  "case_paths": [
+    "fixtures/MashableComExtractor/cases.json",
+    "fixtures/MashableComExtractor/MashableComExtractor-missing-optional.html",
+    "fixtures/MashableComExtractor/MashableComExtractor-synthetic-article.html"
+  ],
+  "attempts": [
+    {
+      "kind": "homepage",
+      "url": "https://mashable.com/",
+      "attempted_at": "2026-09-19T13:06:47.441160+00:00",
+      "status": 200,
+      "final_url": "https://mashable.com/",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 328904,
+      "original_html_sha256": "b49d1f5a283dcf5db373f28965944d98dbf10d7764ab4511e47ec693f9ba22d1",
+      "error": null
+    },
+    {
+      "kind": "article-specific",
+      "url": "https://mashable.com/tech/verizon-seeks-fcc-approval-sunset-copper-landline-service",
+      "attempted_at": "2026-09-19T13:09:36.021086+00:00",
+      "status": 200,
+      "final_url": "https://mashable.com/tech/verizon-seeks-fcc-approval-sunset-copper-landline-service",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 223504,
+      "original_html_sha256": "60dca3036b3813b03efb3ca761b01366d185974e57ea07b943838a1b6cdb6bab",
+      "error": null
+    }
+  ],
+  "status": "fresh-validated",
+  "status_reason": "Representative capture has an independent canonical headline and all named source body edges are retained in HTML, Markdown, and text.",
+  "observations": {
+    "homepage_candidate_links": [
+      "https://mashable.com/tech/verizon-seeks-fcc-approval-sunset-copper-landline-service",
+      "https://mashable.com/tech/apple-iphone-18-pro-max-everything-to-know-before-buying",
+      "https://mashable.com/entertainment/nyt-mini-crossword-answers-hints-august-17-2026",
+      "https://mashable.com/entertainment/nyt-connections-hints-meanings-september-19-2026",
+      "https://mashable.com/entertainment/nyt-connections-hint-answer-today-september-19-2026"
+    ],
+    "titles": [
+      "Verizon seeks FCC permission to sunset most copper landline phones | Mashable",
+      "The Mashable 101 \n                        \n             \n                 Creator Hub \n             \n            \n             \n                 \n                     Tech \n                     \n                         \n                         \n                     \n                 \n                 \n                     Apps & Software \n                     Artificial Intelligence \n                     Cybersecurity \n                     Cryptocurrency \n                     Mobile \n                     Smart Home \n                     Social Media \n                     Tech Industry \n                     Transportation \n                     All Tech \n                 \n             \n            \n             \n                 \n                     Science \n                     \n                         \n                         \n                     \n                 \n                 \n                     Space \n                     Climate Change \n                     Environment \n                     All Science \n                 \n             \n            \n             \n                 \n                     Life \n                     \n                         \n                         \n                     \n                 \n                 \n                     Family & Parenting \n                     Health & Wellness \n                     Sex, Dating & Relationships \n                     Sleep \n                     Careers \n                     Mental Health \n                     All Life \n                 \n             \n\n            \n             \n                 \n                     Social Good \n                     \n                         \n                         \n                     \n                 \n                 \n                     Activism \n                     Gender \n                     LGBTQ \n                     Racial Justice \n                     Sustainability \n                     Politics \n                     All Social Good \n                 \n             \n\n            \n             \n                 \n                     Entertainment \n                     \n                         \n                         \n                     \n                 \n                 \n                     Games \n                     Movies \n                     Podcasts \n                     TV Shows \n                     Watch Guides \n                     All Entertainment \n                 \n             \n\n            \n             \n                 \n                     SHOP THE BEST \n                     \n                         \n                         \n                     \n                 \n                 \n                     Laptops \n                     Budget Laptops \n                     Dating Apps \n                     Sexting Apps \n                     Hookup Apps \n                     VPNs \n                     Robot Vaccuums \n                     Robot Vaccum & Mop \n                     Headphones \n                     Speakers \n                     Kindles \n                     Gift Guides \n                     Mashable Choice \n                     Mashable Selects \n                     All Sex, Dating & Relationships \n                     All Laptops \n                     All Headphones \n                     All Robot Vacuums \n                     All VPN \n                     All Shopping \n                 \n             \n            \n             \n                 Games \n             \n            \n             \n                 \n                     Product Reviews \n                     \n                         \n                         \n                     \n                 \n                 \n                     Adult Friend Finder \n                     Bumble Premium \n                     Tinder Platinum \n                     Kindle Paperwhite \n                     PS5 vs PS5 Slim \n                     All Reviews \n                     All Shopping \n                 \n             \n            \n             \n                                     Deals \n                             \n            \n             \n                 Newsletters \n             \n            \n             \n                 \n                     Series \n                     \n                         \n                         \n                     \n                 \n                 \n                                             Look Up \n                                             Versus \n                                             Say More \n                                             Mashable's Best: E-readers, robovacs, laptops, earbuds, smart home and more \n                                             Mashable Selects \n                                             Creator Playbook \n                                             In My Bag \n                                             Trending Now \n                                             Back to School \n                                             Good Connection: Uplifting stories for a digital age \n                                             Switch Off \n                                             Mashable Voices \n                                         All Series \n                 \n             \n            \n             \n                 \n                     VIDEOS \n                     \n                         \n                         \n                     \n                 \n                 \n                     Mashable Shows \n                     All Videos \n                 \n             \n         \n     \n \n        \n        \n                                             \n                         \n         \n                         \n                 \n                 \n             \n                 \n         \n             Home \n                            \n                 > \n                                     Tech",
+      "Verizon seeks FCC permission to sunset most copper landline phones",
+      "Father Time comes for us all, and landline phones are no exception. Verizon announced  on its website that it is seeking permission from the FCC to phase out traditional copper landline service. Under the proposal, customers with no access to an FCC-approved alternative, such as wireless or fiber optic service, would be able to keep their landline. Verizon's post doesn't have a specific timeline, but local news outlet  WWNY  in Watertown, NY is reporting that the FCC will respond by the end of November, and that some customers have already received letters informing them of the proposed change. The idea is to get rid of the older technology and replace it with more modern alternatives for as many people as possible, according to Verizon.",
+      "You May Also Like"
+    ],
+    "substantive_paragraph_hashes": [
+      {
+        "sha256": "2e548ca7703df6d32a554eccc9ed065b73d8278d1ac28e08a1650b57326355a6",
+        "length": 67
+      },
+      {
+        "sha256": "8f5cd14385c59c76cdaca9683e84f79cff814b30165d230274786b659205bcd1",
+        "length": 282
+      },
+      {
+        "sha256": "5aa333ec2fab22ef23298858cfc196858b5a8631bed76ab12c29ddcec0258419",
+        "length": 396
+      }
+    ],
+    "media_element_count": 25,
+    "noise_observations": [
+      "Publisher HTML was reviewed in session-state only; no raw publisher body is committed."
+    ]
+  },
+  "intentional_output_changes": {
+    "metadata": "Ordered typed title/author/date/image selectors preserve frozen alternatives; Dek/Excerpt are omitted because the legacy custom path does not publish them.",
+    "content": "Ordered groups, removals, default-cleaner state, and simple renames are represented in schema 1.",
+    "fresh_repairs": []
+  },
+  "dead_settings": {
+    "omitted": [
+      "allowMultiple",
+      "format",
+      "timezone",
+      "Extend",
+      "NextPageURL"
+    ],
+    "evidence": "inventory/settings-audit.md",
+    "consumer_evidence": {
+      "allowMultiple": "Frozen customFieldValue always selects First and firstCustomField returns the first nonempty selector; no active definition relies on multivalue output.",
+      "format_timezone": "Frozen extract_all_fields never reads FieldExtractor.Format or Timezone; parseDate uses fixed layouts, and the baseline differential probe found unchanged results when these settings vary.",
+      "Extend": "Frozen custom extraction constructs fixed public results and the public Result has no extension map; Extend is not consumed.",
+      "NextPageURL": "Frozen extraction does not set pagination and public Result does not expose it; no active pagination consumer exists."
+    }
+  },
+  "tested_engine": {
+    "contract": "hermes-local-definitions-v1",
+    "build_id": "64e66221884dbcff2b8ec9cd2e66ed8d8f6693f0a99d8ba63575d487ba6324ce",
+    "executable_sha256": "e09da3a4bd8e891409fe4602f51e0be532aaeab9f4d82bae4f765cc7b5f86172",
+    "receipt": "../hermes/bin/full-transition-acceptance-candidate-v3/engine.json",
+    "scope": "current canonical fixture conformance; individual public-capture proofs retain their own pinned probe identities"
+  },
+  "bundle": {
+    "version": "cohort37-acceptance-v3",
+    "scope": "pilot",
+    "spec": "evidence/cohorts/37-spec.json",
+    "manifest_sha256": "a297cfdfe5c361a478fddd0e30887cce8dfaa4765fc56e5e0c8c52ede1d50ac7",
+    "archive_sha256": "0ac90a5c384d88216890022edbc344819ce57083b634908014f4f0240398cee0",
+    "case_format_runs": 183,
+    "http_operations": 0,
+    "offline_lookups": 366,
+    "report": "../hermes/bin/cohort37-acceptance-v3/conformance-report.json",
+    "report_sha256": "d92c294f598c865bef843ee0de08118074242bef34fb96298f2210f2932a3d5d"
+  },
+  "source_inventory": "inventory/sites/MashableComExtractor.json",
+  "parser_probe": {
+    "entrypoint": "hermes.New(WithDefinitions).ParseHTML",
+    "url": "https://mashable.com/tech/verizon-seeks-fcc-approval-sunset-copper-landline-service",
+    "title": "Verizon seeks FCC permission to sunset most copper landline phones",
+    "author_present": true,
+    "date_published": "2026-09-18",
+    "lead_image_present": true,
+    "content_nonempty": true,
+    "content_length": 4925,
+    "content_sha256": "1ccce53e387fde312e4383d1f006fc55d14537332ec16b8839aaafe5a07538b5",
+    "errors": ""
+  },
+  "independent_source_parser": {
+    "source_capture": {
+      "url": "https://mashable.com/tech/verizon-seeks-fcc-approval-sunset-copper-landline-service",
+      "raw_file": "MashableComExtractor-article.html",
+      "bytes": 223504,
+      "sha256": "60dca3036b3813b03efb3ca761b01366d185974e57ea07b943838a1b6cdb6bab",
+      "retained_outside_repository": true,
+      "encoding": {
+        "original_raw_sha256": "60dca3036b3813b03efb3ca761b01366d185974e57ea07b943838a1b6cdb6bab",
+        "declared_content_type": "text/html; charset=UTF-8",
+        "decoded_input_encoding": "UTF-8",
+        "decoded_input_sha256": "60dca3036b3813b03efb3ca761b01366d185974e57ea07b943838a1b6cdb6bab",
+        "transcoded": false,
+        "decoding_errors": false
+      }
+    },
+    "source_expected": {
+      "title_present": true,
+      "title_sha256": "690e2de2d8edb2ba6e42be8a405a29d8f97a7d9b0b2edfdb19fb78d884c84163",
+      "author_present": true,
+      "date_present": true,
+      "lead_image_present": true,
+      "paragraphs": {
+        "count": 9,
+        "first": {
+          "present": true,
+          "length": 67,
+          "sha256": "2e548ca7703df6d32a554eccc9ed065b73d8278d1ac28e08a1650b57326355a6"
+        },
+        "middle": {
+          "present": true,
+          "length": 423,
+          "sha256": "b3baa68b6bda40c995b323fd53274fcaba53a4dab850ac12e46de068647a4a75"
+        },
+        "last": {
+          "present": true,
+          "length": 348,
+          "sha256": "c96c43ffa8215f043ec234396b08845e1dedcb2bff5a1a797d1e17e7a45bc42e"
+        }
+      }
+    },
+    "parser_observed": {
+      "title_present": true,
+      "title_sha256": "690e2de2d8edb2ba6e42be8a405a29d8f97a7d9b0b2edfdb19fb78d884c84163",
+      "author_present": true,
+      "date_present": true,
+      "lead_image_present": true,
+      "content_nonempty": true
+    },
+    "source_vs_parser": {
+      "headline_match": true,
+      "metadata_presence_match": {
+        "author": true,
+        "date": true,
+        "lead_image": true
+      },
+      "paragraph_boundaries": {
+        "source": {
+          "count": 9,
+          "first": {
+            "present": true,
+            "length": 67,
+            "sha256": "2e548ca7703df6d32a554eccc9ed065b73d8278d1ac28e08a1650b57326355a6"
+          },
+          "middle": {
+            "present": true,
+            "length": 423,
+            "sha256": "b3baa68b6bda40c995b323fd53274fcaba53a4dab850ac12e46de068647a4a75"
+          },
+          "last": {
+            "present": true,
+            "length": 348,
+            "sha256": "c96c43ffa8215f043ec234396b08845e1dedcb2bff5a1a797d1e17e7a45bc42e"
+          }
+        },
+        "parser": {
+          "count": 8,
+          "first": {
+            "present": true,
+            "length": 67,
+            "sha256": "2e548ca7703df6d32a554eccc9ed065b73d8278d1ac28e08a1650b57326355a6"
+          },
+          "middle": {
+            "present": true,
+            "length": 423,
+            "sha256": "b3baa68b6bda40c995b323fd53274fcaba53a4dab850ac12e46de068647a4a75"
+          },
+          "last": {
+            "present": true,
+            "length": 237,
+            "sha256": "4794c941815bbfcfa664f1f415431687cd9a488dc995990e56d13544b36c9367"
+          }
+        },
+        "comparison": {
+          "first": {
+            "source_present": true,
+            "parser_present": true,
+            "hash_match": true,
+            "source_length": 67,
+            "parser_length": 67
+          },
+          "middle": {
+            "source_present": true,
+            "parser_present": true,
+            "hash_match": true,
+            "source_length": 423,
+            "parser_length": 423
+          },
+          "last": {
+            "source_present": true,
+            "parser_present": true,
+            "hash_match": false,
+            "source_length": 348,
+            "parser_length": 237
+          }
+        }
+      }
+    },
+    "actual_clutter_absence": []
+  },
+  "stable_rich35_probe": {
+    "binary_sha256": "09386c379f2dac6d3d68f3827a22f2da330077fdd576859831274ae4901fc717",
+    "binary": "bin/full-transition-rich35-probe/migration-probe",
+    "url": "https://mashable.com/tech/verizon-seeks-fcc-approval-sunset-copper-landline-service",
+    "formats": {
+      "html": {
+        "title_present": true,
+        "title_sha256": "690e2de2d8edb2ba6e42be8a405a29d8f97a7d9b0b2edfdb19fb78d884c84163",
+        "author_present": true,
+        "date_present": true,
+        "lead_image_present": true,
+        "content_nonempty": true,
+        "content_length": 4925,
+        "content_sha256": "1ccce53e387fde312e4383d1f006fc55d14537332ec16b8839aaafe5a07538b5",
+        "word_count": 406,
+        "paragraph_boundaries": {
+          "count": 8,
+          "first": {
+            "present": true,
+            "length": 67,
+            "sha256": "2e548ca7703df6d32a554eccc9ed065b73d8278d1ac28e08a1650b57326355a6"
+          },
+          "middle": {
+            "present": true,
+            "length": 423,
+            "sha256": "b3baa68b6bda40c995b323fd53274fcaba53a4dab850ac12e46de068647a4a75"
+          },
+          "last": {
+            "present": true,
+            "length": 237,
+            "sha256": "4794c941815bbfcfa664f1f415431687cd9a488dc995990e56d13544b36c9367"
+          }
+        }
+      },
+      "markdown": {
+        "title_present": true,
+        "title_sha256": "690e2de2d8edb2ba6e42be8a405a29d8f97a7d9b0b2edfdb19fb78d884c84163",
+        "author_present": true,
+        "date_present": true,
+        "lead_image_present": true,
+        "content_nonempty": true,
+        "content_length": 2909,
+        "content_sha256": "5205f7689700889157f7ca9d45de93a3cddd9f10053502f5c50d77e8034642c8",
+        "word_count": 409
+      },
+      "text": {
+        "title_present": true,
+        "title_sha256": "690e2de2d8edb2ba6e42be8a405a29d8f97a7d9b0b2edfdb19fb78d884c84163",
+        "author_present": true,
+        "date_present": true,
+        "lead_image_present": true,
+        "content_nonempty": true,
+        "content_length": 2442,
+        "content_sha256": "8340d5a06a6e2a2baecdfe5ca4e3eac199d6bbf5140e5e5e3d41130092104cea",
+        "word_count": 406
+      }
+    },
+    "source_vs_stable_probe": {
+      "paragraph_boundaries": {
+        "source": {
+          "count": 9,
+          "first": {
+            "present": true,
+            "length": 67,
+            "sha256": "2e548ca7703df6d32a554eccc9ed065b73d8278d1ac28e08a1650b57326355a6"
+          },
+          "middle": {
+            "present": true,
+            "length": 423,
+            "sha256": "b3baa68b6bda40c995b323fd53274fcaba53a4dab850ac12e46de068647a4a75"
+          },
+          "last": {
+            "present": true,
+            "length": 348,
+            "sha256": "c96c43ffa8215f043ec234396b08845e1dedcb2bff5a1a797d1e17e7a45bc42e"
+          }
+        },
+        "probe_html": {
+          "count": 8,
+          "first": {
+            "present": true,
+            "length": 67,
+            "sha256": "2e548ca7703df6d32a554eccc9ed065b73d8278d1ac28e08a1650b57326355a6"
+          },
+          "middle": {
+            "present": true,
+            "length": 423,
+            "sha256": "b3baa68b6bda40c995b323fd53274fcaba53a4dab850ac12e46de068647a4a75"
+          },
+          "last": {
+            "present": true,
+            "length": 237,
+            "sha256": "4794c941815bbfcfa664f1f415431687cd9a488dc995990e56d13544b36c9367"
+          }
+        },
+        "comparison": {
+          "first": {
+            "source_present": true,
+            "probe_present": true,
+            "hash_match": true,
+            "source_length": 67,
+            "probe_length": 67
+          },
+          "middle": {
+            "source_present": true,
+            "probe_present": true,
+            "hash_match": true,
+            "source_length": 423,
+            "probe_length": 423
+          },
+          "last": {
+            "source_present": true,
+            "probe_present": true,
+            "hash_match": false,
+            "source_length": 348,
+            "probe_length": 237
+          }
+        }
+      },
+      "metadata_presence_match": {
+        "author_present": true,
+        "date_present": true,
+        "lead_image_present": true
+      },
+      "headline_exact_hash_match": true
+    },
+    "input_encoding": {
+      "original_raw_sha256": "60dca3036b3813b03efb3ca761b01366d185974e57ea07b943838a1b6cdb6bab",
+      "declared_content_type": "text/html; charset=UTF-8",
+      "decoded_input_encoding": "UTF-8",
+      "decoded_input_sha256": "60dca3036b3813b03efb3ca761b01366d185974e57ea07b943838a1b6cdb6bab",
+      "transcoded": false,
+      "decoding_errors": false
+    }
+  },
+  "superseded_2026_09_19": {
+    "reason": "The earlier positional paragraph/hash claim is not acceptance evidence after the corrected independent-oracle review.",
+    "correction": "correction_2026_09_19"
+  },
+  "correction_2026_09_19": {
+    "protocol": 1,
+    "capture_artifact": {
+      "path": "../hermes/bin/issue37-cohortA-correction/corefinal-markdown-diagnosis-v1.json",
+      "sha256": "105abb7f46e1e47287d8c1c4c3f297fc5ba97211f9019e5445fa098d5abd8681"
+    },
+    "probe": {
+      "binary": "../hermes/bin/full-transition-structured41-probe/migration-probe",
+      "sha256": "e81510f5819e3786ad3e6423c9b3fe521601e5a7440510ea3ed15b47438cba21"
+    },
+    "independent_oracle": {
+      "capture": {
+        "captured_at": "2026-09-19T13:59:19.339795+00:00",
+        "content_type": "text/html; charset=UTF-8",
+        "encoding": {
+          "declared": "UTF-8",
+          "declared_by": "http-content-type",
+          "decoded_utf8_sha256": "3d3f3a043cfa818d637f0e331b90b069b1731e5e370c5e8ba50e262b6eb76bea",
+          "strict_decode": true
+        },
+        "final_url": "https://mashable.com/tech/verizon-seeks-fcc-approval-sunset-copper-landline-service",
+        "http_status": 200,
+        "raw_bytes": 223552,
+        "raw_sha256": "3d3f3a043cfa818d637f0e331b90b069b1731e5e370c5e8ba50e262b6eb76bea"
+      },
+      "parser": {
+        "errors": [],
+        "formats": {
+          "html": {
+            "body_segments": [
+              {
+                "contained_anywhere": true,
+                "length": 67,
+                "selector": "html > body > main.relative.grid.grid-cols-1.mx-auto.w-full.2xl:px-0.full-width.px-4 > section.relative.grid.grid-cols-1.gap-0.justify-between.items-stretch.mx-auto.max-w-8xl.2xl:grid-cols-[1fr_300px].2xl:w-full.2xl:gap-4.2xl:px-4",
+                "source_sha256": "2e548ca7703df6d32a554eccc9ed065b73d8278d1ac28e08a1650b57326355a6"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 281,
+                "selector": "html > body > main.relative.grid.grid-cols-1.mx-auto.w-full.2xl:px-0.full-width.px-4 > section.relative.grid.grid-cols-1.gap-0.justify-between.items-stretch.mx-auto.max-w-8xl.2xl:grid-cols-[1fr_300px].2xl:w-full.2xl:gap-4.2xl:px-4",
+                "source_sha256": "cf0c4a358d8c4713c688f7781feb2ecc03877d424c5df11dd3411673b16b8453"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 394,
+                "selector": "html > body > main.relative.grid.grid-cols-1.mx-auto.w-full.2xl:px-0.full-width.px-4 > section.relative.grid.grid-cols-1.gap-0.justify-between.items-stretch.mx-auto.max-w-8xl.2xl:grid-cols-[1fr_300px].2xl:w-full.2xl:gap-4.2xl:px-4",
+                "source_sha256": "f802664069d6949353aba4295d226fcb27df0e83519e2ee61df6159957b98ca6"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 322,
+                "selector": "html > body > main.relative.grid.grid-cols-1.mx-auto.w-full.2xl:px-0.full-width.px-4 > section.relative.grid.grid-cols-1.gap-0.justify-between.items-stretch.mx-auto.max-w-8xl.2xl:grid-cols-[1fr_300px].2xl:w-full.2xl:gap-4.2xl:px-4",
+                "source_sha256": "00bed06f8d317bffc1f21bcc602434b3c50096fcbf9eee9211fe0b4f858e0d7c"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 423,
+                "selector": "html > body > main.relative.grid.grid-cols-1.mx-auto.w-full.2xl:px-0.full-width.px-4 > section.relative.grid.grid-cols-1.gap-0.justify-between.items-stretch.mx-auto.max-w-8xl.2xl:grid-cols-[1fr_300px].2xl:w-full.2xl:gap-4.2xl:px-4",
+                "source_sha256": "b3baa68b6bda40c995b323fd53274fcaba53a4dab850ac12e46de068647a4a75"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 292,
+                "selector": "html > body > main.relative.grid.grid-cols-1.mx-auto.w-full.2xl:px-0.full-width.px-4 > section.relative.grid.grid-cols-1.gap-0.justify-between.items-stretch.mx-auto.max-w-8xl.2xl:grid-cols-[1fr_300px].2xl:w-full.2xl:gap-4.2xl:px-4",
+                "source_sha256": "bdfb74f00f1a1f9f7b73fd9fd40448be915fa90f31f9cd48f8c00311e466c7ac"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 109,
+                "selector": "html > body > main.relative.grid.grid-cols-1.mx-auto.w-full.2xl:px-0.full-width.px-4 > section.relative.grid.grid-cols-1.gap-0.justify-between.items-stretch.mx-auto.max-w-8xl.2xl:grid-cols-[1fr_300px].2xl:w-full.2xl:gap-4.2xl:px-4",
+                "source_sha256": "31d82a9caf70c9a8360d3279323f0355fa8f7f44230d4aef3cd2252b4cd62019"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 237,
+                "selector": "html > body > main.relative.grid.grid-cols-1.mx-auto.w-full.2xl:px-0.full-width.px-4 > section.relative.grid.grid-cols-1.gap-0.justify-between.items-stretch.mx-auto.max-w-8xl.2xl:grid-cols-[1fr_300px].2xl:w-full.2xl:gap-4.2xl:px-4",
+                "source_sha256": "4794c941815bbfcfa664f1f415431687cd9a488dc995990e56d13544b36c9367"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 21,
+                "selector": "html > body > main.relative.grid.grid-cols-1.mx-auto.w-full.2xl:px-0.full-width.px-4 > section.relative.grid.grid-cols-1.gap-0.justify-between.items-stretch.mx-auto.max-w-8xl.2xl:grid-cols-[1fr_300px].2xl:w-full.2xl:gap-4.2xl:px-4",
+                "source_sha256": "bf8b76e143cd6d8440e0dbacb8bf08d140f308be5caca56f6100bbe66ccf24d9"
+              }
+            ],
+            "clutter": [],
+            "headline_matches_source": true,
+            "headline_sha256": "690e2de2d8edb2ba6e42be8a405a29d8f97a7d9b0b2edfdb19fb78d884c84163",
+            "named_body_edges": {
+              "first": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "8340d5a06a6e2a2baecdfe5ca4e3eac199d6bbf5140e5e5e3d41130092104cea",
+                "source_sha256": "2e548ca7703df6d32a554eccc9ed065b73d8278d1ac28e08a1650b57326355a6"
+              },
+              "last": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "8340d5a06a6e2a2baecdfe5ca4e3eac199d6bbf5140e5e5e3d41130092104cea",
+                "source_sha256": "bf8b76e143cd6d8440e0dbacb8bf08d140f308be5caca56f6100bbe66ccf24d9"
+              },
+              "middle": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "8340d5a06a6e2a2baecdfe5ca4e3eac199d6bbf5140e5e5e3d41130092104cea",
+                "source_sha256": "b3baa68b6bda40c995b323fd53274fcaba53a4dab850ac12e46de068647a4a75"
+              }
+            },
+            "rendered_visible_text_length": 2442,
+            "rendered_visible_text_sha256": "8340d5a06a6e2a2baecdfe5ca4e3eac199d6bbf5140e5e5e3d41130092104cea",
+            "source_body_exactly_contained": false
+          },
+          "markdown": {
+            "body_segments": [
+              {
+                "contained_anywhere": true,
+                "length": 67,
+                "selector": "html > body > main.relative.grid.grid-cols-1.mx-auto.w-full.2xl:px-0.full-width.px-4 > section.relative.grid.grid-cols-1.gap-0.justify-between.items-stretch.mx-auto.max-w-8xl.2xl:grid-cols-[1fr_300px].2xl:w-full.2xl:gap-4.2xl:px-4",
+                "source_sha256": "2e548ca7703df6d32a554eccc9ed065b73d8278d1ac28e08a1650b57326355a6"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 281,
+                "selector": "html > body > main.relative.grid.grid-cols-1.mx-auto.w-full.2xl:px-0.full-width.px-4 > section.relative.grid.grid-cols-1.gap-0.justify-between.items-stretch.mx-auto.max-w-8xl.2xl:grid-cols-[1fr_300px].2xl:w-full.2xl:gap-4.2xl:px-4",
+                "source_sha256": "cf0c4a358d8c4713c688f7781feb2ecc03877d424c5df11dd3411673b16b8453"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 394,
+                "selector": "html > body > main.relative.grid.grid-cols-1.mx-auto.w-full.2xl:px-0.full-width.px-4 > section.relative.grid.grid-cols-1.gap-0.justify-between.items-stretch.mx-auto.max-w-8xl.2xl:grid-cols-[1fr_300px].2xl:w-full.2xl:gap-4.2xl:px-4",
+                "source_sha256": "f802664069d6949353aba4295d226fcb27df0e83519e2ee61df6159957b98ca6"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 322,
+                "selector": "html > body > main.relative.grid.grid-cols-1.mx-auto.w-full.2xl:px-0.full-width.px-4 > section.relative.grid.grid-cols-1.gap-0.justify-between.items-stretch.mx-auto.max-w-8xl.2xl:grid-cols-[1fr_300px].2xl:w-full.2xl:gap-4.2xl:px-4",
+                "source_sha256": "00bed06f8d317bffc1f21bcc602434b3c50096fcbf9eee9211fe0b4f858e0d7c"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 423,
+                "selector": "html > body > main.relative.grid.grid-cols-1.mx-auto.w-full.2xl:px-0.full-width.px-4 > section.relative.grid.grid-cols-1.gap-0.justify-between.items-stretch.mx-auto.max-w-8xl.2xl:grid-cols-[1fr_300px].2xl:w-full.2xl:gap-4.2xl:px-4",
+                "source_sha256": "b3baa68b6bda40c995b323fd53274fcaba53a4dab850ac12e46de068647a4a75"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 292,
+                "selector": "html > body > main.relative.grid.grid-cols-1.mx-auto.w-full.2xl:px-0.full-width.px-4 > section.relative.grid.grid-cols-1.gap-0.justify-between.items-stretch.mx-auto.max-w-8xl.2xl:grid-cols-[1fr_300px].2xl:w-full.2xl:gap-4.2xl:px-4",
+                "source_sha256": "bdfb74f00f1a1f9f7b73fd9fd40448be915fa90f31f9cd48f8c00311e466c7ac"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 109,
+                "selector": "html > body > main.relative.grid.grid-cols-1.mx-auto.w-full.2xl:px-0.full-width.px-4 > section.relative.grid.grid-cols-1.gap-0.justify-between.items-stretch.mx-auto.max-w-8xl.2xl:grid-cols-[1fr_300px].2xl:w-full.2xl:gap-4.2xl:px-4",
+                "source_sha256": "31d82a9caf70c9a8360d3279323f0355fa8f7f44230d4aef3cd2252b4cd62019"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 237,
+                "selector": "html > body > main.relative.grid.grid-cols-1.mx-auto.w-full.2xl:px-0.full-width.px-4 > section.relative.grid.grid-cols-1.gap-0.justify-between.items-stretch.mx-auto.max-w-8xl.2xl:grid-cols-[1fr_300px].2xl:w-full.2xl:gap-4.2xl:px-4",
+                "source_sha256": "4794c941815bbfcfa664f1f415431687cd9a488dc995990e56d13544b36c9367"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 21,
+                "selector": "html > body > main.relative.grid.grid-cols-1.mx-auto.w-full.2xl:px-0.full-width.px-4 > section.relative.grid.grid-cols-1.gap-0.justify-between.items-stretch.mx-auto.max-w-8xl.2xl:grid-cols-[1fr_300px].2xl:w-full.2xl:gap-4.2xl:px-4",
+                "source_sha256": "bf8b76e143cd6d8440e0dbacb8bf08d140f308be5caca56f6100bbe66ccf24d9"
+              }
+            ],
+            "clutter": [],
+            "headline_matches_source": true,
+            "headline_sha256": "690e2de2d8edb2ba6e42be8a405a29d8f97a7d9b0b2edfdb19fb78d884c84163",
+            "named_body_edges": {
+              "first": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "e88a68fd6b82ccc23e18917830715c198ca8e811f3a47842ceff36acebdfa4fa",
+                "source_sha256": "2e548ca7703df6d32a554eccc9ed065b73d8278d1ac28e08a1650b57326355a6"
+              },
+              "last": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "e88a68fd6b82ccc23e18917830715c198ca8e811f3a47842ceff36acebdfa4fa",
+                "source_sha256": "bf8b76e143cd6d8440e0dbacb8bf08d140f308be5caca56f6100bbe66ccf24d9"
+              },
+              "middle": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "e88a68fd6b82ccc23e18917830715c198ca8e811f3a47842ceff36acebdfa4fa",
+                "source_sha256": "b3baa68b6bda40c995b323fd53274fcaba53a4dab850ac12e46de068647a4a75"
+              }
+            },
+            "rendered_visible_text_length": 2447,
+            "rendered_visible_text_sha256": "e88a68fd6b82ccc23e18917830715c198ca8e811f3a47842ceff36acebdfa4fa",
+            "source_body_exactly_contained": false
+          },
+          "text": {
+            "body_segments": [
+              {
+                "contained_anywhere": true,
+                "length": 67,
+                "selector": "html > body > main.relative.grid.grid-cols-1.mx-auto.w-full.2xl:px-0.full-width.px-4 > section.relative.grid.grid-cols-1.gap-0.justify-between.items-stretch.mx-auto.max-w-8xl.2xl:grid-cols-[1fr_300px].2xl:w-full.2xl:gap-4.2xl:px-4",
+                "source_sha256": "2e548ca7703df6d32a554eccc9ed065b73d8278d1ac28e08a1650b57326355a6"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 281,
+                "selector": "html > body > main.relative.grid.grid-cols-1.mx-auto.w-full.2xl:px-0.full-width.px-4 > section.relative.grid.grid-cols-1.gap-0.justify-between.items-stretch.mx-auto.max-w-8xl.2xl:grid-cols-[1fr_300px].2xl:w-full.2xl:gap-4.2xl:px-4",
+                "source_sha256": "cf0c4a358d8c4713c688f7781feb2ecc03877d424c5df11dd3411673b16b8453"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 394,
+                "selector": "html > body > main.relative.grid.grid-cols-1.mx-auto.w-full.2xl:px-0.full-width.px-4 > section.relative.grid.grid-cols-1.gap-0.justify-between.items-stretch.mx-auto.max-w-8xl.2xl:grid-cols-[1fr_300px].2xl:w-full.2xl:gap-4.2xl:px-4",
+                "source_sha256": "f802664069d6949353aba4295d226fcb27df0e83519e2ee61df6159957b98ca6"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 322,
+                "selector": "html > body > main.relative.grid.grid-cols-1.mx-auto.w-full.2xl:px-0.full-width.px-4 > section.relative.grid.grid-cols-1.gap-0.justify-between.items-stretch.mx-auto.max-w-8xl.2xl:grid-cols-[1fr_300px].2xl:w-full.2xl:gap-4.2xl:px-4",
+                "source_sha256": "00bed06f8d317bffc1f21bcc602434b3c50096fcbf9eee9211fe0b4f858e0d7c"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 423,
+                "selector": "html > body > main.relative.grid.grid-cols-1.mx-auto.w-full.2xl:px-0.full-width.px-4 > section.relative.grid.grid-cols-1.gap-0.justify-between.items-stretch.mx-auto.max-w-8xl.2xl:grid-cols-[1fr_300px].2xl:w-full.2xl:gap-4.2xl:px-4",
+                "source_sha256": "b3baa68b6bda40c995b323fd53274fcaba53a4dab850ac12e46de068647a4a75"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 292,
+                "selector": "html > body > main.relative.grid.grid-cols-1.mx-auto.w-full.2xl:px-0.full-width.px-4 > section.relative.grid.grid-cols-1.gap-0.justify-between.items-stretch.mx-auto.max-w-8xl.2xl:grid-cols-[1fr_300px].2xl:w-full.2xl:gap-4.2xl:px-4",
+                "source_sha256": "bdfb74f00f1a1f9f7b73fd9fd40448be915fa90f31f9cd48f8c00311e466c7ac"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 109,
+                "selector": "html > body > main.relative.grid.grid-cols-1.mx-auto.w-full.2xl:px-0.full-width.px-4 > section.relative.grid.grid-cols-1.gap-0.justify-between.items-stretch.mx-auto.max-w-8xl.2xl:grid-cols-[1fr_300px].2xl:w-full.2xl:gap-4.2xl:px-4",
+                "source_sha256": "31d82a9caf70c9a8360d3279323f0355fa8f7f44230d4aef3cd2252b4cd62019"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 237,
+                "selector": "html > body > main.relative.grid.grid-cols-1.mx-auto.w-full.2xl:px-0.full-width.px-4 > section.relative.grid.grid-cols-1.gap-0.justify-between.items-stretch.mx-auto.max-w-8xl.2xl:grid-cols-[1fr_300px].2xl:w-full.2xl:gap-4.2xl:px-4",
+                "source_sha256": "4794c941815bbfcfa664f1f415431687cd9a488dc995990e56d13544b36c9367"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 21,
+                "selector": "html > body > main.relative.grid.grid-cols-1.mx-auto.w-full.2xl:px-0.full-width.px-4 > section.relative.grid.grid-cols-1.gap-0.justify-between.items-stretch.mx-auto.max-w-8xl.2xl:grid-cols-[1fr_300px].2xl:w-full.2xl:gap-4.2xl:px-4",
+                "source_sha256": "bf8b76e143cd6d8440e0dbacb8bf08d140f308be5caca56f6100bbe66ccf24d9"
+              }
+            ],
+            "clutter": [],
+            "headline_matches_source": true,
+            "headline_sha256": "690e2de2d8edb2ba6e42be8a405a29d8f97a7d9b0b2edfdb19fb78d884c84163",
+            "named_body_edges": {
+              "first": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "8340d5a06a6e2a2baecdfe5ca4e3eac199d6bbf5140e5e5e3d41130092104cea",
+                "source_sha256": "2e548ca7703df6d32a554eccc9ed065b73d8278d1ac28e08a1650b57326355a6"
+              },
+              "last": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "8340d5a06a6e2a2baecdfe5ca4e3eac199d6bbf5140e5e5e3d41130092104cea",
+                "source_sha256": "bf8b76e143cd6d8440e0dbacb8bf08d140f308be5caca56f6100bbe66ccf24d9"
+              },
+              "middle": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "8340d5a06a6e2a2baecdfe5ca4e3eac199d6bbf5140e5e5e3d41130092104cea",
+                "source_sha256": "b3baa68b6bda40c995b323fd53274fcaba53a4dab850ac12e46de068647a4a75"
+              }
+            },
+            "rendered_visible_text_length": 2442,
+            "rendered_visible_text_sha256": "8340d5a06a6e2a2baecdfe5ca4e3eac199d6bbf5140e5e5e3d41130092104cea",
+            "source_body_exactly_contained": false
+          }
+        }
+      },
+      "source": {
+        "body": {
+          "body_exclusions": [],
+          "kind": "semantic-paragraphs",
+          "named_edges": {
+            "first": {
+              "length": 67,
+              "sha256": "2e548ca7703df6d32a554eccc9ed065b73d8278d1ac28e08a1650b57326355a6"
+            },
+            "last": {
+              "length": 21,
+              "sha256": "bf8b76e143cd6d8440e0dbacb8bf08d140f308be5caca56f6100bbe66ccf24d9"
+            },
+            "middle": {
+              "length": 423,
+              "sha256": "b3baa68b6bda40c995b323fd53274fcaba53a4dab850ac12e46de068647a4a75"
+            }
+          },
+          "normalized_length": 2154,
+          "normalized_sha256": "c54f5f4f67c5d05a7be3ea0531b0bcb97b066526b8b28118fffcb63154643e8e",
+          "root": "section#article.mt-8.font-serif.editor-content",
+          "segments": [
+            {
+              "length": 67,
+              "selector": "html > body > main.relative.grid.grid-cols-1.mx-auto.w-full.2xl:px-0.full-width.px-4 > section.relative.grid.grid-cols-1.gap-0.justify-between.items-stretch.mx-auto.max-w-8xl.2xl:grid-cols-[1fr_300px].2xl:w-full.2xl:gap-4.2xl:px-4",
+              "sha256": "2e548ca7703df6d32a554eccc9ed065b73d8278d1ac28e08a1650b57326355a6"
+            },
+            {
+              "length": 281,
+              "selector": "html > body > main.relative.grid.grid-cols-1.mx-auto.w-full.2xl:px-0.full-width.px-4 > section.relative.grid.grid-cols-1.gap-0.justify-between.items-stretch.mx-auto.max-w-8xl.2xl:grid-cols-[1fr_300px].2xl:w-full.2xl:gap-4.2xl:px-4",
+              "sha256": "cf0c4a358d8c4713c688f7781feb2ecc03877d424c5df11dd3411673b16b8453"
+            },
+            {
+              "length": 394,
+              "selector": "html > body > main.relative.grid.grid-cols-1.mx-auto.w-full.2xl:px-0.full-width.px-4 > section.relative.grid.grid-cols-1.gap-0.justify-between.items-stretch.mx-auto.max-w-8xl.2xl:grid-cols-[1fr_300px].2xl:w-full.2xl:gap-4.2xl:px-4",
+              "sha256": "f802664069d6949353aba4295d226fcb27df0e83519e2ee61df6159957b98ca6"
+            },
+            {
+              "length": 322,
+              "selector": "html > body > main.relative.grid.grid-cols-1.mx-auto.w-full.2xl:px-0.full-width.px-4 > section.relative.grid.grid-cols-1.gap-0.justify-between.items-stretch.mx-auto.max-w-8xl.2xl:grid-cols-[1fr_300px].2xl:w-full.2xl:gap-4.2xl:px-4",
+              "sha256": "00bed06f8d317bffc1f21bcc602434b3c50096fcbf9eee9211fe0b4f858e0d7c"
+            },
+            {
+              "length": 423,
+              "selector": "html > body > main.relative.grid.grid-cols-1.mx-auto.w-full.2xl:px-0.full-width.px-4 > section.relative.grid.grid-cols-1.gap-0.justify-between.items-stretch.mx-auto.max-w-8xl.2xl:grid-cols-[1fr_300px].2xl:w-full.2xl:gap-4.2xl:px-4",
+              "sha256": "b3baa68b6bda40c995b323fd53274fcaba53a4dab850ac12e46de068647a4a75"
+            },
+            {
+              "length": 292,
+              "selector": "html > body > main.relative.grid.grid-cols-1.mx-auto.w-full.2xl:px-0.full-width.px-4 > section.relative.grid.grid-cols-1.gap-0.justify-between.items-stretch.mx-auto.max-w-8xl.2xl:grid-cols-[1fr_300px].2xl:w-full.2xl:gap-4.2xl:px-4",
+              "sha256": "bdfb74f00f1a1f9f7b73fd9fd40448be915fa90f31f9cd48f8c00311e466c7ac"
+            },
+            {
+              "length": 109,
+              "selector": "html > body > main.relative.grid.grid-cols-1.mx-auto.w-full.2xl:px-0.full-width.px-4 > section.relative.grid.grid-cols-1.gap-0.justify-between.items-stretch.mx-auto.max-w-8xl.2xl:grid-cols-[1fr_300px].2xl:w-full.2xl:gap-4.2xl:px-4",
+              "sha256": "31d82a9caf70c9a8360d3279323f0355fa8f7f44230d4aef3cd2252b4cd62019"
+            },
+            {
+              "length": 237,
+              "selector": "html > body > main.relative.grid.grid-cols-1.mx-auto.w-full.2xl:px-0.full-width.px-4 > section.relative.grid.grid-cols-1.gap-0.justify-between.items-stretch.mx-auto.max-w-8xl.2xl:grid-cols-[1fr_300px].2xl:w-full.2xl:gap-4.2xl:px-4",
+              "sha256": "4794c941815bbfcfa664f1f415431687cd9a488dc995990e56d13544b36c9367"
+            },
+            {
+              "length": 21,
+              "selector": "html > body > main.relative.grid.grid-cols-1.mx-auto.w-full.2xl:px-0.full-width.px-4 > section.relative.grid.grid-cols-1.gap-0.justify-between.items-stretch.mx-auto.max-w-8xl.2xl:grid-cols-[1fr_300px].2xl:w-full.2xl:gap-4.2xl:px-4",
+              "sha256": "bf8b76e143cd6d8440e0dbacb8bf08d140f308be5caca56f6100bbe66ccf24d9"
+            }
+          ]
+        },
+        "body_candidates": [
+          {
+            "paragraph_count": 10,
+            "selector": "main.relative.grid.grid-cols-1.mx-auto.w-full.2xl:px-0.full-width.px-4",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 3632
+          },
+          {
+            "paragraph_count": 10,
+            "selector": "section.relative.grid.grid-cols-1.gap-0.justify-between.items-stretch.mx-auto.max-w-8xl.2xl:grid-cols-[1fr_300px].2xl:w-full.2xl:gap-4.2xl:px-4",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 3632
+          },
+          {
+            "paragraph_count": 10,
+            "selector": "article.mx-auto.max-w-5xl",
+            "semantic_signals": {
+              "article": true,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 3632
+          },
+          {
+            "paragraph_count": 9,
+            "selector": "section#article.mt-8.font-serif.editor-content",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 2522
+          },
+          {
+            "paragraph_count": 1,
+            "selector": "section.mx-auto.mt-12.max-w-3xl.border-t.border-gray-200.border-solid",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 373
+          },
+          {
+            "paragraph_count": 1,
+            "selector": "div.py-8.w-full",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 373
+          },
+          {
+            "paragraph_count": 1,
+            "selector": "div.mx-0.max-w-3xl.font-serif.editor-content",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 348
+          },
+          {
+            "paragraph_count": 1,
+            "selector": "section.mx-auto.max-w-7xl",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 21
+          },
+          {
+            "paragraph_count": 1,
+            "selector": "div.flex.flex-wrap.mt-8.w-full.font-sans.subtitle-2.editor-content",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 21
+          },
+          {
+            "paragraph_count": 0,
+            "selector": "div.grid.relative.grid-cols-1.gap-0.justify-between.items-stretch.px-4.mx-auto.w-full.2xl:gap-4.max-w-8xl.2xl:grid-cols-[1fr_300px]",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 1708
+          },
+          {
+            "paragraph_count": 0,
+            "selector": "section.w-full.max-w-5xl",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 1708
+          },
+          {
+            "paragraph_count": 0,
+            "selector": "section.mx-auto.max-w-3xl",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 1708
+          }
+        ],
+        "clutter": [],
+        "headline_candidates": {
+          "article_h1": {
+            "length": 66,
+            "sha256": "690e2de2d8edb2ba6e42be8a405a29d8f97a7d9b0b2edfdb19fb78d884c84163"
+          },
+          "document_h1": {
+            "length": 66,
+            "sha256": "690e2de2d8edb2ba6e42be8a405a29d8f97a7d9b0b2edfdb19fb78d884c84163"
+          },
+          "document_title": {
+            "length": 77,
+            "sha256": "71ff7891d1fa3961d9b9ed81abf6dd3729c3a946a901bd7e01a0798602bc0565"
+          },
+          "og_title": {
+            "length": 66,
+            "sha256": "690e2de2d8edb2ba6e42be8a405a29d8f97a7d9b0b2edfdb19fb78d884c84163"
+          }
+        },
+        "headline_length": 66,
+        "headline_origin": "article h1",
+        "headline_sha256": "690e2de2d8edb2ba6e42be8a405a29d8f97a7d9b0b2edfdb19fb78d884c84163"
+      }
+    },
+    "metadata_presence": {
+      "source": {
+        "author": true,
+        "date_published": true,
+        "lead_image": true
+      },
+      "rendered_html": {
+        "author": true,
+        "date_published": true,
+        "lead_image": true
+      },
+      "matches": {
+        "author": true,
+        "date_published": true,
+        "lead_image": true
+      }
+    }
+  },
+  "historical_conformance": {
+    "before_final_cohort_reconciliation": {
+      "tested_engine": {
+        "contract": "hermes-local-definitions-v1",
+        "build_id": "f727851a7ca4123d73ce939f2830f2d9b35f8a8cc2293a94b6547b4b8d4f03b2",
+        "executable_sha256": "9245d570c9396867228f4e68e5f54c6e3e58610f947fa2027b683c40ada6d91c",
+        "receipt": "bin/issue33-current-candidate-final/engine.json"
+      },
+      "bundle": {
+        "version": "cohort37-pilot",
+        "scope": "pilot",
+        "spec": "evidence/cohorts/37-spec.json",
+        "manifest_sha256": "824558ce15a0c653f5545215ef2a61233596913a8990698e12237ce0e9fb69b7",
+        "archive_sha256": "732bc4f2d8018b11d01916897c87eef29fdb3e0ac567c8d0993688a6a675f933",
+        "case_format_runs": 141,
+        "http_operations": 0,
+        "offline_lookups": 282
+      }
+    }
+  }
+}

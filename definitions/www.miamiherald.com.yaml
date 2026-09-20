@@ -1,0 +1,14 @@
+schema: 1
+site: 'www.miamiherald.com'
+hosts: ['www.miamiherald.com']
+metadata:
+  title:
+    - text: 'h1.title'
+  date_published:
+    - text: 'p.published-date'
+  lead_image_url:
+    - attribute: {selector: 'meta[name="og:image"]', name: value}
+content:
+  groups:
+    - ['div.dateline-storybody']
+  default_cleaner: true

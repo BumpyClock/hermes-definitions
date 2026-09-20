@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "site": "people.com",
+  "hosts": [
+    "people.com"
+  ],
+  "metadata": {
+    "title": [
+      {
+        "text": ".article-header h1"
+      },
+      {
+        "attribute": {
+          "selector": "meta[name=\"og:title\"]",
+          "name": "value"
+        }
+      }
+    ],
+    "author": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"sailthru.author\"]",
+          "name": "value"
+        }
+      },
+      {
+        "text": "a.author.url.fn"
+      }
+    ],
+    "date_published": [
+      {
+        "text": ".mntl-attribution__item-date"
+      },
+      {
+        "attribute": {
+          "selector": "meta[name=\"article:published_time\"]",
+          "name": "value"
+        }
+      }
+    ],
+    "lead_image_url": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"og:image\"]",
+          "name": "value"
+        }
+      }
+    ]
+  },
+  "content": {
+    "groups": [
+      [
+        "div[class^=\"loc article-content\"]"
+      ],
+      [
+        "div.article-body__inner"
+      ]
+    ]
+  }
+}

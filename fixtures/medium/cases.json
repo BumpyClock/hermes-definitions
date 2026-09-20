@@ -1,0 +1,66 @@
+{
+  "synthetic": true,
+  "source_commit": "d1db16178411f5a7f3b508047e37a2a216acb709",
+  "source_file": "BumpyClock/hermes/internal/extractors/custom/medium.go",
+  "cases": [
+    {
+      "file": "figure-caption.html",
+      "seed": "Original synthetic Medium figure/image/caption transform pilot",
+      "url": "https://medium.com/synthetic/figure-caption",
+      "title": "Synthetic Medium figure report",
+      "author": "Ada Reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://medium.com/images/lead.jpg",
+      "exactly_once": ["Opening synthetic Medium report.", "Retained image caption.", "Closing synthetic Medium report."],
+      "contains": ["https://medium.com/images/full.jpg"],
+      "exclude": ["Discarded thumbnail", "Follow this writer", "Discarded wrapper"]
+    },
+    {
+      "file": "iframe-dropcap-small-image.html",
+      "seed": "Original synthetic Medium drop-cap, lazy YouTube thumbnail, and small-image branches",
+      "url": "https://medium.com/synthetic/iframe-dropcap-small-image",
+      "title": "Synthetic Medium media report",
+      "author": "Ada Reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://medium.com/images/lead.jpg",
+      "exactly_once": ["Opening Medium media report.", "A drop-cap paragraph.", "Watch video", "Retained video caption.", "Closing Medium media report."],
+      "contains": ["https://www.youtube.com/embed/abc123"],
+      "exclude": ["Small Medium image", "Discarded iframe wrapper"]
+    },
+    {
+      "file": "lazy-iframe-data-thumbnail.html",
+      "seed": "Original Medium lazy iframe data-thumbnail shape with derived safe video link",
+      "url": "https://medium.com/synthetic/lazy-iframe-data-thumbnail",
+      "title": "Synthetic Medium lazy iframe report",
+      "author": "Ada Reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://medium.com/images/lead.jpg",
+      "exactly_once": ["Opening lazy iframe report.", "Watch video", "Lazy iframe caption.", "Closing lazy iframe report."],
+      "contains": ["https://www.youtube.com/embed/derived123"],
+      "exclude": ["placeholder_video_id", "Video description"]
+    },
+    {
+      "file": "lazy-iframe-hyphen-underscore.html",
+      "seed": "Original Medium lazy iframe data-thumbnail with a valid hyphen and underscore YouTube ID",
+      "url": "https://medium.com/synthetic/lazy-iframe-hyphen-underscore",
+      "title": "Synthetic Medium hyphenated lazy iframe report",
+      "author": "Ada Reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://medium.com/images/lead.jpg",
+      "exactly_once": ["Opening hyphenated lazy iframe report.", "Watch video", "Hyphenated lazy iframe caption.", "Closing hyphenated lazy iframe report."],
+      "contains": ["https://www.youtube.com/embed/ab-cD_1"],
+      "exclude": ["placeholder_video_id", "Video description"]
+    },
+    {
+      "file": "lazy-iframe-optional.html",
+      "seed": "Original Medium missing, malformed, and non-YouTube lazy iframe optional branches",
+      "url": "https://medium.com/synthetic/lazy-iframe-optional",
+      "title": "Synthetic Medium optional lazy iframe report",
+      "author": "Ada Reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://medium.com/images/lead.jpg",
+      "exactly_once": ["Opening optional lazy iframe report.", "Missing thumbnail caption.", "Malformed thumbnail caption.", "Non-YouTube thumbnail caption.", "Closing optional lazy iframe report."],
+      "exclude": ["Watch video", "youtube.com/embed"]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_eonline_com.go",
+  "cases": [
+    {
+      "file": "positive.html",
+      "seed": "issue38 EOnlineExtractor positive",
+      "url": "https://www.eonline.com/cohort-b/positive",
+      "exactly_once": [
+        "Positive EOnlineExtractor body paragraph one."
+      ],
+      "exclude": [
+        "REMOVED_EOnlineExtractor",
+        "SHOULD_NOT_SURVIVE_EOnlineExtractor"
+      ],
+      "title": "eonline-com cohort B article",
+      "author": "eonline-com reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.eonline.com/assets/cohort-b.jpg",
+      "contains": [
+        "inline credit"
+      ]
+    },
+    {
+      "file": "missing-metadata.html",
+      "seed": "issue38 EOnlineExtractor missing-metadata",
+      "url": "https://www.eonline.com/cohort-b/missing-metadata",
+      "exactly_once": [
+        "Positive EOnlineExtractor body paragraph one."
+      ],
+      "exclude": [
+        "REMOVED_EOnlineExtractor",
+        "SHOULD_NOT_SURVIVE_EOnlineExtractor"
+      ]
+    }
+  ]
+}

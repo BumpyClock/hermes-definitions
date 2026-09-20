@@ -1,0 +1,41 @@
+{
+  "synthetic": true,
+  "source_commit": "d1db16178411f5a7f3b508047e37a2a216acb709",
+  "source_file": "BumpyClock/hermes/internal/extractors/custom/www_theverge_com.go",
+  "cases": [
+    {
+      "file": "grouped-noscript.html",
+      "seed": "Original synthetic Verge grouped-content pilot without a fabricated media placeholder",
+      "url": "https://www.theverge.com/synthetic/grouped-noscript",
+      "title": "Synthetic Verge grouped report",
+      "author": "Bea Reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.theverge.com/images/lead.jpg",
+      "exactly_once": ["Synthetic Verge hero.", "Synthetic Verge introduction.", "Synthetic Verge body report."],
+      "exclude": ["Related synthetic story", "<noscript"]
+    },
+    {
+      "file": "current-duet-body.html",
+      "seed": "issue44 current duet article-body selector regression without a fabricated media placeholder",
+      "url": "https://www.theverge.com/synthetic/current-duet-body",
+      "title": "Synthetic current Verge report",
+      "author": "Bea Reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.theverge.com/images/lead.jpg",
+      "exactly_once": ["Synthetic current Verge opening report.", "Synthetic current Verge closing report."],
+      "exclude": ["<noscript"]
+    },
+    {
+      "file": "runtime-gap-two-noscript.html",
+      "seed": "issue44 source-shaped two-noscript in-place image-once recovery regression",
+      "url": "https://www.theverge.com/synthetic/two-noscript",
+      "title": "Verge two-image recovery regression",
+      "author": "Bea Reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.theverge.com/images/lead.jpg",
+      "exactly_once": ["Verge source-shaped opening report.", "Verge source-shaped middle report.", "Verge source-shaped closing report."],
+      "contains": ["https://www.theverge.com/images/one.jpg", "https://www.theverge.com/images/two.jpg"],
+      "exclude": ["<noscript"]
+    }
+  ]
+}

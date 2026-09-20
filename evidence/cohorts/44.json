@@ -1,0 +1,101 @@
+{
+  "protocol": 1,
+  "issue": 44,
+  "cohort": "dom-noscript-44",
+  "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "scope": "pilot",
+  "members": [
+    "DeadlineExtractor",
+    "LATimesExtractor",
+    "WashingtonPostExtractor",
+    "BuzzFeedExtractor",
+    "WwwCnetComExtractor",
+    "FoolExtractor",
+    "NDTVExtractor",
+    "TwitterExtractor",
+    "WwwThevergeComExtractor",
+    "SIExtractor",
+    "NYMagExtractor",
+    "WwwFortinetComExtractor",
+    "PolygonExtractor",
+    "VoxExtractor"
+  ],
+  "member_count": 14,
+  "definitions": [
+    "definitions/deadline.com.yaml",
+    "definitions/www.latimes.com.yaml",
+    "definitions/www.washingtonpost.com.yaml",
+    "definitions/www.buzzfeed.com.yaml",
+    "definitions/www.cnet.com.yaml",
+    "definitions/www.fool.com.yaml",
+    "definitions/www.ndtv.com.yaml",
+    "definitions/twitter.com.yaml",
+    "definitions/theverge.yaml",
+    "definitions/www.si.com.yaml",
+    "definitions/nymag.com.yaml",
+    "definitions/www.fortinet.com.yaml",
+    "definitions/www.polygon.com.yaml",
+    "definitions/www.vox.com.yaml"
+  ],
+  "case_sources": [
+    "fixtures/DeadlineExtractor/cases.json",
+    "fixtures/LATimesExtractor/cases.json",
+    "fixtures/WashingtonPostExtractor/cases.json",
+    "fixtures/BuzzFeedExtractor/cases.json",
+    "fixtures/WwwCnetComExtractor/cases.json",
+    "fixtures/FoolExtractor/cases.json",
+    "fixtures/NDTVExtractor/cases.json",
+    "fixtures/TwitterExtractor/cases.json",
+    "fixtures/theverge/cases.json",
+    "fixtures/SIExtractor/cases.json",
+    "fixtures/NYMagExtractor/cases.json",
+    "fixtures/WwwFortinetComExtractor/cases.json",
+    "fixtures/PolygonExtractor/cases.json",
+    "fixtures/VoxExtractor/cases.json"
+  ],
+  "fresh_evidence": "evidence/sites/<RegistryID>.json",
+  "notes": [
+    "exact frozen 14-member DOM/noscript cohort",
+    "synthetic fixtures contain no publisher page or prose",
+    "The Verge reuses its existing pilot definition and fixtures.",
+    "No complete-production approval is generated."
+  ],
+  "fresh_summary": {
+    "fresh-validated": 11,
+    "current-layout-unverified": 3
+  },
+  "repair_count_semantics": "The nine demonstrated repair sites are a cross-cutting subset recorded in fresh_repair_summary, not nine additional fresh outcomes. The disjoint per-site dispositions account for exactly fourteen members.",
+  "candidate": {
+    "engine_path": "/Users/adityasharma/Projects/hermes/bin/full-transition-corefinal-candidate/definition-conformance",
+    "engine_receipt": "/Users/adityasharma/Projects/hermes/bin/full-transition-corefinal-candidate/engine.json",
+    "engine_build_id": "47360ef99a27254df7d24f9733e66dad76207717577716ec60e2c6dfbf35e4e4",
+    "engine_executable_sha256": "e3a3dabb1689f91ac0c7e13c96a6f2db6c8d3f8ba5473888efc06d5a64b095d7",
+    "manifest_path": "/Users/adityasharma/Projects/hermes/bin/issue44-dom-noscript-corefinal-candidate/manifest.json",
+    "report_path": "/Users/adityasharma/Projects/hermes/bin/issue44-dom-noscript-corefinal-candidate/conformance-report.json",
+    "manifest_sha256": "9848b8c92968f04d66e0460ab0dd127f0ca88f2d0f61af1fe412f3dbd4e45cf9",
+    "archive": "/Users/adityasharma/Projects/hermes/bin/issue44-dom-noscript-corefinal-candidate/definitions-cohort44-dom-noscript-corefinal-pilot-3acd1954b7c596a4ce37a8486f4ce801d21195362c02e841f568bce6185b3333.tar",
+    "archive_sha256": "3acd1954b7c596a4ce37a8486f4ce801d21195362c02e841f568bce6185b3333",
+    "passed": true,
+    "case_format_runs": 48,
+    "offline_lookups": 96,
+    "http_operations": 0,
+    "production_eligible": false
+  },
+  "fresh_repair_summary": {
+    "sites_with_demonstrated_repairs": 9,
+    "repairs": [
+      "Restored NDTV and Washington Post non-meta content attributes with date assertions.",
+      "Fool exercises the active .caption > img path and preserves image/caption text through a corrective figure rename.",
+      "Current selectors, link unwrapping, and clutter regressions cover article roots, CNET entry content, Fortinet cmp-text, and Verge duet bodies."
+    ],
+    "remaining_shared_runtime_gaps": 0,
+    "recovery_self": "Six source-shaped self-recovery cases emit each recovered image URL exactly once with no remaining noscript node."
+  },
+  "migration_probe": {
+    "path": "/Users/adityasharma/Projects/hermes/bin/full-transition-recovery-probe/migration-probe",
+    "executable_sha256": "3a57cdbfacb95d7882bae6ef23b23f2a00563410ac1d303fbca443781e7c2b64",
+    "base_candidate_build_id": "51f96517837f6a21b72936b8a3061f95b06d1fb1e6113ac83f4f4e307aedc754",
+    "purpose": "caller-supplied decoded UTF-8 HTML with actual host-only in-memory DNS and HTTP denial"
+  },
+  "coherent_formatter_repro_manifest": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/files/issue44-corefinal-coherent-repro/repro-manifest.json"
+}

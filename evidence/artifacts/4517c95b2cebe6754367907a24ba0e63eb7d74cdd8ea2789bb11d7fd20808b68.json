@@ -1,0 +1,265 @@
+{
+  "protocol": 1,
+  "probe": "/Users/adityasharma/Projects/hermes/bin/full-transition-acceptance-bound-probe-v2/migration-probe",
+  "probe_sha256": "95160d3c17744ddc358141f1f68aad3982a57771bfb21355c78746862d8a74c9",
+  "normalizer_sha256": "9ae1c43595f9593fd8f547173cdc062d15b01d2c8bb268e42d8dbf6b3e146287",
+  "markdown_renderer_sha256": "280987c220bc8a3cbe788a1c634d2d31926ad78114e27d506d8429375b11c7e0",
+  "sites": {
+    "USMagazineExtractor": {
+      "capture": {
+        "status": 200,
+        "url": "https://www.usmagazine.com/celebrity-news/news/lady-gaga-shares-pic-of-ex-taylor-kinney-with-her-mom-w454419/",
+        "content_type": "text/html; charset=UTF-8",
+        "raw_sha256": "b95b9369c6509c0063f694bdd87dab912f84beccec162ba8722cfe7dd6544798",
+        "final_url": "https://www.usmagazine.com/celebrity-news/news/lady-gaga-shares-pic-of-ex-taylor-kinney-with-her-mom-w454419/",
+        "retained_decoded_path": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/research/cohort40-four/USMagazineExtractor.html",
+        "encoding": {
+          "decoded_utf8_sha256": "b95b9369c6509c0063f694bdd87dab912f84beccec162ba8722cfe7dd6544798",
+          "strict_decode": true
+        }
+      },
+      "definition": "definitions/www.usmagazine.com.yaml",
+      "definition_sha256": "d7c1559d7eb3753dafa22c8195c6ce255abc0fd0559005048ba8d8f48d0cc30a",
+      "source": {
+        "root": "div.article-content",
+        "exclusions_by_role": [
+          "newsletter signup confirmations and disclaimers",
+          "news-app promotion",
+          "subscription widget"
+        ],
+        "title": {
+          "length": 86,
+          "sha256": "0a591b8424a51f578edeb07b088c948da67d9d10d253b4699114290ea4c776c9"
+        },
+        "author": {
+          "length": 12,
+          "sha256": "6a0c694bbe2612c6f1822ccf11187ee0590709421b2384e88aaf41f25f35263c"
+        },
+        "date_published": "2016-12-08T01:53:36+00:00",
+        "lead_image_url": "https://www.usmagazine.com/wp-content/uploads/lady-gaga-taylor-kinney-9662aa39-cb01-4b53-9aa0-7aa8c6e3e94f.jpg?crop=0px%2C0px%2C1500px%2C788px&resize=1200%2C630&quality=82&strip=all",
+        "segments": [
+          {
+            "length": 169,
+            "sha256": "0c754c5566cf72aac0a365483474cd6655bf1f467ae6654f9da1b3c18b9f635c"
+          },
+          {
+            "length": 353,
+            "sha256": "2793294758e75df0f1f8317c603ae120fdc033bbe6cfb8c6199fd40428b2fea7"
+          },
+          {
+            "length": 216,
+            "sha256": "9437e73c412213e4a740a14665bb9ad797b74197f86370e15f82821e638b6fa7"
+          },
+          {
+            "length": 68,
+            "sha256": "f29381f33f267519ce015ab42d964df3ed8cc4b126df34ee70386fd5cea1f71f"
+          },
+          {
+            "length": 259,
+            "sha256": "82b03dce800b67caa57bf650dc2705ab6bacb2690f204d6c0cb74094b9f46ca7"
+          },
+          {
+            "length": 540,
+            "sha256": "6348eacdbd75b1affa32254940b951b2a98854fcad0cd86bb55c5b8835aed0fe"
+          },
+          {
+            "length": 330,
+            "sha256": "d4e1c8d9798be2019de8fa2913c027e7798a99604cf92b668170a76645376ba6"
+          },
+          {
+            "length": 296,
+            "sha256": "2d8e2750cf830ccab361081365b7de8f52ab9cc55df21e4f789076f3354f1d2f"
+          }
+        ],
+        "lead_image_source": "https://www.usmagazine.com/wp-content/uploads/lady-gaga-taylor-kinney-9662aa39-cb01-4b53-9aa0-7aa8c6e3e94f.jpg?crop=0px%2C0px%2C1500px%2C788px&resize=1200%2C630&quality=82&strip=all",
+        "clutter_markers": [
+          {
+            "length": 33,
+            "sha256": "37c9f3404b9d6957cc25e3c7b31a17c388b78ac17eeb2116a99df1c47c6e502e"
+          },
+          {
+            "length": 84,
+            "sha256": "27d5170729d1a29aa0b572344d655a491271a0f8be213537e6148eccd632249c"
+          },
+          {
+            "length": 36,
+            "sha256": "84da7fd13bf712bc678f36ed6e19ae3a55b5a82c99c89e8a7766ff738c038b68"
+          },
+          {
+            "length": 35,
+            "sha256": "f78739f1f8efc29a03a0183bf09ff63f6d9d3989a827b91e840b2bf95da46bfb"
+          },
+          {
+            "length": 33,
+            "sha256": "37c9f3404b9d6957cc25e3c7b31a17c388b78ac17eeb2116a99df1c47c6e502e"
+          },
+          {
+            "length": 38,
+            "sha256": "f9a87cd5a4527ed1e99182214e73962b49dfe7e400a358f8df65f3f5c38f0e42"
+          },
+          {
+            "length": 103,
+            "sha256": "f7306aac1c78ee9deeb5803bedd9efd45a521dbe1483420c0fce1fd0f190c7ad"
+          },
+          {
+            "length": 56,
+            "sha256": "ba30d238b8342a0f3e204cee0973af567e2cf37d6a44b6dd5ee429e09c156ad0"
+          }
+        ]
+      },
+      "formats": {
+        "html": {
+          "checks": {
+            "definition_bound": true,
+            "title": true,
+            "author": true,
+            "date_published": true,
+            "lead_image_url": true,
+            "body_segments": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "clutter_absent": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "cover": true
+          },
+          "content_sha256": "7ebcb52106406badd37633e8fe44b89d9da2de92ddd83e5f06bc4098dbc6615b",
+          "visible_text": {
+            "length": 2626,
+            "sha256": "54bf4215908b638db5c02ab279a609210434e1176fbb30335e151a741a6b3bfc"
+          },
+          "matched_segments": 8,
+          "segment_count": 8,
+          "command": [
+            "/Users/adityasharma/Projects/hermes/bin/full-transition-acceptance-bound-probe-v2/migration-probe",
+            "--definitions",
+            "/Users/adityasharma/Projects/hermes/bin/cohort40-parent-usmagazine-v3/USMagazineExtractor/definitions",
+            "--html",
+            "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/research/cohort40-four/USMagazineExtractor.html",
+            "--url",
+            "https://www.usmagazine.com/celebrity-news/news/lady-gaga-shares-pic-of-ex-taylor-kinney-with-her-mom-w454419/",
+            "--site",
+            "www.usmagazine.com",
+            "--format",
+            "html"
+          ]
+        },
+        "markdown": {
+          "checks": {
+            "definition_bound": true,
+            "title": true,
+            "author": true,
+            "date_published": true,
+            "lead_image_url": true,
+            "body_segments": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "clutter_absent": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "cover": true
+          },
+          "content_sha256": "78e728d12a8211bdee91a733dde3742beb06e28759759e5fd6452c41d6996494",
+          "visible_text": {
+            "length": 2626,
+            "sha256": "54bf4215908b638db5c02ab279a609210434e1176fbb30335e151a741a6b3bfc"
+          },
+          "matched_segments": 8,
+          "segment_count": 8,
+          "command": [
+            "/Users/adityasharma/Projects/hermes/bin/full-transition-acceptance-bound-probe-v2/migration-probe",
+            "--definitions",
+            "/Users/adityasharma/Projects/hermes/bin/cohort40-parent-usmagazine-v3/USMagazineExtractor/definitions",
+            "--html",
+            "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/research/cohort40-four/USMagazineExtractor.html",
+            "--url",
+            "https://www.usmagazine.com/celebrity-news/news/lady-gaga-shares-pic-of-ex-taylor-kinney-with-her-mom-w454419/",
+            "--site",
+            "www.usmagazine.com",
+            "--format",
+            "markdown"
+          ]
+        },
+        "text": {
+          "checks": {
+            "definition_bound": true,
+            "title": true,
+            "author": true,
+            "date_published": true,
+            "lead_image_url": true,
+            "body_segments": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "clutter_absent": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "cover": true
+          },
+          "content_sha256": "0a29cc9bcff6091e51ebf1f3efe4ef00ce33548157553fff5c49dfeb9578ed7d",
+          "visible_text": {
+            "length": 2626,
+            "sha256": "54bf4215908b638db5c02ab279a609210434e1176fbb30335e151a741a6b3bfc"
+          },
+          "matched_segments": 8,
+          "segment_count": 8,
+          "command": [
+            "/Users/adityasharma/Projects/hermes/bin/full-transition-acceptance-bound-probe-v2/migration-probe",
+            "--definitions",
+            "/Users/adityasharma/Projects/hermes/bin/cohort40-parent-usmagazine-v3/USMagazineExtractor/definitions",
+            "--html",
+            "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/research/cohort40-four/USMagazineExtractor.html",
+            "--url",
+            "https://www.usmagazine.com/celebrity-news/news/lady-gaga-shares-pic-of-ex-taylor-kinney-with-her-mom-w454419/",
+            "--site",
+            "www.usmagazine.com",
+            "--format",
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "passed": true
+}

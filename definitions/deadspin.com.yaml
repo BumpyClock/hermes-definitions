@@ -1,0 +1,35 @@
+schema: 1
+site: deadspin.com
+hosts: [deadspin.com, jezebel.com, lifehacker.com, kotaku.com, gizmodo.com, jalopnik.com, kinja.com, avclub.com, clickhole.com, splinternews.com, theonion.com, theroot.com, thetakeout.com, theinventory.com]
+metadata:
+  title: [{text: 'header h1'}, {text: h1.headline}]
+  author: [{text: 'a[data-ga*="Author"]'}, {text: .author}]
+  date_published: [{attribute: {selector: 'meta[name="article:published_time"]', name: value}}, {attribute: {selector: 'time.updated[datetime]', name: datetime}}]
+  lead_image_url: [{attribute: {selector: 'meta[name="og:image"]', name: value}}]
+content:
+  groups: [['.js_post-content'], ['.post-content'], ['.entry-content']]
+  remove: [.magnifier, .lightbox]
+  default_cleaner: true
+  transforms:
+    - target: descendants
+      selector: 'iframe.lazyload[data-recommend-id^="youtube://"][id^="youtube-"]:not([id="youtube-"])'
+      attribute.copy: {from: id, to: data-youtube-id, required: true}
+    - target: descendants
+      selector: 'iframe.lazyload[data-recommend-id^="youtube://"][id^="youtube-"]:not([id="youtube-"])'
+      regex.capture: {attribute: data-youtube-id, pattern: '^youtube-([A-Za-z0-9_-]+)$', group: 1, required: true}
+    - target: descendants
+      selector: 'iframe.lazyload[data-recommend-id^="youtube://"][id^="youtube-"]:not([id="youtube-"])'
+      url.build:
+        attribute: href
+        base: https://www.youtube.com
+        path: [{literal: embed}, {attribute: data-youtube-id, required: true}]
+    - target: descendants
+      selector: 'iframe.lazyload[data-recommend-id^="youtube://"][id^="youtube-"]:not([id="youtube-"])'
+      element.create:
+        target: {self: true}
+        position: replace
+        node:
+          tag: a
+          text: Watch on YouTube
+          attributes:
+            href: {attribute: href, required: true}

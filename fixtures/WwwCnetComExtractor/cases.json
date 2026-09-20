@@ -1,0 +1,38 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_cnet_com.go",
+  "cases": [
+    {
+      "file": "WwwCnetComExtractor-synthetic.html",
+      "seed": "issue44 WwwCnetComExtractor current entry-content selector and image-wrapper preservation regression; original synthetic article content",
+      "url": "https://www.cnet.com/issue44/wwwcnetcomextractor-synthetic",
+      "title": "CNET migrated headline",
+      "author": "Eli CNET",
+      "exactly_once": [
+        "WwwCnetComExtractor opening article paragraph.",
+        "WwwCnetComExtractor closing article paragraph."
+      ],
+      "exclude": [
+        "Placeholder image",
+        "Advertisement noise",
+        "Related noise",
+        "Footer noise",
+        "Button noise",
+        "Share noise",
+        "Newsletter noise",
+        "Pitch noise",
+        "Description noise",
+        "imgContainer"
+      ],
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.cnet.com/assets/lead.jpg",
+      "contains": [
+        "https://www.cnet.com/assets/first.jpg",
+        "https://www.cnet.com/assets/second.jpg",
+        "CNET first caption.",
+        "CNET second caption."
+      ]
+    }
+  ]
+}

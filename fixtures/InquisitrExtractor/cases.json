@@ -1,0 +1,52 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_inquisitr_com.go",
+  "cases": [
+    {
+      "file": "current-article.html",
+      "seed": "issue37 InquisitrExtractor current article selector boundary",
+      "url": "https://www.inquisitr.com/issue37/current-article",
+      "title": "Synthetic InquisitrExtractor headline",
+      "exactly_once": [
+        "InquisitrExtractor primary paragraph.",
+        "InquisitrExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_InquisitrExtractor",
+        "OUTSIDE_RELATED_InquisitrExtractor"
+      ]
+    },
+    {
+      "file": "InquisitrExtractor-missing-optional.html",
+      "seed": "issue37 InquisitrExtractor missing optional metadata edge case",
+      "url": "https://www.inquisitr.com/issue37/missing-optional",
+      "title": "Synthetic InquisitrExtractor headline",
+      "exactly_once": [
+        "InquisitrExtractor primary paragraph.",
+        "InquisitrExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_InquisitrExtractor",
+        "OUTSIDE_RELATED_InquisitrExtractor"
+      ]
+    },
+    {
+      "file": "InquisitrExtractor-synthetic-article.html",
+      "seed": "issue37 InquisitrExtractor synthetic article boundary",
+      "url": "https://www.inquisitr.com/issue37/synthetic-article",
+      "title": "Synthetic InquisitrExtractor headline",
+      "exactly_once": [
+        "InquisitrExtractor primary paragraph.",
+        "InquisitrExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_InquisitrExtractor",
+        "OUTSIDE_RELATED_InquisitrExtractor"
+      ],
+      "author": "Synthetic InquisitrExtractor author",
+      "lead_image_url": "https://www.inquisitr.com/assets/InquisitrExtractor.jpg",
+      "date_published": "2024-03-04"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "synthetic": true,
+  "source_commit": "d1db16178411f5a7f3b508047e37a2a216acb709",
+  "source_file": "BumpyClock/hermes/internal/extractors/custom/www_nytimes_com.go",
+  "cases": [
+    {
+      "file": "lazy-image.html",
+      "seed": "GetNYTimesExtractor selectors and img.g-lazy literal {{size}} replacement; original synthetic article prose",
+      "url": "https://www.nytimes.com/news/synthetic-image-report",
+      "title": "Synthetic NYTimes image report",
+      "author": "Ada Reporter",
+      "date_published": "2026-09-01",
+      "lead_image_url": "https://www.nytimes.com/assets/lead.jpg",
+      "exactly_once": [
+        "The opening synthetic report",
+        "The closing synthetic report",
+        "A synthetic research photograph."
+      ],
+      "contains": [
+        "https://www.nytimes.com/assets/research-640.jpg",
+        "https://www.nytimes.com/assets/further"
+      ],
+      "exclude": [
+        "{{size}}",
+        "Excluded advertisement",
+        "Unrelated recommendation"
+      ]
+    },
+    {
+      "file": "missing-source.html",
+      "seed": "GetNYTimesExtractor optional missing src and unchanged non-placeholder image",
+      "url": "https://www.nytimes.com/news/synthetic-optional-image-report",
+      "title": "Synthetic NYTimes optional image report",
+      "author": "Bea Reporter",
+      "date_published": "2026-09-02",
+      "exactly_once": [
+        "The opening optional-image report",
+        "The final optional-image report"
+      ],
+      "contains": [
+        "https://www.nytimes.com/ordinary.jpg"
+      ],
+      "exclude": [
+        "Excluded promotional block"
+      ]
+    }
+  ]
+}

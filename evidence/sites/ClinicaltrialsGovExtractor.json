@@ -1,0 +1,121 @@
+{
+  "protocol": 1,
+  "id": "ClinicaltrialsGovExtractor",
+  "cohort": "selector-string-4",
+  "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "definition": "definitions/clinicaltrials.gov.yaml",
+  "live_capture": {
+    "attempted_at": "2026-09-19T12:07:34.759060+00:00",
+    "homepage_url": "https://clinicaltrials.gov/",
+    "article_url": "https://clinicaltrials.gov/study/NCT05567835",
+    "homepage": {
+      "status": 200,
+      "final_url": "https://clinicaltrials.gov/",
+      "bytes": 94323,
+      "sha256": "e5bfa50054351e7adaf6f79e3d42273cc157862e5e652c9a13ca737c02132337",
+      "content_type": "text/html"
+    },
+    "article": {
+      "status": 200,
+      "final_url": "https://clinicaltrials.gov/study/NCT05567835",
+      "bytes": 94323,
+      "sha256": "e5bfa50054351e7adaf6f79e3d42273cc157862e5e652c9a13ca737c02132337",
+      "content_type": "text/html"
+    },
+    "status": "current-layout-unverified",
+    "observations": {
+      "titles": [
+        "ClinicalTrials.gov"
+      ],
+      "media_element_count": 0,
+      "noise_class_observations": [
+        "glossary-heading"
+      ],
+      "substantive_paragraph_hashes": [
+        {
+          "sha256": "7dac036b318429714eab89edf252e63c995bbfd173103a90bf2594d6fd288340",
+          "length": 111
+        }
+      ]
+    },
+    "errors": [
+      "The study URL returned the JS application shell with no NCT record markup; no study title, sponsor, update date, or article body was available in the fetched HTML."
+    ],
+    "candidate_links": [
+      "https://clinicaltrials.gov/study/NCT05567835",
+      "https://clinicaltrials.gov/api/v2/studies?pageSize=1&format=json"
+    ],
+    "parser_probe": {
+      "entrypoint": "hermes.New(WithDefinitions).ParseHTML",
+      "title": "ClinicalTrials.gov",
+      "author": "",
+      "date_published": "",
+      "lead_image_url": "",
+      "content_nonempty": false,
+      "content_marker_count": 1,
+      "content_length": 0,
+      "content_marker_observations": [
+        "Study record managers: refer to the Data Element Definitions if submitting registration or results information."
+      ]
+    }
+  },
+  "offline_cases": [
+    "ClinicaltrialsGovExtractor-synthetic-article",
+    "ClinicaltrialsGovExtractor-missing-sponsor"
+  ],
+  "source_inventory": "inventory/sites/ClinicaltrialsGovExtractor.json",
+  "legacy_audit": {
+    "omitted_or_unsupported": [
+      "Extend=null (no active behavior)",
+      "NextPageURL=null (no active behavior)"
+    ],
+    "evidence_source": "inventory/settings-audit.md and inventory/settings.json; isolated baseline differential probe recorded at inventory/settings-audit.md:16-21",
+    "effectiveness_evidence": {
+      "allowMultiple": "inventory/settings-audit.md: active definitions never set it true; customFieldValue always selects First and firstCustomField returns the first nonempty selector.",
+      "format_timezone": "inventory/settings-audit.md: no FieldExtractor.Format or timezone member reads; the isolated baseline probe found unchanged results and Japanese custom dates fail the fixed parser.",
+      "Extend": "inventory/settings-audit.md: no consumer; extraction constructs fixed results and public Result exposes no extension map.",
+      "NextPageURL": "inventory/settings-audit.md: no consumer; extraction does not set it and public Result does not expose pagination."
+    }
+  },
+  "migration_disposition": {
+    "status": "preexisting-unsupported-selector-preserved",
+    "legacy_selector": "div:has(> span.term[data-term=\"Last Update Posted\"])",
+    "current_live_status": "study URL returns the JavaScript application shell without NCT record markup, so live date extraction remains unverified",
+    "meaning": "The old frozen selector could never query this shape under cascadia/goquery, so omission preserves observed old behavior rather than introducing a new runtime blocker.",
+    "new_equivalence": "Supported structural selector is retained only in the synthetic disposition evidence; it does not claim date extraction or live qualification."
+  },
+  "representative_sample": {
+    "url": "https://clinicaltrials.gov/study/NCT05567835",
+    "sha256": "e5bfa50054351e7adaf6f79e3d42273cc157862e5e652c9a13ca737c02132337",
+    "bytes": 94323,
+    "stored_outside_repository": true,
+    "storage": "platform session-state capture area"
+  },
+  "legacy_behavior_baseline": {
+    "source_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+    "structural_case_sha256": "5571466d138c5550ab058c1b873a92eff0fd49ddbeeb4274c0adf303cbc73f3d",
+    "selector": "div:has(> span.term[data-term=\"Last Update Posted\"])",
+    "cascadia_parse_error": "expected identifier, found > instead",
+    "frozen_goquery_match_count": 0,
+    "frozen_customFieldValue": "empty string; doc.Find(selector).First().Text() sees no node",
+    "frozen_date_published": "absent"
+  },
+  "new_equivalence": {
+    "selector": "div.tr-status > div:nth-of-type(2)",
+    "selector_parse": "accepted",
+    "synthetic_match_count": 1,
+    "synthetic_text_sha256": "be7ac34e24219086d9883f5e916b3d1538677766ef5ba0961cb3bb2d99a20b77",
+    "date_published": "absent by deliberate equivalence; no arbitrary text-regex introduced",
+    "offline_absent_date_assertion": true
+  },
+  "encoding_contract": {
+    "original_raw_sha256": "e5bfa50054351e7adaf6f79e3d42273cc157862e5e652c9a13ca737c02132337",
+    "original_bytes": 94323,
+    "declared_encoding": "UTF-8",
+    "used_encoding": "utf-8",
+    "decoded_input_sha256": "e5bfa50054351e7adaf6f79e3d42273cc157862e5e652c9a13ca737c02132337",
+    "transcoded": false,
+    "replacement_errors": false,
+    "probe_input_contract": "migration-probe received the strict UTF-8 decoded string"
+  }
+}

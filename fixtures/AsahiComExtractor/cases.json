@@ -1,0 +1,38 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_asahi_com.go",
+  "cases": [
+    {
+      "file": "AsahiComExtractor-missing-optional.html",
+      "seed": "issue37 AsahiComExtractor missing optional metadata edge case",
+      "url": "https://www.asahi.com/issue37/missing-optional",
+      "title": "Synthetic AsahiComExtractor headline",
+      "exactly_once": [
+        "AsahiComExtractor primary paragraph.",
+        "AsahiComExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_AsahiComExtractor",
+        "OUTSIDE_RELATED_AsahiComExtractor"
+      ]
+    },
+    {
+      "file": "AsahiComExtractor-synthetic-article.html",
+      "seed": "issue37 AsahiComExtractor synthetic article boundary",
+      "url": "https://www.asahi.com/issue37/synthetic-article",
+      "title": "Synthetic AsahiComExtractor headline",
+      "exactly_once": [
+        "AsahiComExtractor primary paragraph.",
+        "AsahiComExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_AsahiComExtractor",
+        "OUTSIDE_RELATED_AsahiComExtractor"
+      ],
+      "author": "Synthetic AsahiComExtractor author",
+      "lead_image_url": "https://www.asahi.com/assets/AsahiComExtractor.jpg",
+      "date_published": "2024-03-04"
+    }
+  ]
+}

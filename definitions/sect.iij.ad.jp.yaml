@@ -1,0 +1,20 @@
+schema: 1
+site: 'sect.iij.ad.jp'
+hosts: ['sect.iij.ad.jp']
+metadata:
+  title:
+    - text: 'div.title-box-inner h1'
+    - text: 'h3'
+  author:
+    - text: 'p.post-author a'
+    - text: 'dl.entrydate dd'
+  date_published:
+    - text: 'time'
+  lead_image_url:
+    - attribute: {selector: 'meta[name="og:image"]', name: value}
+content:
+  groups:
+    - ['.entry-inner']
+    - ['#article']
+  remove:
+    - 'dl.entrydate'

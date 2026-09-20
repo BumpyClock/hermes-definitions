@@ -1,0 +1,351 @@
+{
+  "id": "TMZExtractor",
+  "cohort": "selector-string-2",
+  "definition": "definitions/www.tmz.com.yaml",
+  "cases": [
+    "fixtures/TMZExtractor/positive.html",
+    "fixtures/TMZExtractor/missing-metadata.html"
+  ],
+  "sourcepin": {
+    "inventory_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+    "source_file": "internal/extractors/custom/www_tmz_com.go",
+    "source_sha256": "4fdad785d93a407f17dbd8266cbde337ddacaf14ff50b71fa103efd321136526"
+  },
+  "freshattempts": [
+    {
+      "source_url": "https://www.tmz.com/2016/11/28/prince-wife-estate-will/",
+      "attempted_at": "2026-09-19",
+      "http_status": 200,
+      "final_url": "https://www.tmz.com/2016/11/28/prince-wife-estate-will/",
+      "bytes": 131688,
+      "html_sha256": "54448c1c6bbe965b68d7e446a17a332c8ea77b5e95082b4256caa52c0d67c3d4",
+      "response_body_retained": false,
+      "title_seen": "Prince -- Woman Warns Estate ... Step Aside, I&#039;m His Wife!"
+    }
+  ],
+  "status": "fresh-capture-only",
+  "actualoutcome": {
+    "review": "Fresh article HTML was reviewed in memory for title, substantive body, media/noise signals and the listed selector anchors; upstream HTML was not retained and this is not a production compatibility claim.",
+    "selector_signals": [
+      ".article__blocks",
+      "h1",
+      ".article__published-at"
+    ],
+    "title_seen": "Prince -- Woman Warns Estate ... Step Aside, I&#039;m His Wife!",
+    "parser_evaluation": {
+      "entrypoint": "ParseHTML",
+      "formats": {
+        "html": {
+          "author_present": true,
+          "content_bytes": 1127,
+          "date_present": true,
+          "lead_image_present": true,
+          "nonempty": true,
+          "paragraphs": {
+            "count": 5,
+            "first": {
+              "sha256": "ae448ca7ce4bb425c7fd2f594ac48b33c01135e095d170f3bfda619098e7bd24",
+              "length": 163,
+              "present": true
+            },
+            "middle": {
+              "sha256": "189c531f769c11eff55c14eb99fc320b10db56ac64e2ba90a8ab11124e7afe22",
+              "length": 197,
+              "present": true
+            },
+            "last": {
+              "sha256": "88d9036595d5c82cd3ccd2f6a7e8c7fcf1a48ec6f06541d4dff30218c97146c0",
+              "length": 86,
+              "present": true
+            },
+            "parser_matches": {
+              "first": true,
+              "last": true,
+              "middle": true
+            },
+            "parser_contains": {
+              "first": true,
+              "last": true,
+              "middle": true
+            }
+          },
+          "title": "Prince -- Woman Warns Estate ... Step Aside, I'm His Wife!",
+          "word_count": 151
+        },
+        "markdown": {
+          "author_present": true,
+          "content_bytes": 875,
+          "date_present": true,
+          "lead_image_present": true,
+          "nonempty": true,
+          "paragraphs": {
+            "count": 0,
+            "first": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "middle": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "last": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "parser_matches": {},
+            "parser_contains": {}
+          },
+          "title": "Prince -- Woman Warns Estate ... Step Aside, I'm His Wife!",
+          "word_count": 151
+        },
+        "text": {
+          "author_present": true,
+          "content_bytes": 829,
+          "date_present": true,
+          "lead_image_present": true,
+          "nonempty": true,
+          "paragraphs": {
+            "count": 0,
+            "first": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "middle": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "last": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "parser_matches": {},
+            "parser_contains": {}
+          },
+          "title": "Prince -- Woman Warns Estate ... Step Aside, I'm His Wife!",
+          "word_count": 151
+        }
+      },
+      "substantive_body_observed": true,
+      "upstream_body_retained": false
+    },
+    "noise_review": {
+      ".lightbox-link": {
+        "absence_proven": false,
+        "parser_html_matches": 0,
+        "source_matches": 0,
+        "source_observed": false
+      }
+    },
+    "paragraph_retention": {
+      "first_middle_last": {
+        "first": true,
+        "last": true,
+        "middle": true
+      },
+      "source_paragraph_count": 5,
+      "evidence": "SHA-256/length/presence flags only; no paragraph quotations retained."
+    }
+  },
+  "known_changes": [
+    "Typed schema migration of effective selectors, ordered content groups, removals and default-cleaner state."
+  ],
+  "droppedsettings": [
+    "allowMultiple",
+    "format",
+    "timezone",
+    "Extend",
+    "NextPageURL",
+    "unsupported Dek/Excerpt outputs"
+  ],
+  "testedengine": {
+    "build_id": "f727851a7ca4123d73ce939f2830f2d9b35f8a8cc2293a94b6547b4b8d4f03b2",
+    "source_revision": "d1db16178411f5a7f3b508047e37a2a216acb709",
+    "executable_sha256": "9245d570c9396867228f4e68e5f54c6e3e58610f947fa2027b683c40ada6d91c",
+    "parser_eval": "Hermes ParseHTML via current worktree LoadDefinitions; three output formats, no network during parser evaluation."
+  },
+  "bundledigests": {
+    "base_revision": "8a2c997db78011cd41be6cae0fe4334b5a6f4119",
+    "manifest_sha256": "d71e87b9d9aa381e96867e22a43a51051a3d59c5fe80cf11d95e20993627af0c",
+    "archive_sha256": "5a0734a0db330b81ff8dfb26dc1696364447ef30e5502aaf384b96ada98e6869",
+    "version": "cohort-b-38"
+  },
+  "canonical_domain": "www.tmz.com",
+  "hosts": [
+    "www.tmz.com"
+  ],
+  "declared_aliases": [],
+  "alias_semantics": "Exact source-declared hosts with engine exact/www normalization; no aliases beyond frozen configuration.",
+  "source_vs_parser": {
+    "expected_source": {
+      "metadata": {
+        "author": {
+          "source": "",
+          "actual": "TMZ Staff",
+          "match": true,
+          "present": true
+        },
+        "date": {
+          "source": "",
+          "actual": "2016-11-28",
+          "match": true,
+          "present": true
+        },
+        "lead_image_url": {
+          "source": "https://imagez.tmz.com/image/b5/16by9/2016/11/28/b5f68d4fb1dc57c89f1ab2113eab4832_xl.jpg",
+          "actual": "https://imagez.tmz.com/image/b5/16by9/2016/11/28/b5f68d4fb1dc57c89f1ab2113eab4832_xl.jpg",
+          "match": true,
+          "present": true
+        },
+        "title": {
+          "source": "Prince -- Woman Warns Estate ... Step Aside, I'm His Wife!",
+          "actual": "Prince -- Woman Warns Estate ... Step Aside, I'm His Wife!",
+          "match": true,
+          "present": true
+        }
+      },
+      "paragraphs": {
+        "count": 5,
+        "first": {
+          "sha256": "ae448ca7ce4bb425c7fd2f594ac48b33c01135e095d170f3bfda619098e7bd24",
+          "length": 163,
+          "present": true
+        },
+        "middle": {
+          "sha256": "189c531f769c11eff55c14eb99fc320b10db56ac64e2ba90a8ab11124e7afe22",
+          "length": 197,
+          "present": true
+        },
+        "last": {
+          "sha256": "88d9036595d5c82cd3ccd2f6a7e8c7fcf1a48ec6f06541d4dff30218c97146c0",
+          "length": 86,
+          "present": true
+        },
+        "parser_matches": {},
+        "parser_contains": {}
+      },
+      "root": ".article__blocks"
+    },
+    "actual_parser": {
+      "html": {
+        "author_present": true,
+        "content_bytes": 1127,
+        "date_present": true,
+        "lead_image_present": true,
+        "nonempty": true,
+        "paragraphs": {
+          "count": 5,
+          "first": {
+            "sha256": "ae448ca7ce4bb425c7fd2f594ac48b33c01135e095d170f3bfda619098e7bd24",
+            "length": 163,
+            "present": true
+          },
+          "middle": {
+            "sha256": "189c531f769c11eff55c14eb99fc320b10db56ac64e2ba90a8ab11124e7afe22",
+            "length": 197,
+            "present": true
+          },
+          "last": {
+            "sha256": "88d9036595d5c82cd3ccd2f6a7e8c7fcf1a48ec6f06541d4dff30218c97146c0",
+            "length": 86,
+            "present": true
+          },
+          "parser_matches": {
+            "first": true,
+            "last": true,
+            "middle": true
+          },
+          "parser_contains": {
+            "first": true,
+            "last": true,
+            "middle": true
+          }
+        },
+        "title": "Prince -- Woman Warns Estate ... Step Aside, I'm His Wife!",
+        "word_count": 151
+      },
+      "markdown": {
+        "author_present": true,
+        "content_bytes": 875,
+        "date_present": true,
+        "lead_image_present": true,
+        "nonempty": true,
+        "paragraphs": {
+          "count": 0,
+          "first": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "middle": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "last": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "parser_matches": {},
+          "parser_contains": {}
+        },
+        "title": "Prince -- Woman Warns Estate ... Step Aside, I'm His Wife!",
+        "word_count": 151
+      },
+      "text": {
+        "author_present": true,
+        "content_bytes": 829,
+        "date_present": true,
+        "lead_image_present": true,
+        "nonempty": true,
+        "paragraphs": {
+          "count": 0,
+          "first": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "middle": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "last": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "parser_matches": {},
+          "parser_contains": {}
+        },
+        "title": "Prince -- Woman Warns Estate ... Step Aside, I'm His Wife!",
+        "word_count": 151
+      }
+    },
+    "actual_clutter_absence": {
+      ".lightbox-link": {
+        "absence_proven": false,
+        "parser_html_matches": 0,
+        "source_matches": 0,
+        "source_observed": false
+      }
+    },
+    "retained_prose": false
+  },
+  "droppedsettings_evidence": {
+    "source": "inventory/settings-audit.md",
+    "facts": {
+      "AllowMultiple": "No active true values; customFieldValue/custom field extraction takes the first result.",
+      "Format/Timezone": "No member reads; configured hints are ineffective and fixed date parsing remains the consumer.",
+      "Extend": "No consumer; public Result has no extension map.",
+      "NextPageURL": "No active configuration/traversal consumer and no public pagination field.",
+      "Dek/Excerpt": "Not read by tryCustomExtractor as site-specific outputs; generic fallback/result-derived behavior is separate."
+    }
+  }
+}

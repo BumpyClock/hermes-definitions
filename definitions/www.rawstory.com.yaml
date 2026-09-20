@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "site": "www.rawstory.com",
+  "hosts": [
+    "www.rawstory.com"
+  ],
+  "metadata": {
+    "title": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"og:title\"]",
+          "name": "value"
+        }
+      },
+      {
+        "text": ".blog-title"
+      }
+    ],
+    "author": [
+      {
+        "text": "div.main-post-head .social-author__name"
+      },
+      {
+        "text": ".blog-author a:first-of-type"
+      }
+    ],
+    "date_published": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"article:published_time\"]",
+          "name": "value"
+        }
+      },
+      {
+        "text": ".blog-author a:last-of-type"
+      }
+    ],
+    "lead_image_url": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"og:image\"]",
+          "name": "value"
+        }
+      }
+    ]
+  },
+  "content": {
+    "groups": [
+      [
+        ".post-body"
+      ],
+      [
+        ".blog-content"
+      ]
+    ]
+  }
+}

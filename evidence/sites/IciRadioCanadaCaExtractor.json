@@ -1,0 +1,393 @@
+{
+  "protocol": 1,
+  "id": "IciRadioCanadaCaExtractor",
+  "cohort": "selector-string-4",
+  "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "definition": "definitions/ici.radio-canada.ca.yaml",
+  "live_capture": {
+    "attempted_at": "2026-09-19T12:07:36.187633+00:00",
+    "homepage_url": "https://ici.radio-canada.ca/",
+    "article_url": "https://ici.radio-canada.ca/rci/en/news/2285193/trump-announces-white-house-ban-on-cnn-other-media-outlets",
+    "homepage": {
+      "status": 200,
+      "final_url": "https://ici.radio-canada.ca/",
+      "bytes": 1025171,
+      "sha256": "acdd4d61d3b9d196e312bd024d569f45c2acd1df3248cebcfddf591aeb64e1bc",
+      "content_type": "text/html; charset=utf-8"
+    },
+    "article": {
+      "status": 200,
+      "final_url": "https://ici.radio-canada.ca/rci/en/news/2285193/trump-announces-white-house-ban-on-cnn-other-media-outlets",
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "df538d6fa005fbc58c1337f6d7626b4226afcf32d800fadc881e39df545c6a66",
+      "bytes": 264177
+    },
+    "status": "fresh-validated",
+    "observations": {
+      "content_score": 20,
+      "title_or_h1_present": true,
+      "substantive_paragraph_count": 49,
+      "media_element_count": 17
+    },
+    "errors": [],
+    "candidate_links": [
+      "https://ici.radio-canada.ca/rci/en/news/2285193/trump-announces-white-house-ban-on-cnn-other-media-outlets",
+      "https://ici.radio-canada.ca/jeunesse/parents/recettes/document/nouvelles/article/2232970/recettes-dejeuner-brunch-gaufres-crepes-relache-cuisine-famille",
+      "https://ici.radio-canada.ca/info/2026/elections-quebec/comparateur-programmes-plateformes-partis/"
+    ],
+    "discovery_method": "homepage anchor scoring with article/card text, dated/permalink paths, and content-shape validation; max 3 candidates",
+    "candidate_attempts": [
+      {
+        "url": "https://ici.radio-canada.ca/rci/en/news/2285193/trump-announces-white-house-ban-on-cnn-other-media-outlets",
+        "status": 200,
+        "final_url": "https://ici.radio-canada.ca/rci/en/news/2285193/trump-announces-white-house-ban-on-cnn-other-media-outlets",
+        "content_type": "text/html; charset=utf-8",
+        "content_score": 20
+      },
+      {
+        "url": "https://ici.radio-canada.ca/jeunesse/parents/recettes/document/nouvelles/article/2232970/recettes-dejeuner-brunch-gaufres-crepes-relache-cuisine-famille",
+        "status": 200,
+        "final_url": "https://ici.radio-canada.ca/jeunesse/parents/recettes/document/nouvelles/article/2232970/recettes-dejeuner-brunch-gaufres-crepes-relache-cuisine-famille",
+        "content_type": "text/html; charset=utf-8",
+        "content_score": 20
+      },
+      {
+        "url": "https://ici.radio-canada.ca/info/2026/elections-quebec/comparateur-programmes-plateformes-partis/",
+        "status": 200,
+        "final_url": "https://ici.radio-canada.ca/info/2026/elections-quebec/comparateur-programmes-plateformes-partis/",
+        "content_type": "text/html",
+        "content_score": 11
+      }
+    ],
+    "representative_candidate_shape": true,
+    "parser_probe": {
+      "url": "https://ici.radio-canada.ca/rci/en/news/2285193/trump-announces-white-house-ban-on-cnn-other-media-outlets",
+      "title": "Trump announces White House ban on CNN, other media outlets",
+      "author": "Zone International - ICI.Radio-Canada.ca",
+      "date": "",
+      "lead_image_url": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/trump-air-force-one-reporters.JPG",
+      "content_nonempty": true,
+      "content_length": 1235,
+      "content_marker_observations": []
+    }
+  },
+  "offline_cases": [
+    "IciRadioCanadaCaExtractor-synthetic-article"
+  ],
+  "source_inventory": "inventory/sites/IciRadioCanadaCaExtractor.json",
+  "legacy_audit": {
+    "omitted_or_unsupported": [
+      "Extend=null (no active behavior)",
+      "NextPageURL=null (no active behavior)"
+    ],
+    "evidence_source": "inventory/settings-audit.md and inventory/settings.json; isolated baseline differential probe recorded at inventory/settings-audit.md:16-21",
+    "effectiveness_evidence": {
+      "allowMultiple": "inventory/settings-audit.md: active definitions never set it true; customFieldValue always selects First and firstCustomField returns the first nonempty selector.",
+      "format_timezone": "inventory/settings-audit.md: no FieldExtractor.Format or timezone member reads; the isolated baseline probe found unchanged results and Japanese custom dates fail the fixed parser.",
+      "Extend": "inventory/settings-audit.md: no consumer; extraction constructs fixed results and public Result exposes no extension map.",
+      "NextPageURL": "inventory/settings-audit.md: no consumer; extraction does not set it and public Result does not expose pagination."
+    }
+  },
+  "representative_sample": {
+    "url": "https://ici.radio-canada.ca/rci/en/news/2285193/trump-announces-white-house-ban-on-cnn-other-media-outlets",
+    "sha256": "df538d6fa005fbc58c1337f6d7626b4226afcf32d800fadc881e39df545c6a66",
+    "bytes": 264177,
+    "storage": "platform session-state capture area"
+  },
+  "live_field_gaps": [
+    "DatePublished selector alternatives produced no value on current representative page"
+  ],
+  "fresh_validation": {
+    "source": {
+      "url": "https://ici.radio-canada.ca/rci/en/news/2285193/trump-announces-white-house-ban-on-cnn-other-media-outlets",
+      "sha256": "df538d6fa005fbc58c1337f6d7626b4226afcf32d800fadc881e39df545c6a66",
+      "bytes": 264177,
+      "headline": "Trump announces White House ban on CNN, other media outlets",
+      "metadata_keys": [
+        "al:android:app_name",
+        "al:android:package",
+        "al:android:url",
+        "al:ios:app_name",
+        "al:ios:store_id",
+        "al:ios:url",
+        "apple-mobile-web-app-capable",
+        "apple-mobile-web-app-status-bar-style",
+        "dc.creator",
+        "dc.date.created",
+        "dc.date.modified",
+        "dc.description",
+        "dc.language",
+        "dc.publisher",
+        "dc.title",
+        "description",
+        "msapplication-config",
+        "msapplication-tilecolor",
+        "msapplication-tileimage",
+        "og:article",
+        "og:description",
+        "og:image",
+        "og:image:alt",
+        "og:site_name",
+        "og:title",
+        "og:type",
+        "og:url",
+        "rc.application",
+        "rc.codepage",
+        "rc.domaine",
+        "rc.formatapplication",
+        "rc.niveau",
+        "rc.segment",
+        "rc.titre",
+        "robots",
+        "theme-color",
+        "twitter:card",
+        "twitter:description",
+        "twitter:image",
+        "twitter:image:alt",
+        "twitter:site",
+        "twitter:title",
+        "twitter:url",
+        "vf:unique_id",
+        "viewport"
+      ],
+      "paragraph_boundaries": {
+        "count": 17,
+        "first": {
+          "present": true,
+          "sha256": "834fa30343039d5a7f712646e2c7134e111d840779e68248c3427069831ec796",
+          "length": 214
+        },
+        "middle": {
+          "present": true,
+          "sha256": "bfdbf9d5319d2c0742a7676ea8efb244cf4da84847ca7e432d2d78061665f2ec",
+          "length": 142
+        },
+        "last": {
+          "present": true,
+          "sha256": "603ec0e39c474180f55d87f143e05205b80f59acb0a178bb6fa0ef96e924f305",
+          "length": 53
+        }
+      },
+      "clutter_markers_observed": [],
+      "retained_outside_repository": true
+    },
+    "parser": {
+      "headline": "Trump announces White House ban on CNN, other media outlets",
+      "author_present": true,
+      "date_present": false,
+      "lead_image_present": true,
+      "paragraph_boundaries": {
+        "count": 8,
+        "first": {
+          "present": true,
+          "sha256": "9fb551ad66f469e20fe73aad2eb7792e7fd34f09d74224da0a7f86833e25cc7d",
+          "length": 80
+        },
+        "middle": {
+          "present": true,
+          "sha256": "68ce10dd432c55a7e24ebd3bad43a9cc3f582f06d2d20a9db78299fbe71435f2",
+          "length": 278
+        },
+        "last": {
+          "present": true,
+          "sha256": "bfdbf9d5319d2c0742a7676ea8efb244cf4da84847ca7e432d2d78061665f2ec",
+          "length": 142
+        }
+      },
+      "content_length": 1235,
+      "clutter_absent": true
+    },
+    "comparison": {
+      "headline_normalized_match": true,
+      "source_has_first_middle_last": true,
+      "parser_has_first_middle_last": true,
+      "actual_clutter_absent": true
+    }
+  },
+  "encoding_contract": {
+    "original_raw_sha256": "df538d6fa005fbc58c1337f6d7626b4226afcf32d800fadc881e39df545c6a66",
+    "original_bytes": 264177,
+    "declared_encoding": "utf-8",
+    "used_encoding": "utf-8",
+    "decoded_input_sha256": "df538d6fa005fbc58c1337f6d7626b4226afcf32d800fadc881e39df545c6a66",
+    "transcoded": false,
+    "replacement_errors": false,
+    "probe_input_contract": "migration-probe received the strict UTF-8 decoded string"
+  },
+  "independent_capture_2026_09_19": {
+    "capture": {
+      "attempted_at": "2026-09-19T13:19:32.777850+00:00",
+      "http_status": 200,
+      "final_url": "https://ici.radio-canada.ca/rci/en/news/2285193/trump-announces-white-house-ban-on-cnn-other-media-outlets",
+      "content_type": "text/html; charset=utf-8",
+      "encoding": "utf-8",
+      "raw_sha256": "7b67a7141dc3df52a775e0c5297f51090c5cfefb374e570bedde20b14b8f74fc",
+      "decoded_utf8_sha256": "7b67a7141dc3df52a775e0c5297f51090c5cfefb374e570bedde20b14b8f74fc"
+    },
+    "source": {
+      "headline": "Trump announces White House ban on CNN, other media outlets",
+      "headline_sha256": "39795843def7d637c0e0389b0aa44924bc8047147dec88b34f352ad5ed78b4f5",
+      "headline_selector": "h1",
+      "body_selector": "article",
+      "body_selector_reason": "The public RCI article element contains the report; sibling newsletter and footer sections are excluded.",
+      "body_kind": "paragraphs",
+      "paragraph_count": 15,
+      "paragraph_sha256": [
+        "27495f2ea4a93d887160768009cd54d37a71eef5972d13b09411951e914d4f20",
+        "8ff6a673657eb8272a495df328f2cdd1474c90420ae680dc0bc96d37fd599395",
+        "7771c3f63795ae96c180d8e6894f188faa024e1388537e352b915f4d7c59cad1",
+        "f4b3453b044d0ae8272fb0d57b762f37b6061bde0cd58adb15f618c5351d0398",
+        "2dc6fedfb2dbd4b34864a91a6857a117be9a9e1d95c8d331eeb2717660d153f3",
+        "68ce10dd432c55a7e24ebd3bad43a9cc3f582f06d2d20a9db78299fbe71435f2",
+        "31f517b6df78132d3a38ed115ef27a5f9ff2d28f458122cf4df2e0dc8339871a",
+        "3b03ffbfd53d0db5b9e7a531d12a501e8ac3f3647050ccf6004e73f946e11016",
+        "bfdbf9d5319d2c0742a7676ea8efb244cf4da84847ca7e432d2d78061665f2ec",
+        "73bf1db4f94621692a6497a0d070c10308fc4e5507888d689663db4334e5bde5",
+        "fcda046e527af53ffbfc1c74bf7257dce6d7146148115c7297807737ef1e93cb",
+        "b0188577689a17d6cc1a86a286ed47055390843032885df0cc500f200d2a65f9",
+        "f79f148cd12cbf66ed9d5b59711b78b043551d982bfa8e2c5139355000588b69",
+        "057a1449052367796335b4a5f61145516e9255f703d8edfea18cb6d2f85130f1",
+        "d9d81aad9e3127c201e9676c5f6442b4ee8e18eb5bdb3c09fe8cc528f7305d08"
+      ],
+      "paragraph_lengths": [
+        8,
+        110,
+        121,
+        205,
+        85,
+        278,
+        56,
+        207,
+        142,
+        36,
+        84,
+        77,
+        75,
+        77,
+        64
+      ]
+    },
+    "parser": {
+      "formats": {
+        "html": {
+          "headline": "Trump announces White House ban on CNN, other media outlets",
+          "headline_matches_source": true,
+          "content_sha256": "cbd0e964a5a3904ad66c92adab5017b6bc18871a43cbf62eca9a2375110f198c",
+          "content_length": 2035,
+          "source_parts_present_anywhere": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "markdown": {
+          "headline": "Trump announces White House ban on CNN, other media outlets",
+          "headline_matches_source": true,
+          "content_sha256": "b49b77cb37e9d0b6947e8498fd6e50d27957b015d53bd2dada439a3b66b015b8",
+          "content_length": 2906,
+          "source_parts_present_anywhere": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "text": {
+          "headline": "Trump announces White House ban on CNN, other media outlets",
+          "headline_matches_source": true,
+          "content_sha256": "2e591a05524f59834f7af900d65f513a0e48ee2f9d2aeafaf8a82694fe1f1749",
+          "content_length": 2036,
+          "source_parts_present_anywhere": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    }
+  },
+  "fresh_validation_superseded": {
+    "replaced_by": "independent_capture_2026_09_19",
+    "reason": "The prior comparison recorded only source/parser field-presence booleans. It did not establish independently selected source-body retention in parser output.",
+    "historical_capture_preserved": true
+  },
+  "paired_no_fallback_proof": {
+    "artifact": "bin/issue39-cohortD-paired-proof-v2/paired-results.json",
+    "artifact_sha256": "734d69e1f214a08117cf7e1428964be20e5175396f1133fef7e7471aa881b4c9",
+    "result": {
+      "definitions_configured": true,
+      "fallback": false,
+      "content_type": "html",
+      "legacy": {
+        "content_empty": true,
+        "content_length": 0,
+        "extractor_used": "custom:ici.radio-canada.ca",
+        "contains": [
+          false,
+          false
+        ],
+        "excludes": [
+          true,
+          true
+        ]
+      },
+      "current": {
+        "content_empty": false,
+        "content_length": 195,
+        "extractor_used": "custom:ici.radio-canada.ca",
+        "contains": [
+          true,
+          true
+        ],
+        "excludes": [
+          true,
+          true
+        ]
+      },
+      "fixture": "fixtures/IciRadioCanadaCaExtractor/IciRadioCanadaCaExtractor-synthetic-article.html",
+      "url": "https://ici.radio-canada.ca/issue39/synthetic-article",
+      "current_definition": "bin/issue39-cohortD-paired-proof-v2/current-definitions/IciRadioCanadaCaExtractor/ici.radio-canada.ca.yaml",
+      "legacy_definition": "bin/issue39-cohortD-paired-proof-v2/legacy-equivalent-definitions/IciRadioCanadaCaExtractor/ici.radio-canada.ca.yaml"
+    },
+    "legacy_equivalent": {
+      "source": "../hermes/bin/issue39-parent-verified/loaded-definitions/ici.radio-canada.ca.yaml",
+      "dead_fields_omitted": "The frozen schema-1 baseline has no runtime-only legacy fields; no dead field was reintroduced."
+    },
+    "scope_note": "This proves the new custom rule repairs this fixture with generic fallback disabled. It does not claim generic fallback was broken on public pages."
+  }
+}

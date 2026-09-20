@@ -1,0 +1,142 @@
+{
+  "protocol": 1,
+  "id": "ReutersExtractor",
+  "cohort": "selector-string-1",
+  "definition": "definitions/www.reuters.com.yaml",
+  "source_pin": {
+    "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+    "inventory": "inventory/sites/ReutersExtractor.json",
+    "extractor": "internal/extractors/custom/www_reuters_com.go"
+  },
+  "case_paths": [
+    "fixtures/ReutersExtractor/cases.json",
+    "fixtures/ReutersExtractor/ReutersExtractor-missing-optional.html",
+    "fixtures/ReutersExtractor/ReutersExtractor-synthetic-article.html"
+  ],
+  "attempts": [
+    {
+      "kind": "homepage",
+      "url": "https://www.reuters.com/",
+      "attempted_at": "2026-09-19T13:06:51.539099+00:00",
+      "status": 401,
+      "final_url": "https://www.reuters.com/",
+      "content_type": "text/html;charset=utf-8",
+      "bytes": 771,
+      "original_html_sha256": "544e3899f91c1c57b4d4270c499851a55cc3b2ac995da2b8fddc76e92bd7d77e",
+      "error": null
+    },
+    {
+      "kind": "article-specific",
+      "url": "https://www.reuters.com/article/us-usa-fed-idUSKBN1430G4",
+      "attempted_at": "2026-09-19T13:18:03.621500+00:00",
+      "status": 401,
+      "final_url": "https://www.reuters.com/article/us-usa-fed-idUSKBN1430G4",
+      "content_type": "text/html;charset=utf-8",
+      "bytes": 771,
+      "original_html_sha256": "d7b4c54828a6dbdf081f7d2bae256dda3b628668021891a71d99cf91d5d80ee5",
+      "error": null
+    }
+  ],
+  "status": "current-layout-unverified",
+  "status_reason": "The direct public article URL returned HTTP 401 and Hermes saw the Reuters access shell with no representative article content; authentication was not attempted.",
+  "observations": {
+    "homepage_candidate_links": [],
+    "titles": [
+      "reuters.com #cmsg{animation: A 1.5s;}@keyframes A{0%{opacity:0;}99%{opacity:0;}100%{opacity:1;}} Please enable JS and disable any ad blocker var dd={'rt':'c','cid':'AHrlqAAAAAMAqfePs-AsUycA9LBM9Q==','hsh':'2013457ADA70C67D6A4123E0A76873','t':'fe','qp':'','s':43909,'e':'66ad32375a591ffa629738fbc6ab5e57c3c2559077f0bf8c5fbc7a8b3881ea858e4486ceb0cf866136f0b36c7b565cb4','host':'geo.captcha-delivery.com','cookie':'YKo2_W9LWqFdIodYFjN~wW7JgNRvzDboCwGqf~UhGE~YpEbIOAxpvQInTofApQE1s5~0ZAWtpaD8MpVCf9S9HBsAuvMOWmceS9m4flvpVKlaSuPUAbWDwjutM4FvKlkF'}"
+    ],
+    "substantive_paragraph_hashes": [
+      {
+        "sha256": "dade031c17b999b4dcce79d0e2950da7f3af60e45655381f5788921207c00b62",
+        "length": 445
+      }
+    ],
+    "media_element_count": 0,
+    "noise_observations": [
+      "Publisher HTML was reviewed in session-state only; no raw publisher body is committed."
+    ],
+    "article_specific_candidate": "https://www.reuters.com/article/us-usa-fed-idUSKBN1430G4",
+    "article_specific_titles": [
+      "reuters.com"
+    ],
+    "article_specific_substantive_paragraph_hashes": [
+      {
+        "sha256": "9a282f229a57b8578c7459a8240aaf182b758df38006c99eaba55c1610d84c07",
+        "length": 43
+      }
+    ],
+    "article_specific_media_element_count": 0
+  },
+  "intentional_output_changes": {
+    "metadata": "Ordered typed title/author/date/image selectors preserve frozen alternatives; Dek/Excerpt are omitted because the legacy custom path does not publish them.",
+    "content": "Ordered groups, removals, default-cleaner state, and simple renames are represented in schema 1.",
+    "fresh_repairs": []
+  },
+  "dead_settings": {
+    "omitted": [
+      "allowMultiple",
+      "format",
+      "timezone",
+      "Extend",
+      "NextPageURL"
+    ],
+    "evidence": "inventory/settings-audit.md",
+    "consumer_evidence": {
+      "allowMultiple": "Frozen customFieldValue always selects First and firstCustomField returns the first nonempty selector; no active definition relies on multivalue output.",
+      "format_timezone": "Frozen extract_all_fields never reads FieldExtractor.Format or Timezone; parseDate uses fixed layouts, and the baseline differential probe found unchanged results when these settings vary.",
+      "Extend": "Frozen custom extraction constructs fixed public results and the public Result has no extension map; Extend is not consumed.",
+      "NextPageURL": "Frozen extraction does not set pagination and public Result does not expose it; no active pagination consumer exists."
+    }
+  },
+  "tested_engine": {
+    "contract": "hermes-local-definitions-v1",
+    "build_id": "64e66221884dbcff2b8ec9cd2e66ed8d8f6693f0a99d8ba63575d487ba6324ce",
+    "executable_sha256": "e09da3a4bd8e891409fe4602f51e0be532aaeab9f4d82bae4f765cc7b5f86172",
+    "receipt": "../hermes/bin/full-transition-acceptance-candidate-v3/engine.json",
+    "scope": "current canonical fixture conformance; individual public-capture proofs retain their own pinned probe identities"
+  },
+  "bundle": {
+    "version": "cohort37-acceptance-v3",
+    "scope": "pilot",
+    "spec": "evidence/cohorts/37-spec.json",
+    "manifest_sha256": "a297cfdfe5c361a478fddd0e30887cce8dfaa4765fc56e5e0c8c52ede1d50ac7",
+    "archive_sha256": "0ac90a5c384d88216890022edbc344819ce57083b634908014f4f0240398cee0",
+    "case_format_runs": 183,
+    "http_operations": 0,
+    "offline_lookups": 366,
+    "report": "../hermes/bin/cohort37-acceptance-v3/conformance-report.json",
+    "report_sha256": "d92c294f598c865bef843ee0de08118074242bef34fb96298f2210f2932a3d5d"
+  },
+  "source_inventory": "inventory/sites/ReutersExtractor.json",
+  "parser_probe": {
+    "entrypoint": "hermes.New(WithDefinitions).ParseHTML",
+    "url": "https://www.reuters.com/article/us-usa-fed-idUSKBN1430G4",
+    "title": "reuters.com",
+    "author_present": false,
+    "date_published": "",
+    "lead_image_present": false,
+    "content_nonempty": true,
+    "content_length": 50,
+    "content_sha256": "b091b40038218b37e7df28bd4b8244584518d5aa2440029a12ebeca0f110db05",
+    "errors": ""
+  },
+  "historical_conformance": {
+    "before_final_cohort_reconciliation": {
+      "tested_engine": {
+        "contract": "hermes-local-definitions-v1",
+        "build_id": "f727851a7ca4123d73ce939f2830f2d9b35f8a8cc2293a94b6547b4b8d4f03b2",
+        "executable_sha256": "9245d570c9396867228f4e68e5f54c6e3e58610f947fa2027b683c40ada6d91c",
+        "receipt": "bin/issue33-current-candidate-final/engine.json"
+      },
+      "bundle": {
+        "version": "cohort37-pilot",
+        "scope": "pilot",
+        "spec": "evidence/cohorts/37-spec.json",
+        "manifest_sha256": "824558ce15a0c653f5545215ef2a61233596913a8990698e12237ce0e9fb69b7",
+        "archive_sha256": "732bc4f2d8018b11d01916897c87eef29fdb3e0ac567c8d0993688a6a675f933",
+        "case_format_runs": 141,
+        "http_operations": 0,
+        "offline_lookups": 282
+      }
+    }
+  }
+}

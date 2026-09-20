@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "site": "blogspot.com",
+  "hosts": [
+    "blogspot.com",
+    "*.blogspot.com",
+    "www.blogspot.com",
+    "blogspot.co.uk",
+    "blogspot.ca",
+    "blogspot.de",
+    "blogspot.fr",
+    "blogspot.jp",
+    "blogspot.in",
+    "blogspot.com.au",
+    "blogspot.com.br",
+    "blogspot.mx"
+  ],
+  "metadata": {
+    "title": [
+      {
+        "text": "article h1"
+      },
+      {
+        "text": ".post h2.title"
+      }
+    ],
+    "author": [
+      {
+        "text": ".post-author-name"
+      }
+    ],
+    "date_published": [
+      {
+        "attribute": {
+          "selector": "time.published[datetime]",
+          "name": "datetime"
+        }
+      },
+      {
+        "text": "span.publishdate"
+      }
+    ],
+    "lead_image_url": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"og:image\"]",
+          "name": "value"
+        }
+      }
+    ]
+  },
+  "content": {
+    "groups": [
+      [
+        ".post-body"
+      ],
+      [
+        ".post-content noscript"
+      ]
+    ],
+    "transforms": [
+      {
+        "target": "root",
+        "element.rename": {
+          "tag": "div"
+        }
+      }
+    ]
+  }
+}

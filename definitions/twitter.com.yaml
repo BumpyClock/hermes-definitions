@@ -1,0 +1,15 @@
+schema: 1
+site: twitter.com
+hosts: [twitter.com]
+metadata:
+  author: [{text: '.tweet.permalink-tweet .username'}]
+content:
+  groups: [['.permalink[role="main"]']]
+  transforms:
+    - target: root
+      element.retain: {selector: .tweet, select: all}
+    - target: descendants
+      selector: s
+      element.rename: {tag: span}
+  remove: [.stream-item-footer, button, .tweet-details-fixer]
+  default_cleaner: false

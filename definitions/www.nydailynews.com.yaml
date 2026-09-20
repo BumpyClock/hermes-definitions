@@ -1,0 +1,25 @@
+schema: 1
+site: "www.nydailynews.com"
+hosts: ["www.nydailynews.com"]
+metadata:
+  title:
+    - text: "h1.headline"
+    - text: "h1#ra-headline"
+  author:
+    - text: ".article_byline span"
+    - attribute: {selector: "meta[name=\"parsely-author\"]", name: "value"}
+  date_published:
+    - text: "time"
+    - attribute: {selector: "meta[name=\"sailthru.date\"]", name: "value"}
+  lead_image_url:
+    - attribute: {selector: "meta[name=\"og:image\"]", name: "value"}
+content:
+  groups:
+    - ["article"]
+    - ["article#ra-body"]
+  remove:
+    - "dl#ra-tags"
+    - ".ra-related"
+    - "a.ra-editor"
+    - "dl#ra-share-bottom"
+  default_cleaner: true

@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "site": "abcnews.go.com",
+  "hosts": [
+    "abcnews.go.com"
+  ],
+  "metadata": {
+    "title": [
+      {
+        "text": "div[class*=\"Article_main__body\"] h1"
+      },
+      {
+        "text": ".article-header h1"
+      }
+    ],
+    "author": [
+      {
+        "text": ".ShareByline span:nth-child(2)"
+      },
+      {
+        "text": ".authors"
+      }
+    ],
+    "date_published": [
+      {
+        "text": ".ShareByline"
+      },
+      {
+        "text": ".timestamp"
+      }
+    ],
+    "lead_image_url": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"og:image\"]",
+          "name": "value"
+        }
+      }
+    ]
+  },
+  "content": {
+    "groups": [
+      [
+        "article"
+      ],
+      [
+        ".article-copy"
+      ]
+    ]
+  }
+}

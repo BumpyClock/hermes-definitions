@@ -1,0 +1,23 @@
+schema: 1
+site: www.vox.com
+hosts: [www.vox.com]
+metadata:
+  title: [{text: 'h1[class*="h74scy"]'}, {text: h1.c-page-title}]
+  author: [{attribute: {selector: 'meta[name="author"]', name: value}}]
+  date_published: [{attribute: {selector: 'meta[name="article:published_time"]', name: value}}]
+  lead_image_url: [{attribute: {selector: 'meta[name="og:image"]', name: value}}]
+content:
+  groups: [[.duet--article--article-body-component], ['div[id*="zephr-anchor"]'], [.duet--layout--entry-body], ['figure.e-image--hero', .c-entry-content], [.c-entry-content]]
+  transforms:
+    - target: descendants
+      selector: 'figure .e-image__image noscript'
+      noscript.recover:
+        source: {self: true}
+        target: {self: true}
+        position: replace
+    - target: descendants
+      selector: 'figure .e-image__meta'
+      element.rename: {tag: figcaption}
+  remove: [.duet--article--block-placement, .duet--article--related, .duet--cta--newsletter, form, .duet--article--share-buttons, .duet--article--article-pullquote, .duet--media--caption, img.c-dynamic-image]
+  preserve: [figure, .duet--article--article-body-component]
+  default_cleaner: true

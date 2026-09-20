@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "site": "bookwalker.jp",
+  "hosts": [
+    "bookwalker.jp"
+  ],
+  "metadata": {
+    "title": [
+      {
+        "text": "h1.t-c-product-main-data__title"
+      },
+      {
+        "text": "h1.p-main__title"
+      },
+      {
+        "text": "h1.main-heading"
+      }
+    ],
+    "author": [
+      {
+        "text": "dl.t-c-product-main-data__authors dd"
+      },
+      {
+        "text": "div.p-author__list"
+      },
+      {
+        "text": "div.authors"
+      }
+    ],
+    "date_published": [
+      {
+        "text": "dl.t-c-detail-about-information__data dt:contains(\"\u914d\u4fe1\u958b\u59cb\u65e5\") + dd"
+      },
+      {
+        "text": "dl.p-information__data dd:nth-of-type(7)"
+      },
+      {
+        "text": ".work-info .work-detail:first-of-type .work-detail-contents:last-of-type"
+      }
+    ],
+    "lead_image_url": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"og:image\"]",
+          "name": "value"
+        }
+      }
+    ]
+  },
+  "content": {
+    "groups": [
+      [
+        "div.t-c-book-cover-main__thumbnail",
+        "section.t-c-product-synopsis-main"
+      ],
+      [
+        "div.p-main__information"
+      ],
+      [
+        "div.main-info",
+        "div.main-cover-inner"
+      ]
+    ],
+    "remove": [
+      "button",
+      "span.label.label--trial",
+      "dt.info-head.info-head--coin",
+      "dd.info-contents.info-contents--coin",
+      "div.info-notice.fn-toggleClass"
+    ],
+    "default_cleaner": false,
+    "transforms": [
+      {
+        "target": "descendants",
+        "selector": ".t-c-book-cover-main__thumbnail img[data-lazy-src]",
+        "attribute.copy": {
+          "from": "data-lazy-src",
+          "to": "src"
+        }
+      }
+    ]
+  }
+}

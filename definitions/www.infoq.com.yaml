@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "site": "www.infoq.com",
+  "hosts": [
+    "www.infoq.com"
+  ],
+  "metadata": {
+    "title": [
+      {
+        "text": "h1.heading"
+      }
+    ],
+    "author": [
+      {
+        "text": "div.widget.article__authors"
+      }
+    ],
+    "date_published": [
+      {
+        "text": ".article__readTime.date"
+      }
+    ],
+    "lead_image_url": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"og:image\"]",
+          "name": "value"
+        }
+      }
+    ]
+  },
+  "content": {
+    "groups": [
+      [
+        "div.article__data"
+      ]
+    ],
+    "default_cleaner": false,
+    "remove": [
+      ".related__group",
+      ".author-section-full",
+      ".newsletter"
+    ]
+  }
+}

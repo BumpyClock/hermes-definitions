@@ -1,0 +1,35 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/fandom_wikia_com.go",
+  "cases": [
+    {
+      "file": "positive.html",
+      "seed": "issue38 FandomWikiaExtractor positive",
+      "url": "https://fandom.wikia.com/cohort-b/positive",
+      "exactly_once": [
+        "Positive FandomWikiaExtractor body paragraph one."
+      ],
+      "exclude": [
+        "REMOVED_FandomWikiaExtractor",
+        "SHOULD_NOT_SURVIVE_FandomWikiaExtractor"
+      ],
+      "title": "fandom-wikia-com cohort B article",
+      "author": "fandom-wikia-com reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://fandom.wikia.com/assets/cohort-b.jpg"
+    },
+    {
+      "file": "missing-metadata.html",
+      "seed": "issue38 FandomWikiaExtractor missing-metadata",
+      "url": "https://fandom.wikia.com/cohort-b/missing-metadata",
+      "exactly_once": [
+        "Positive FandomWikiaExtractor body paragraph one."
+      ],
+      "exclude": [
+        "REMOVED_FandomWikiaExtractor",
+        "SHOULD_NOT_SURVIVE_FandomWikiaExtractor"
+      ]
+    }
+  ]
+}

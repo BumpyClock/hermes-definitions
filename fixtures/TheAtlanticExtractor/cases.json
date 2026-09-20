@@ -1,0 +1,35 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_theatlantic_com.go",
+  "cases": [
+    {
+      "file": "positive.html",
+      "seed": "issue38 TheAtlanticExtractor positive",
+      "url": "https://www.theatlantic.com/cohort-b/positive",
+      "exactly_once": [
+        "Positive TheAtlanticExtractor body paragraph one."
+      ],
+      "exclude": [
+        "REMOVED_TheAtlanticExtractor",
+        "SHOULD_NOT_SURVIVE_TheAtlanticExtractor"
+      ],
+      "title": "theatlantic-com cohort B article",
+      "author": "theatlantic-com reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.theatlantic.com/assets/cohort-b.jpg"
+    },
+    {
+      "file": "missing-metadata.html",
+      "seed": "issue38 TheAtlanticExtractor missing-metadata",
+      "url": "https://www.theatlantic.com/cohort-b/missing-metadata",
+      "exactly_once": [
+        "Positive TheAtlanticExtractor body paragraph one."
+      ],
+      "exclude": [
+        "REMOVED_TheAtlanticExtractor",
+        "SHOULD_NOT_SURVIVE_TheAtlanticExtractor"
+      ]
+    }
+  ]
+}

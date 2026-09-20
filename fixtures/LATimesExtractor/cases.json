@@ -1,0 +1,36 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_latimes_com.go",
+  "cases": [
+    {
+      "file": "LATimesExtractor-synthetic.html",
+      "seed": "issue44 LATimesExtractor synthetic DOM/noscript migration regression; original synthetic article content",
+      "url": "https://www.latimes.com/issue44/latimesextractor-synthetic",
+      "title": "LA Times migrated headline",
+      "author": "Bea Times",
+      "exactly_once": [
+        "LATimesExtractor opening article paragraph.",
+        "LATimesExtractor closing article paragraph."
+      ],
+      "exclude": [
+        "Placeholder image",
+        "Advertisement noise",
+        "Related noise",
+        "Footer noise",
+        "Button noise",
+        "Share noise",
+        "Newsletter noise",
+        "Pitch noise",
+        "Description noise",
+        "Discarded wrapper prose."
+      ],
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.latimes.com/assets/lead.jpg",
+      "contains": [
+        "https://www.latimes.com/assets/photo.jpg",
+        "LA caption."
+      ]
+    }
+  ]
+}

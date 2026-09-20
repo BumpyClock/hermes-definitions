@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "site": "thoughtcatalog.com",
+  "hosts": [
+    "thoughtcatalog.com"
+  ],
+  "metadata": {
+    "title": [
+      {
+        "text": "h1.title"
+      },
+      {
+        "attribute": {
+          "selector": "meta[name=\"og:title\"]",
+          "name": "value"
+        }
+      }
+    ],
+    "author": [
+      {
+        "text": "cite a"
+      },
+      {
+        "text": "div.col-xs-12.article_header div.writer-container.writer-container-inline.writer-no-avatar h4.writer-name"
+      },
+      {
+        "text": "h1.writer-name"
+      }
+    ],
+    "date_published": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"article:published_time\"]",
+          "name": "value"
+        }
+      }
+    ],
+    "lead_image_url": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"og:image\"]",
+          "name": "value"
+        }
+      }
+    ]
+  },
+  "content": {
+    "groups": [
+      [
+        "article.wp-block-post-content"
+      ],
+      [
+        ".entry.post"
+      ]
+    ],
+    "remove": [
+      ".tc_mark",
+      "figcaption"
+    ]
+  }
+}

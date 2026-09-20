@@ -1,0 +1,16 @@
+schema: 1
+site: www.cnet.com
+hosts: [www.cnet.com]
+metadata:
+  title: [{attribute: {selector: 'meta[name="og:title"]', name: value}}]
+  author: [{text: span.author}, {text: a.author}]
+  date_published: [{attribute: {selector: time, name: datetime}}, {text: time}]
+  lead_image_url: [{attribute: {selector: 'meta[name="og:image"]', name: value}}]
+content:
+  groups: [[.entry-content], [article], ['img.__image-lead__', .article-main-body], [.article-main-body]]
+  transforms:
+    - target: descendants
+      selector: .imgContainer
+      element.unwrap: {}
+  preserve: [figure.image, .entry-content]
+  default_cleaner: true

@@ -1,0 +1,134 @@
+{
+  "protocol": 1,
+  "registry_id": "WwwNationalgeographicComExtractor",
+  "cohort": "complex-exception-45",
+  "cohort_issue": 45,
+  "definition": "definitions/natgeo.yaml",
+  "offline_cases": [
+    "fixtures/natgeo/image-group.html",
+    "fixtures/natgeo/single-image.html",
+    "fixtures/natgeo/current-article-container.html"
+  ],
+  "testedengine": {
+    "candidate_build_id": "da92c850c103263560eb818227225104a8d914b81b584c88539154dbaee86557",
+    "candidate_executable_sha256": "bdbeeb7182f0af5eb1d431f23efbcd6136f28cc0b541a89770e1d58678b269b6",
+    "probe_path": "/Users/adityasharma/Projects/hermes/bin/full-transition-structured41-probe/migration-probe",
+    "probe_executable_sha256": "e64c98838ebfde3e9be59de048eec7e41f19e46406b3e097d3ded964ebb179ac",
+    "host_binding": "only the supplied source hostname is mapped in memory; probe HTTP is denied"
+  },
+  "fresh": {
+    "url": "https://www.nationalgeographic.com/science/article/venus-brightest-planet",
+    "attempted_at_utc": "2026-09-19T13:00:00Z",
+    "status": 200,
+    "final_url": "https://www.nationalgeographic.com/science/article/venus-brightest-planet",
+    "bytes": 305554,
+    "response_body_retained": false,
+    "declared_encoding": "utf-8",
+    "original_raw_sha256": "96c1eae9504c09dacfb4fa5b4eb3b1d04d86958db088625845be5d993a052380",
+    "decoded_input_sha256": "96c1eae9504c09dacfb4fa5b4eb3b1d04d86958db088625845be5d993a052380",
+    "transcoded": false
+  },
+  "independent_expected": {
+    "headline": "Venus Is Putting on a Dazzling Show This Month",
+    "meta": {
+      "og:title": "Venus Is Putting on a Dazzling Show This Month",
+      "article:published_time": "09-17-2026",
+      "og:image": "https://i.natgeofe.com/n/33238ae0-8678-4fe4-8af6-0f31cf075610/SPI-1930107_16x9.jpg?w=1200",
+      "title": "Venus Is Putting on a Dazzling Show This Month | National Geographic"
+    },
+    "paragraph_normalization": "HTML entities decoded, Unicode NFKC, and whitespace collapsed before SHA-256; publisher prose is not retained.",
+    "source_paragraphs": 14,
+    "paragraph_sha256": [
+      "18cdfcca4f7afcf045a9c910f69754b27b333b8c7ded226d84b16dc2f651d5b0",
+      "3b93678e934a0684a32648b2aeed4442763d52958ff76efe560367e99bd9b271",
+      "12d8d14633f11c750df07cf2f2be38bd77aea52d1c69b1328ec0526c45ac3c15"
+    ],
+    "clutter_markers": [
+      "pull quote"
+    ]
+  },
+  "yaml_parser": {
+    "entrypoint": "migration-probe ParseHTML with caller-supplied strictly decoded UTF-8 capture, actual source URL, and per-host in-memory DNS",
+    "formats": {
+      "html": {
+        "exit_code": 0,
+        "title": "Venus Is Putting on a Dazzling Show This Month",
+        "author": null,
+        "date_published": "2026-09-17T07:00:00Z",
+        "lead_image_url": "https://i.natgeofe.com/n/33238ae0-8678-4fe4-8af6-0f31cf075610/SPI-1930107_16x9.jpg?w=1200",
+        "content_sha256": "fc671d78dd505d1bad985dd587650ff1c71774a7d5e9ab833dc0133d1c9a0ae9",
+        "visible_text_sha256": "bb5bf5945f8086f149ffcfe1ffbd2cc066454822d3f15bfd84b1b009e2afcd8a",
+        "paragraph_sha256_match": [
+          true,
+          true,
+          true
+        ],
+        "clutter_markers_absent": true,
+        "clutter_markers_present": []
+      },
+      "markdown": {
+        "exit_code": 0,
+        "title": "Venus Is Putting on a Dazzling Show This Month",
+        "author": null,
+        "date_published": "2026-09-17T07:00:00Z",
+        "lead_image_url": "https://i.natgeofe.com/n/33238ae0-8678-4fe4-8af6-0f31cf075610/SPI-1930107_16x9.jpg?w=1200",
+        "content_sha256": "fe7375a6d8d2bc61d0ba1fc8801d4b46b2e2981e3da2941c2e89ae5fb0045dbc",
+        "visible_text_sha256": "9a038bc63993fdd9c6bea804eab0cd22a48f8101c3369dadd8f350332c70a84f",
+        "paragraph_sha256_match": [
+          true,
+          true,
+          true
+        ],
+        "clutter_markers_absent": true,
+        "clutter_markers_present": []
+      },
+      "text": {
+        "exit_code": 0,
+        "title": "Venus Is Putting on a Dazzling Show This Month",
+        "author": null,
+        "date_published": "2026-09-17T07:00:00Z",
+        "lead_image_url": "https://i.natgeofe.com/n/33238ae0-8678-4fe4-8af6-0f31cf075610/SPI-1930107_16x9.jpg?w=1200",
+        "content_sha256": "ea33f73ace2503f010dc444180f1809166d6986d664930cfde4eae2656ca8386",
+        "visible_text_sha256": "ea33f73ace2503f010dc444180f1809166d6986d664930cfde4eae2656ca8386",
+        "paragraph_sha256_match": [
+          true,
+          true,
+          true
+        ],
+        "clutter_markers_absent": true,
+        "clutter_markers_present": []
+      }
+    },
+    "errors": []
+  },
+  "status": "fresh-repaired",
+  "actualoutcome": {
+    "review": "Fresh public capture was parsed offline through the pinned probe; source HTML and prose were not retained.",
+    "source_edge_retention": {
+      "html": [
+        true,
+        true,
+        true
+      ],
+      "markdown": [
+        true,
+        true,
+        true
+      ],
+      "text": [
+        true,
+        true,
+        true
+      ]
+    },
+    "clutter_absence": {
+      "html": true,
+      "markdown": true,
+      "text": true
+    },
+    "repairs": [
+      "Added the observed main.Article-container root and a dedicated minimal synthetic current-layout regression while preserving the original data-attribute image branches."
+    ]
+  },
+  "legacy_function_status": "Migrated only documented YAML behavior; unavailable or shared output behavior is not fabricated."
+}

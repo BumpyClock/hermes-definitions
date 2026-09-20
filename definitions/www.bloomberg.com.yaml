@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "site": "www.bloomberg.com",
+  "hosts": [
+    "www.bloomberg.com"
+  ],
+  "metadata": {
+    "title": [
+      {
+        "text": ".lede-headline"
+      },
+      {
+        "text": "h1.article-title"
+      },
+      {
+        "text": "h1[class^=\"headline\"]"
+      },
+      {
+        "text": "h1.lede-text-only__hed"
+      }
+    ],
+    "author": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"parsely-author\"]",
+          "name": "value"
+        }
+      },
+      {
+        "text": ".byline-details__link"
+      },
+      {
+        "text": ".bydek"
+      },
+      {
+        "text": ".author"
+      },
+      {
+        "text": "p[class*=\"author\"]"
+      }
+    ],
+    "date_published": [
+      {
+        "attribute": {
+          "selector": "time.published-at",
+          "name": "datetime"
+        }
+      },
+      {
+        "attribute": {
+          "selector": "time[datetime]",
+          "name": "datetime"
+        }
+      },
+      {
+        "attribute": {
+          "selector": "meta[name=\"date\"]",
+          "name": "value"
+        }
+      },
+      {
+        "attribute": {
+          "selector": "meta[name=\"parsely-pub-date\"]",
+          "name": "value"
+        }
+      },
+      {
+        "attribute": {
+          "selector": "meta[name=\"parsely-pub-date\"]",
+          "name": "content"
+        }
+      }
+    ],
+    "lead_image_url": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"og:image\"]",
+          "name": "value"
+        }
+      },
+      {
+        "attribute": {
+          "selector": "meta[name=\"og:image\"]",
+          "name": "content"
+        }
+      }
+    ]
+  },
+  "content": {
+    "groups": [
+      [
+        ".article-body__content"
+      ],
+      [
+        ".body-content"
+      ],
+      [
+        "section.copy-block"
+      ],
+      [
+        ".body-copy"
+      ]
+    ],
+    "remove": [
+      ".inline-newsletter",
+      ".page-ad"
+    ]
+  }
+}

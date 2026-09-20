@@ -1,0 +1,52 @@
+schema: 1
+site: nationalgeographic
+hosts: [nationalgeographic.com]
+metadata:
+  title: [{text: h1}]
+  author: [{text: '.byline-component__contributors b span'}]
+  date_published:
+    - attribute: {selector: 'meta[name="article:published_time"]', name: value}
+  lead_image_url:
+    - attribute: {selector: 'meta[name="og:image"]', name: value}
+content:
+  groups: [[main.Article-container], [section.Article__Content], [.parsys.content], [.content]]
+  remove: [.pull-quote.pull-quote--small]
+  preserve: [.lead-slot]
+  default_cleaner: true
+  transforms:
+    - target: root
+      element.create:
+        target: {self: true}
+        position: prepend
+        node:
+          tag: img
+          attributes:
+            src:
+              descendant_attribute:
+                selector: '.media--medium__container .carrier'
+                name: data-platform-image2-path
+            alt: "National Geographic lead image"
+    - target: root
+      element.create:
+        target: {self: true}
+        position: prepend
+        node:
+          tag: img
+          attributes:
+            src:
+              descendant_attribute:
+                selector: '.media--medium__container .carrier'
+                name: data-platform-image1-path
+            alt: "National Geographic lead image"
+    - target: root
+      element.create:
+        target: {self: true}
+        position: prepend
+        node:
+          tag: img
+          attributes:
+            src:
+              descendant_attribute:
+                selector: '.image.parbase.section .picturefill'
+                name: data-platform-src
+            alt: "National Geographic lead image"

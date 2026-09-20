@@ -1,0 +1,24 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_bloomberg_com.go",
+  "cases": [
+    {
+      "file": "BloombergExtractor-synthetic-article.html",
+      "seed": "issue39 BloombergExtractor selector-string-4 synthetic article boundary",
+      "url": "https://www.bloomberg.com/issue39/synthetic-article",
+      "title": "Synthetic BloombergExtractor headline",
+      "exactly_once": [
+        "BloombergExtractor primary paragraph.",
+        "BloombergExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_BloombergExtractor",
+        "DO_NOT_INCLUDE_BloombergExtractor"
+      ],
+      "author": "Ada Reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.bloomberg.com/assets/BloombergExtractor.jpg"
+    }
+  ]
+}

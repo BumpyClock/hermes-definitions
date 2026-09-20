@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "site": "www.littlethings.com",
+  "hosts": [
+    "www.littlethings.com"
+  ],
+  "metadata": {
+    "title": [
+      {
+        "text": "h1.entry-title"
+      },
+      {
+        "text": "h1[class*=\"PostHeader\"]"
+      },
+      {
+        "text": "h1.post-title"
+      }
+    ],
+    "author": [
+      {
+        "text": "div[class^=\"PostHeader__ScAuthorNameSection\"]"
+      },
+      {
+        "attribute": {
+          "selector": "meta[name=\"author\"]",
+          "name": "value"
+        }
+      }
+    ],
+    "lead_image_url": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"og:image\"]",
+          "name": "value"
+        }
+      }
+    ]
+  },
+  "content": {
+    "groups": [
+      [
+        ".entry-content"
+      ],
+      [
+        "section[class*=\"PostMainArticle\"]"
+      ],
+      [
+        ".mainContentIntro"
+      ],
+      [
+        ".content-wrapper"
+      ]
+    ]
+  }
+}

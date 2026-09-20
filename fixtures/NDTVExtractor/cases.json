@@ -1,0 +1,34 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_ndtv_com.go",
+  "cases": [
+    {
+      "file": "NDTVExtractor-synthetic.html",
+      "seed": "issue44 NDTVExtractor synthetic DOM/noscript migration regression; original synthetic article content",
+      "url": "https://www.ndtv.com/issue44/ndtvextractor-synthetic",
+      "title": "NDTV migrated headline",
+      "author": "Gus NDTV",
+      "exactly_once": [
+        "NDTVExtractor opening article paragraph.",
+        "NDTVExtractor closing article paragraph."
+      ],
+      "exclude": [
+        "Placeholder image",
+        "Advertisement noise",
+        "Related noise",
+        "Footer noise",
+        "Button noise",
+        "Share noise",
+        "Newsletter noise",
+        "Pitch noise",
+        "Description noise"
+      ],
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.ndtv.com/assets/lead.jpg",
+      "contains": [
+        "NEW DELHI:"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_publickey1_jp.go",
+  "cases": [
+    {
+      "file": "Publickey1JpExtractor-synthetic-article.html",
+      "seed": "issue40 Publickey1JpExtractor selector-string-3 synthetic article boundary",
+      "url": "https://www.publickey1.jp/issue40/synthetic-article",
+      "title": "Synthetic Publickey1JpExtractor headline",
+      "exactly_once": [
+        "Main article paragraph one.",
+        "Main article paragraph two."
+      ],
+      "exclude": [
+        "Noise marker breadcrumbs",
+        "Noise marker div-sbm",
+        "Noise marker div-ad-footer"
+      ],
+      "author": "Ada Reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.publickey1.jp/assets/Publickey1JpExtractor.jpg"
+    },
+    {
+      "file": "current-entrybody.html",
+      "seed": "Observed Publickey #maincol with editorial entrybody and sibling UI",
+      "url": "https://www.publickey1.jp/issue40/current-entrybody",
+      "title": "Synthetic Publickey current entrybody",
+      "exactly_once": [
+        "Current entrybody opening.",
+        "Current entrybody line after break.",
+        "Current entrybody closing."
+      ],
+      "exclude": [
+        "Current breadcrumbs UI",
+        "Current share UI",
+        "Current footer ad UI",
+        "Current related UI"
+      ],
+      "author": "Ada Reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.publickey1.jp/assets/current-entrybody.jpg"
+    },
+    {
+      "file": "japanese-pubdate.html",
+      "exclude": [],
+      "seed": "Observed Publickey visible Japanese publication date",
+      "url": "https://www.publickey1.jp/issue40/japanese-pubdate",
+      "title": "Synthetic Publickey Japanese date",
+      "exactly_once": [
+        "Japanese Publickey date opening.",
+        "Japanese Publickey date closing."
+      ],
+      "author": "Ada Reporter",
+      "date_published": "2019-04-04",
+      "lead_image_url": "https://www.publickey1.jp/assets/japanese-pubdate.jpg"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "protocol": 1,
+  "registry_id": "ApartmentTherapyExtractor",
+  "cohort": "complex-exception-45",
+  "cohort_issue": 45,
+  "definition": "definitions/apartmenttherapy.yaml",
+  "offline_cases": [
+    "fixtures/apartmenttherapy/lazy-picture.html",
+    "fixtures/apartmenttherapy/optional-lazy-picture.html"
+  ],
+  "testedengine": {
+    "candidate_build_id": "da92c850c103263560eb818227225104a8d914b81b584c88539154dbaee86557",
+    "candidate_executable_sha256": "bdbeeb7182f0af5eb1d431f23efbcd6136f28cc0b541a89770e1d58678b269b6",
+    "probe_path": "/Users/adityasharma/Projects/hermes/bin/full-transition-structured41-probe/migration-probe",
+    "probe_executable_sha256": "e64c98838ebfde3e9be59de048eec7e41f19e46406b3e097d3ded964ebb179ac",
+    "host_binding": "only the supplied source hostname is mapped in memory; probe HTTP is denied"
+  },
+  "fresh": {
+    "url": "https://www.apartmenttherapy.com/how-to-get-rid-of-fruit-flies-36708051",
+    "status": 404,
+    "response_body_retained": false,
+    "reason": "The attempted direct article permalink returned HTTP 404. Separate homepage and sitemap requests were perimeter-blocked, so no replacement current permalink was obtainable without bypass."
+  },
+  "status": "current-layout-unverified",
+  "legacy_function_status": "Synthetic YAML coverage is retained; current public article HTML remains unavailable.",
+  "actualoutcome": {
+    "review": "The attempted article permalink returned HTTP 404. Separate direct homepage and sitemap requests returned a perimeter block; no replacement article capture was obtainable without bypass."
+  }
+}

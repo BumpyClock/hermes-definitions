@@ -1,0 +1,18 @@
+schema: 1
+site: "www.rbbtoday.com"
+hosts: ["www.rbbtoday.com"]
+metadata:
+  title:
+    - text: "h1"
+  author:
+    - text: ".writer.writer-name"
+  date_published:
+    - attribute: {selector: "header time", name: "datetime"}
+  lead_image_url:
+    - attribute: {selector: "meta[name=\"og:image\"]", name: "value"}
+content:
+  groups:
+    - [".arti-content"]
+  remove:
+    - ".arti-giga"
+  default_cleaner: true

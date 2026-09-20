@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "site": "techcrunch.com",
+  "hosts": [
+    "techcrunch.com",
+    "www.techcrunch.com"
+  ],
+  "metadata": {
+    "title": [
+      {
+        "text": "article h1"
+      },
+      {
+        "text": "h1"
+      }
+    ],
+    "author": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"author\"]",
+          "name": "value"
+        }
+      }
+    ],
+    "date_published": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"article:published_time\"]",
+          "name": "value"
+        }
+      }
+    ],
+    "lead_image_url": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"og:image\"]",
+          "name": "value"
+        }
+      }
+    ]
+  },
+  "content": {
+    "groups": [
+      [
+        ".entry-content.wp-block-post-content"
+      ],
+      [
+        ".entry-content"
+      ]
+    ],
+    "remove": [
+      ".wp-block-techcrunch-newsletter",
+      "[class*=\"newsletter\"]",
+      "[class*=\"event-promo\"]"
+    ]
+  }
+}

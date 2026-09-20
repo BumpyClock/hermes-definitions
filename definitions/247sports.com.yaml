@@ -1,0 +1,21 @@
+schema: 1
+site: '247sports.com'
+hosts: ['247sports.com']
+metadata:
+  title:
+    - text: 'title'
+    - text: 'article header h1'
+  author:
+    - text: '.article-cnt__author'
+    - text: '.author'
+    - text: '.author-link'
+  date_published:
+    - attribute: {selector: 'time[data-published]', name: data-published}
+    - attribute: {selector: 'time.headline-date', name: data-headline-date}
+  lead_image_url:
+    - attribute: {selector: 'meta[name="og:image"]', name: value}
+content:
+  groups:
+    - ['.article-body']
+    - ['section.body.article']
+  default_cleaner: true

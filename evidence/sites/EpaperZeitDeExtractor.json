@@ -1,0 +1,175 @@
+{
+  "protocol": 1,
+  "registry_id": "EpaperZeitDeExtractor",
+  "cohort": "selector-string-3",
+  "cohort_issue": 40,
+  "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "definition": "definitions/epaper.zeit.de.yaml",
+  "source_file": "internal/extractors/custom/epaper_zeit_de.go",
+  "canonical_domain": "epaper.zeit.de",
+  "hosts": [
+    "epaper.zeit.de"
+  ],
+  "declared_aliases": [],
+  "alias_semantics": "exact canonical host with reviewed www normalization; no additional aliases declared in frozen inventory",
+  "migrated": {
+    "metadata": [
+      "title",
+      "author"
+    ],
+    "content_groups": [
+      [
+        ".article"
+      ]
+    ],
+    "remove": [
+      "image-credits",
+      "box[type=citation]"
+    ],
+    "default_cleaner": true,
+    "tag_renames": {
+      ".article__author": {
+        "kind": "string",
+        "target_tag": "p"
+      },
+      "byline": {
+        "kind": "string",
+        "target_tag": "p"
+      },
+      "linkbox": {
+        "kind": "string",
+        "target_tag": "p"
+      },
+      "p.title": {
+        "kind": "string",
+        "target_tag": "h1"
+      }
+    }
+  },
+  "omitted_or_unsupported": [
+    {
+      "setting": "Excerpt",
+      "value": {
+        "allowMultiple": false,
+        "format": "",
+        "selectors": [
+          {
+            "Attribute": "",
+            "Selector": "subtitle"
+          }
+        ],
+        "timezone": ""
+      },
+      "reason": "Frozen CustomExtractor.Excerpt is populated in the registry but the custom execution path does not read it; current output derives Excerpt from extracted content via text.ExcerptContent. No selector-specific behavior is silently certified.",
+      "status": "site-selector-unused-by-current-parser"
+    }
+  ],
+  "offline_cases": [
+    "EpaperZeitDeExtractor-synthetic-article"
+  ],
+  "fresh": {
+    "attempts": [
+      {
+        "requested_at_utc": "2026-09-19T12:09:41.415134+00:00",
+        "status": 200,
+        "final_url": "https://login.zeit.de/realms/zeit-online-public/protocol/openid-connect/auth?client_id=member&response_type=code&scope=openid&redirect_uri=https%3A%2F%2Fepaper.zeit.de%2F&nonce=%5BREDACTED%5D&state=%5BREDACTED%5D",
+        "redirects": [
+          {
+            "status": 302,
+            "url": "https://epaper.zeit.de/",
+            "location": "https://meine.zeit.de/anmelden?url=https%3A%2F%2Fepaper.zeit.de%2F"
+          },
+          {
+            "status": 302,
+            "url": "https://meine.zeit.de/anmelden?url=https%3A%2F%2Fepaper.zeit.de%2F",
+            "location": "https://login.zeit.de/realms/zeit-online-public/protocol/openid-connect/auth?client_id=member&response_type=code&scope=openid&redirect_uri=https%3A%2F%2Fepaper.zeit.de%2F&nonce=%5BREDACTED%5D&state=%5BREDACTED%5D"
+          }
+        ],
+        "bytes": 12301,
+        "html_sha256": "8190b90aa1b028ef433c976ddc53eb796bfafabb82164e265cdaf12f71f02954",
+        "content_type": "text/html;charset=utf-8",
+        "error": null
+      }
+    ],
+    "observations": {
+      "titles": [
+        "Bei DIE ZEIT anmelden"
+      ],
+      "media_element_count": 1,
+      "metadata_names": [
+        "credentialId",
+        "login",
+        "password",
+        "rememberMe",
+        "robots",
+        "username",
+        "viewport"
+      ],
+      "noise_class_observations": [
+        "class=\"zon-footer\"",
+        "class=\"zon-footer--anchor-wrapper\"",
+        "class=\"zon-footer--freunde-der-zeit-logo\"",
+        "class=\"zon-footer--heystudium-logo\"",
+        "class=\"zon-footer--logo-text\"",
+        "class=\"zon-footer--logo-wrapper\"",
+        "class=\"zon-footer--z2x-logo\"",
+        "class=\"zon-header\""
+      ],
+      "selector_marker_checks": [],
+      "substantive_paragraphs_summary": [
+        {
+          "sha256": "a8633394c533da8c5fa45ff135aae1814e4f5efb5c5837070bfec5a0eb66f02f",
+          "chars": 151,
+          "words": 20
+        }
+      ]
+    },
+    "reviewed_expectations": {
+      "metadata": [
+        "title",
+        "author",
+        "date_published",
+        "lead_image_url"
+      ],
+      "body": [
+        "substantive article paragraphs"
+      ],
+      "media": "lead image URL selector where declared",
+      "noise": [
+        "image-credits",
+        "box[type=citation]"
+      ]
+    },
+    "status": "current-layout-unverified",
+    "validation_note": "No representative article body was obtained after article-specific attempts; homepage/login/blocked/timeout results are not treated as article validation. Offline synthetic coverage remains required.",
+    "parser_evaluation": {
+      "parser": "not-run",
+      "reason": "no obtainable representative article response; homepage/login/blocked/timeout only",
+      "validation_scope": "not treated as parser success"
+    },
+    "yaml_repairs": [],
+    "repair_status": "no selector repair accepted; no safe failing-before/passing-after evidence",
+    "article_link_discovery": {
+      "source": "frozen fixture articleURL/og:url hint or site permalink",
+      "filtering": "article/content permalink only; feeds, static assets, fonts, manifests, navigation, privacy, index and listing URLs excluded",
+      "sample_kind": "no obtainable representative article"
+    },
+    "privacy_redaction": {
+      "redacted_query_parameters": [
+        "nonce",
+        "state"
+      ],
+      "reason": "ephemeral OAuth values are not retained in repository evidence",
+      "applied_to": [
+        "fresh.attempts[].final_url",
+        "fresh.attempts[].redirects[].location"
+      ]
+    }
+  },
+  "consumer_audit": {
+    "CustomExtractor.Dek": "not consumed by custom path; generic GenericDekExtractor supplies current Dek behavior",
+    "CustomExtractor.Excerpt": "not consumed by custom path; Excerpt is derived from content",
+    "CustomExtractor.Extend": "no current consumer or public Result field; known unused"
+  },
+  "status": "current-layout-unverified"
+}

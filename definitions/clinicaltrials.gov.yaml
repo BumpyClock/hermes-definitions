@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "site": "clinicaltrials.gov",
+  "hosts": [
+    "clinicaltrials.gov"
+  ],
+  "metadata": {
+    "title": [
+      {
+        "text": "h1.tr-solo_record"
+      }
+    ],
+    "author": [
+      {
+        "text": "div#sponsor.tr-info-text"
+      }
+    ]
+  },
+  "content": {
+    "groups": [
+      [
+        "div#tab-body"
+      ]
+    ],
+    "remove": [
+      ".usa-alert> img"
+    ]
+  }
+}

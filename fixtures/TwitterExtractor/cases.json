@@ -1,0 +1,33 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/twitter_com.go",
+  "cases": [
+    {
+      "file": "TwitterExtractor-synthetic.html",
+      "seed": "issue44 TwitterExtractor synthetic DOM/noscript migration regression; original synthetic article content",
+      "url": "https://twitter.com/issue44/twitterextractor-synthetic",
+      "title": "",
+      "author": "tweet_author",
+      "exactly_once": [
+        "Twitter legacy HTML opening message.",
+        "Twitter legacy HTML closing message."
+      ],
+      "exclude": [
+        "Placeholder image",
+        "Advertisement noise",
+        "Related noise",
+        "Footer noise",
+        "Button noise",
+        "Share noise",
+        "Newsletter noise",
+        "Pitch noise",
+        "Description noise",
+        "tweet-details-fixer"
+      ],
+      "contains": [
+        "@handle"
+      ]
+    }
+  ]
+}

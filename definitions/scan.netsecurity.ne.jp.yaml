@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "site": "scan.netsecurity.ne.jp",
+  "hosts": [
+    "scan.netsecurity.ne.jp"
+  ],
+  "metadata": {
+    "title": [
+      {
+        "text": "header.arti-header h1.head"
+      }
+    ],
+    "date_published": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"article:modified_time\"]",
+          "name": "value"
+        }
+      }
+    ],
+    "lead_image_url": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"og:image\"]",
+          "name": "value"
+        }
+      }
+    ]
+  },
+  "content": {
+    "groups": [
+      [
+        "article.arti-body"
+      ],
+      [
+        "div.arti-content.arti-content--horizontal"
+      ],
+      [
+        "div.arti-content.arti-content--thumbnail"
+      ]
+    ],
+    "remove": [
+      "aside.arti-giga"
+    ],
+    "default_cleaner": false
+  }
+}

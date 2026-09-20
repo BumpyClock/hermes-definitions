@@ -1,0 +1,14 @@
+schema: 1
+site: "www.jnsa.org"
+hosts: ["www.jnsa.org"]
+metadata:
+  title:
+    - text: "#wgtitle h2"
+  lead_image_url:
+    - attribute: {selector: "meta[name=\"og:image\"]", name: "value"}
+content:
+  groups:
+    - ["#main_area"]
+  remove:
+    - "#pankuzu"
+    - "#side"

@@ -1,0 +1,52 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_popsugar_com.go",
+  "cases": [
+    {
+      "file": "current-article.html",
+      "seed": "issue37 PopSugarExtractor current article selector boundary",
+      "url": "https://www.popsugar.com/issue37/current-article",
+      "title": "Synthetic PopSugarExtractor headline",
+      "exactly_once": [
+        "PopSugarExtractor primary paragraph.",
+        "PopSugarExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_PopSugarExtractor",
+        "OUTSIDE_RELATED_PopSugarExtractor"
+      ]
+    },
+    {
+      "file": "PopSugarExtractor-missing-optional.html",
+      "seed": "issue37 PopSugarExtractor missing optional metadata edge case",
+      "url": "https://www.popsugar.com/issue37/missing-optional",
+      "title": "Synthetic PopSugarExtractor headline",
+      "exactly_once": [
+        "PopSugarExtractor primary paragraph.",
+        "PopSugarExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_PopSugarExtractor",
+        "OUTSIDE_RELATED_PopSugarExtractor"
+      ]
+    },
+    {
+      "file": "PopSugarExtractor-synthetic-article.html",
+      "seed": "issue37 PopSugarExtractor synthetic article boundary",
+      "url": "https://www.popsugar.com/issue37/synthetic-article",
+      "title": "Synthetic PopSugarExtractor headline",
+      "exactly_once": [
+        "PopSugarExtractor primary paragraph.",
+        "PopSugarExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_PopSugarExtractor",
+        "OUTSIDE_RELATED_PopSugarExtractor"
+      ],
+      "author": "Synthetic PopSugarExtractor author",
+      "lead_image_url": "https://www.popsugar.com/assets/PopSugarExtractor.jpg",
+      "date_published": "2024-03-04"
+    }
+  ]
+}

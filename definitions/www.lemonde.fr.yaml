@@ -1,0 +1,19 @@
+schema: 1
+site: "www.lemonde.fr"
+hosts: ["www.lemonde.fr"]
+metadata:
+  title:
+    - text: "h1"
+    - text: "h1.article__title"
+  author:
+    - text: ".article__author-link"
+    - text: ".author__name"
+  date_published:
+    - attribute: {selector: "meta[name=\"og:article:published_time\"]", name: "value"}
+  lead_image_url:
+    - attribute: {selector: "meta[name=\"og:image\"]", name: "value"}
+content:
+  groups:
+    - [".article__content"]
+  remove:
+    - "figcaption"

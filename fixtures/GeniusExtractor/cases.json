@@ -1,0 +1,22 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/genius_com.go",
+  "cases": [
+    {
+      "file": "GeniusExtractor-synthetic-article.html",
+      "seed": "issue39 GeniusExtractor selector-string-4 synthetic article boundary",
+      "url": "https://genius.com/issue39/synthetic-article",
+      "title": "Synthetic GeniusExtractor headline",
+      "exactly_once": [
+        "GeniusExtractor primary paragraph.",
+        "GeniusExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_GeniusExtractor",
+        "DO_NOT_INCLUDE_GeniusExtractor"
+      ],
+      "author": "Ada Reporter"
+    }
+  ]
+}

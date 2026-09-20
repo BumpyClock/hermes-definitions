@@ -1,0 +1,82 @@
+{
+  "protocol": 1,
+  "id": "ABCNewsExtractor",
+  "cohort": "selector-string-4",
+  "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "definition": "definitions/abcnews.go.com.yaml",
+  "live_capture": {
+    "attempted_at": "2026-09-19T12:07:29.780479+00:00",
+    "homepage_url": "https://abcnews.go.com/",
+    "article_url": "https://abcnews.go.com/",
+    "homepage": {
+      "status": 200,
+      "final_url": "https://abcnews.com/",
+      "bytes": 729978,
+      "sha256": "945dc3704ff603dbc6ffe652246df68c0988991e3a85d2303ab906c0f81f70f7",
+      "content_type": "text/html; charset=utf-8"
+    },
+    "article": {
+      "status": 200,
+      "final_url": "https://abcnews.com/",
+      "bytes": 729978,
+      "sha256": "945dc3704ff603dbc6ffe652246df68c0988991e3a85d2303ab906c0f81f70f7",
+      "content_type": "text/html; charset=utf-8"
+    },
+    "status": "current-layout-unverified",
+    "observations": {
+      "titles": [
+        "ABC News - Breaking News, Latest News and Videos",
+        "ABC News"
+      ],
+      "media_element_count": 98,
+      "noise_class_observations": [
+        "class=\"Ad thinbanner2home Ad--label ad-slot\"",
+        "class=\"Ad thinbanner3home Ad--label ad-slot\"",
+        "class=\"Ad thinbanner4home Ad--label ad-slot\"",
+        "class=\"Ad thinbannerhome ad-slot\"",
+        "class=\"AnchorLink navLogo__link\"",
+        "class=\"AnchorLink navMenu25__link gma\"",
+        "class=\"AnchorLink navMenu25__link live\"",
+        "class=\"AnchorLink navMenu25__link local-news\"",
+        "class=\"AnchorLink navMenu25__link shop\"",
+        "class=\"AnchorLink navMenu25__link shows\"",
+        "class=\"AnchorLink navMenu25__link video\"",
+        "class=\"AnchorLink navigation__stream__link\""
+      ],
+      "substantive_paragraph_hashes": [
+        {
+          "sha256": "31d9b42ab87f8dc3899ec7b22e7e3d3a2bd97c41c4634859e92325a4212c67d0",
+          "length": 120
+        },
+        {
+          "sha256": "934c007aa20d0b55de4a05927c77834ce1b986885364b1ae79df1b005852472f",
+          "length": 62
+        }
+      ]
+    },
+    "errors": [
+      "candidate URL was not a representative article layout",
+      "no usable article candidate found after bounded discovery"
+    ],
+    "candidate_links": [],
+    "discovery_method": "homepage anchor scoring with article/card text, dated/permalink paths, and content-shape validation; max 3 candidates",
+    "candidate_attempts": []
+  },
+  "offline_cases": [
+    "ABCNewsExtractor-synthetic-article"
+  ],
+  "source_inventory": "inventory/sites/ABCNewsExtractor.json",
+  "legacy_audit": {
+    "omitted_or_unsupported": [
+      "Extend=null (no active behavior)",
+      "NextPageURL=null (no active behavior)"
+    ],
+    "evidence_source": "inventory/settings-audit.md and inventory/settings.json; isolated baseline differential probe recorded at inventory/settings-audit.md:16-21",
+    "effectiveness_evidence": {
+      "allowMultiple": "inventory/settings-audit.md: active definitions never set it true; customFieldValue always selects First and firstCustomField returns the first nonempty selector.",
+      "format_timezone": "inventory/settings-audit.md: no FieldExtractor.Format or timezone member reads; the isolated baseline probe found unchanged results and Japanese custom dates fail the fixed parser.",
+      "Extend": "inventory/settings-audit.md: no consumer; extraction constructs fixed results and public Result exposes no extension map.",
+      "NextPageURL": "inventory/settings-audit.md: no consumer; extraction does not set it and public Result does not expose pagination."
+    }
+  }
+}

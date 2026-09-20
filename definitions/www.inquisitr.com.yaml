@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "site": "www.inquisitr.com",
+  "hosts": [
+    "www.inquisitr.com"
+  ],
+  "metadata": {
+    "title": [
+      {
+        "text": "h1.entry-title.story--header--title"
+      }
+    ],
+    "author": [
+      {
+        "text": "div.story--header--author"
+      },
+      {
+        "attribute": {
+          "selector": "meta[name=\"author\"]",
+          "name": "value"
+        }
+      }
+    ],
+    "date_published": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"datePublished\"]",
+          "name": "value"
+        }
+      }
+    ],
+    "lead_image_url": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"og:image\"]",
+          "name": "value"
+        }
+      }
+    ]
+  },
+  "content": {
+    "groups": [
+      [
+        "article"
+      ],
+      [
+        "article.story"
+      ],
+      [
+        ".entry-content"
+      ]
+    ],
+    "remove": [
+      ".post-category",
+      ".story--header--socials",
+      ".story--header--content"
+    ]
+  }
+}

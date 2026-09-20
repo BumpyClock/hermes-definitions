@@ -1,0 +1,313 @@
+{
+  "id": "BroadwayWorldExtractor",
+  "cohort": "selector-string-2",
+  "definition": "definitions/www.broadwayworld.com.yaml",
+  "cases": [
+    "fixtures/BroadwayWorldExtractor/positive.html",
+    "fixtures/BroadwayWorldExtractor/missing-metadata.html"
+  ],
+  "sourcepin": {
+    "inventory_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+    "source_file": "internal/extractors/custom/www_broadwayworld_com.go",
+    "source_sha256": "f39fc5b08a0407f8d45fbfb0ee6f6e7ddafe1d6294f0a617a982264fb084d4e8"
+  },
+  "freshattempts": [
+    {
+      "source_url": "https://www.broadwayworld.com/article/American-Theatre-Wing-Launches-Andrew-Lloyd-Webber-Training-Scholarships-20161013",
+      "attempted_at": "2026-09-19",
+      "http_status": 200,
+      "final_url": "https://www.broadwayworld.com/article/American-Theatre-Wing-Launches-Andrew-Lloyd-Webber-Training-Scholarships-20161013",
+      "bytes": 211688,
+      "html_sha256": "7b77e4c3e117bef8d9cf7f44d5fdde11aabf4e1b00ba4cbb099eebf527f4a92c",
+      "response_body_retained": false,
+      "title_seen": "American Theatre Wing Launches Andrew Lloyd Webber Training Scholarships"
+    }
+  ],
+  "status": "current-layout-unverified",
+  "actualoutcome": {
+    "review": "Real article HTML parsed with substantive output, but the rendered page had no matching custom article-body root; output content came from generic JSON-LD articleBody fallback. Current schema has no JSON-LD content selector, so this remains unverified rather than masquerading as a custom success.",
+    "selector_signals": [],
+    "title_seen": "American Theatre Wing Launches Andrew Lloyd Webber Training Scholarships",
+    "parser_evaluation": {
+      "entrypoint": "ParseHTML",
+      "formats": {
+        "html": {
+          "author_present": true,
+          "content_bytes": 12134,
+          "date_present": true,
+          "lead_image_present": true,
+          "nonempty": true,
+          "paragraphs": {
+            "count": 18,
+            "first": {
+              "sha256": "b6697e840ca73479713a12f844465226308401046e8fef5e6cc9c00e3e749b27",
+              "length": 303,
+              "present": true
+            },
+            "middle": {
+              "sha256": "c806bb301c8512a592f806e6f1224e4ebe3d8ca2d5387e64caa204e090eea335",
+              "length": 160,
+              "present": true
+            },
+            "last": {
+              "sha256": "f5a0112514e958412bb0e34d1ef04dfefc4ec41d2569ff84b4bd5747cef834d3",
+              "length": 209,
+              "present": true
+            },
+            "parser_matches": {},
+            "parser_contains": {}
+          },
+          "title": "American Theatre Wing Launches Andrew Lloyd Webber Training Scholarships",
+          "word_count": 1187
+        },
+        "markdown": {
+          "author_present": true,
+          "content_bytes": 10187,
+          "date_present": true,
+          "lead_image_present": true,
+          "nonempty": true,
+          "paragraphs": {
+            "count": 0,
+            "first": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "middle": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "last": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "parser_matches": {},
+            "parser_contains": {}
+          },
+          "title": "American Theatre Wing Launches Andrew Lloyd Webber Training Scholarships",
+          "word_count": 1195
+        },
+        "text": {
+          "author_present": true,
+          "content_bytes": 7775,
+          "date_present": true,
+          "lead_image_present": true,
+          "nonempty": true,
+          "paragraphs": {
+            "count": 0,
+            "first": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "middle": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "last": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "parser_matches": {},
+            "parser_contains": {}
+          },
+          "title": "American Theatre Wing Launches Andrew Lloyd Webber Training Scholarships",
+          "word_count": 1187
+        }
+      },
+      "substantive_body_observed": true,
+      "upstream_body_retained": false
+    },
+    "noise_review": {},
+    "paragraph_retention": {
+      "first_middle_last": {},
+      "source_paragraph_count": 0,
+      "evidence": "SHA-256/length/presence flags only; no paragraph quotations retained."
+    }
+  },
+  "known_changes": [
+    "Typed schema migration of effective selectors, ordered content groups, removals and default-cleaner state."
+  ],
+  "droppedsettings": [
+    "allowMultiple",
+    "format",
+    "timezone",
+    "Extend",
+    "NextPageURL",
+    "unsupported Dek/Excerpt outputs"
+  ],
+  "testedengine": {
+    "build_id": "f727851a7ca4123d73ce939f2830f2d9b35f8a8cc2293a94b6547b4b8d4f03b2",
+    "source_revision": "d1db16178411f5a7f3b508047e37a2a216acb709",
+    "executable_sha256": "9245d570c9396867228f4e68e5f54c6e3e58610f947fa2027b683c40ada6d91c",
+    "parser_eval": "Hermes ParseHTML via current worktree LoadDefinitions; three output formats, no network during parser evaluation."
+  },
+  "bundledigests": {
+    "base_revision": "8a2c997db78011cd41be6cae0fe4334b5a6f4119",
+    "manifest_sha256": "d71e87b9d9aa381e96867e22a43a51051a3d59c5fe80cf11d95e20993627af0c",
+    "archive_sha256": "5a0734a0db330b81ff8dfb26dc1696364447ef30e5502aaf384b96ada98e6869",
+    "version": "cohort-b-38"
+  },
+  "canonical_domain": "www.broadwayworld.com",
+  "hosts": [
+    "www.broadwayworld.com"
+  ],
+  "declared_aliases": [],
+  "alias_semantics": "Exact source-declared hosts with engine exact/www normalization; no aliases beyond frozen configuration.",
+  "source_vs_parser": {
+    "expected_source": {
+      "metadata": {
+        "author": {
+          "source": "BWW News Desk",
+          "actual": "BWW News Desk",
+          "match": true,
+          "present": true
+        },
+        "date": {
+          "source": "2016-10-13T15:35:48-04:00",
+          "actual": "2016-10-13",
+          "match": true,
+          "present": true
+        },
+        "lead_image_url": {
+          "source": "https://cloudimages.broadwayworld.com/columnpic7/6807B5FD766-A644-E386-19DE07017A3AD79C.jpg",
+          "actual": "https://cloudimages.broadwayworld.com/columnpic7/6807B5FD766-A644-E386-19DE07017A3AD79C.jpg",
+          "match": true,
+          "present": true
+        },
+        "title": {
+          "source": "American Theatre Wing Launches Andrew Lloyd Webber Training Scholarships",
+          "actual": "American Theatre Wing Launches Andrew Lloyd Webber Training Scholarships",
+          "match": true,
+          "present": true
+        }
+      },
+      "paragraphs": {
+        "count": 0,
+        "first": {
+          "sha256": "",
+          "length": 0,
+          "present": false
+        },
+        "middle": {
+          "sha256": "",
+          "length": 0,
+          "present": false
+        },
+        "last": {
+          "sha256": "",
+          "length": 0,
+          "present": false
+        },
+        "parser_matches": {},
+        "parser_contains": {}
+      },
+      "root": "div[itemprop=articlebody]"
+    },
+    "actual_parser": {
+      "html": {
+        "author_present": true,
+        "content_bytes": 12134,
+        "date_present": true,
+        "lead_image_present": true,
+        "nonempty": true,
+        "paragraphs": {
+          "count": 18,
+          "first": {
+            "sha256": "b6697e840ca73479713a12f844465226308401046e8fef5e6cc9c00e3e749b27",
+            "length": 303,
+            "present": true
+          },
+          "middle": {
+            "sha256": "c806bb301c8512a592f806e6f1224e4ebe3d8ca2d5387e64caa204e090eea335",
+            "length": 160,
+            "present": true
+          },
+          "last": {
+            "sha256": "f5a0112514e958412bb0e34d1ef04dfefc4ec41d2569ff84b4bd5747cef834d3",
+            "length": 209,
+            "present": true
+          },
+          "parser_matches": {},
+          "parser_contains": {}
+        },
+        "title": "American Theatre Wing Launches Andrew Lloyd Webber Training Scholarships",
+        "word_count": 1187
+      },
+      "markdown": {
+        "author_present": true,
+        "content_bytes": 10187,
+        "date_present": true,
+        "lead_image_present": true,
+        "nonempty": true,
+        "paragraphs": {
+          "count": 0,
+          "first": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "middle": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "last": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "parser_matches": {},
+          "parser_contains": {}
+        },
+        "title": "American Theatre Wing Launches Andrew Lloyd Webber Training Scholarships",
+        "word_count": 1195
+      },
+      "text": {
+        "author_present": true,
+        "content_bytes": 7775,
+        "date_present": true,
+        "lead_image_present": true,
+        "nonempty": true,
+        "paragraphs": {
+          "count": 0,
+          "first": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "middle": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "last": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "parser_matches": {},
+          "parser_contains": {}
+        },
+        "title": "American Theatre Wing Launches Andrew Lloyd Webber Training Scholarships",
+        "word_count": 1187
+      }
+    },
+    "actual_clutter_absence": {},
+    "retained_prose": false
+  },
+  "droppedsettings_evidence": {
+    "source": "inventory/settings-audit.md",
+    "facts": {
+      "AllowMultiple": "No active true values; customFieldValue/custom field extraction takes the first result.",
+      "Format/Timezone": "No member reads; configured hints are ineffective and fixed date parsing remains the consumer.",
+      "Extend": "No consumer; public Result has no extension map.",
+      "NextPageURL": "No active configuration/traversal consumer and no public pagination field.",
+      "Dek/Excerpt": "Not read by tryCustomExtractor as site-specific outputs; generic fallback/result-derived behavior is separate."
+    }
+  }
+}

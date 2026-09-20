@@ -1,0 +1,700 @@
+{
+  "protocol": 1,
+  "probe": "/Users/adityasharma/Projects/hermes/bin/full-transition-acceptance-bound-probe-v3/migration-probe",
+  "probe_sha256": "1c14ff0821e9feebfffb1d80d8dd4bb8f51235a72994af7a752410e2eeb19279",
+  "normalizer_sha256": "9ae1c43595f9593fd8f547173cdc062d15b01d2c8bb268e42d8dbf6b3e146287",
+  "markdown_renderer_sha256": "280987c220bc8a3cbe788a1c634d2d31926ad78114e27d506d8429375b11c7e0",
+  "sites": {
+    "BloggerExtractor": {
+      "capture": {
+        "captured_at": "2026-09-19T14:50:01.698216+00:00",
+        "content_type": "text/html; charset=UTF-8",
+        "encoding": {
+          "declared": "UTF-8",
+          "declared_by": "http-content-type",
+          "decoded_utf8_sha256": "5a44a819f57213939d799bc923151d2da91ba11fc3a76a8006a1036e0265c33a",
+          "strict_decode": true
+        },
+        "final_url": "https://nekoinfolabo.blogspot.com/2019/04/iijmio-meeting-23.html",
+        "http_status": 200,
+        "raw_bytes": 139078,
+        "raw_sha256": "5a44a819f57213939d799bc923151d2da91ba11fc3a76a8006a1036e0265c33a",
+        "retained_decoded_path": "../hermes/bin/issue37-cohortA-correction/retained-markdown-v1/BloggerExtractor-5a44a819f57213939d799bc923151d2da91ba11fc3a76a8006a1036e0265c33a.utf8.html"
+      },
+      "definition": "definitions/blogspot.com.yaml",
+      "definition_sha256": "467492ef3e068892278f3e44185653230499f7b95bb9ae5bf8438d411b2c5b9f",
+      "source": {
+        "root": ".post-body",
+        "exclusions_by_role": [
+          "sidebar profile-navigation controls are not an article byline or body"
+        ],
+        "title": {
+          "length": 29,
+          "sha256": "e8455c3c7e943685d4679dae6780f44269eeb0ef5dfed6d910a9ed503f471771"
+        },
+        "author": {
+          "length": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "date_published": "2019-04-07T10:00:00+09:00",
+        "lead_image_url": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_vzr_niD-y5hJp3kDqUmP0YkU1vrpmBsj_5y80PZ5etUeRoeKES2NN-9P9K8uK2H2SC95snEc9_AveNRvlgT5cVI_LaPvrDcGQVjd_xWJ9aDE3wKUgaVFUPekI3=w1200-h630-p-k-no-nu",
+        "segments": [
+          {
+            "length": 91,
+            "sha256": "9aafcd616a7887b655bec45e8b14db1d7cf064f325fe008ace6bd44af2b3d8c9"
+          },
+          {
+            "length": 116,
+            "sha256": "c12c674f8e793657da6350b0e934fb2c10262909cc93ca02dfcdef1d5b59f04f"
+          },
+          {
+            "length": 140,
+            "sha256": "ad24d5f53f75a31d51c2df9c7a43dd6810955eecf3e1523aa0f995b74f908fb8"
+          },
+          {
+            "length": 19,
+            "sha256": "f1d098f97738a245c119bc2c15a7c26e624ebe7a28f3c83da402e87ee16ac551"
+          },
+          {
+            "length": 21,
+            "sha256": "a0a759be097687a8f87a139afd4d88ad50e907d33c3ebfc572f00fe9399a26f2"
+          },
+          {
+            "length": 149,
+            "sha256": "9052747572505282d54163c4049b67d520366dc0a5139f3063852b6a1bef050c"
+          },
+          {
+            "length": 97,
+            "sha256": "72da0f716408c6332a9005a7f9f1cb42d475ceb80d019e503bdcfd87be5f1035"
+          },
+          {
+            "length": 168,
+            "sha256": "862116cfa8abc570e08ab8ceeab3ee4533d325db619431d59eb3521e3e01cde1"
+          },
+          {
+            "length": 33,
+            "sha256": "bef44129e4684508de38b21472eeb5787257a39841004351e268c101cdc11912"
+          },
+          {
+            "length": 297,
+            "sha256": "74819c0436b5e26f195d963d12d26c9b9dafce3e7f2a4dd8ac96bc2e19cef97e"
+          },
+          {
+            "length": 104,
+            "sha256": "e4c923ec741a8dc50208c91206962bed1dd02a74c8d5ea21a310197261a9908c"
+          },
+          {
+            "length": 7,
+            "sha256": "74f1a82dd4a3ad9dbf15d41d87d5bdd79421acb1508cb88bbbfcd94e81c11e8c"
+          },
+          {
+            "length": 230,
+            "sha256": "d59177e24f0f3d49775a4dcb7be6e71d1f6667b949cc6a4d241393f7e26510c4"
+          },
+          {
+            "length": 125,
+            "sha256": "07a5f339ed250a6c4c1c3937f5acf06d9974e7121ff47496219ff9c7c5c70311"
+          },
+          {
+            "length": 107,
+            "sha256": "0da1fae9d1299c9b18fae207c5c15af8346b6d9d2f3c509488b04a566327d7ff"
+          },
+          {
+            "length": 26,
+            "sha256": "01d3aa162d5b5a71ddc71f78a61c385945c7be5fae6d72e9808d9007ca533324"
+          },
+          {
+            "length": 133,
+            "sha256": "306f7a16edbb69f1bc302649ef868e4945d946e64b97e674556ee3b09f9c2264"
+          },
+          {
+            "length": 126,
+            "sha256": "dbc1869fdfa653bf6b536f421234fc779392c44438841d956b67893bd5dc9964"
+          },
+          {
+            "length": 104,
+            "sha256": "8a4e0ffc1fb3eccd793532adfe039050ee75315aa24ada35d8b8c0beb3204643"
+          },
+          {
+            "length": 7,
+            "sha256": "74f1a82dd4a3ad9dbf15d41d87d5bdd79421acb1508cb88bbbfcd94e81c11e8c"
+          },
+          {
+            "length": 111,
+            "sha256": "3af43a38c1f023dadb207a636265020a6cd631ffbda7e6a4823c009b12238e0b"
+          },
+          {
+            "length": 86,
+            "sha256": "6a2a327cfc77611a14353cd04a99cc5e28510bf26bf956b3799d6e0c9d161ae7"
+          },
+          {
+            "length": 53,
+            "sha256": "05f423663e48ea8b66d512017550bc55e647b583485941a4794786e00d8d2dc1"
+          },
+          {
+            "length": 214,
+            "sha256": "682d8fde9b1d2a8f0e30e2fe12d2fc7e8f1a2dc49503445bba8ddf5991ecda12"
+          },
+          {
+            "length": 128,
+            "sha256": "dc1ff75c8636649d0560c8473219bc56f4d187846c1cd8fb4e8f61a855f28ee3"
+          },
+          {
+            "length": 39,
+            "sha256": "6a7fa9fda6e847b411d6a60e962683ccbfc8343ebe7bd95243ad1eb706ca3688"
+          },
+          {
+            "length": 105,
+            "sha256": "d6eabfe7784e24afc9ec57429f092c19f046a4950a544fe05a3be2a56c015744"
+          },
+          {
+            "length": 68,
+            "sha256": "0c1da5fd1b0ef1bf0cde764cbe98395cde0469e128a9b0a449e54118f8dd5857"
+          },
+          {
+            "length": 24,
+            "sha256": "5dde33c5d8c86209ed3c8e444d0d070c4add5a4997e06cd12805ad420a2febdf"
+          },
+          {
+            "length": 29,
+            "sha256": "ddbf376fa32f3565430a19504c7cea112dcdb10233370c0e5ca67ededa1fd70b"
+          },
+          {
+            "length": 69,
+            "sha256": "c393025d61fb043eec42e581d91738f3353fe8f554f250901983685f1708fafd"
+          },
+          {
+            "length": 194,
+            "sha256": "fe822bbd905a3da2d46d1fce289d6c1d5decaa78e512d211730a2e9c349d4f91"
+          },
+          {
+            "length": 130,
+            "sha256": "a3267361a7977c46c4b471efc91f605322aa4e0b1d056eefa6357d477724a539"
+          },
+          {
+            "length": 191,
+            "sha256": "78091df818e1c550506d7f3613910ca059fa754984c6972c1e9488eb47148dbc"
+          },
+          {
+            "length": 47,
+            "sha256": "ce1b9f1b0a45598c5d9776fb8eb3d6b3fc052f353684a5bf77488f8028a0bdc7"
+          }
+        ],
+        "lead_image_source": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_vzr_niD-y5hJp3kDqUmP0YkU1vrpmBsj_5y80PZ5etUeRoeKES2NN-9P9K8uK2H2SC95snEc9_AveNRvlgT5cVI_LaPvrDcGQVjd_xWJ9aDE3wKUgaVFUPekI3=w1200-h630-p-k-no-nu",
+        "clutter_markers": [
+          {
+            "length": 11,
+            "sha256": "a9b033c5a114f310e4407b396f452ca5a13ac88d978e648eb258ce4815aa400f"
+          }
+        ]
+      },
+      "formats": {
+        "html": {
+          "checks": {
+            "definition_bound": true,
+            "title": true,
+            "author": true,
+            "date_published": true,
+            "lead_image_url": true,
+            "body_segments": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "clutter_absent": [
+              true
+            ],
+            "cover": true
+          },
+          "content_sha256": "94918210e22332d0eab7737bb7e1f844a85db740a135e9496a33249894eb4cac",
+          "visible_text": {
+            "length": 5079,
+            "sha256": "98d85068765bba6b5e4dd693fe8a1cdc96005eb610044b3994d718c4d168a4b5"
+          },
+          "matched_segments": 35,
+          "segment_count": 35,
+          "command": [
+            "/Users/adityasharma/Projects/hermes/bin/full-transition-acceptance-bound-probe-v3/migration-probe",
+            "--definitions",
+            "/Users/adityasharma/Projects/hermes/bin/cohort37-parent-blogger-western-v3/BloggerExtractor/definitions",
+            "--html",
+            "/Users/adityasharma/Projects/hermes/bin/issue37-cohortA-correction/retained-markdown-v1/BloggerExtractor-5a44a819f57213939d799bc923151d2da91ba11fc3a76a8006a1036e0265c33a.utf8.html",
+            "--url",
+            "https://nekoinfolabo.blogspot.com/2019/04/iijmio-meeting-23.html",
+            "--site",
+            "blogspot.com",
+            "--format",
+            "html"
+          ]
+        },
+        "markdown": {
+          "checks": {
+            "definition_bound": true,
+            "title": true,
+            "author": true,
+            "date_published": true,
+            "lead_image_url": true,
+            "body_segments": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "clutter_absent": [
+              true
+            ],
+            "cover": true
+          },
+          "content_sha256": "6e6ca45e5f5d2ce0237eba54e7069f991f9a0c4e1f44ec689cee32f419ca5753",
+          "visible_text": {
+            "length": 5079,
+            "sha256": "98d85068765bba6b5e4dd693fe8a1cdc96005eb610044b3994d718c4d168a4b5"
+          },
+          "matched_segments": 35,
+          "segment_count": 35,
+          "command": [
+            "/Users/adityasharma/Projects/hermes/bin/full-transition-acceptance-bound-probe-v3/migration-probe",
+            "--definitions",
+            "/Users/adityasharma/Projects/hermes/bin/cohort37-parent-blogger-western-v3/BloggerExtractor/definitions",
+            "--html",
+            "/Users/adityasharma/Projects/hermes/bin/issue37-cohortA-correction/retained-markdown-v1/BloggerExtractor-5a44a819f57213939d799bc923151d2da91ba11fc3a76a8006a1036e0265c33a.utf8.html",
+            "--url",
+            "https://nekoinfolabo.blogspot.com/2019/04/iijmio-meeting-23.html",
+            "--site",
+            "blogspot.com",
+            "--format",
+            "markdown"
+          ]
+        },
+        "text": {
+          "checks": {
+            "definition_bound": true,
+            "title": true,
+            "author": true,
+            "date_published": true,
+            "lead_image_url": true,
+            "body_segments": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "clutter_absent": [
+              true
+            ],
+            "cover": true
+          },
+          "content_sha256": "fa1d10abd4a7955de330d4382057f949f6bbaa391d62b5ae8397c2706ecb84ff",
+          "visible_text": {
+            "length": 5079,
+            "sha256": "98d85068765bba6b5e4dd693fe8a1cdc96005eb610044b3994d718c4d168a4b5"
+          },
+          "matched_segments": 35,
+          "segment_count": 35,
+          "command": [
+            "/Users/adityasharma/Projects/hermes/bin/full-transition-acceptance-bound-probe-v3/migration-probe",
+            "--definitions",
+            "/Users/adityasharma/Projects/hermes/bin/cohort37-parent-blogger-western-v3/BloggerExtractor/definitions",
+            "--html",
+            "/Users/adityasharma/Projects/hermes/bin/issue37-cohortA-correction/retained-markdown-v1/BloggerExtractor-5a44a819f57213939d799bc923151d2da91ba11fc3a76a8006a1036e0265c33a.utf8.html",
+            "--url",
+            "https://nekoinfolabo.blogspot.com/2019/04/iijmio-meeting-23.html",
+            "--site",
+            "blogspot.com",
+            "--format",
+            "text"
+          ]
+        }
+      }
+    },
+    "WesternJournalismExtractor": {
+      "capture": {
+        "captured_at": "2026-09-19T14:50:04.357165+00:00",
+        "content_type": "text/html; charset=UTF-8",
+        "encoding": {
+          "declared": "UTF-8",
+          "declared_by": "http-content-type",
+          "decoded_utf8_sha256": "0f9b80121de6c86748135899d23d60367fcf8d57eea3ae0dbd3a11679e4c85c2",
+          "strict_decode": true
+        },
+        "final_url": "https://www.westernjournal.com/handled-dutch-officials-legally-euthanize-toddler-first-ever-killing-new-child-euthanasia-law/",
+        "http_status": 200,
+        "raw_bytes": 308732,
+        "raw_sha256": "0f9b80121de6c86748135899d23d60367fcf8d57eea3ae0dbd3a11679e4c85c2",
+        "retained_decoded_path": "../hermes/bin/issue37-cohortA-correction/retained-markdown-v1/WesternJournalismExtractor-0f9b80121de6c86748135899d23d60367fcf8d57eea3ae0dbd3a11679e4c85c2.utf8.html"
+      },
+      "definition": "definitions/www.westernjournalism.com.yaml",
+      "definition_sha256": "b0ee0d43c703ae071d14331dcb3cd4afbf4db12a71aac808e187f50180660901",
+      "source": {
+        "root": "article.single-post",
+        "exclusions_by_role": [
+          "site newsletter controls outside the article prose"
+        ],
+        "title": {
+          "length": 107,
+          "sha256": "fa807d48f75db9ceeea26d212b7664a46681aa720ae07b0b8647dd5a05869ba9"
+        },
+        "author": {
+          "length": 14,
+          "sha256": "cecd3f64af3f1f62b0e68ad669495c25345e862d06a61662d3e762ad1562a3c2"
+        },
+        "date_published": "2026-09-19T11:00:00+00:00",
+        "lead_image_url": "https://www.westernjournal.com/wp-content/uploads/2026/09/Ben-Working-Feature-Image-2026-09-18T003651.375.jpg",
+        "segments": [
+          {
+            "length": 149,
+            "sha256": "bc183a96de9aa61367685351c104720bc4abad1f8522205eaeef0a2a33ea5b08"
+          },
+          {
+            "length": 193,
+            "sha256": "fb41d783b9820d55a34a064c0ba5019b672adb6b9a5c678d6fbb6a986cfced2b"
+          },
+          {
+            "length": 98,
+            "sha256": "f1cd53c14e6ee6c442faf402ac9d404a344273b4ab3fdd340979f870e20672ec"
+          },
+          {
+            "length": 91,
+            "sha256": "bb0912022259b7954b46446f9844569c740a3b84ac2e2ca5167b080faffec12d"
+          },
+          {
+            "length": 138,
+            "sha256": "f57b1352f19919a40e3fc9c9a87b7d846522269df8a7ac827018c073ad109cf4"
+          },
+          {
+            "length": 106,
+            "sha256": "37bb2db6c4f6897741e03f712e9584040cde905e7f4539dbd80d83cac6d47338"
+          },
+          {
+            "length": 47,
+            "sha256": "bfb83cf268383c3fd57396aade42f1b4fa3de21d261da1be1846e4608263ef0d"
+          },
+          {
+            "length": 91,
+            "sha256": "a46149b26c7a11963f2f75bc509a3465ed595c98d4c04c8d73bac910b7533da6"
+          },
+          {
+            "length": 171,
+            "sha256": "b6851447c6bebde2cfeb6bc0cc1362b1848d515f5559323a27820dee380d6744"
+          },
+          {
+            "length": 237,
+            "sha256": "26e7c2409c52ffba3f9b45e5af006ee778b617bbf743866559b53487892334c6"
+          },
+          {
+            "length": 160,
+            "sha256": "ee39ab2e7b3285174ccec50b31f057d177ba84c6a38b7cbf39f81f00d32baf3c"
+          },
+          {
+            "length": 187,
+            "sha256": "dab3d0167ca5a7055fcda3fcc436d93f767692586da5ae05b4dacd14b08d81ce"
+          },
+          {
+            "length": 126,
+            "sha256": "9a06b097102cb3980816bd26ccc65cb6c9bb60c46ba0b3b39e1b511af626ca77"
+          },
+          {
+            "length": 192,
+            "sha256": "7c511a33999de0f0c82c064d3ba38f45475752ebd0c94f99c74c5977e01f2fe2"
+          },
+          {
+            "length": 152,
+            "sha256": "14a3fd38f929e26ae4c4ff375a303c799cd2a0a958d7185d618c114fda7e9af1"
+          },
+          {
+            "length": 400,
+            "sha256": "23103dfecb277c4d0037f3595eb156e5c1f32bc0b2fe47e7515956b9ff2f8164"
+          },
+          {
+            "length": 184,
+            "sha256": "3cb6a00959e9a6b2baf5fbd0029f42fe11b51d7b78df136e2a5195a8c4d9107c"
+          },
+          {
+            "length": 62,
+            "sha256": "e669c2ab37f53dfcb522641d6901e653a519bcc2f3334a3eb0d0dbf902eb40af"
+          },
+          {
+            "length": 88,
+            "sha256": "2e0238314ee6496a432cf59eb032c7dc838ccae493e780dc2720b5021893f65b"
+          },
+          {
+            "length": 90,
+            "sha256": "dda325845a2593c15cfa5ad458fd0d6c5788260fb4e3c015d0c31b082f6ab34c"
+          },
+          {
+            "length": 124,
+            "sha256": "f30cf88d3746ae259ec5eabf11ef65df73aba2f36947e43e3a694fd9cea075fa"
+          },
+          {
+            "length": 94,
+            "sha256": "87c5023b22e0e50d2a3561167d8dbe07c9bc7bf0f818edf4002afff7161ee51b"
+          }
+        ],
+        "lead_image_source": "https://www.westernjournal.com/wp-content/uploads/2026/09/Ben-Working-Feature-Image-2026-09-18T003651.375.jpg",
+        "clutter_markers": []
+      },
+      "formats": {
+        "html": {
+          "checks": {
+            "definition_bound": true,
+            "title": true,
+            "author": true,
+            "date_published": true,
+            "lead_image_url": true,
+            "body_segments": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "clutter_absent": [],
+            "cover": true
+          },
+          "content_sha256": "94d8743b593be36de492a41437dc3dbb5191806546bb76c5fbecafd7c2c7212e",
+          "visible_text": {
+            "length": 4969,
+            "sha256": "871b0f7065bb1f7ecd3a3a2cfe5c42a7c3730e05b4d5f83b232197064d269083"
+          },
+          "matched_segments": 22,
+          "segment_count": 22,
+          "command": [
+            "/Users/adityasharma/Projects/hermes/bin/full-transition-acceptance-bound-probe-v3/migration-probe",
+            "--definitions",
+            "/Users/adityasharma/Projects/hermes/bin/cohort37-parent-blogger-western-v3/WesternJournalismExtractor/definitions",
+            "--html",
+            "/Users/adityasharma/Projects/hermes/bin/issue37-cohortA-correction/retained-markdown-v1/WesternJournalismExtractor-0f9b80121de6c86748135899d23d60367fcf8d57eea3ae0dbd3a11679e4c85c2.utf8.html",
+            "--url",
+            "https://www.westernjournal.com/handled-dutch-officials-legally-euthanize-toddler-first-ever-killing-new-child-euthanasia-law/",
+            "--site",
+            "www.westernjournalism.com",
+            "--format",
+            "html"
+          ]
+        },
+        "markdown": {
+          "checks": {
+            "definition_bound": true,
+            "title": true,
+            "author": true,
+            "date_published": true,
+            "lead_image_url": true,
+            "body_segments": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "clutter_absent": [],
+            "cover": true
+          },
+          "content_sha256": "54f7a2821abe0794ad91d1fa15dea1d845c2ea9cb711471d8945e5ff03edc9ba",
+          "visible_text": {
+            "length": 4969,
+            "sha256": "871b0f7065bb1f7ecd3a3a2cfe5c42a7c3730e05b4d5f83b232197064d269083"
+          },
+          "matched_segments": 22,
+          "segment_count": 22,
+          "command": [
+            "/Users/adityasharma/Projects/hermes/bin/full-transition-acceptance-bound-probe-v3/migration-probe",
+            "--definitions",
+            "/Users/adityasharma/Projects/hermes/bin/cohort37-parent-blogger-western-v3/WesternJournalismExtractor/definitions",
+            "--html",
+            "/Users/adityasharma/Projects/hermes/bin/issue37-cohortA-correction/retained-markdown-v1/WesternJournalismExtractor-0f9b80121de6c86748135899d23d60367fcf8d57eea3ae0dbd3a11679e4c85c2.utf8.html",
+            "--url",
+            "https://www.westernjournal.com/handled-dutch-officials-legally-euthanize-toddler-first-ever-killing-new-child-euthanasia-law/",
+            "--site",
+            "www.westernjournalism.com",
+            "--format",
+            "markdown"
+          ]
+        },
+        "text": {
+          "checks": {
+            "definition_bound": true,
+            "title": true,
+            "author": true,
+            "date_published": true,
+            "lead_image_url": true,
+            "body_segments": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "clutter_absent": [],
+            "cover": true
+          },
+          "content_sha256": "390a8fc6f1f3662b38b23c4f575f4e33ad5f8675156ee28227d9710c7f3fd208",
+          "visible_text": {
+            "length": 4969,
+            "sha256": "871b0f7065bb1f7ecd3a3a2cfe5c42a7c3730e05b4d5f83b232197064d269083"
+          },
+          "matched_segments": 22,
+          "segment_count": 22,
+          "command": [
+            "/Users/adityasharma/Projects/hermes/bin/full-transition-acceptance-bound-probe-v3/migration-probe",
+            "--definitions",
+            "/Users/adityasharma/Projects/hermes/bin/cohort37-parent-blogger-western-v3/WesternJournalismExtractor/definitions",
+            "--html",
+            "/Users/adityasharma/Projects/hermes/bin/issue37-cohortA-correction/retained-markdown-v1/WesternJournalismExtractor-0f9b80121de6c86748135899d23d60367fcf8d57eea3ae0dbd3a11679e4c85c2.utf8.html",
+            "--url",
+            "https://www.westernjournal.com/handled-dutch-officials-legally-euthanize-toddler-first-ever-killing-new-child-euthanasia-law/",
+            "--site",
+            "www.westernjournalism.com",
+            "--format",
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "passed": true
+}

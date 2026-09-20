@@ -1,0 +1,144 @@
+{
+  "id": "DeadlineExtractor",
+  "cohort": "dom-noscript-44",
+  "definition": "definitions/deadline.com.yaml",
+  "cases": [
+    "fixtures/DeadlineExtractor/DeadlineExtractor-synthetic.html"
+  ],
+  "sourcepin": {
+    "inventory_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+    "source_file": "internal/extractors/custom/deadline_com.go",
+    "source_sha256": "d988cfc8ee150be3519a5470f59fbebdb3134ef7ef6078e25ea318a84e092d5b"
+  },
+  "freshattempts": [
+    {
+      "source_url": "https://deadline.com/2019/04/donald-trump-boeing-max-737-rebrand-advice-twitter-1202595880/",
+      "attempted_at": "2026-09-19",
+      "discovery": "Retained fixture canonical article URL; one bounded direct public request, no crawl.",
+      "response_body_retained": false,
+      "probe": {
+        "executable_sha256": "09386c379f2dac6d3d68f3827a22f2da330077fdd576859831274ae4901fc717",
+        "base_candidate_build_id": "a8c7ade4b6a6fd23a34e9c7a8f7592521fe45bc6c63fb30e4dc3c97f6c0c40e7",
+        "host_binding": "only the actual source hostname was mapped in memory; HTTP is denied by the probe"
+      },
+      "http_status": 200,
+      "final_url": "https://deadline.com/2019/04/donald-trump-boeing-max-737-rebrand-advice-twitter-1202595880/",
+      "bytes": 786869,
+      "html_sha256": "3df4ea33c5321889e70375f39a4bea8a7a502db87fa81396469d6de12b438f2c",
+      "independent_expected": {
+        "title": "Donald Trump Advises Boeing, Tweeting \"But What The Hell Do I Know?\"; Twitter Answers deadline-logo-svg deadline-logo-svg deadline-logo-svg deadline-logo-svg",
+        "meta": {
+          "author": "Lisa de Moraes",
+          "og:title": "Donald Trump Advises Boeing To Rebrand Max 737, Tweeting “But What The Hell Do I Know?”; Twitter Answers",
+          "article:published_time": "2019-04-15T13:18:34+00:00",
+          "og:image": "https://deadline.com/wp-content/uploads/2019/01/donald-trump-2-e1561600955862.jpg?w=1024"
+        },
+        "paragraph_normalization": "Source text and every rendered format use HTML entity decoding, Unicode NFKC, typography folding, and whitespace collapse. HTML is parsed by paragraph; Markdown is rendered with Goldmark 1.7.1 and parsed as visible text; text is normalized directly.",
+        "paragraph_sha256": [
+          "aed17f3faba290ad104a0da3f257dbb88f82c8f2a659e68d177ced3ba735fa34",
+          "153a4217453e30eaba4389de3f8a6a2308ed8f8908cc346b5b2497a6b6138a93",
+          "2f4f7c7d7cfecb9a21049a7893249f9d2496c5fa04f19692ba72e11b99024d3c"
+        ]
+      },
+      "yaml_parser": {
+        "entrypoint": "migration-probe ParseHTML with caller-supplied capture, actual source URL, and per-host in-memory DNS",
+        "formats": {
+          "html": {
+            "exit_code": 0,
+            "title": "Donald Trump Advises Boeing To Rebrand Max 737, Tweeting “But What The Hell Do I Know?”; Twitter Answers",
+            "author": "Lisa de Moraes",
+            "date_published": "2019-04-15T13:18:34Z",
+            "lead_image_url": "https://deadline.com/wp-content/uploads/2019/01/donald-trump-2-e1561600955862.jpg?w=1024",
+            "content_sha256": "b3199497de1403fb290adb0fc0a0387b6036e2745adc2bd4a585cf49cedb9f60",
+            "paragraph_sha256_match": [
+              true,
+              true,
+              true
+            ],
+            "clutter_structural_matches": [],
+            "clutter_markers_absent": true
+          },
+          "markdown": {
+            "exit_code": 0,
+            "title": "Donald Trump Advises Boeing To Rebrand Max 737, Tweeting “But What The Hell Do I Know?”; Twitter Answers",
+            "author": "Lisa de Moraes",
+            "date_published": "2019-04-15T13:18:34Z",
+            "lead_image_url": "https://deadline.com/wp-content/uploads/2019/01/donald-trump-2-e1561600955862.jpg?w=1024",
+            "content_sha256": "fd290cfd83a649529dea45e127f976d6484e155183d7446250331dbe5b74f95f",
+            "paragraph_sha256_match": [
+              true,
+              true,
+              true
+            ]
+          },
+          "text": {
+            "exit_code": 0,
+            "title": "Donald Trump Advises Boeing To Rebrand Max 737, Tweeting “But What The Hell Do I Know?”; Twitter Answers",
+            "author": "Lisa de Moraes",
+            "date_published": "2019-04-15T13:18:34Z",
+            "lead_image_url": "https://deadline.com/wp-content/uploads/2019/01/donald-trump-2-e1561600955862.jpg?w=1024",
+            "content_sha256": "20c5cd16f215db852e4b1799bd741b3b7675bb5db3ec504bdc453b4cdd9de937",
+            "paragraph_sha256_match": [
+              true,
+              true,
+              true
+            ]
+          }
+        },
+        "comparison": "Presence, never paragraph index: each source first/middle/last article paragraph must occur in the corresponding parsed rendered output.",
+        "decoded_input": "The probe received the strict decoded UTF-8 capture. No replacement decoding is used."
+      },
+      "capture_encoding": {
+        "content_type": "text/html; charset=UTF-8",
+        "http_charset": "utf-8",
+        "meta_charset": "utf-8",
+        "declared_encoding": "utf-8",
+        "decoded_encoding": "utf-8",
+        "encoding_source": "http-content-type",
+        "raw_bytes": 786869,
+        "raw_sha256": "3df4ea33c5321889e70375f39a4bea8a7a502db87fa81396469d6de12b438f2c",
+        "decoded_input_bytes": 786869,
+        "decoded_input_sha256": "3df4ea33c5321889e70375f39a4bea8a7a502db87fa81396469d6de12b438f2c",
+        "transcoded": false
+      }
+    }
+  ],
+  "status": "fresh-validated",
+  "actualoutcome": {
+    "review": "Bounded public article capture passed HTML, Markdown, and text parsed-rendered paragraph retention checks. Source HTML was temporary and is not retained.",
+    "parser_evaluation": {
+      "entrypoint": "ParseHTML",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "fixture_backed": true,
+      "network": false
+    },
+    "repairs": [
+      "Typed DOM transform retains source nodes and removes only the declared structural noise."
+    ]
+  },
+  "known_changes": [
+    "Migrated effective scalar metadata and content selectors into schema-1 YAML.",
+    "Meta property/name lookups use the schema metadata attribute name/value form; legacy Attribute=content was normalized from actual DOM attribute access."
+  ],
+  "droppedsettings": [
+    "Format, timezone, AllowMultiple, Dek, Excerpt, Extend and NextPageURL have no applicable public schema-1 consumer; see inventory/settings-audit.md."
+  ],
+  "declared_aliases": [],
+  "canonical_domain": "deadline.com",
+  "hosts": [
+    "deadline.com"
+  ],
+  "testedengine": {
+    "probe": {
+      "path": "/Users/adityasharma/Projects/hermes/bin/full-transition-rich35-probe/migration-probe",
+      "executable_sha256": "09386c379f2dac6d3d68f3827a22f2da330077fdd576859831274ae4901fc717",
+      "base_candidate_build_id": "a8c7ade4b6a6fd23a34e9c7a8f7592521fe45bc6c63fb30e4dc3c97f6c0c40e7",
+      "purpose": "caller-supplied public HTML only; actual hostname mapped in memory; HTTP denied"
+    },
+    "parser_eval": "migration-probe executed ParseHTML against caller-supplied capture and actual source URL."
+  }
+}

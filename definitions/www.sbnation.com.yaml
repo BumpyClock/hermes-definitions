@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "site": "www.sbnation.com",
+  "hosts": [
+    "www.sbnation.com"
+  ],
+  "metadata": {
+    "title": [
+      {
+        "attribute": {
+          "selector": "meta[property=\"og:title\"]",
+          "name": "value"
+        }
+      },
+      {
+        "text": "h1.c-page-title"
+      }
+    ],
+    "author": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"author\"]",
+          "name": "value"
+        }
+      }
+    ],
+    "date_published": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"article:published_time\"]",
+          "name": "value"
+        }
+      }
+    ],
+    "lead_image_url": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"og:image\"]",
+          "name": "value"
+        }
+      }
+    ]
+  },
+  "content": {
+    "groups": [
+      [
+        "div.duet--article--dangerously-set-cms-markup"
+      ],
+      [
+        "div.duet--page-layout--fan-post"
+      ],
+      [
+        "div.c-entry-content"
+      ]
+    ]
+  }
+}

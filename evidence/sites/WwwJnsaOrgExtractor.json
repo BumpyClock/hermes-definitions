@@ -1,0 +1,475 @@
+{
+  "id": "WwwJnsaOrgExtractor",
+  "cohort": "selector-string-2",
+  "definition": "definitions/www.jnsa.org.yaml",
+  "cases": [
+    "fixtures/WwwJnsaOrgExtractor/positive.html",
+    "fixtures/WwwJnsaOrgExtractor/missing-metadata.html"
+  ],
+  "sourcepin": {
+    "inventory_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+    "source_file": "internal/extractors/custom/www_jnsa_org.go",
+    "source_sha256": "cd5f2af59ba0b9566ae3aeb1ce9a2ea045f17e3103d9b293f50903d333087705"
+  },
+  "freshattempts": [
+    {
+      "source_url": "https://www.jnsa.org/seminar/nsf/2019kansai/",
+      "final_url": "https://www.jnsa.org/seminar/nsf/2019kansai/",
+      "http_status": 200,
+      "bytes": 12839,
+      "html_sha256": "f90fd156a79786f0bea14a0a05a56f6e6d8fadce97d59408a4738beee9603bca",
+      "attempted_at": "2026-09-19",
+      "response_body_retained": false
+    }
+  ],
+  "status": "fresh-capture-only",
+  "actualoutcome": {
+    "review": "Representative Shift_JIS event-page body retained all four selected table paragraphs in order when the response bytes were decoded once to UTF-8 before the stable rich35 ParseHTML probe. The earlier raw-byte failure was an evaluator input-encoding mismatch, not a definition or cleaner loss.",
+    "selector_signals": [
+      "#main_area",
+      "#wgtitle h2"
+    ],
+    "title_seen": "NPO���{�l�b�g���[�N�Z�L�����e�B����",
+    "parser_evaluation": {
+      "entrypoint": "ParseHTML",
+      "formats": {
+        "html": {
+          "title": "NSF 2019 in Kansai 「早期発見、早期対処」のセキュリティ\n〜守りのセキュリティから攻めのセキュリティへ〜",
+          "content_bytes": 7655,
+          "content_sha256": "1120607cac864585d57b142b98ed79a2d005b652b2053f61b13dfd82bdd1163d",
+          "word_count": 100,
+          "nonempty": true,
+          "paragraphs": {
+            "count": 5,
+            "first": {
+              "sha256": "14dc00fbece13d5648835dab8452acadbec11723a6a386103413d42a4eaac9b7",
+              "length": 349,
+              "present": true
+            },
+            "middle": {
+              "sha256": "70c2f8c493c07483bf71f9b714bbbb81cd0f1f64a2639559c2c1221ee9719002",
+              "length": 63,
+              "present": true
+            },
+            "last": {
+              "sha256": "8d3d1be679c4908462a8ed38118eeec77878e0e07e538023e4e49ce052a38f66",
+              "length": 32,
+              "present": true
+            }
+          },
+          "body_paragraphs": {
+            "count": 4,
+            "first": {
+              "sha256": "14dc00fbece13d5648835dab8452acadbec11723a6a386103413d42a4eaac9b7",
+              "length": 349,
+              "present": true
+            },
+            "middle": {
+              "sha256": "70c2f8c493c07483bf71f9b714bbbb81cd0f1f64a2639559c2c1221ee9719002",
+              "length": 63,
+              "present": true
+            },
+            "last": {
+              "sha256": "f910c7165392557183dcc8bd725e2c81442827afb23721aa9d16740bd70c003b",
+              "length": 72,
+              "present": true
+            },
+            "parser_matches": {
+              "first": true,
+              "middle": true,
+              "last": true
+            },
+            "parser_contains": {
+              "first": true,
+              "middle": true,
+              "last": true
+            }
+          },
+          "trailing_nonbody_paragraphs": [
+            {
+              "sha256": "8d3d1be679c4908462a8ed38118eeec77878e0e07e538023e4e49ce052a38f66",
+              "length": 32,
+              "present": true
+            }
+          ]
+        },
+        "markdown": {
+          "title": "NSF 2019 in Kansai 「早期発見、早期対処」のセキュリティ\n〜守りのセキュリティから攻めのセキュリティへ〜",
+          "content_bytes": 5765,
+          "content_sha256": "10f1147892f31ce18e7712258d80481547d7c2cd046f01a9659f7abec3332996",
+          "word_count": 104,
+          "nonempty": true,
+          "paragraphs": {
+            "count": 0,
+            "first": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "middle": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "last": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            }
+          }
+        },
+        "text": {
+          "title": "NSF 2019 in Kansai 「早期発見、早期対処」のセキュリティ\n〜守りのセキュリティから攻めのセキュリティへ〜",
+          "content_bytes": 5235,
+          "content_sha256": "157d569b2e9978b1a6f9c2422cb82cdb8cdf50ac17e366a3b05655363d16b755",
+          "word_count": 100,
+          "nonempty": true,
+          "paragraphs": {
+            "count": 0,
+            "first": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "middle": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "last": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            }
+          }
+        }
+      },
+      "substantive_body_observed": true,
+      "upstream_body_retained": false,
+      "engine": "full-transition-rich35-probe/migration-probe",
+      "input_encoding": {
+        "http_content_type": "text/html",
+        "declared_charset": "Shift_JIS",
+        "raw_response_sha256": "f90fd156a79786f0bea14a0a05a56f6e6d8fadce97d59408a4738beee9603bca",
+        "raw_probe_input_sha256": "f90fd156a79786f0bea14a0a05a56f6e6d8fadce97d59408a4738beee9603bca",
+        "raw_probe_table_body_overlap": false,
+        "utf8_decoded_input_sha256": "9d7a8513f8eb62b475def971b074edc308eae021ec8444e046f5bd4f98d9e183",
+        "utf8_decoded_table_body_overlap": true,
+        "conversion": "The Shift_JIS response bytes were decoded once into UTF-8 HTML text before ParseHTML, matching the public pre-fetched-HTML boundary. The original declared charset is retained as evidence."
+      }
+    },
+    "noise_review": {
+      "#pankuzu": {
+        "absence_proven": true,
+        "parser_html_matches": 0,
+        "source_matches": 1,
+        "source_observed": true
+      },
+      "#side": {
+        "absence_proven": true,
+        "parser_html_matches": 0,
+        "source_matches": 1,
+        "source_observed": true
+      }
+    },
+    "paragraph_retention": {
+      "first_middle_last": {
+        "first": true,
+        "middle": true,
+        "last": true
+      },
+      "source_paragraph_count": 4,
+      "evidence": "Selected table-body SHA-256/length/presence flags match the UTF-8-decoded stable probe output in order; breadcrumb/footer navigation is recorded separately without publisher prose."
+    },
+    "source_selection": {
+      "body_selector": "#main_area table p",
+      "excluded_breadcrumb": "#pankuzu",
+      "excluded_footer": "#link_btentry",
+      "reason": "Breadcrumb and return-link paragraphs are navigation/footer noise; the four table paragraphs are the representative event body."
+    }
+  },
+  "known_changes": [
+    "Typed schema migration of effective selectors, ordered content groups, removals and default-cleaner state."
+  ],
+  "droppedsettings": [
+    "allowMultiple",
+    "format",
+    "timezone",
+    "Extend",
+    "NextPageURL",
+    "unsupported Dek/Excerpt outputs"
+  ],
+  "testedengine": {
+    "probe_path": "../hermes/bin/full-transition-rich35-probe/migration-probe",
+    "isolated_probe_sha256": "09386c379f2dac6d3d68f3827a22f2da330077fdd576859831274ae4901fc717",
+    "base_candidate": {
+      "algorithms": [],
+      "boundary": "fixture-resolver-v1",
+      "build_id": "a8c7ade4b6a6fd23a34e9c7a8f7592521fe45bc6c63fb30e4dc3c97f6c0c40e7",
+      "executable_sha256": "b42da73a8d10a3ca3971c407a237b1e5038b79c12bcaca994868cca382341348",
+      "operations": [
+        "condition.descendant",
+        "condition.exists",
+        "condition.number",
+        "condition.text",
+        "content.default_cleaner",
+        "content.groups",
+        "content.preserve",
+        "content.remove",
+        "hosts.exact-www",
+        "hosts.wildcard",
+        "metadata.attribute",
+        "metadata.text",
+        "transform.attribute.copy",
+        "transform.attribute.remove",
+        "transform.attribute.set",
+        "transform.element.create",
+        "transform.element.move",
+        "transform.element.remove",
+        "transform.element.rename",
+        "transform.element.retain",
+        "transform.element.unwrap",
+        "transform.noscript.recover",
+        "transform.regex.capture",
+        "transform.string.replace",
+        "transform.url.build",
+        "transform.url.resolve"
+      ],
+      "protocol": 1,
+      "schema": 1,
+      "source_revision": "d1db16178411f5a7f3b508047e37a2a216acb709",
+      "source_sha256": "c4fea7538aa21b2808e978b607b0066a116b013662ca1fe879df621114491df5"
+    },
+    "probe_source_sha256": "59a66f3b9648ebdf97d997d9110453d6bfa5ca069a0cc29a581d111a62da0040",
+    "parser_eval": "Stable rich35 migration-probe ParseHTML with explicit one-definition YAML sets and caller-supplied UTF-8 text decoded once from the declared response charset; no probe HTTP or DNS."
+  },
+  "bundledigests": {
+    "base_revision": "8a2c997db78011cd41be6cae0fe4334b5a6f4119",
+    "manifest_sha256": "d71e87b9d9aa381e96867e22a43a51051a3d59c5fe80cf11d95e20993627af0c",
+    "archive_sha256": "5a0734a0db330b81ff8dfb26dc1696364447ef30e5502aaf384b96ada98e6869",
+    "version": "cohort-b-38"
+  },
+  "canonical_domain": "www.jnsa.org",
+  "hosts": [
+    "www.jnsa.org"
+  ],
+  "declared_aliases": [],
+  "alias_semantics": "Exact source-declared hosts with engine exact/www normalization; no aliases beyond frozen configuration.",
+  "source_vs_parser": {
+    "expected_source": {
+      "metadata": {
+        "author": {
+          "source": "",
+          "actual": "",
+          "match": true,
+          "present": false
+        },
+        "date": {
+          "source": "",
+          "actual": "",
+          "match": true,
+          "present": false
+        },
+        "lead_image_url": {
+          "source": "https://www.jnsa.org/images/obj/img_thumb_seminar-event.png",
+          "actual": "https://www.jnsa.org/images/obj/img_thumb_seminar-event.png",
+          "match": true,
+          "present": true
+        },
+        "title": {
+          "source": "NSF 2019 in Kansai 「早期発見、早期対処」のセキュリティ 〜守りのセキュリティから攻めのセキュリティへ〜",
+          "actual": "NSF 2019 in Kansai 「早期発見、早期対処」のセキュリティ 〜守りのセキュリティから攻めのセキュリティへ〜",
+          "match": true,
+          "present": true
+        }
+      },
+      "paragraphs": {
+        "count": 4,
+        "first": {
+          "sha256": "14dc00fbece13d5648835dab8452acadbec11723a6a386103413d42a4eaac9b7",
+          "length": 349,
+          "present": true
+        },
+        "middle": {
+          "sha256": "70c2f8c493c07483bf71f9b714bbbb81cd0f1f64a2639559c2c1221ee9719002",
+          "length": 63,
+          "present": true
+        },
+        "last": {
+          "sha256": "f910c7165392557183dcc8bd725e2c81442827afb23721aa9d16740bd70c003b",
+          "length": 72,
+          "present": true
+        },
+        "parser_matches": {
+          "first": true,
+          "middle": true,
+          "last": true
+        },
+        "parser_contains": {
+          "first": true,
+          "middle": true,
+          "last": true
+        }
+      },
+      "root": "#main_area",
+      "source_selection": {
+        "body_selector": "#main_area table p",
+        "excluded_breadcrumb": "#pankuzu",
+        "excluded_footer": "#link_btentry",
+        "reason": "Breadcrumb and return-link paragraphs are navigation/footer noise; the four table paragraphs are the representative event body."
+      },
+      "input_encoding": {
+        "declared_charset": "Shift_JIS",
+        "raw_response_sha256": "f90fd156a79786f0bea14a0a05a56f6e6d8fadce97d59408a4738beee9603bca",
+        "utf8_decoded_input_sha256": "9d7a8513f8eb62b475def971b074edc308eae021ec8444e046f5bd4f98d9e183"
+      }
+    },
+    "actual_parser": {
+      "html": {
+        "title": "NSF 2019 in Kansai 「早期発見、早期対処」のセキュリティ\n〜守りのセキュリティから攻めのセキュリティへ〜",
+        "content_bytes": 7655,
+        "content_sha256": "1120607cac864585d57b142b98ed79a2d005b652b2053f61b13dfd82bdd1163d",
+        "word_count": 100,
+        "nonempty": true,
+        "paragraphs": {
+          "count": 5,
+          "first": {
+            "sha256": "14dc00fbece13d5648835dab8452acadbec11723a6a386103413d42a4eaac9b7",
+            "length": 349,
+            "present": true
+          },
+          "middle": {
+            "sha256": "70c2f8c493c07483bf71f9b714bbbb81cd0f1f64a2639559c2c1221ee9719002",
+            "length": 63,
+            "present": true
+          },
+          "last": {
+            "sha256": "8d3d1be679c4908462a8ed38118eeec77878e0e07e538023e4e49ce052a38f66",
+            "length": 32,
+            "present": true
+          }
+        },
+        "body_paragraphs": {
+          "count": 4,
+          "first": {
+            "sha256": "14dc00fbece13d5648835dab8452acadbec11723a6a386103413d42a4eaac9b7",
+            "length": 349,
+            "present": true
+          },
+          "middle": {
+            "sha256": "70c2f8c493c07483bf71f9b714bbbb81cd0f1f64a2639559c2c1221ee9719002",
+            "length": 63,
+            "present": true
+          },
+          "last": {
+            "sha256": "f910c7165392557183dcc8bd725e2c81442827afb23721aa9d16740bd70c003b",
+            "length": 72,
+            "present": true
+          },
+          "parser_matches": {
+            "first": true,
+            "middle": true,
+            "last": true
+          },
+          "parser_contains": {
+            "first": true,
+            "middle": true,
+            "last": true
+          }
+        },
+        "trailing_nonbody_paragraphs": [
+          {
+            "sha256": "8d3d1be679c4908462a8ed38118eeec77878e0e07e538023e4e49ce052a38f66",
+            "length": 32,
+            "present": true
+          }
+        ]
+      },
+      "markdown": {
+        "title": "NSF 2019 in Kansai 「早期発見、早期対処」のセキュリティ\n〜守りのセキュリティから攻めのセキュリティへ〜",
+        "content_bytes": 5765,
+        "content_sha256": "10f1147892f31ce18e7712258d80481547d7c2cd046f01a9659f7abec3332996",
+        "word_count": 104,
+        "nonempty": true,
+        "paragraphs": {
+          "count": 0,
+          "first": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "middle": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "last": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          }
+        }
+      },
+      "text": {
+        "title": "NSF 2019 in Kansai 「早期発見、早期対処」のセキュリティ\n〜守りのセキュリティから攻めのセキュリティへ〜",
+        "content_bytes": 5235,
+        "content_sha256": "157d569b2e9978b1a6f9c2422cb82cdb8cdf50ac17e366a3b05655363d16b755",
+        "word_count": 100,
+        "nonempty": true,
+        "paragraphs": {
+          "count": 0,
+          "first": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "middle": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "last": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          }
+        }
+      }
+    },
+    "actual_clutter_absence": {
+      "#pankuzu": {
+        "absence_proven": true,
+        "parser_html_matches": 0,
+        "source_matches": 1,
+        "source_observed": true
+      },
+      "#side": {
+        "absence_proven": true,
+        "parser_html_matches": 0,
+        "source_matches": 1,
+        "source_observed": true
+      }
+    },
+    "retained_prose": false,
+    "input_encoding": {
+      "http_content_type": "text/html",
+      "declared_charset": "Shift_JIS",
+      "raw_response_sha256": "f90fd156a79786f0bea14a0a05a56f6e6d8fadce97d59408a4738beee9603bca",
+      "raw_probe_input_sha256": "f90fd156a79786f0bea14a0a05a56f6e6d8fadce97d59408a4738beee9603bca",
+      "raw_probe_table_body_overlap": false,
+      "utf8_decoded_input_sha256": "9d7a8513f8eb62b475def971b074edc308eae021ec8444e046f5bd4f98d9e183",
+      "utf8_decoded_table_body_overlap": true,
+      "conversion": "The Shift_JIS response bytes were decoded once into UTF-8 HTML text before ParseHTML, matching the public pre-fetched-HTML boundary. The original declared charset is retained as evidence."
+    }
+  },
+  "droppedsettings_evidence": {
+    "source": "inventory/settings-audit.md",
+    "facts": {
+      "AllowMultiple": "No active true values; customFieldValue/custom field extraction takes the first result.",
+      "Format/Timezone": "No member reads; configured hints are ineffective and fixed date parsing remains the consumer.",
+      "Extend": "No consumer; public Result has no extension map.",
+      "NextPageURL": "No active configuration/traversal consumer and no public pagination field.",
+      "Dek/Excerpt": "Not read by tryCustomExtractor as site-specific outputs; generic fallback/result-derived behavior is separate."
+    }
+  }
+}

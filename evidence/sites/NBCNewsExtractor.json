@@ -1,0 +1,568 @@
+{
+  "protocol": 1,
+  "id": "NBCNewsExtractor",
+  "cohort": "selector-string-1",
+  "definition": "definitions/www.nbcnews.com.yaml",
+  "source_pin": {
+    "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+    "inventory": "inventory/sites/NBCNewsExtractor.json",
+    "extractor": "internal/extractors/custom/www_nbcnews_com.go"
+  },
+  "case_paths": [
+    "fixtures/NBCNewsExtractor/cases.json",
+    "fixtures/NBCNewsExtractor/NBCNewsExtractor-missing-optional.html",
+    "fixtures/NBCNewsExtractor/NBCNewsExtractor-synthetic-article.html"
+  ],
+  "attempts": [
+    {
+      "kind": "homepage",
+      "url": "https://www.nbcnews.com/",
+      "attempted_at": "2026-09-19T13:06:48.070995+00:00",
+      "status": 200,
+      "final_url": "https://www.nbcnews.com/",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 1279998,
+      "original_html_sha256": "957146f800f25d57e2c1132a945ee0f67d85b3e556f550d7c0fc22e076f725f6",
+      "error": null
+    },
+    {
+      "kind": "article-specific",
+      "url": "https://www.nbcnews.com/world/yemen/houthis-want-threat-saudi-oil-may-just-helping-iran-rcna598470",
+      "attempted_at": "2026-09-19T13:09:36.829975+00:00",
+      "status": 200,
+      "final_url": "https://www.nbcnews.com/world/yemen/houthis-want-threat-saudi-oil-may-just-helping-iran-rcna598470",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 280411,
+      "original_html_sha256": "898d7f8839ca670748bed88166053f49e5ad2465844c760da9793cd189d95501",
+      "error": null
+    }
+  ],
+  "status": "current-layout-unverified",
+  "status_reason": "The successful response is a rendering/access shell: its only semantic article paragraphs are summary, author, topic, or Piano-loading UI rather than an independently observable article body.",
+  "observations": {
+    "homepage_candidate_links": [
+      "https://www.nbcnews.com/world/yemen/houthis-want-threat-saudi-oil-may-just-helping-iran-rcna598470",
+      "https://www.nbcnews.com/world/russia/trump-signs-sweeping-new-russia-sanctions-bill-honor-lindsey-graham-rcna598675",
+      "https://www.nbcnews.com/world/russia/russia-holds-parliamentary-vote-areas-illegally-annexed-ukraine-war-rcna598671",
+      "https://www.nbcnews.com/world/pakistan/bombing-mosque-police-offices-pakistan-kills-least-21-rcna598611",
+      "https://www.nbcnews.com/world/europe/macron-orders-protections-infrastructure-citing-growing-russian-threat-rcna598607"
+    ],
+    "titles": [
+      "What do the Houthis want? The threat to Saudi oil may be about more than just helping Iran",
+      "NBC News Logo",
+      "Search",
+      "Sections",
+      "Local"
+    ],
+    "substantive_paragraph_hashes": [
+      {
+        "sha256": "183a45240130a52485ffea1a83eef08f1e334e430ff080a2d049ebdab0707042",
+        "length": 174
+      }
+    ],
+    "media_element_count": 5,
+    "noise_observations": [
+      "Publisher HTML was reviewed in session-state only; no raw publisher body is committed."
+    ]
+  },
+  "intentional_output_changes": {
+    "metadata": "Ordered typed title/author/date/image selectors preserve frozen alternatives; Dek/Excerpt are omitted because the legacy custom path does not publish them.",
+    "content": "Ordered groups, removals, default-cleaner state, and simple renames are represented in schema 1.",
+    "fresh_repairs": []
+  },
+  "dead_settings": {
+    "omitted": [
+      "allowMultiple",
+      "format",
+      "timezone",
+      "Extend",
+      "NextPageURL"
+    ],
+    "evidence": "inventory/settings-audit.md",
+    "consumer_evidence": {
+      "allowMultiple": "Frozen customFieldValue always selects First and firstCustomField returns the first nonempty selector; no active definition relies on multivalue output.",
+      "format_timezone": "Frozen extract_all_fields never reads FieldExtractor.Format or Timezone; parseDate uses fixed layouts, and the baseline differential probe found unchanged results when these settings vary.",
+      "Extend": "Frozen custom extraction constructs fixed public results and the public Result has no extension map; Extend is not consumed.",
+      "NextPageURL": "Frozen extraction does not set pagination and public Result does not expose it; no active pagination consumer exists."
+    }
+  },
+  "tested_engine": {
+    "contract": "hermes-local-definitions-v1",
+    "build_id": "64e66221884dbcff2b8ec9cd2e66ed8d8f6693f0a99d8ba63575d487ba6324ce",
+    "executable_sha256": "e09da3a4bd8e891409fe4602f51e0be532aaeab9f4d82bae4f765cc7b5f86172",
+    "receipt": "../hermes/bin/full-transition-acceptance-candidate-v3/engine.json",
+    "scope": "current canonical fixture conformance; individual public-capture proofs retain their own pinned probe identities"
+  },
+  "bundle": {
+    "version": "cohort37-acceptance-v3",
+    "scope": "pilot",
+    "spec": "evidence/cohorts/37-spec.json",
+    "manifest_sha256": "a297cfdfe5c361a478fddd0e30887cce8dfaa4765fc56e5e0c8c52ede1d50ac7",
+    "archive_sha256": "0ac90a5c384d88216890022edbc344819ce57083b634908014f4f0240398cee0",
+    "case_format_runs": 183,
+    "http_operations": 0,
+    "offline_lookups": 366,
+    "report": "../hermes/bin/cohort37-acceptance-v3/conformance-report.json",
+    "report_sha256": "d92c294f598c865bef843ee0de08118074242bef34fb96298f2210f2932a3d5d"
+  },
+  "source_inventory": "inventory/sites/NBCNewsExtractor.json",
+  "parser_probe": {
+    "entrypoint": "hermes.New(WithDefinitions).ParseHTML",
+    "url": "https://www.nbcnews.com/world/yemen/houthis-want-threat-saudi-oil-may-just-helping-iran-rcna598470",
+    "title": "What do the Houthis want? The threat to Saudi oil may be about more than just helping Iran",
+    "author_present": true,
+    "date_published": "2026-09-19",
+    "lead_image_present": true,
+    "content_nonempty": true,
+    "content_length": 199,
+    "content_sha256": "d25d404f35d09122245639630e45f0c923c4993dd17447113099932cad5b6abd",
+    "errors": ""
+  },
+  "independent_source_parser": {
+    "source_capture": {
+      "url": "https://www.nbcnews.com/world/yemen/houthis-want-threat-saudi-oil-may-just-helping-iran-rcna598470",
+      "raw_file": "NBCNewsExtractor-article.html",
+      "bytes": 280411,
+      "sha256": "898d7f8839ca670748bed88166053f49e5ad2465844c760da9793cd189d95501",
+      "retained_outside_repository": true,
+      "encoding": {
+        "original_raw_sha256": "898d7f8839ca670748bed88166053f49e5ad2465844c760da9793cd189d95501",
+        "declared_content_type": "text/html; charset=utf-8",
+        "decoded_input_encoding": "UTF-8",
+        "decoded_input_sha256": "898d7f8839ca670748bed88166053f49e5ad2465844c760da9793cd189d95501",
+        "transcoded": false,
+        "decoding_errors": false
+      }
+    },
+    "source_expected": {
+      "title_present": true,
+      "title_sha256": "58967ba04a8a2086d3179aaa300efa75e341d06201d1f548797dfe18adfa55d1",
+      "author_present": false,
+      "date_present": true,
+      "lead_image_present": true,
+      "paragraphs": {
+        "count": 1,
+        "first": {
+          "present": true,
+          "length": 174,
+          "sha256": "183a45240130a52485ffea1a83eef08f1e334e430ff080a2d049ebdab0707042"
+        },
+        "middle": {
+          "present": true,
+          "length": 174,
+          "sha256": "183a45240130a52485ffea1a83eef08f1e334e430ff080a2d049ebdab0707042"
+        },
+        "last": {
+          "present": true,
+          "length": 174,
+          "sha256": "183a45240130a52485ffea1a83eef08f1e334e430ff080a2d049ebdab0707042"
+        }
+      }
+    },
+    "parser_observed": {
+      "title_present": true,
+      "title_sha256": "58967ba04a8a2086d3179aaa300efa75e341d06201d1f548797dfe18adfa55d1",
+      "author_present": true,
+      "date_present": true,
+      "lead_image_present": true,
+      "content_nonempty": true
+    },
+    "source_vs_parser": {
+      "headline_match": true,
+      "metadata_presence_match": {
+        "author": false,
+        "date": true,
+        "lead_image": true
+      },
+      "paragraph_boundaries": {
+        "source": {
+          "count": 1,
+          "first": {
+            "present": true,
+            "length": 174,
+            "sha256": "183a45240130a52485ffea1a83eef08f1e334e430ff080a2d049ebdab0707042"
+          },
+          "middle": {
+            "present": true,
+            "length": 174,
+            "sha256": "183a45240130a52485ffea1a83eef08f1e334e430ff080a2d049ebdab0707042"
+          },
+          "last": {
+            "present": true,
+            "length": 174,
+            "sha256": "183a45240130a52485ffea1a83eef08f1e334e430ff080a2d049ebdab0707042"
+          }
+        },
+        "parser": {
+          "count": 1,
+          "first": {
+            "present": true,
+            "length": 174,
+            "sha256": "183a45240130a52485ffea1a83eef08f1e334e430ff080a2d049ebdab0707042"
+          },
+          "middle": {
+            "present": true,
+            "length": 174,
+            "sha256": "183a45240130a52485ffea1a83eef08f1e334e430ff080a2d049ebdab0707042"
+          },
+          "last": {
+            "present": true,
+            "length": 174,
+            "sha256": "183a45240130a52485ffea1a83eef08f1e334e430ff080a2d049ebdab0707042"
+          }
+        },
+        "comparison": {
+          "first": {
+            "source_present": true,
+            "parser_present": true,
+            "hash_match": true,
+            "source_length": 174,
+            "parser_length": 174
+          },
+          "middle": {
+            "source_present": true,
+            "parser_present": true,
+            "hash_match": true,
+            "source_length": 174,
+            "parser_length": 174
+          },
+          "last": {
+            "source_present": true,
+            "parser_present": true,
+            "hash_match": true,
+            "source_length": 174,
+            "parser_length": 174
+          }
+        }
+      }
+    },
+    "actual_clutter_absence": []
+  },
+  "stable_rich35_probe": {
+    "binary_sha256": "09386c379f2dac6d3d68f3827a22f2da330077fdd576859831274ae4901fc717",
+    "binary": "bin/full-transition-rich35-probe/migration-probe",
+    "url": "https://www.nbcnews.com/world/yemen/houthis-want-threat-saudi-oil-may-just-helping-iran-rcna598470",
+    "formats": {
+      "html": {
+        "title_present": true,
+        "title_sha256": "58967ba04a8a2086d3179aaa300efa75e341d06201d1f548797dfe18adfa55d1",
+        "author_present": true,
+        "date_present": true,
+        "lead_image_present": true,
+        "content_nonempty": true,
+        "content_length": 199,
+        "content_sha256": "d25d404f35d09122245639630e45f0c923c4993dd17447113099932cad5b6abd",
+        "word_count": 31,
+        "paragraph_boundaries": {
+          "count": 1,
+          "first": {
+            "present": true,
+            "length": 174,
+            "sha256": "183a45240130a52485ffea1a83eef08f1e334e430ff080a2d049ebdab0707042"
+          },
+          "middle": {
+            "present": true,
+            "length": 174,
+            "sha256": "183a45240130a52485ffea1a83eef08f1e334e430ff080a2d049ebdab0707042"
+          },
+          "last": {
+            "present": true,
+            "length": 174,
+            "sha256": "183a45240130a52485ffea1a83eef08f1e334e430ff080a2d049ebdab0707042"
+          }
+        }
+      },
+      "markdown": {
+        "title_present": true,
+        "title_sha256": "58967ba04a8a2086d3179aaa300efa75e341d06201d1f548797dfe18adfa55d1",
+        "author_present": true,
+        "date_present": true,
+        "lead_image_present": true,
+        "content_nonempty": true,
+        "content_length": 174,
+        "content_sha256": "183a45240130a52485ffea1a83eef08f1e334e430ff080a2d049ebdab0707042",
+        "word_count": 31
+      },
+      "text": {
+        "title_present": true,
+        "title_sha256": "58967ba04a8a2086d3179aaa300efa75e341d06201d1f548797dfe18adfa55d1",
+        "author_present": true,
+        "date_present": true,
+        "lead_image_present": true,
+        "content_nonempty": true,
+        "content_length": 174,
+        "content_sha256": "183a45240130a52485ffea1a83eef08f1e334e430ff080a2d049ebdab0707042",
+        "word_count": 31
+      }
+    },
+    "source_vs_stable_probe": {
+      "paragraph_boundaries": {
+        "source": {
+          "count": 1,
+          "first": {
+            "present": true,
+            "length": 174,
+            "sha256": "183a45240130a52485ffea1a83eef08f1e334e430ff080a2d049ebdab0707042"
+          },
+          "middle": {
+            "present": true,
+            "length": 174,
+            "sha256": "183a45240130a52485ffea1a83eef08f1e334e430ff080a2d049ebdab0707042"
+          },
+          "last": {
+            "present": true,
+            "length": 174,
+            "sha256": "183a45240130a52485ffea1a83eef08f1e334e430ff080a2d049ebdab0707042"
+          }
+        },
+        "probe_html": {
+          "count": 1,
+          "first": {
+            "present": true,
+            "length": 174,
+            "sha256": "183a45240130a52485ffea1a83eef08f1e334e430ff080a2d049ebdab0707042"
+          },
+          "middle": {
+            "present": true,
+            "length": 174,
+            "sha256": "183a45240130a52485ffea1a83eef08f1e334e430ff080a2d049ebdab0707042"
+          },
+          "last": {
+            "present": true,
+            "length": 174,
+            "sha256": "183a45240130a52485ffea1a83eef08f1e334e430ff080a2d049ebdab0707042"
+          }
+        },
+        "comparison": {
+          "first": {
+            "source_present": true,
+            "probe_present": true,
+            "hash_match": true,
+            "source_length": 174,
+            "probe_length": 174
+          },
+          "middle": {
+            "source_present": true,
+            "probe_present": true,
+            "hash_match": true,
+            "source_length": 174,
+            "probe_length": 174
+          },
+          "last": {
+            "source_present": true,
+            "probe_present": true,
+            "hash_match": true,
+            "source_length": 174,
+            "probe_length": 174
+          }
+        }
+      },
+      "metadata_presence_match": {
+        "author_present": false,
+        "date_present": true,
+        "lead_image_present": true
+      },
+      "headline_exact_hash_match": true
+    },
+    "input_encoding": {
+      "original_raw_sha256": "898d7f8839ca670748bed88166053f49e5ad2465844c760da9793cd189d95501",
+      "declared_content_type": "text/html; charset=utf-8",
+      "decoded_input_encoding": "UTF-8",
+      "decoded_input_sha256": "898d7f8839ca670748bed88166053f49e5ad2465844c760da9793cd189d95501",
+      "transcoded": false,
+      "decoding_errors": false
+    }
+  },
+  "superseded_2026_09_19": {
+    "reason": "The earlier positional paragraph/hash claim is not acceptance evidence after the corrected independent-oracle review.",
+    "correction": "correction_2026_09_19"
+  },
+  "correction_2026_09_19": {
+    "protocol": 1,
+    "capture_artifact": {
+      "path": "../hermes/bin/issue37-cohortA-correction/capture-report-v2.json",
+      "sha256": "e6d9d23d68ea6d1e24c4cc48078cd7c3c33ee7f5fa5b6965652bb7d0baca5d10"
+    },
+    "probe": {
+      "binary": "../hermes/bin/full-transition-structured41-probe/migration-probe",
+      "sha256": "e64c98838ebfde3e9be59de048eec7e41f19e46406b3e097d3ded964ebb179ac"
+    },
+    "independent_oracle": {
+      "capture": {
+        "captured_at": "2026-09-19T13:43:24.963120+00:00",
+        "content_type": "text/html; charset=utf-8",
+        "encoding": {
+          "declared": "utf-8",
+          "declared_by": "http-content-type",
+          "decoded_utf8_sha256": "6148fdd306f40728f3a31cba35ac77888d34b55ac7933221ce705f44bb1f8efc",
+          "strict_decode": true
+        },
+        "final_url": "https://www.nbcnews.com/world/yemen/houthis-want-threat-saudi-oil-may-just-helping-iran-rcna598470",
+        "http_status": 200,
+        "raw_bytes": 280382,
+        "raw_sha256": "6148fdd306f40728f3a31cba35ac77888d34b55ac7933221ce705f44bb1f8efc"
+      },
+      "parser": {
+        "errors": [],
+        "formats": {
+          "html": {
+            "clutter": [],
+            "headline_matches_source": true,
+            "headline_sha256": "58967ba04a8a2086d3179aaa300efa75e341d06201d1f548797dfe18adfa55d1",
+            "named_body_edges": {
+              "first": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "183a45240130a52485ffea1a83eef08f1e334e430ff080a2d049ebdab0707042",
+                "source_sha256": "183a45240130a52485ffea1a83eef08f1e334e430ff080a2d049ebdab0707042"
+              },
+              "last": {
+                "contained_anywhere": false,
+                "rendered_visible_text_sha256": "183a45240130a52485ffea1a83eef08f1e334e430ff080a2d049ebdab0707042",
+                "source_sha256": "50b0a688d1b579c1a51cde9ec5fad88b09fac59a8d55d3652d6e98cc6e15aa15"
+              },
+              "middle": {
+                "contained_anywhere": false,
+                "rendered_visible_text_sha256": "183a45240130a52485ffea1a83eef08f1e334e430ff080a2d049ebdab0707042",
+                "source_sha256": "7a51d1f0c16ffc2b177f9f5fa6606f693938d577fa111d68cc08c8844251f7c7"
+              }
+            },
+            "rendered_visible_text_length": 174,
+            "rendered_visible_text_sha256": "183a45240130a52485ffea1a83eef08f1e334e430ff080a2d049ebdab0707042",
+            "source_body_exactly_contained": false
+          },
+          "markdown": {
+            "clutter": [],
+            "headline_matches_source": true,
+            "headline_sha256": "58967ba04a8a2086d3179aaa300efa75e341d06201d1f548797dfe18adfa55d1",
+            "named_body_edges": {
+              "first": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "183a45240130a52485ffea1a83eef08f1e334e430ff080a2d049ebdab0707042",
+                "source_sha256": "183a45240130a52485ffea1a83eef08f1e334e430ff080a2d049ebdab0707042"
+              },
+              "last": {
+                "contained_anywhere": false,
+                "rendered_visible_text_sha256": "183a45240130a52485ffea1a83eef08f1e334e430ff080a2d049ebdab0707042",
+                "source_sha256": "50b0a688d1b579c1a51cde9ec5fad88b09fac59a8d55d3652d6e98cc6e15aa15"
+              },
+              "middle": {
+                "contained_anywhere": false,
+                "rendered_visible_text_sha256": "183a45240130a52485ffea1a83eef08f1e334e430ff080a2d049ebdab0707042",
+                "source_sha256": "7a51d1f0c16ffc2b177f9f5fa6606f693938d577fa111d68cc08c8844251f7c7"
+              }
+            },
+            "rendered_visible_text_length": 174,
+            "rendered_visible_text_sha256": "183a45240130a52485ffea1a83eef08f1e334e430ff080a2d049ebdab0707042",
+            "source_body_exactly_contained": false
+          },
+          "text": {
+            "clutter": [],
+            "headline_matches_source": true,
+            "headline_sha256": "58967ba04a8a2086d3179aaa300efa75e341d06201d1f548797dfe18adfa55d1",
+            "named_body_edges": {
+              "first": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "183a45240130a52485ffea1a83eef08f1e334e430ff080a2d049ebdab0707042",
+                "source_sha256": "183a45240130a52485ffea1a83eef08f1e334e430ff080a2d049ebdab0707042"
+              },
+              "last": {
+                "contained_anywhere": false,
+                "rendered_visible_text_sha256": "183a45240130a52485ffea1a83eef08f1e334e430ff080a2d049ebdab0707042",
+                "source_sha256": "50b0a688d1b579c1a51cde9ec5fad88b09fac59a8d55d3652d6e98cc6e15aa15"
+              },
+              "middle": {
+                "contained_anywhere": false,
+                "rendered_visible_text_sha256": "183a45240130a52485ffea1a83eef08f1e334e430ff080a2d049ebdab0707042",
+                "source_sha256": "7a51d1f0c16ffc2b177f9f5fa6606f693938d577fa111d68cc08c8844251f7c7"
+              }
+            },
+            "rendered_visible_text_length": 174,
+            "rendered_visible_text_sha256": "183a45240130a52485ffea1a83eef08f1e334e430ff080a2d049ebdab0707042",
+            "source_body_exactly_contained": false
+          }
+        }
+      },
+      "source": {
+        "body": {
+          "body_exclusions": [],
+          "kind": "semantic-paragraphs",
+          "named_edges": {
+            "first": {
+              "length": 174,
+              "sha256": "183a45240130a52485ffea1a83eef08f1e334e430ff080a2d049ebdab0707042"
+            },
+            "last": {
+              "length": 37,
+              "sha256": "50b0a688d1b579c1a51cde9ec5fad88b09fac59a8d55d3652d6e98cc6e15aa15"
+            },
+            "middle": {
+              "length": 14,
+              "sha256": "7a51d1f0c16ffc2b177f9f5fa6606f693938d577fa111d68cc08c8844251f7c7"
+            }
+          },
+          "normalized_length": 227,
+          "normalized_sha256": "b5231ba52be01f5da71cfe745e8cea16c51f2ad0e3f0eb3ae5322f8ec73551e4",
+          "root": "article.styles_article__Hkaio.article",
+          "segments": [
+            {
+              "length": 174,
+              "selector": "p#anchor-6a44ff.body-graf",
+              "sha256": "183a45240130a52485ffea1a83eef08f1e334e430ff080a2d049ebdab0707042"
+            },
+            {
+              "length": 14,
+              "selector": "p.styles_pianoLoadingScreen__title__CBe7u",
+              "sha256": "7a51d1f0c16ffc2b177f9f5fa6606f693938d577fa111d68cc08c8844251f7c7"
+            },
+            {
+              "length": 37,
+              "selector": "p.styles_pianoLoadingScreen__text__JqpV1",
+              "sha256": "50b0a688d1b579c1a51cde9ec5fad88b09fac59a8d55d3652d6e98cc6e15aa15"
+            }
+          ]
+        },
+        "clutter": [],
+        "headline_length": 90,
+        "headline_origin": "article h1",
+        "headline_sha256": "58967ba04a8a2086d3179aaa300efa75e341d06201d1f548797dfe18adfa55d1"
+      }
+    },
+    "metadata_presence": {
+      "source": {
+        "author": false,
+        "date_published": true,
+        "lead_image": true
+      },
+      "rendered_html": {
+        "author": true,
+        "date_published": true,
+        "lead_image": true
+      },
+      "matches": {
+        "author": false,
+        "date_published": true,
+        "lead_image": true
+      }
+    }
+  },
+  "historical_conformance": {
+    "before_final_cohort_reconciliation": {
+      "tested_engine": {
+        "contract": "hermes-local-definitions-v1",
+        "build_id": "f727851a7ca4123d73ce939f2830f2d9b35f8a8cc2293a94b6547b4b8d4f03b2",
+        "executable_sha256": "9245d570c9396867228f4e68e5f54c6e3e58610f947fa2027b683c40ada6d91c",
+        "receipt": "bin/issue33-current-candidate-final/engine.json"
+      },
+      "bundle": {
+        "version": "cohort37-pilot",
+        "scope": "pilot",
+        "spec": "evidence/cohorts/37-spec.json",
+        "manifest_sha256": "824558ce15a0c653f5545215ef2a61233596913a8990698e12237ce0e9fb69b7",
+        "archive_sha256": "732bc4f2d8018b11d01916897c87eef29fdb3e0ac567c8d0993688a6a675f933",
+        "case_format_runs": 141,
+        "http_operations": 0,
+        "offline_lookups": 282
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_spektrum_de.go",
+  "cases": [
+    {
+      "file": "SpektrumDeExtractor-missing-optional.html",
+      "seed": "issue37 SpektrumDeExtractor missing optional metadata edge case",
+      "url": "https://www.spektrum.de/issue37/missing-optional",
+      "title": "Synthetic SpektrumDeExtractor headline",
+      "exactly_once": [
+        "SpektrumDeExtractor primary paragraph.",
+        "SpektrumDeExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_SpektrumDeExtractor",
+        "OUTSIDE_RELATED_SpektrumDeExtractor"
+      ]
+    },
+    {
+      "file": "SpektrumDeExtractor-synthetic-article.html",
+      "seed": "issue37 SpektrumDeExtractor synthetic article boundary",
+      "url": "https://www.spektrum.de/issue37/synthetic-article",
+      "title": "Synthetic SpektrumDeExtractor headline",
+      "exactly_once": [
+        "SpektrumDeExtractor primary paragraph.",
+        "SpektrumDeExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_SpektrumDeExtractor",
+        "OUTSIDE_RELATED_SpektrumDeExtractor"
+      ],
+      "author": "Synthetic SpektrumDeExtractor author",
+      "lead_image_url": "https://www.spektrum.de/assets/SpektrumDeExtractor.jpg",
+      "date_published": "2024-03-04"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_slate_com.go",
+  "cases": [
+    {
+      "file": "SlateExtractor-synthetic-article.html",
+      "seed": "issue39 SlateExtractor selector-string-4 synthetic article boundary",
+      "url": "https://www.slate.com/issue39/synthetic-article",
+      "title": "Synthetic SlateExtractor headline",
+      "exactly_once": [
+        "SlateExtractor primary paragraph.",
+        "SlateExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_SlateExtractor",
+        "DO_NOT_INCLUDE_SlateExtractor",
+        "REMOVE_SlateArticleCTA",
+        "REMOVE_SlateRecirc"
+      ],
+      "author": "Ada Reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.slate.com/assets/SlateExtractor.jpg"
+    }
+  ]
+}

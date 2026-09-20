@@ -1,0 +1,18 @@
+schema: 1
+site: "fandom.wikia.com"
+hosts: ["fandom.wikia.com"]
+metadata:
+  title:
+    - text: "h1.entry-title"
+  author:
+    - text: ".author vcard"
+    - text: ".fn"
+  date_published:
+    - attribute: {selector: "meta[name=\"article:published_time\"]", name: "value"}
+  lead_image_url:
+    - attribute: {selector: "meta[name=\"og:image\"]", name: "value"}
+content:
+  groups:
+    - [".grid-content"]
+    - [".entry-content"]
+  default_cleaner: true

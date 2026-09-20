@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "site": "www.apple.com",
+  "hosts": [
+    "www.apple.com",
+    "apple.com"
+  ],
+  "metadata": {
+    "title": [
+      {
+        "text": "h1.hero-headline"
+      },
+      {
+        "text": "article h1"
+      }
+    ],
+    "lead_image_url": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"og:image\"]",
+          "name": "value"
+        }
+      }
+    ]
+  },
+  "content": {
+    "groups": [
+      [
+        "article .pagebody"
+      ],
+      [
+        ".pagebody"
+      ]
+    ],
+    "remove": [
+      ".docsanddownloads",
+      ".presscontacts",
+      "aside.legal-info"
+    ]
+  }
+}

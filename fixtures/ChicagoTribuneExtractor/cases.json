@@ -1,0 +1,39 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_chicagotribune_com.go",
+  "cases": [
+    {
+      "file": "ChicagoTribuneExtractor-synthetic-article.html",
+      "seed": "issue40 ChicagoTribuneExtractor selector-string-3 synthetic article boundary",
+      "url": "https://www.chicagotribune.com/issue40/synthetic-article",
+      "title": "Synthetic ChicagoTribuneExtractor headline",
+      "exactly_once": [
+        "Main article paragraph one.",
+        "Main article paragraph two."
+      ],
+      "exclude": [
+        "Noise marker outside article"
+      ],
+      "author": "Ada Reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.chicagotribune.com/assets/ChicagoTribuneExtractor.jpg"
+    },
+    {
+      "file": "ChicagoTribuneExtractor-fallback-selector.html",
+      "seed": "issue40 ChicagoTribuneExtractor fresh-selector fallback regression",
+      "url": "https://www.chicagotribune.com/issue40/fallback-selector",
+      "title": "Fallback Chicago Tribune headline",
+      "exactly_once": [
+        "Fallback ChicagoTribuneExtractor paragraph one.",
+        "Fallback ChicagoTribuneExtractor paragraph two."
+      ],
+      "exclude": [
+        "Fallback noise outside selected article"
+      ],
+      "author": "Fallback Reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.chicagotribune.com/fallback.jpg"
+    }
+  ]
+}

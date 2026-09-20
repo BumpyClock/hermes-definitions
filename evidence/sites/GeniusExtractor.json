@@ -1,0 +1,351 @@
+{
+  "protocol": 1,
+  "id": "GeniusExtractor",
+  "cohort": "selector-string-4",
+  "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "definition": "definitions/genius.com.yaml",
+  "live_capture": {
+    "attempted_at": "2026-09-19T12:07:35.359875+00:00",
+    "homepage_url": "https://genius.com/",
+    "article_url": "https://genius.com/a/rose-rocks-out-on-new-song-new-trick",
+    "homepage": {
+      "status": 200,
+      "final_url": "https://genius.com/",
+      "bytes": 309441,
+      "sha256": "afaf127a87d28dbad770337cf171897cbe10d84cebc3953c8dd523e3940d37d4",
+      "content_type": "text/html; charset=utf-8"
+    },
+    "article": {
+      "status": 200,
+      "final_url": "https://genius.com/a/rose-rocks-out-on-new-song-new-trick",
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "9968fcdaa86cc6c6bb4e530dea019c10ad9e14fe54902f247f2225655c17fbb4",
+      "bytes": 280970
+    },
+    "status": "fresh-validated",
+    "observations": {
+      "content_score": 20,
+      "title_or_h1_present": true,
+      "substantive_paragraph_count": 12,
+      "media_element_count": 2
+    },
+    "errors": [],
+    "candidate_links": [
+      "https://genius.com/videos/Janine-berdin-breaks-down-the-meaning-of-what-if-i-miss-you-for-the-rest-of-my-life",
+      "https://genius.com/a/janine-berdin-breaks-down-the-meaning-of-what-if-i-miss-you-for-the-rest-of-my-life",
+      "https://genius.com/a/rose-rocks-out-on-new-song-new-trick"
+    ],
+    "discovery_method": "homepage anchor scoring with article/card text, dated/permalink paths, and content-shape validation; max 3 candidates",
+    "candidate_attempts": [
+      {
+        "url": "https://genius.com/videos/Janine-berdin-breaks-down-the-meaning-of-what-if-i-miss-you-for-the-rest-of-my-life",
+        "status": 200,
+        "final_url": "https://genius.com/videos/Janine-berdin-breaks-down-the-meaning-of-what-if-i-miss-you-for-the-rest-of-my-life",
+        "content_type": "text/html; charset=utf-8",
+        "content_score": 14
+      },
+      {
+        "url": "https://genius.com/a/janine-berdin-breaks-down-the-meaning-of-what-if-i-miss-you-for-the-rest-of-my-life",
+        "status": 200,
+        "final_url": "https://genius.com/a/janine-berdin-breaks-down-the-meaning-of-what-if-i-miss-you-for-the-rest-of-my-life",
+        "content_type": "text/html; charset=utf-8",
+        "content_score": 14
+      },
+      {
+        "url": "https://genius.com/a/rose-rocks-out-on-new-song-new-trick",
+        "status": 200,
+        "final_url": "https://genius.com/a/rose-rocks-out-on-new-song-new-trick",
+        "content_type": "text/html; charset=utf-8",
+        "content_score": 20
+      }
+    ],
+    "representative_candidate_shape": true,
+    "parser_probe": {
+      "url": "https://genius.com/a/rose-rocks-out-on-new-song-new-trick",
+      "title": "ROSÉ Rocks Out On New Song “new trick”",
+      "author": "",
+      "date": "",
+      "lead_image_url": "",
+      "content_nonempty": true,
+      "content_length": 3194,
+      "content_marker_observations": []
+    }
+  },
+  "offline_cases": [
+    "GeniusExtractor-synthetic-article"
+  ],
+  "source_inventory": "inventory/sites/GeniusExtractor.json",
+  "legacy_audit": {
+    "omitted_or_unsupported": [
+      "Extend=null (no active behavior)",
+      "NextPageURL=null (no active behavior)"
+    ],
+    "evidence_source": "inventory/settings-audit.md and inventory/settings.json; isolated baseline differential probe recorded at inventory/settings-audit.md:16-21",
+    "effectiveness_evidence": {
+      "allowMultiple": "inventory/settings-audit.md: active definitions never set it true; customFieldValue always selects First and firstCustomField returns the first nonempty selector.",
+      "format_timezone": "inventory/settings-audit.md: no FieldExtractor.Format or timezone member reads; the isolated baseline probe found unchanged results and Japanese custom dates fail the fixed parser.",
+      "Extend": "inventory/settings-audit.md: no consumer; extraction constructs fixed results and public Result exposes no extension map.",
+      "NextPageURL": "inventory/settings-audit.md: no consumer; extraction does not set it and public Result does not expose pagination."
+    }
+  },
+  "representative_sample": {
+    "url": "https://genius.com/a/rose-rocks-out-on-new-song-new-trick",
+    "sha256": "9968fcdaa86cc6c6bb4e530dea019c10ad9e14fe54902f247f2225655c17fbb4",
+    "bytes": 280970,
+    "storage": "platform session-state capture area"
+  },
+  "live_field_gaps": [
+    "Author selector alternatives produced no value on current representative page"
+  ],
+  "fresh_validation": {
+    "source": {
+      "url": "https://genius.com/a/rose-rocks-out-on-new-song-new-trick",
+      "sha256": "9968fcdaa86cc6c6bb4e530dea019c10ad9e14fe54902f247f2225655c17fbb4",
+      "bytes": 280970,
+      "headline": "ROSÉ Rocks Out On New Song “new trick”",
+      "metadata_keys": [
+        "apple-itunes-app",
+        "fb:app_id",
+        "fb:pages",
+        "format-detection",
+        "og:description",
+        "og:image",
+        "og:site_name",
+        "og:title",
+        "og:url",
+        "twitter:app:id:iphone",
+        "twitter:app:name:iphone",
+        "twitter:app:url:iphone",
+        "twitter:card",
+        "twitter:description",
+        "twitter:image",
+        "twitter:site",
+        "twitter:title",
+        "twitter:url",
+        "viewport",
+        "y_key"
+      ],
+      "paragraph_boundaries": {
+        "count": 9,
+        "first": {
+          "present": true,
+          "sha256": "fda09b70bd7b33b77200cc1d566366649704ac036e94f615e8bb22475491af3b",
+          "length": 468
+        },
+        "middle": {
+          "present": true,
+          "sha256": "743c0eb56481e8bbfe25075820e3faa2d800daf63c0a8c59957db99a1b30122b",
+          "length": 103
+        },
+        "last": {
+          "present": true,
+          "sha256": "ae3c51c9d7040b2f2dd91b8c597f7a2e2f7e78cfebd956d304500107c481789d",
+          "length": 57
+        }
+      },
+      "clutter_markers_observed": [
+        "class=\"PageFooter-shared__FooterGridDesktop-sc-88170bb5-1 PageFooter-desktop__Section-sc-42f193f8-2 PageFooter-desktop__Bottom-sc-42f193f8-7 bmYtvg cdcami bbJFKK\"",
+        "class=\"PageFooter-shared__FooterGridDesktop-sc-88170bb5-1 PageFooter-desktop__Section-sc-42f193f8-2 bmYtvg cdcami\"",
+        "class=\"PageHeaderLogo__Link-sc-cddaa980-0 iyMEEO StickyNav-desktop__Logo-sc-7dc3d6ed-7 kCLHEZ\"",
+        "class=\"StickyNav-desktop__Container-sc-7dc3d6ed-0 hcALoX\"",
+        "class=\"StickyNav-desktop__Left-sc-7dc3d6ed-1 liCBPJ\"",
+        "class=\"StickyNav-desktop__Right-sc-7dc3d6ed-2 cZCcx\"",
+        "class=\"StickyNav-desktop__Subnavigation-sc-7dc3d6ed-6 cMWIEh\"",
+        "class=\"StickyNavSearch-desktop__Form-sc-212872c2-0 gDkJXT\"",
+        "class=\"StickyNavSearch-desktop__Icon-sc-212872c2-1 fMyFWj\"",
+        "class=\"StickyNavSearch-desktop__Input-sc-212872c2-2 dDDWOS\"",
+        "class=\"StickyNavSectionLink__StyledLink-sc-993223ef-0 jsaWwp\"",
+        "class=\"StickyNavSiteLinks__DesktopContainer-sc-5f590b5b-1 jjdsRP\""
+      ],
+      "retained_outside_repository": true
+    },
+    "parser": {
+      "headline": "ROSÉ Rocks Out On New Song “new trick”",
+      "author_present": false,
+      "date_present": false,
+      "lead_image_present": false,
+      "paragraph_boundaries": {
+        "count": 18,
+        "first": {
+          "present": true,
+          "sha256": "072fcfa276523f9c633fd06054ba1e2bd81b03a3b19198c57c7f4cc19e6e4074",
+          "length": 57
+        },
+        "middle": {
+          "present": true,
+          "sha256": "f39725dbcf7c1583b8382bd1d28a7144ab774afc42a53cf64f815f0525622163",
+          "length": 42
+        },
+        "last": {
+          "present": true,
+          "sha256": "2f86421ae65311723595268d5d5a6f31e4e27f7955145426b02d86ad66da3ab2",
+          "length": 99
+        }
+      },
+      "content_length": 3194,
+      "clutter_absent": true
+    },
+    "comparison": {
+      "headline_normalized_match": true,
+      "source_has_first_middle_last": true,
+      "parser_has_first_middle_last": true,
+      "actual_clutter_absent": true
+    }
+  },
+  "encoding_contract": {
+    "original_raw_sha256": "9968fcdaa86cc6c6bb4e530dea019c10ad9e14fe54902f247f2225655c17fbb4",
+    "original_bytes": 280970,
+    "declared_encoding": "utf-8",
+    "used_encoding": "utf-8",
+    "decoded_input_sha256": "9968fcdaa86cc6c6bb4e530dea019c10ad9e14fe54902f247f2225655c17fbb4",
+    "transcoded": false,
+    "replacement_errors": false,
+    "probe_input_contract": "migration-probe received the strict UTF-8 decoded string"
+  },
+  "independent_capture_2026_09_19": {
+    "capture": {
+      "attempted_at": "2026-09-19T13:19:31.500556+00:00",
+      "http_status": 200,
+      "final_url": "https://genius.com/a/rose-rocks-out-on-new-song-new-trick",
+      "content_type": "text/html; charset=utf-8",
+      "encoding": "utf-8",
+      "raw_sha256": "f951bc0432be055b0cec1c35d0b43f5fab581dd95a41d08df5ea72ab3dc3baef",
+      "decoded_utf8_sha256": "f951bc0432be055b0cec1c35d0b43f5fab581dd95a41d08df5ea72ab3dc3baef"
+    },
+    "source": {
+      "headline": "ROSÉ Rocks Out On New Song “new trick”",
+      "headline_sha256": "2fb6c9b86b7983db1e75b773df390fecbbab29109c56bc4da230381f775b1282",
+      "headline_selector": "h1.article_title",
+      "body_selector": ".article_rich_text_formatting",
+      "body_selector_reason": "article_rich_text_formatting is the current story prose block, excluding the site shell and footer lyrics promotion.",
+      "body_kind": "paragraphs",
+      "paragraph_count": 9,
+      "paragraph_sha256": [
+        "6018fe628746ecfdc77c2200802acc4dc2f5d3cec4f25799a5b213e9a4226eba",
+        "beb69f414b423e26c4f92356d345c30e895e301cd43fcfd6907888d1e06f8049",
+        "a789bef32e11508a729e5c31f70db21a1d78c67f6673dc5ff1b44d32a9d589ba",
+        "1fa748c06aab663e69f2d5bc90b561bd10dacb6bfde3f3f0f3a56307453b3c69",
+        "743c0eb56481e8bbfe25075820e3faa2d800daf63c0a8c59957db99a1b30122b",
+        "d2a14a01f6fb28e6572dd0f7397fd41ad61bbaf7c3086006a307c074d593f99b",
+        "563e704f34b780cdcfb7d5970a15843e2a66fc07e9d5cf64f74d77710a4853ab",
+        "2f86421ae65311723595268d5d5a6f31e4e27f7955145426b02d86ad66da3ab2",
+        "ae3c51c9d7040b2f2dd91b8c597f7a2e2f7e78cfebd956d304500107c481789d"
+      ],
+      "paragraph_lengths": [
+        466,
+        232,
+        356,
+        115,
+        103,
+        142,
+        76,
+        99,
+        57
+      ]
+    },
+    "parser": {
+      "formats": {
+        "html": {
+          "headline": "ROSÉ Rocks Out On New Song “new trick”",
+          "headline_matches_source": true,
+          "content_sha256": "44f465afd1ea96d5398f4f1f77929c3ee0d33141ab6ef36ce5e943c64191cb6c",
+          "content_length": 2178,
+          "source_parts_present_anywhere": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "markdown": {
+          "headline": "ROSÉ Rocks Out On New Song “new trick”",
+          "headline_matches_source": true,
+          "content_sha256": "c26cd14d088c2bf8caf0fd9ad33b6bfd27cf58009f96edc4171d9a0274ee27d5",
+          "content_length": 2236,
+          "source_parts_present_anywhere": [
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "text": {
+          "headline": "ROSÉ Rocks Out On New Song “new trick”",
+          "headline_matches_source": true,
+          "content_sha256": "44f465afd1ea96d5398f4f1f77929c3ee0d33141ab6ef36ce5e943c64191cb6c",
+          "content_length": 2178,
+          "source_parts_present_anywhere": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    }
+  },
+  "fresh_validation_superseded": {
+    "replaced_by": "independent_capture_2026_09_19",
+    "reason": "The prior comparison recorded only source/parser field-presence booleans. It did not establish independently selected source-body retention in parser output.",
+    "historical_capture_preserved": true
+  },
+  "paired_no_fallback_proof": {
+    "artifact": "bin/issue39-cohortD-paired-proof-v2/paired-results.json",
+    "artifact_sha256": "734d69e1f214a08117cf7e1428964be20e5175396f1133fef7e7471aa881b4c9",
+    "result": {
+      "definitions_configured": true,
+      "fallback": false,
+      "content_type": "html",
+      "legacy": {
+        "content_empty": true,
+        "content_length": 0,
+        "extractor_used": "custom:genius.com",
+        "contains": [
+          false,
+          false
+        ],
+        "excludes": [
+          true,
+          true
+        ]
+      },
+      "current": {
+        "content_empty": false,
+        "content_length": 159,
+        "extractor_used": "custom:genius.com",
+        "contains": [
+          true,
+          true
+        ],
+        "excludes": [
+          true,
+          true
+        ]
+      },
+      "fixture": "fixtures/GeniusExtractor/GeniusExtractor-synthetic-article.html",
+      "url": "https://genius.com/issue39/synthetic-article",
+      "current_definition": "bin/issue39-cohortD-paired-proof-v2/current-definitions/GeniusExtractor/genius.com.yaml",
+      "legacy_definition": "bin/issue39-cohortD-paired-proof-v2/legacy-equivalent-definitions/GeniusExtractor/genius.com.yaml"
+    },
+    "legacy_equivalent": {
+      "source": "../hermes/bin/issue39-parent-verified/loaded-definitions/genius.com.yaml",
+      "dead_fields_omitted": "The frozen schema-1 baseline has no runtime-only legacy fields; no dead field was reintroduced."
+    },
+    "scope_note": "This proves the new custom rule repairs this fixture with generic fallback disabled. It does not claim generic fallback was broken on public pages."
+  }
+}

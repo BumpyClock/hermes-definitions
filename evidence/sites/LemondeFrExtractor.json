@@ -1,0 +1,327 @@
+{
+  "id": "LemondeFrExtractor",
+  "cohort": "selector-string-2",
+  "definition": "definitions/www.lemonde.fr.yaml",
+  "cases": [
+    "fixtures/LemondeFrExtractor/positive.html",
+    "fixtures/LemondeFrExtractor/missing-metadata.html"
+  ],
+  "sourcepin": {
+    "inventory_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+    "source_file": "internal/extractors/custom/www_lemonde_fr.go",
+    "source_sha256": "54b3b14f4595d41d1760dd4e333e0cec805ebb9857105fb68933f8840dba568f"
+  },
+  "freshattempts": [
+    {
+      "source_url": "https://www.lemonde.fr/economie/article/2026/09/19/au-bord-du-gouffre-la-fiction-tele-francaise-interpelle-les-pouvoirs-publics_6777468_3234.html",
+      "attempted_at": "2026-09-19",
+      "http_status": 200,
+      "final_url": "https://www.lemonde.fr/economie/article/2026/09/19/au-bord-du-gouffre-la-fiction-tele-francaise-interpelle-les-pouvoirs-publics_6777468_3234.html",
+      "bytes": 3038,
+      "html_sha256": "32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea",
+      "response_body_retained": false,
+      "title_seen": "Client Challenge"
+    }
+  ],
+  "status": "current-layout-unverified",
+  "actualoutcome": {
+    "review": "The obtained response was an access/challenge page, not a representative article; ParseHTML did not establish meaningful article extraction.",
+    "selector_signals": [],
+    "title_seen": "Client Challenge",
+    "parser_evaluation": {
+      "entrypoint": "ParseHTML",
+      "formats": {
+        "html": {
+          "author_present": false,
+          "content_bytes": 220,
+          "date_present": true,
+          "lead_image_present": false,
+          "nonempty": true,
+          "paragraphs": {
+            "count": 1,
+            "first": {
+              "sha256": "3f50f2b96cdee05203884bd88b8fb2d61c6d1afeed710555d41f0de1ee4643d1",
+              "length": 211,
+              "present": true
+            },
+            "middle": {
+              "sha256": "3f50f2b96cdee05203884bd88b8fb2d61c6d1afeed710555d41f0de1ee4643d1",
+              "length": 211,
+              "present": true
+            },
+            "last": {
+              "sha256": "3f50f2b96cdee05203884bd88b8fb2d61c6d1afeed710555d41f0de1ee4643d1",
+              "length": 211,
+              "present": true
+            },
+            "parser_matches": {},
+            "parser_contains": {}
+          },
+          "title": "Client Challenge",
+          "word_count": 35
+        },
+        "markdown": {
+          "author_present": false,
+          "content_bytes": 211,
+          "date_present": true,
+          "lead_image_present": false,
+          "nonempty": true,
+          "paragraphs": {
+            "count": 0,
+            "first": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "middle": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "last": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "parser_matches": {},
+            "parser_contains": {}
+          },
+          "title": "Client Challenge",
+          "word_count": 35
+        },
+        "text": {
+          "author_present": false,
+          "content_bytes": 211,
+          "date_present": true,
+          "lead_image_present": false,
+          "nonempty": true,
+          "paragraphs": {
+            "count": 0,
+            "first": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "middle": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "last": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "parser_matches": {},
+            "parser_contains": {}
+          },
+          "title": "Client Challenge",
+          "word_count": 35
+        }
+      },
+      "substantive_body_observed": true,
+      "upstream_body_retained": false
+    },
+    "noise_review": {
+      "figcaption": {
+        "absence_proven": false,
+        "parser_html_matches": 0,
+        "source_matches": 0,
+        "source_observed": false
+      }
+    },
+    "paragraph_retention": {
+      "first_middle_last": {},
+      "source_paragraph_count": 0,
+      "evidence": "SHA-256/length/presence flags only; no paragraph quotations retained."
+    }
+  },
+  "known_changes": [
+    "Typed schema migration of effective selectors, ordered content groups, removals and default-cleaner state."
+  ],
+  "droppedsettings": [
+    "allowMultiple",
+    "format",
+    "timezone",
+    "Extend",
+    "NextPageURL",
+    "unsupported Dek/Excerpt outputs"
+  ],
+  "testedengine": {
+    "build_id": "f727851a7ca4123d73ce939f2830f2d9b35f8a8cc2293a94b6547b4b8d4f03b2",
+    "source_revision": "d1db16178411f5a7f3b508047e37a2a216acb709",
+    "executable_sha256": "9245d570c9396867228f4e68e5f54c6e3e58610f947fa2027b683c40ada6d91c",
+    "parser_eval": "Hermes ParseHTML via current worktree LoadDefinitions; three output formats, no network during parser evaluation."
+  },
+  "bundledigests": {
+    "base_revision": "8a2c997db78011cd41be6cae0fe4334b5a6f4119",
+    "manifest_sha256": "d71e87b9d9aa381e96867e22a43a51051a3d59c5fe80cf11d95e20993627af0c",
+    "archive_sha256": "5a0734a0db330b81ff8dfb26dc1696364447ef30e5502aaf384b96ada98e6869",
+    "version": "cohort-b-38"
+  },
+  "canonical_domain": "www.lemonde.fr",
+  "hosts": [
+    "www.lemonde.fr"
+  ],
+  "declared_aliases": [],
+  "alias_semantics": "Exact source-declared hosts with engine exact/www normalization; no aliases beyond frozen configuration.",
+  "source_vs_parser": {
+    "expected_source": {
+      "metadata": {
+        "author": {
+          "source": "",
+          "actual": "",
+          "match": true,
+          "present": false
+        },
+        "date": {
+          "source": "",
+          "actual": "2026-09-19",
+          "match": true,
+          "present": true
+        },
+        "lead_image_url": {
+          "source": "",
+          "actual": "",
+          "match": true,
+          "present": false
+        },
+        "title": {
+          "source": "",
+          "actual": "Client Challenge",
+          "match": true,
+          "present": true
+        }
+      },
+      "paragraphs": {
+        "count": 0,
+        "first": {
+          "sha256": "",
+          "length": 0,
+          "present": false
+        },
+        "middle": {
+          "sha256": "",
+          "length": 0,
+          "present": false
+        },
+        "last": {
+          "sha256": "",
+          "length": 0,
+          "present": false
+        },
+        "parser_matches": {},
+        "parser_contains": {}
+      },
+      "root": ".article__content"
+    },
+    "actual_parser": {
+      "html": {
+        "author_present": false,
+        "content_bytes": 220,
+        "date_present": true,
+        "lead_image_present": false,
+        "nonempty": true,
+        "paragraphs": {
+          "count": 1,
+          "first": {
+            "sha256": "3f50f2b96cdee05203884bd88b8fb2d61c6d1afeed710555d41f0de1ee4643d1",
+            "length": 211,
+            "present": true
+          },
+          "middle": {
+            "sha256": "3f50f2b96cdee05203884bd88b8fb2d61c6d1afeed710555d41f0de1ee4643d1",
+            "length": 211,
+            "present": true
+          },
+          "last": {
+            "sha256": "3f50f2b96cdee05203884bd88b8fb2d61c6d1afeed710555d41f0de1ee4643d1",
+            "length": 211,
+            "present": true
+          },
+          "parser_matches": {},
+          "parser_contains": {}
+        },
+        "title": "Client Challenge",
+        "word_count": 35
+      },
+      "markdown": {
+        "author_present": false,
+        "content_bytes": 211,
+        "date_present": true,
+        "lead_image_present": false,
+        "nonempty": true,
+        "paragraphs": {
+          "count": 0,
+          "first": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "middle": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "last": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "parser_matches": {},
+          "parser_contains": {}
+        },
+        "title": "Client Challenge",
+        "word_count": 35
+      },
+      "text": {
+        "author_present": false,
+        "content_bytes": 211,
+        "date_present": true,
+        "lead_image_present": false,
+        "nonempty": true,
+        "paragraphs": {
+          "count": 0,
+          "first": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "middle": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "last": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "parser_matches": {},
+          "parser_contains": {}
+        },
+        "title": "Client Challenge",
+        "word_count": 35
+      }
+    },
+    "actual_clutter_absence": {
+      "figcaption": {
+        "absence_proven": false,
+        "parser_html_matches": 0,
+        "source_matches": 0,
+        "source_observed": false
+      }
+    },
+    "retained_prose": false
+  },
+  "droppedsettings_evidence": {
+    "source": "inventory/settings-audit.md",
+    "facts": {
+      "AllowMultiple": "No active true values; customFieldValue/custom field extraction takes the first result.",
+      "Format/Timezone": "No member reads; configured hints are ineffective and fixed date parsing remains the consumer.",
+      "Extend": "No consumer; public Result has no extension map.",
+      "NextPageURL": "No active configuration/traversal consumer and no public pagination field.",
+      "Dek/Excerpt": "Not read by tryCustomExtractor as site-specific outputs; generic fallback/result-derived behavior is separate."
+    }
+  }
+}

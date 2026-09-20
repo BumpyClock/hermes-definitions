@@ -1,0 +1,20 @@
+schema: 1
+site: "www.androidcentral.com"
+hosts: ["www.androidcentral.com"]
+metadata:
+  title:
+    - text: "h1"
+    - text: "h1.main-title"
+  author:
+    - attribute: {selector: "meta[name=\"parsely-author\"]", name: "value"}
+  date_published:
+    - attribute: {selector: "meta[name=\"article:published_time\"]", name: "value"}
+  lead_image_url:
+    - attribute: {selector: "meta[name=\"og:image\"]", name: "value"}
+content:
+  groups:
+    - ["#article-body"]
+  remove:
+    - ".intro"
+    - "blockquote"
+  default_cleaner: true

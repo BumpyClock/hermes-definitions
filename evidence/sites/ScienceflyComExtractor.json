@@ -1,0 +1,313 @@
+{
+  "id": "ScienceflyComExtractor",
+  "cohort": "selector-string-2",
+  "definition": "definitions/sciencefly.com.yaml",
+  "cases": [
+    "fixtures/ScienceflyComExtractor/positive.html",
+    "fixtures/ScienceflyComExtractor/missing-metadata.html"
+  ],
+  "sourcepin": {
+    "inventory_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+    "source_file": "internal/extractors/custom/sciencefly_com.go",
+    "source_sha256": "1956cc377a4f6c642b467d52d6089932b3e96efa2b55515f1aefeab7c5080268"
+  },
+  "freshattempts": [
+    {
+      "source_url": "https://sciencefly.com/",
+      "attempted_at": "2026-09-19",
+      "http_status": 200,
+      "final_url": "https://sciencefly.com/",
+      "bytes": 114,
+      "html_sha256": "6dc9c7fc93bb488bb0520a6c780a8d3c0fb5486a4711aca49b4c53fac7393023",
+      "response_body_retained": false,
+      "title_seen": ""
+    }
+  ],
+  "status": "current-layout-unverified",
+  "actualoutcome": {
+    "review": "Current site response produced no title or content through ParseHTML; no representative article body was available.",
+    "selector_signals": [],
+    "title_seen": "",
+    "parser_evaluation": {
+      "entrypoint": "ParseHTML",
+      "formats": {
+        "html": {
+          "author_present": false,
+          "content_bytes": 0,
+          "date_present": false,
+          "lead_image_present": false,
+          "nonempty": false,
+          "paragraphs": {
+            "count": 0,
+            "first": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "middle": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "last": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "parser_matches": {},
+            "parser_contains": {}
+          },
+          "title": "",
+          "word_count": 0
+        },
+        "markdown": {
+          "author_present": false,
+          "content_bytes": 0,
+          "date_present": false,
+          "lead_image_present": false,
+          "nonempty": false,
+          "paragraphs": {
+            "count": 0,
+            "first": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "middle": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "last": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "parser_matches": {},
+            "parser_contains": {}
+          },
+          "title": "",
+          "word_count": 0
+        },
+        "text": {
+          "author_present": false,
+          "content_bytes": 0,
+          "date_present": false,
+          "lead_image_present": false,
+          "nonempty": false,
+          "paragraphs": {
+            "count": 0,
+            "first": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "middle": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "last": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "parser_matches": {},
+            "parser_contains": {}
+          },
+          "title": "",
+          "word_count": 0
+        }
+      },
+      "substantive_body_observed": false,
+      "upstream_body_retained": false
+    },
+    "noise_review": {},
+    "paragraph_retention": {
+      "first_middle_last": {},
+      "source_paragraph_count": 0,
+      "evidence": "SHA-256/length/presence flags only; no paragraph quotations retained."
+    }
+  },
+  "known_changes": [
+    "Typed schema migration of effective selectors, ordered content groups, removals and default-cleaner state."
+  ],
+  "droppedsettings": [
+    "allowMultiple",
+    "format",
+    "timezone",
+    "Extend",
+    "NextPageURL",
+    "unsupported Dek/Excerpt outputs"
+  ],
+  "testedengine": {
+    "build_id": "f727851a7ca4123d73ce939f2830f2d9b35f8a8cc2293a94b6547b4b8d4f03b2",
+    "source_revision": "d1db16178411f5a7f3b508047e37a2a216acb709",
+    "executable_sha256": "9245d570c9396867228f4e68e5f54c6e3e58610f947fa2027b683c40ada6d91c",
+    "parser_eval": "Hermes ParseHTML via current worktree LoadDefinitions; three output formats, no network during parser evaluation."
+  },
+  "bundledigests": {
+    "base_revision": "8a2c997db78011cd41be6cae0fe4334b5a6f4119",
+    "manifest_sha256": "d71e87b9d9aa381e96867e22a43a51051a3d59c5fe80cf11d95e20993627af0c",
+    "archive_sha256": "5a0734a0db330b81ff8dfb26dc1696364447ef30e5502aaf384b96ada98e6869",
+    "version": "cohort-b-38"
+  },
+  "canonical_domain": "sciencefly.com",
+  "hosts": [
+    "sciencefly.com"
+  ],
+  "declared_aliases": [],
+  "alias_semantics": "Exact source-declared hosts with engine exact/www normalization; no aliases beyond frozen configuration.",
+  "source_vs_parser": {
+    "expected_source": {
+      "metadata": {
+        "author": {
+          "source": "",
+          "actual": "",
+          "match": true,
+          "present": false
+        },
+        "date": {
+          "source": "",
+          "actual": "",
+          "match": true,
+          "present": false
+        },
+        "lead_image_url": {
+          "source": "",
+          "actual": "",
+          "match": true,
+          "present": false
+        },
+        "title": {
+          "source": "",
+          "actual": "",
+          "match": true,
+          "present": false
+        }
+      },
+      "paragraphs": {
+        "count": 0,
+        "first": {
+          "sha256": "",
+          "length": 0,
+          "present": false
+        },
+        "middle": {
+          "sha256": "",
+          "length": 0,
+          "present": false
+        },
+        "last": {
+          "sha256": "",
+          "length": 0,
+          "present": false
+        },
+        "parser_matches": {},
+        "parser_contains": {}
+      },
+      "root": "div.theiaPostSlider_slides"
+    },
+    "actual_parser": {
+      "html": {
+        "author_present": false,
+        "content_bytes": 0,
+        "date_present": false,
+        "lead_image_present": false,
+        "nonempty": false,
+        "paragraphs": {
+          "count": 0,
+          "first": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "middle": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "last": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "parser_matches": {},
+          "parser_contains": {}
+        },
+        "title": "",
+        "word_count": 0
+      },
+      "markdown": {
+        "author_present": false,
+        "content_bytes": 0,
+        "date_present": false,
+        "lead_image_present": false,
+        "nonempty": false,
+        "paragraphs": {
+          "count": 0,
+          "first": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "middle": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "last": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "parser_matches": {},
+          "parser_contains": {}
+        },
+        "title": "",
+        "word_count": 0
+      },
+      "text": {
+        "author_present": false,
+        "content_bytes": 0,
+        "date_present": false,
+        "lead_image_present": false,
+        "nonempty": false,
+        "paragraphs": {
+          "count": 0,
+          "first": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "middle": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "last": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "parser_matches": {},
+          "parser_contains": {}
+        },
+        "title": "",
+        "word_count": 0
+      }
+    },
+    "actual_clutter_absence": {},
+    "retained_prose": false
+  },
+  "droppedsettings_evidence": {
+    "source": "inventory/settings-audit.md",
+    "facts": {
+      "AllowMultiple": "No active true values; customFieldValue/custom field extraction takes the first result.",
+      "Format/Timezone": "No member reads; configured hints are ineffective and fixed date parsing remains the consumer.",
+      "Extend": "No consumer; public Result has no extension map.",
+      "NextPageURL": "No active configuration/traversal consumer and no public pagination field.",
+      "Dek/Excerpt": "Not read by tryCustomExtractor as site-specific outputs; generic fallback/result-derived behavior is separate."
+    }
+  }
+}

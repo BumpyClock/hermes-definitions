@@ -1,0 +1,285 @@
+{
+  "id": "RbbtodayComExtractor",
+  "cohort": "selector-string-2",
+  "definition": "definitions/www.rbbtoday.com.yaml",
+  "cases": [
+    "fixtures/RbbtodayComExtractor/positive.html",
+    "fixtures/RbbtodayComExtractor/missing-metadata.html"
+  ],
+  "sourcepin": {
+    "inventory_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+    "source_file": "internal/extractors/custom/www_rbbtoday_com.go",
+    "source_sha256": "37d525a1d9d3780e3a0a18fdd872fc06751dda09c155235561fe3ad416d87280"
+  },
+  "freshattempts": [
+    {
+      "source_url": "https://www.rbbtoday.com/article/2019/04/19/169284.html",
+      "final_url": "https://www.rbbtoday.com/article/2019/04/19/169284.html",
+      "http_status": 200,
+      "bytes": 101281,
+      "html_sha256": "7f58e1a46af99ab1dde70272fc4bee4fa8fa7737324d5c60f1102090c0e8d213",
+      "attempted_at": "2026-09-19",
+      "response_body_retained": false,
+      "title_seen": "小さいのに高性能！Ankerのモバイルプロジェクターで我が家がホームシアターに | RBB TODAYfacebookLINE"
+    }
+  ],
+  "status": "fresh-capture-only",
+  "actualoutcome": {
+    "review": "Representative public article retained the selected non-promotional article text exactly through the stable rich35 probe. The page flattens article text with br elements; its only source p nodes are promotional .arti-giga aside content intentionally removed by the existing definition.",
+    "selector_signals": [
+      ".arti-content",
+      ".writer.writer-name",
+      "header time"
+    ],
+    "title_seen": "小さいのに高性能！Ankerのモバイルプロジェクターで我が家がホームシアターに | RBB TODAY",
+    "parser_evaluation": {
+      "entrypoint": "ParseHTML",
+      "formats": {
+        "html": {
+          "title": "小さいのに高性能！Ankerのモバイルプロジェクターで我が家がホームシアターに",
+          "author_present": true,
+          "date_present": true,
+          "lead_image_present": true,
+          "content_bytes": 7952,
+          "content_sha256": "4c35efcfe6664f3a95a98669ffe153fee8e861781bd98ef005af352e76cbc0b8",
+          "word_count": 65,
+          "nonempty": true,
+          "normalized_body": {
+            "sha256": "2241bf4113f48a3924bce455f68974c547196c99c16b59311e2790c41b5f9cc0",
+            "length": 6077
+          }
+        },
+        "markdown": {
+          "title": "小さいのに高性能！Ankerのモバイルプロジェクターで我が家がホームシアターに",
+          "author_present": true,
+          "date_present": true,
+          "lead_image_present": true,
+          "content_bytes": 7098,
+          "content_sha256": "6126abf231fee5f753a3afdc0a67868da4bdec573911079c16d59a18dda675d2",
+          "word_count": 83,
+          "nonempty": true
+        },
+        "text": {
+          "title": "小さいのに高性能！Ankerのモバイルプロジェクターで我が家がホームシアターに",
+          "author_present": true,
+          "date_present": true,
+          "lead_image_present": true,
+          "content_bytes": 6119,
+          "content_sha256": "d0d1a67f840376380e63078b9bb9ecc49121d0fa61d2a459a26a0f2a3fec8515",
+          "word_count": 65,
+          "nonempty": true
+        }
+      },
+      "substantive_body_observed": true,
+      "upstream_body_retained": false,
+      "engine": "full-transition-rich35-probe/migration-probe"
+    },
+    "noise_review": {
+      ".arti-giga": {
+        "absence_proven": true,
+        "parser_html_matches": 0,
+        "source_matches": 1,
+        "source_observed": true
+      }
+    },
+    "paragraph_retention": {
+      "not_applicable": true,
+      "first_middle_last": {
+        "first": false,
+        "middle": false,
+        "last": false
+      },
+      "source_paragraph_count": 0,
+      "evidence": "No article-body p elements exist after excluding .arti-giga. The normalized br-flattened article body SHA-256/length matches the stable probe exactly."
+    },
+    "source_selection": {
+      "body_selector": ".arti-content text excluding aside.arti-giga",
+      "excluded_promotion_paragraphs": 2,
+      "reason": "Both source p nodes are inside aside.arti-giga and are removed by the legacy-compatible cleanup rule; article body is br-flattened text."
+    }
+  },
+  "known_changes": [
+    "Typed schema migration of effective selectors, ordered content groups, removals and default-cleaner state."
+  ],
+  "droppedsettings": [
+    "allowMultiple",
+    "format",
+    "timezone",
+    "Extend",
+    "NextPageURL",
+    "unsupported Dek/Excerpt outputs"
+  ],
+  "testedengine": {
+    "probe_path": "../hermes/bin/full-transition-rich35-probe/migration-probe",
+    "isolated_probe_sha256": "09386c379f2dac6d3d68f3827a22f2da330077fdd576859831274ae4901fc717",
+    "base_candidate": {
+      "algorithms": [],
+      "boundary": "fixture-resolver-v1",
+      "build_id": "a8c7ade4b6a6fd23a34e9c7a8f7592521fe45bc6c63fb30e4dc3c97f6c0c40e7",
+      "executable_sha256": "b42da73a8d10a3ca3971c407a237b1e5038b79c12bcaca994868cca382341348",
+      "operations": [
+        "condition.descendant",
+        "condition.exists",
+        "condition.number",
+        "condition.text",
+        "content.default_cleaner",
+        "content.groups",
+        "content.preserve",
+        "content.remove",
+        "hosts.exact-www",
+        "hosts.wildcard",
+        "metadata.attribute",
+        "metadata.text",
+        "transform.attribute.copy",
+        "transform.attribute.remove",
+        "transform.attribute.set",
+        "transform.element.create",
+        "transform.element.move",
+        "transform.element.remove",
+        "transform.element.rename",
+        "transform.element.retain",
+        "transform.element.unwrap",
+        "transform.noscript.recover",
+        "transform.regex.capture",
+        "transform.string.replace",
+        "transform.url.build",
+        "transform.url.resolve"
+      ],
+      "protocol": 1,
+      "schema": 1,
+      "source_revision": "d1db16178411f5a7f3b508047e37a2a216acb709",
+      "source_sha256": "c4fea7538aa21b2808e978b607b0066a116b013662ca1fe879df621114491df5"
+    },
+    "probe_source_sha256": "59a66f3b9648ebdf97d997d9110453d6bfa5ca069a0cc29a581d111a62da0040",
+    "parser_eval": "Stable rich35 migration-probe ParseHTML with explicit one-definition YAML sets, caller-supplied public HTML, and no probe HTTP or DNS."
+  },
+  "bundledigests": {
+    "base_revision": "8a2c997db78011cd41be6cae0fe4334b5a6f4119",
+    "manifest_sha256": "d71e87b9d9aa381e96867e22a43a51051a3d59c5fe80cf11d95e20993627af0c",
+    "archive_sha256": "5a0734a0db330b81ff8dfb26dc1696364447ef30e5502aaf384b96ada98e6869",
+    "version": "cohort-b-38"
+  },
+  "canonical_domain": "www.rbbtoday.com",
+  "hosts": [
+    "www.rbbtoday.com"
+  ],
+  "declared_aliases": [],
+  "alias_semantics": "Exact source-declared hosts with engine exact/www normalization; no aliases beyond frozen configuration.",
+  "source_vs_parser": {
+    "expected_source": {
+      "metadata": {
+        "author": {
+          "source": "《KT》",
+          "actual": "《KT》",
+          "match": true,
+          "present": true
+        },
+        "date": {
+          "source": "2019-04-19T09:39:34+09:00",
+          "actual": "2019-04-19",
+          "match": true,
+          "present": true
+        },
+        "lead_image_url": {
+          "source": "https://www.rbbtoday.com/imgs/ogp_f/634815.jpg",
+          "actual": "https://www.rbbtoday.com/imgs/ogp_f/634815.jpg",
+          "match": true,
+          "present": true
+        },
+        "title": {
+          "source": "小さいのに高性能！Ankerのモバイルプロジェクターで我が家がホームシアターに",
+          "actual": "小さいのに高性能！Ankerのモバイルプロジェクターで我が家がホームシアターに",
+          "match": true,
+          "present": true
+        }
+      },
+      "paragraphs": {
+        "count": 0,
+        "first": {
+          "sha256": "",
+          "length": 0,
+          "present": false
+        },
+        "middle": {
+          "sha256": "",
+          "length": 0,
+          "present": false
+        },
+        "last": {
+          "sha256": "",
+          "length": 0,
+          "present": false
+        },
+        "parser_matches": {},
+        "parser_contains": {}
+      },
+      "root": ".arti-content",
+      "normalized_body": {
+        "sha256": "2241bf4113f48a3924bce455f68974c547196c99c16b59311e2790c41b5f9cc0",
+        "length": 6077,
+        "present": true
+      },
+      "source_selection": {
+        "body_selector": ".arti-content text excluding aside.arti-giga",
+        "excluded_promotion_paragraphs": 2,
+        "reason": "Both source p nodes are inside aside.arti-giga and are removed by the legacy-compatible cleanup rule; article body is br-flattened text."
+      }
+    },
+    "actual_parser": {
+      "html": {
+        "title": "小さいのに高性能！Ankerのモバイルプロジェクターで我が家がホームシアターに",
+        "author_present": true,
+        "date_present": true,
+        "lead_image_present": true,
+        "content_bytes": 7952,
+        "content_sha256": "4c35efcfe6664f3a95a98669ffe153fee8e861781bd98ef005af352e76cbc0b8",
+        "word_count": 65,
+        "nonempty": true,
+        "normalized_body": {
+          "sha256": "2241bf4113f48a3924bce455f68974c547196c99c16b59311e2790c41b5f9cc0",
+          "length": 6077,
+          "present": true
+        }
+      },
+      "markdown": {
+        "title": "小さいのに高性能！Ankerのモバイルプロジェクターで我が家がホームシアターに",
+        "author_present": true,
+        "date_present": true,
+        "lead_image_present": true,
+        "content_bytes": 7098,
+        "content_sha256": "6126abf231fee5f753a3afdc0a67868da4bdec573911079c16d59a18dda675d2",
+        "word_count": 83,
+        "nonempty": true
+      },
+      "text": {
+        "title": "小さいのに高性能！Ankerのモバイルプロジェクターで我が家がホームシアターに",
+        "author_present": true,
+        "date_present": true,
+        "lead_image_present": true,
+        "content_bytes": 6119,
+        "content_sha256": "d0d1a67f840376380e63078b9bb9ecc49121d0fa61d2a459a26a0f2a3fec8515",
+        "word_count": 65,
+        "nonempty": true
+      }
+    },
+    "actual_clutter_absence": {
+      ".arti-giga": {
+        "absence_proven": true,
+        "parser_html_matches": 0,
+        "source_matches": 1,
+        "source_observed": true
+      }
+    },
+    "retained_prose": false
+  },
+  "droppedsettings_evidence": {
+    "source": "inventory/settings-audit.md",
+    "facts": {
+      "AllowMultiple": "No active true values; customFieldValue/custom field extraction takes the first result.",
+      "Format/Timezone": "No member reads; configured hints are ineffective and fixed date parsing remains the consumer.",
+      "Extend": "No consumer; public Result has no extension map.",
+      "NextPageURL": "No active configuration/traversal consumer and no public pagination field.",
+      "Dek/Excerpt": "Not read by tryCustomExtractor as site-specific outputs; generic fallback/result-derived behavior is separate."
+    }
+  }
+}

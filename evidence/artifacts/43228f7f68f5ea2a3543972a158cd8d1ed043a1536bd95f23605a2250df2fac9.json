@@ -1,0 +1,369 @@
+{
+  "definitions": "../hermes/bin/issue37-cohortA-correction/definitions",
+  "probe": {
+    "arguments": [
+      "--definitions",
+      "../hermes/bin/issue37-cohortA-correction/definitions",
+      "--html",
+      "/dev/stdin",
+      "--url",
+      "<final_url>",
+      "--format",
+      "<html|markdown|text>"
+    ],
+    "binary": "../hermes/bin/full-transition-corefinal-probe/migration-probe"
+  },
+  "probe_sha256": "e81510f5819e3786ad3e6423c9b3fe521601e5a7440510ea3ed15b47438cba21",
+  "protocol": 1,
+  "records": {
+    "InquisitrExtractor": {
+      "capture": {
+        "captured_at": "2026-09-19T14:45:53.955415+00:00",
+        "content_type": "text/html; charset=utf-8",
+        "encoding": {
+          "declared": "utf-8",
+          "declared_by": "http-content-type",
+          "decoded_utf8_sha256": "b545917a97a8b31dba742dce528fa9614f8d599540ef4933ca11acd69df12cfa",
+          "strict_decode": true
+        },
+        "final_url": "https://www.inquisitr.com/savannah-chrisley-holds-onto-faith-as-parents-are-jailed/",
+        "http_status": 200,
+        "raw_bytes": 145518,
+        "raw_sha256": "b545917a97a8b31dba742dce528fa9614f8d599540ef4933ca11acd69df12cfa"
+      },
+      "parser": {
+        "errors": [],
+        "formats": {
+          "html": {
+            "author_present": true,
+            "body_segments": [
+              {
+                "contained_anywhere": true,
+                "length": 197,
+                "selector": "html.inter_a869fe2d-module__Nl2jCG__variable.poppins_97ae1e30-module__b6aGQG__variable > body > main.content-wrap > div.page-module-scss-module__vTxz7W__pageWrap",
+                "source_sha256": "99e2651a60a0cb93a6d0386d07f3b8e4eefbfcb1d24e08855a3239717e01252e"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 931,
+                "selector": "html.inter_a869fe2d-module__Nl2jCG__variable.poppins_97ae1e30-module__b6aGQG__variable > body > main.content-wrap > div.page-module-scss-module__vTxz7W__pageWrap",
+                "source_sha256": "5d8b460e0d963bbe271a3eb7d9308f48d0bd9596947aff38b70e13086c71315a"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 931,
+                "selector": "html.inter_a869fe2d-module__Nl2jCG__variable.poppins_97ae1e30-module__b6aGQG__variable > body > main.content-wrap > div.page-module-scss-module__vTxz7W__pageWrap",
+                "source_sha256": "5d8b460e0d963bbe271a3eb7d9308f48d0bd9596947aff38b70e13086c71315a"
+              }
+            ],
+            "clutter": [],
+            "date_published_present": true,
+            "headline_matches_source": true,
+            "headline_sha256": "0c673df2b86cde90c9e171d4089c1bff48a011244ddf017071d9e695f4fd3e86",
+            "lead_image_present": true,
+            "named_body_edges": {
+              "first": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "b67627cd6af864fd5264c3935e58b3e218a5dd86b7f88633d7e0fa6ebfc4677c",
+                "source_sha256": "99e2651a60a0cb93a6d0386d07f3b8e4eefbfcb1d24e08855a3239717e01252e"
+              },
+              "last": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "b67627cd6af864fd5264c3935e58b3e218a5dd86b7f88633d7e0fa6ebfc4677c",
+                "source_sha256": "5d8b460e0d963bbe271a3eb7d9308f48d0bd9596947aff38b70e13086c71315a"
+              },
+              "middle": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "b67627cd6af864fd5264c3935e58b3e218a5dd86b7f88633d7e0fa6ebfc4677c",
+                "source_sha256": "5d8b460e0d963bbe271a3eb7d9308f48d0bd9596947aff38b70e13086c71315a"
+              }
+            },
+            "rendered_visible_text_length": 1191,
+            "rendered_visible_text_sha256": "b67627cd6af864fd5264c3935e58b3e218a5dd86b7f88633d7e0fa6ebfc4677c",
+            "source_body_exactly_contained": false
+          },
+          "markdown": {
+            "author_present": true,
+            "body_segments": [
+              {
+                "contained_anywhere": true,
+                "length": 197,
+                "selector": "html.inter_a869fe2d-module__Nl2jCG__variable.poppins_97ae1e30-module__b6aGQG__variable > body > main.content-wrap > div.page-module-scss-module__vTxz7W__pageWrap",
+                "source_sha256": "99e2651a60a0cb93a6d0386d07f3b8e4eefbfcb1d24e08855a3239717e01252e"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 931,
+                "selector": "html.inter_a869fe2d-module__Nl2jCG__variable.poppins_97ae1e30-module__b6aGQG__variable > body > main.content-wrap > div.page-module-scss-module__vTxz7W__pageWrap",
+                "source_sha256": "5d8b460e0d963bbe271a3eb7d9308f48d0bd9596947aff38b70e13086c71315a"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 931,
+                "selector": "html.inter_a869fe2d-module__Nl2jCG__variable.poppins_97ae1e30-module__b6aGQG__variable > body > main.content-wrap > div.page-module-scss-module__vTxz7W__pageWrap",
+                "source_sha256": "5d8b460e0d963bbe271a3eb7d9308f48d0bd9596947aff38b70e13086c71315a"
+              }
+            ],
+            "clutter": [],
+            "date_published_present": true,
+            "headline_matches_source": true,
+            "headline_sha256": "0c673df2b86cde90c9e171d4089c1bff48a011244ddf017071d9e695f4fd3e86",
+            "lead_image_present": true,
+            "named_body_edges": {
+              "first": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "dd913b07aafd7f1da7c1eb0e3ce0bd61e181bc7a8f883921e100e1e910b06000",
+                "source_sha256": "99e2651a60a0cb93a6d0386d07f3b8e4eefbfcb1d24e08855a3239717e01252e"
+              },
+              "last": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "dd913b07aafd7f1da7c1eb0e3ce0bd61e181bc7a8f883921e100e1e910b06000",
+                "source_sha256": "5d8b460e0d963bbe271a3eb7d9308f48d0bd9596947aff38b70e13086c71315a"
+              },
+              "middle": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "dd913b07aafd7f1da7c1eb0e3ce0bd61e181bc7a8f883921e100e1e910b06000",
+                "source_sha256": "5d8b460e0d963bbe271a3eb7d9308f48d0bd9596947aff38b70e13086c71315a"
+              }
+            },
+            "rendered_visible_text_length": 1528,
+            "rendered_visible_text_sha256": "dd913b07aafd7f1da7c1eb0e3ce0bd61e181bc7a8f883921e100e1e910b06000",
+            "source_body_exactly_contained": false
+          },
+          "text": {
+            "author_present": true,
+            "body_segments": [
+              {
+                "contained_anywhere": true,
+                "length": 197,
+                "selector": "html.inter_a869fe2d-module__Nl2jCG__variable.poppins_97ae1e30-module__b6aGQG__variable > body > main.content-wrap > div.page-module-scss-module__vTxz7W__pageWrap",
+                "source_sha256": "99e2651a60a0cb93a6d0386d07f3b8e4eefbfcb1d24e08855a3239717e01252e"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 931,
+                "selector": "html.inter_a869fe2d-module__Nl2jCG__variable.poppins_97ae1e30-module__b6aGQG__variable > body > main.content-wrap > div.page-module-scss-module__vTxz7W__pageWrap",
+                "source_sha256": "5d8b460e0d963bbe271a3eb7d9308f48d0bd9596947aff38b70e13086c71315a"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 931,
+                "selector": "html.inter_a869fe2d-module__Nl2jCG__variable.poppins_97ae1e30-module__b6aGQG__variable > body > main.content-wrap > div.page-module-scss-module__vTxz7W__pageWrap",
+                "source_sha256": "5d8b460e0d963bbe271a3eb7d9308f48d0bd9596947aff38b70e13086c71315a"
+              }
+            ],
+            "clutter": [],
+            "date_published_present": true,
+            "headline_matches_source": true,
+            "headline_sha256": "0c673df2b86cde90c9e171d4089c1bff48a011244ddf017071d9e695f4fd3e86",
+            "lead_image_present": true,
+            "named_body_edges": {
+              "first": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "b67627cd6af864fd5264c3935e58b3e218a5dd86b7f88633d7e0fa6ebfc4677c",
+                "source_sha256": "99e2651a60a0cb93a6d0386d07f3b8e4eefbfcb1d24e08855a3239717e01252e"
+              },
+              "last": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "b67627cd6af864fd5264c3935e58b3e218a5dd86b7f88633d7e0fa6ebfc4677c",
+                "source_sha256": "5d8b460e0d963bbe271a3eb7d9308f48d0bd9596947aff38b70e13086c71315a"
+              },
+              "middle": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "b67627cd6af864fd5264c3935e58b3e218a5dd86b7f88633d7e0fa6ebfc4677c",
+                "source_sha256": "5d8b460e0d963bbe271a3eb7d9308f48d0bd9596947aff38b70e13086c71315a"
+              }
+            },
+            "rendered_visible_text_length": 1191,
+            "rendered_visible_text_sha256": "b67627cd6af864fd5264c3935e58b3e218a5dd86b7f88633d7e0fa6ebfc4677c",
+            "source_body_exactly_contained": false
+          }
+        }
+      },
+      "source": {
+        "body": {
+          "body_exclusions": [],
+          "kind": "semantic-paragraphs",
+          "named_edges": {
+            "first": {
+              "length": 197,
+              "sha256": "99e2651a60a0cb93a6d0386d07f3b8e4eefbfcb1d24e08855a3239717e01252e"
+            },
+            "last": {
+              "length": 931,
+              "sha256": "5d8b460e0d963bbe271a3eb7d9308f48d0bd9596947aff38b70e13086c71315a"
+            },
+            "middle": {
+              "length": 931,
+              "sha256": "5d8b460e0d963bbe271a3eb7d9308f48d0bd9596947aff38b70e13086c71315a"
+            }
+          },
+          "normalized_length": 2061,
+          "normalized_sha256": "77c856b3bffad55a86c75a9a94f435127b527ff44d46d73ab66621b6fe77d8db",
+          "root": "article",
+          "segments": [
+            {
+              "length": 197,
+              "selector": "html.inter_a869fe2d-module__Nl2jCG__variable.poppins_97ae1e30-module__b6aGQG__variable > body > main.content-wrap > div.page-module-scss-module__vTxz7W__pageWrap",
+              "sha256": "99e2651a60a0cb93a6d0386d07f3b8e4eefbfcb1d24e08855a3239717e01252e"
+            },
+            {
+              "length": 931,
+              "selector": "html.inter_a869fe2d-module__Nl2jCG__variable.poppins_97ae1e30-module__b6aGQG__variable > body > main.content-wrap > div.page-module-scss-module__vTxz7W__pageWrap",
+              "sha256": "5d8b460e0d963bbe271a3eb7d9308f48d0bd9596947aff38b70e13086c71315a"
+            },
+            {
+              "length": 931,
+              "selector": "html.inter_a869fe2d-module__Nl2jCG__variable.poppins_97ae1e30-module__b6aGQG__variable > body > main.content-wrap > div.page-module-scss-module__vTxz7W__pageWrap",
+              "sha256": "5d8b460e0d963bbe271a3eb7d9308f48d0bd9596947aff38b70e13086c71315a"
+            }
+          ]
+        },
+        "body_candidates": [
+          {
+            "paragraph_count": 3,
+            "selector": "main.content-wrap",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 1323
+          },
+          {
+            "paragraph_count": 3,
+            "selector": "div.page-module-scss-module__vTxz7W__pageWrap",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 1323
+          },
+          {
+            "paragraph_count": 3,
+            "selector": "div.container.page-module-scss-module__vTxz7W__postDetailContainer",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 1323
+          },
+          {
+            "paragraph_count": 3,
+            "selector": "div.page-module-scss-module__vTxz7W__postDetailWrp",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 1323
+          },
+          {
+            "paragraph_count": 3,
+            "selector": "div.page-module-scss-module__vTxz7W__postDetailCont",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 1323
+          },
+          {
+            "paragraph_count": 3,
+            "selector": "article",
+            "semantic_signals": {
+              "article": true,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 1312
+          },
+          {
+            "paragraph_count": 2,
+            "selector": "div.post-content",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 931
+          },
+          {
+            "paragraph_count": 0,
+            "selector": "div#S:1",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 318
+          },
+          {
+            "paragraph_count": 0,
+            "selector": "section.RecommendedGrid-module-scss-module__23FHIq__wrp.recommended-grid",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 318
+          },
+          {
+            "paragraph_count": 0,
+            "selector": "div.container",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 318
+          },
+          {
+            "paragraph_count": 0,
+            "selector": "div.RecommendedGrid-module-scss-module__23FHIq__grid",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 302
+          },
+          {
+            "paragraph_count": 0,
+            "selector": "div.RecommendedGrid-module-scss-module__23FHIq__card",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 106
+          }
+        ],
+        "clutter": [],
+        "headline_candidates": {
+          "article_h1": {
+            "length": 100,
+            "sha256": "0c673df2b86cde90c9e171d4089c1bff48a011244ddf017071d9e695f4fd3e86"
+          },
+          "document_h1": {
+            "length": 100,
+            "sha256": "0c673df2b86cde90c9e171d4089c1bff48a011244ddf017071d9e695f4fd3e86"
+          },
+          "document_title": {
+            "length": 100,
+            "sha256": "0c673df2b86cde90c9e171d4089c1bff48a011244ddf017071d9e695f4fd3e86"
+          },
+          "og_title": {
+            "length": 100,
+            "sha256": "0c673df2b86cde90c9e171d4089c1bff48a011244ddf017071d9e695f4fd3e86"
+          }
+        },
+        "headline_length": 100,
+        "headline_origin": "article h1",
+        "headline_sha256": "0c673df2b86cde90c9e171d4089c1bff48a011244ddf017071d9e695f4fd3e86"
+      }
+    }
+  }
+}

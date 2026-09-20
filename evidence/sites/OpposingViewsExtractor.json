@@ -1,0 +1,126 @@
+{
+  "protocol": 1,
+  "registry_id": "OpposingViewsExtractor",
+  "cohort": "selector-string-3",
+  "cohort_issue": 40,
+  "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "definition": "definitions/www.opposingviews.com.yaml",
+  "source_file": "internal/extractors/custom/www_opposingviews_com.go",
+  "canonical_domain": "www.opposingviews.com",
+  "hosts": [
+    "www.opposingviews.com"
+  ],
+  "declared_aliases": [],
+  "alias_semantics": "exact canonical host with reviewed www normalization; no additional aliases declared in frozen inventory",
+  "migrated": {
+    "metadata": [
+      "title",
+      "author",
+      "date_published",
+      "lead_image_url"
+    ],
+    "content_groups": [
+      [
+        ".m-detail--body"
+      ],
+      [
+        ".article-content"
+      ]
+    ],
+    "remove": [
+      ".show-for-small-only"
+    ],
+    "default_cleaner": true,
+    "tag_renames": {}
+  },
+  "omitted_or_unsupported": [],
+  "offline_cases": [
+    "OpposingViewsExtractor-synthetic-article"
+  ],
+  "fresh": {
+    "attempts": [
+      {
+        "requested_at_utc": "2026-09-19T12:10:09.341416+00:00",
+        "status": 403,
+        "final_url": "https://www.opposingviews.com/politics/trump-picks-investing-mogul-icahn-advise-him-finance-regulation",
+        "redirects": [],
+        "bytes": 780,
+        "html_sha256": "8be201e7bbdabf521b4a49dc6afbcdd6c1be06be2f7671b05784566880f1692b",
+        "content_type": "text/html;charset=utf-8",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "requested_at_utc": "2026-09-19T12:10:53.545941+00:00",
+        "status": 403,
+        "final_url": "https://www.opposingviews.com/",
+        "redirects": [],
+        "bytes": 780,
+        "html_sha256": "af5236f729898361b981ff75672d8cad1f948609c707b131f2211531344e3e83",
+        "content_type": "text/html;charset=utf-8",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "observations": {
+      "titles": [
+        "opposingviews.com"
+      ],
+      "media_element_count": 0,
+      "metadata_names": [],
+      "noise_class_observations": [],
+      "selector_marker_checks": [],
+      "substantive_paragraphs_summary": [
+        {
+          "sha256": "9a282f229a57b8578c7459a8240aaf182b758df38006c99eaba55c1610d84c07",
+          "chars": 43,
+          "words": 8
+        }
+      ]
+    },
+    "reviewed_expectations": {
+      "metadata": [
+        "title",
+        "author",
+        "date_published",
+        "lead_image_url"
+      ],
+      "body": [
+        "substantive article paragraphs"
+      ],
+      "media": "lead image URL selector where declared",
+      "noise": [
+        ".show-for-small-only"
+      ]
+    },
+    "status": "current-layout-unverified",
+    "validation_note": "No representative article body was obtained after article-specific attempts; homepage/login/blocked/timeout results are not treated as article validation. Offline synthetic coverage remains required.",
+    "homepage_attempt": {
+      "requested_at_utc": "2026-09-19T12:10:53.545941+00:00",
+      "status": 403,
+      "final_url": "https://www.opposingviews.com/",
+      "redirects": [],
+      "bytes": 780,
+      "html_sha256": "af5236f729898361b981ff75672d8cad1f948609c707b131f2211531344e3e83",
+      "content_type": "text/html;charset=utf-8",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "reasonable_attempts_note": "Article URL was unavailable or blocked; one polite homepage fallback was attempted without treating homepage success as article validation.",
+    "parser_evaluation": {
+      "parser": "not-run",
+      "reason": "no obtainable representative article response; homepage/login/blocked/timeout only",
+      "validation_scope": "not treated as parser success"
+    },
+    "yaml_repairs": [],
+    "repair_status": "no selector repair accepted; no safe failing-before/passing-after evidence",
+    "article_link_discovery": {
+      "source": "frozen fixture articleURL/og:url hint or site permalink",
+      "filtering": "article/content permalink only; feeds, static assets, fonts, manifests, navigation, privacy, index and listing URLs excluded",
+      "sample_kind": "no obtainable representative article"
+    }
+  },
+  "consumer_audit": {
+    "CustomExtractor.Dek": "not consumed by custom path; generic GenericDekExtractor supplies current Dek behavior",
+    "CustomExtractor.Excerpt": "not consumed by custom path; Excerpt is derived from content",
+    "CustomExtractor.Extend": "no current consumer or public Result field; known unused"
+  },
+  "status": "current-layout-unverified"
+}

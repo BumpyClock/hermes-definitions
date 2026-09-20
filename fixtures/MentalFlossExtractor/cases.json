@@ -1,0 +1,49 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_mentalfloss_com.go",
+  "cases": [
+    {
+      "file": "positive.html",
+      "seed": "issue38 MentalFlossExtractor positive",
+      "url": "https://www.mentalfloss.com/cohort-b/positive",
+      "exactly_once": [
+        "Positive MentalFlossExtractor body paragraph one."
+      ],
+      "exclude": [
+        "REMOVED_MentalFlossExtractor",
+        "SHOULD_NOT_SURVIVE_MentalFlossExtractor"
+      ],
+      "title": "mentalfloss-com cohort B article",
+      "author": "mentalfloss-com reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.mentalfloss.com/assets/cohort-b.jpg"
+    },
+    {
+      "file": "missing-metadata.html",
+      "seed": "issue38 MentalFlossExtractor missing-metadata",
+      "url": "https://www.mentalfloss.com/cohort-b/missing-metadata",
+      "exactly_once": [
+        "Positive MentalFlossExtractor body paragraph one."
+      ],
+      "exclude": [
+        "REMOVED_MentalFlossExtractor",
+        "SHOULD_NOT_SURVIVE_MentalFlossExtractor"
+      ]
+    },
+    {
+      "file": "current-layout.html",
+      "seed": "issue38 MentalFlossExtractor current-layout regression",
+      "url": "https://www.mentalfloss.com/cohort-b/current-layout",
+      "exactly_once": [
+        "MentalFlossExtractor current-layout body paragraph one."
+      ],
+      "exclude": [
+        "SHOULD_NOT_SURVIVE_MentalFlossExtractor_current_layout"
+      ],
+      "title": "mentalfloss current-layout article",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.mentalfloss.com/assets/current-layout.jpg"
+    }
+  ]
+}

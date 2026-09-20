@@ -1,0 +1,271 @@
+{
+  "protocol": 1,
+  "definitions": [
+    "definitions/abcnews.go.com.yaml",
+    "definitions/www.apple.com.yaml",
+    "definitions/www.bloomberg.com.yaml",
+    "definitions/buzzap.jp.yaml",
+    "definitions/clinicaltrials.gov.yaml",
+    "definitions/genius.com.yaml",
+    "definitions/gothamist.com.yaml",
+    "definitions/ici.radio-canada.ca.yaml",
+    "definitions/jvndb.jvn.jp.yaml",
+    "definitions/www.littlethings.com.yaml",
+    "definitions/www.moongift.jp.yaml",
+    "definitions/www.ossnews.jp.yaml",
+    "definitions/pastebin.com.yaml",
+    "definitions/www.politico.com.yaml",
+    "definitions/www.qdaily.com.yaml",
+    "definitions/www.sbnation.com.yaml",
+    "definitions/www.slate.com.yaml",
+    "definitions/techcrunch.com.yaml",
+    "definitions/thoughtcatalog.com.yaml",
+    "definitions/weekly.ascii.jp.yaml",
+    "definitions/www.infoq.com.yaml",
+    "definitions/www.phoronix.com.yaml",
+    "definitions/www.yomiuri.co.jp.yaml"
+  ],
+  "case_sources": [
+    {
+      "definition": "definitions/abcnews.go.com.yaml",
+      "path": "fixtures/ABCNewsExtractor/cases.json",
+      "prefix": "abcnews",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ]
+    },
+    {
+      "definition": "definitions/www.apple.com.yaml",
+      "path": "fixtures/AppleNewsroomExtractor/cases.json",
+      "prefix": "applenewsroom",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ]
+    },
+    {
+      "definition": "definitions/www.bloomberg.com.yaml",
+      "path": "fixtures/BloombergExtractor/cases.json",
+      "prefix": "bloomberg",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ]
+    },
+    {
+      "definition": "definitions/buzzap.jp.yaml",
+      "path": "fixtures/BuzzapJpExtractor/cases.json",
+      "prefix": "buzzapjp",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ]
+    },
+    {
+      "definition": "definitions/clinicaltrials.gov.yaml",
+      "path": "fixtures/ClinicaltrialsGovExtractor/cases.json",
+      "prefix": "clinicaltrialsgov",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ]
+    },
+    {
+      "definition": "definitions/genius.com.yaml",
+      "path": "fixtures/GeniusExtractor/cases.json",
+      "prefix": "genius",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ]
+    },
+    {
+      "definition": "definitions/gothamist.com.yaml",
+      "path": "fixtures/GothamistExtractor/cases.json",
+      "prefix": "gothamist",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ]
+    },
+    {
+      "definition": "definitions/ici.radio-canada.ca.yaml",
+      "path": "fixtures/IciRadioCanadaCaExtractor/cases.json",
+      "prefix": "iciradiocanadaca",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ]
+    },
+    {
+      "definition": "definitions/jvndb.jvn.jp.yaml",
+      "path": "fixtures/JvndbJvnJpExtractor/cases.json",
+      "prefix": "jvndbjvnjp",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ]
+    },
+    {
+      "definition": "definitions/www.littlethings.com.yaml",
+      "path": "fixtures/LittleThingsExtractor/cases.json",
+      "prefix": "littlethings",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ]
+    },
+    {
+      "definition": "definitions/www.moongift.jp.yaml",
+      "path": "fixtures/MoongiftJpExtractor/cases.json",
+      "prefix": "moongiftjp",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ]
+    },
+    {
+      "definition": "definitions/www.ossnews.jp.yaml",
+      "path": "fixtures/OssnewsJpExtractor/cases.json",
+      "prefix": "ossnewsjp",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ]
+    },
+    {
+      "definition": "definitions/pastebin.com.yaml",
+      "path": "fixtures/PastebinExtractor/cases.json",
+      "prefix": "pastebin",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ]
+    },
+    {
+      "definition": "definitions/www.politico.com.yaml",
+      "path": "fixtures/PoliticoExtractor/cases.json",
+      "prefix": "politico",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ]
+    },
+    {
+      "definition": "definitions/www.qdaily.com.yaml",
+      "path": "fixtures/QdailyExtractor/cases.json",
+      "prefix": "qdaily",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ]
+    },
+    {
+      "definition": "definitions/www.sbnation.com.yaml",
+      "path": "fixtures/SBNationExtractor/cases.json",
+      "prefix": "sbnation",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ]
+    },
+    {
+      "definition": "definitions/www.slate.com.yaml",
+      "path": "fixtures/SlateExtractor/cases.json",
+      "prefix": "slate",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ]
+    },
+    {
+      "definition": "definitions/techcrunch.com.yaml",
+      "path": "fixtures/TechCrunchExtractor/cases.json",
+      "prefix": "techcrunch",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ]
+    },
+    {
+      "definition": "definitions/thoughtcatalog.com.yaml",
+      "path": "fixtures/ThoughtCatalogExtractor/cases.json",
+      "prefix": "thoughtcatalog",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ]
+    },
+    {
+      "definition": "definitions/weekly.ascii.jp.yaml",
+      "path": "fixtures/WeeklyAsciiJpExtractor/cases.json",
+      "prefix": "weeklyasciijp",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ]
+    },
+    {
+      "definition": "definitions/www.infoq.com.yaml",
+      "path": "fixtures/WwwInfoqComExtractor/cases.json",
+      "prefix": "wwwinfoqcom",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ]
+    },
+    {
+      "definition": "definitions/www.phoronix.com.yaml",
+      "path": "fixtures/WwwPhoronixComExtractor/cases.json",
+      "prefix": "wwwphoronixcom",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ]
+    },
+    {
+      "definition": "definitions/www.yomiuri.co.jp.yaml",
+      "path": "fixtures/YomiuriCoJpExtractor/cases.json",
+      "prefix": "yomiuricojp",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ]
+    }
+  ],
+  "operations": [
+    "content.default_cleaner",
+    "content.groups",
+    "content.remove",
+    "hosts.exact-www",
+    "metadata.attribute",
+    "metadata.text",
+    "metadata.text_capture",
+    "transform.element.rename"
+  ],
+  "algorithms": []
+}

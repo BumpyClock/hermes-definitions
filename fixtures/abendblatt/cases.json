@@ -1,0 +1,19 @@
+{
+  "synthetic": true,
+  "source_commit": "d1db16178411f5a7f3b508047e37a2a216acb709",
+  "source_file": "BumpyClock/hermes/internal/extractors/custom/www_abendblatt_de.go",
+  "cases": [
+    {
+      "file": "obfuscated-text.html",
+      "seed": "Original synthetic Abendblatt explicitly named decoder case",
+      "url": "https://www.abendblatt.de/synthetic/obfuscated-text",
+      "title": "Synthetic Abendblatt report",
+      "author": "Dee Reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.abendblatt.de/images/lead.jpg",
+      "exactly_once": ["Hello! decoded Unicode text.", "Unchanged Abendblatt paragraph."],
+      "contains": ["&lt;script&gt;"],
+      "exclude": ["Ifmmp"]
+    }
+  ]
+}

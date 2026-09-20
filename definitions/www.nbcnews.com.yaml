@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "site": "www.nbcnews.com",
+  "hosts": [
+    "www.nbcnews.com"
+  ],
+  "metadata": {
+    "title": [
+      {
+        "text": "div.article-hero-headline h1"
+      },
+      {
+        "text": "div.article-hed h1"
+      }
+    ],
+    "author": [
+      {
+        "text": "div.article-inline-byline span.byline-name"
+      },
+      {
+        "text": "span.byline_author"
+      }
+    ],
+    "date_published": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"article:published\"]",
+          "name": "value"
+        }
+      },
+      {
+        "attribute": {
+          "selector": ".flag_article-wrapper time.timestamp_article[datetime]",
+          "name": "datetime"
+        }
+      },
+      {
+        "text": ".flag_article-wrapper time"
+      }
+    ],
+    "lead_image_url": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"og:image\"]",
+          "name": "value"
+        }
+      }
+    ]
+  },
+  "content": {
+    "groups": [
+      [
+        "div.article-body__content"
+      ],
+      [
+        "div.article-body"
+      ]
+    ]
+  }
+}

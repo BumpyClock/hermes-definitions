@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "site": "getnews.jp",
+  "hosts": [
+    "getnews.jp"
+  ],
+  "metadata": {
+    "title": [
+      {
+        "text": "article h1"
+      }
+    ],
+    "author": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"article:author\"]",
+          "name": "value"
+        }
+      },
+      {
+        "text": "span.prof"
+      }
+    ],
+    "date_published": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"article:published_time\"]",
+          "name": "value"
+        }
+      },
+      {
+        "attribute": {
+          "selector": "ul.cattag-top time",
+          "name": "datetime"
+        }
+      }
+    ],
+    "lead_image_url": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"og:image\"]",
+          "name": "value"
+        }
+      }
+    ]
+  },
+  "content": {
+    "groups": [
+      [
+        "div.post-bodycopy"
+      ]
+    ]
+  }
+}

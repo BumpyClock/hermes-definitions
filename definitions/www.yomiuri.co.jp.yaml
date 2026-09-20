@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "site": "www.yomiuri.co.jp",
+  "hosts": [
+    "www.yomiuri.co.jp"
+  ],
+  "metadata": {
+    "title": [
+      {
+        "text": "h1.title-article.c-article-title"
+      }
+    ],
+    "date_published": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"article:published_time\"]",
+          "name": "value"
+        }
+      }
+    ],
+    "lead_image_url": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"og:image\"]",
+          "name": "value"
+        }
+      }
+    ]
+  },
+  "content": {
+    "groups": [
+      [
+        "div.p-main-contents"
+      ]
+    ]
+  }
+}

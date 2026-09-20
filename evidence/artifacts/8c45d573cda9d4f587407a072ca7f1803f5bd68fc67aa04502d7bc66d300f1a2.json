@@ -1,0 +1,83 @@
+{
+  "engine_build_id": "fc9a29d2f3dbc140ddc8a72d2fd87e4828362cd25f03a3b9c2a97da8a231588d",
+  "executable_sha256": "ac818f734c59613e63b4e7e76e4178ece56421fdf26d78e2624592ffaed4ddba",
+  "scope": "custom content selection with generic fallback disabled; timestamp precision is verified separately by the newer bound probe",
+  "results": {
+    "CBSSportsExtractor": {
+      "result": {
+        "definitions_configured": true,
+        "fallback": false,
+        "content_type": "html",
+        "legacy": {
+          "content_empty": true,
+          "content_length": 0,
+          "extractor_used": "custom:www.cbssports.com",
+          "contains": [
+            false,
+            false
+          ],
+          "excludes": [
+            true,
+            true
+          ]
+        },
+        "current": {
+          "content_empty": false,
+          "content_length": 89,
+          "extractor_used": "custom:www.cbssports.com",
+          "contains": [
+            true,
+            true
+          ],
+          "excludes": [
+            true,
+            true
+          ]
+        }
+      },
+      "current_sha256": "9dad358b02e083b77d2a2ad45cf377365b5e35bd0dd0ee17a3c30ec3fb4c3b94",
+      "legacy_sha256": "199a3c8945d794eb665c06a455fddca3aa7e3c07c7bbf6613349418ddcbf455b",
+      "fixture": "fixtures/CBSSportsExtractor/current-live-intro.html",
+      "fixture_sha256": "b1786d9a95a5e1b0fa70ff66424fe248bc6b4052baa81994e9d887c31b53dce0"
+    },
+    "ScanNetsecurityNeJpExtractor": {
+      "result": {
+        "definitions_configured": true,
+        "fallback": false,
+        "content_type": "html",
+        "legacy": {
+          "content_empty": true,
+          "content_length": 0,
+          "extractor_used": "custom:scan.netsecurity.ne.jp",
+          "contains": [
+            false,
+            false
+          ],
+          "excludes": [
+            true,
+            true,
+            true
+          ]
+        },
+        "current": {
+          "content_empty": false,
+          "content_length": 108,
+          "extractor_used": "custom:scan.netsecurity.ne.jp",
+          "contains": [
+            true,
+            true
+          ],
+          "excludes": [
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "current_sha256": "68e89bc46bf6490d11ed46cd2be16d7340445031fcd844991639532ba3036ca6",
+      "legacy_sha256": "35197677080f75e2580414d7c2bb9c293f924d66b8336f733e038421a351ae8a",
+      "fixture": "fixtures/ScanNetsecurityNeJpExtractor/current-horizontal.html",
+      "fixture_sha256": "933a54b9c593dfa55043cb0788486ba19801f941163d693497e7d89cb500b34a"
+    }
+  }
+}

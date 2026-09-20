@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "site": "www.dmagazine.com",
+  "hosts": [
+    "www.dmagazine.com"
+  ],
+  "metadata": {
+    "title": [
+      {
+        "text": "h1.story__title"
+      }
+    ],
+    "author": [
+      {
+        "text": ".story__info .story__info__item:first-child"
+      }
+    ],
+    "date_published": [
+      {
+        "text": ".story__info"
+      }
+    ],
+    "lead_image_url": [
+      {
+        "attribute": {
+          "selector": "article figure a:first-child",
+          "name": "href"
+        }
+      }
+    ]
+  },
+  "content": {
+    "groups": [
+      [
+        ".story__content"
+      ]
+    ]
+  }
+}

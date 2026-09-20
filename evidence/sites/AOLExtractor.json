@@ -1,0 +1,591 @@
+{
+  "protocol": 1,
+  "id": "AOLExtractor",
+  "cohort": "selector-string-1",
+  "definition": "definitions/www.aol.com.yaml",
+  "source_pin": {
+    "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+    "inventory": "inventory/sites/AOLExtractor.json",
+    "extractor": "internal/extractors/custom/www_aol_com.go"
+  },
+  "case_paths": [
+    "fixtures/AOLExtractor/cases.json",
+    "fixtures/AOLExtractor/AOLExtractor-missing-optional.html",
+    "fixtures/AOLExtractor/AOLExtractor-synthetic-article.html"
+  ],
+  "attempts": [
+    {
+      "kind": "homepage",
+      "url": "https://www.aol.com/",
+      "attempted_at": "2026-09-19T13:06:08.386315+00:00",
+      "status": 200,
+      "final_url": "https://www.aol.com/",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 1390106,
+      "original_html_sha256": "ffe275c849623bec6a9096f6322e6907f0c3ab1e0be7b1eb408899182e973379",
+      "error": null
+    },
+    {
+      "kind": "article-specific",
+      "url": "https://www.aol.com/entertainment/tom-cruise-gets-ruthlessly-mocked-over-embarrassing-new-photoshoot-as-fans-zero-in-on-his-unusual-look-004640000.html",
+      "attempted_at": "2026-09-19T13:09:21.629216+00:00",
+      "status": 200,
+      "final_url": "https://www.aol.com/entertainment/tom-cruise-gets-ruthlessly-mocked-over-embarrassing-new-photoshoot-as-fans-zero-in-on-his-unusual-look-004640000.html",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 788460,
+      "original_html_sha256": "be73a7e3ced96ba4a1b269ab450cb88bfe358c397254e3f14f90c09cb740cf12",
+      "error": null
+    }
+  ],
+  "status": "fresh-validated",
+  "status_reason": "Representative capture has an independent canonical headline and all named source body edges are retained in HTML, Markdown, and text.",
+  "observations": {
+    "homepage_candidate_links": [
+      "https://www.aol.com/entertainment/tom-cruise-gets-ruthlessly-mocked-over-embarrassing-new-photoshoot-as-fans-zero-in-on-his-unusual-look-004640000.html",
+      "https://www.aol.com/article/m/happened-trees-bothell-everett-highway-9ca2deba-2f5c-513b-a300-cc37a216a966.html",
+      "https://www.aol.com/article/m/father-sues-washington-state-school-70aa9697-9216-5333-803d-04e66f65f387.html",
+      "https://www.aol.com/article/m/bellevue-police-arrest-man-accused-4355e7d3-bbb6-5950-910d-58246e8a6ae6.html",
+      "https://www.aol.com/news/trending/"
+    ],
+    "titles": [
+      "Tom Cruise gets ruthlessly mocked over \u201cembarrassing\u201d new photoshoot as fans zero in on his unusual look - AOL",
+      "Tom Cruise gets ruthlessly mocked over \u201cembarrassing\u201d new photoshoot as fans zero in on his unusual look",
+      "Tom Cruise\u2019s Photoshoot Has Everyone Talking  ( People)",
+      "The Internet Has Thoughts About Tom Cruise\u2019s New Look  ( Entertainment Weekly)",
+      "We Need to Talk About These Tom Cruise Photos  ( Cosmopolitan)"
+    ],
+    "substantive_paragraph_hashes": [
+      {
+        "sha256": "b15292f7da7596c6aa294f5299ccccffc9c3e22f9e6b14d1fccb3761913fa0db",
+        "length": 175
+      },
+      {
+        "sha256": "6b459e0682a2db7853545cabc9112edea142ec6c5573fa8eb6e419eb6df36fee",
+        "length": 144
+      },
+      {
+        "sha256": "3fc3c41d97d2de6eb31676dc27b9e7afa04b650af117fefdf250d64e63aa3ae8",
+        "length": 120
+      }
+    ],
+    "media_element_count": 34,
+    "noise_observations": [
+      "Publisher HTML was reviewed in session-state only; no raw publisher body is committed."
+    ]
+  },
+  "intentional_output_changes": {
+    "metadata": "Ordered typed title/author/date/image selectors preserve frozen alternatives; Dek/Excerpt are omitted because the legacy custom path does not publish them.",
+    "content": "Ordered groups, removals, default-cleaner state, and simple renames are represented in schema 1.",
+    "fresh_repairs": []
+  },
+  "dead_settings": {
+    "omitted": [
+      "allowMultiple",
+      "format",
+      "timezone",
+      "Extend",
+      "NextPageURL"
+    ],
+    "evidence": "inventory/settings-audit.md",
+    "consumer_evidence": {
+      "allowMultiple": "Frozen customFieldValue always selects First and firstCustomField returns the first nonempty selector; no active definition relies on multivalue output.",
+      "format_timezone": "Frozen extract_all_fields never reads FieldExtractor.Format or Timezone; parseDate uses fixed layouts, and the baseline differential probe found unchanged results when these settings vary.",
+      "Extend": "Frozen custom extraction constructs fixed public results and the public Result has no extension map; Extend is not consumed.",
+      "NextPageURL": "Frozen extraction does not set pagination and public Result does not expose it; no active pagination consumer exists."
+    }
+  },
+  "tested_engine": {
+    "contract": "hermes-local-definitions-v1",
+    "build_id": "64e66221884dbcff2b8ec9cd2e66ed8d8f6693f0a99d8ba63575d487ba6324ce",
+    "executable_sha256": "e09da3a4bd8e891409fe4602f51e0be532aaeab9f4d82bae4f765cc7b5f86172",
+    "receipt": "../hermes/bin/full-transition-acceptance-candidate-v3/engine.json",
+    "scope": "current canonical fixture conformance; individual public-capture proofs retain their own pinned probe identities"
+  },
+  "bundle": {
+    "version": "cohort37-acceptance-v3",
+    "scope": "pilot",
+    "spec": "evidence/cohorts/37-spec.json",
+    "manifest_sha256": "a297cfdfe5c361a478fddd0e30887cce8dfaa4765fc56e5e0c8c52ede1d50ac7",
+    "archive_sha256": "0ac90a5c384d88216890022edbc344819ce57083b634908014f4f0240398cee0",
+    "case_format_runs": 183,
+    "http_operations": 0,
+    "offline_lookups": 366,
+    "report": "../hermes/bin/cohort37-acceptance-v3/conformance-report.json",
+    "report_sha256": "d92c294f598c865bef843ee0de08118074242bef34fb96298f2210f2932a3d5d"
+  },
+  "source_inventory": "inventory/sites/AOLExtractor.json",
+  "parser_probe": {
+    "entrypoint": "hermes.New(WithDefinitions).ParseHTML",
+    "url": "https://www.aol.com/entertainment/tom-cruise-gets-ruthlessly-mocked-over-embarrassing-new-photoshoot-as-fans-zero-in-on-his-unusual-look-004640000.html",
+    "title": "Tom Cruise gets ruthlessly mocked over \u201cembarrassing\u201d new photoshoot as fans zero in on his unusual look - AOL",
+    "author_present": true,
+    "date_published": "",
+    "lead_image_present": true,
+    "content_nonempty": true,
+    "content_length": 752,
+    "content_sha256": "c5e2851495f00491f3c3c6e2ad9814cdf2bb66d2495ff7b70bbee34ca7ab52d8",
+    "errors": ""
+  },
+  "independent_source_parser": {
+    "source_capture": {
+      "url": "https://www.aol.com/entertainment/tom-cruise-gets-ruthlessly-mocked-over-embarrassing-new-photoshoot-as-fans-zero-in-on-his-unusual-look-004640000.html",
+      "raw_file": "AOLExtractor-article.html",
+      "bytes": 788460,
+      "sha256": "be73a7e3ced96ba4a1b269ab450cb88bfe358c397254e3f14f90c09cb740cf12",
+      "retained_outside_repository": true,
+      "encoding": {
+        "original_raw_sha256": "be73a7e3ced96ba4a1b269ab450cb88bfe358c397254e3f14f90c09cb740cf12",
+        "declared_content_type": "text/html; charset=utf-8",
+        "decoded_input_encoding": "UTF-8",
+        "decoded_input_sha256": "be73a7e3ced96ba4a1b269ab450cb88bfe358c397254e3f14f90c09cb740cf12",
+        "transcoded": false,
+        "decoding_errors": false
+      }
+    },
+    "source_expected": {
+      "title_present": true,
+      "title_sha256": "0c936cf6c525a428cc09a225d7235cbc942dcf21e8bd41fb98ca315d1fd9db9e",
+      "author_present": true,
+      "date_present": false,
+      "lead_image_present": true,
+      "paragraphs": {
+        "count": 5,
+        "first": {
+          "present": true,
+          "length": 175,
+          "sha256": "b15292f7da7596c6aa294f5299ccccffc9c3e22f9e6b14d1fccb3761913fa0db"
+        },
+        "middle": {
+          "present": true,
+          "length": 119,
+          "sha256": "42a286f076d19d0c088214da19b193e888cf04052ad973dea82adafe7e16a1de"
+        },
+        "last": {
+          "present": true,
+          "length": 127,
+          "sha256": "39f52cafb8c7fa71a8e7fdb24467dcfd072fa4126f15d71d401f9c01dae94be4"
+        }
+      }
+    },
+    "parser_observed": {
+      "title_present": true,
+      "title_sha256": "980df209d9dd7dc26ef6ad859f2e69aade3e931c7a5ac035367689fcd2a45b5e",
+      "author_present": true,
+      "date_present": false,
+      "lead_image_present": true,
+      "content_nonempty": true
+    },
+    "source_vs_parser": {
+      "headline_match": true,
+      "metadata_presence_match": {
+        "author": true,
+        "date": true,
+        "lead_image": true
+      },
+      "paragraph_boundaries": {
+        "source": {
+          "count": 5,
+          "first": {
+            "present": true,
+            "length": 175,
+            "sha256": "b15292f7da7596c6aa294f5299ccccffc9c3e22f9e6b14d1fccb3761913fa0db"
+          },
+          "middle": {
+            "present": true,
+            "length": 119,
+            "sha256": "42a286f076d19d0c088214da19b193e888cf04052ad973dea82adafe7e16a1de"
+          },
+          "last": {
+            "present": true,
+            "length": 127,
+            "sha256": "39f52cafb8c7fa71a8e7fdb24467dcfd072fa4126f15d71d401f9c01dae94be4"
+          }
+        },
+        "parser": {
+          "count": 5,
+          "first": {
+            "present": true,
+            "length": 175,
+            "sha256": "b15292f7da7596c6aa294f5299ccccffc9c3e22f9e6b14d1fccb3761913fa0db"
+          },
+          "middle": {
+            "present": true,
+            "length": 119,
+            "sha256": "42a286f076d19d0c088214da19b193e888cf04052ad973dea82adafe7e16a1de"
+          },
+          "last": {
+            "present": true,
+            "length": 127,
+            "sha256": "39f52cafb8c7fa71a8e7fdb24467dcfd072fa4126f15d71d401f9c01dae94be4"
+          }
+        },
+        "comparison": {
+          "first": {
+            "source_present": true,
+            "parser_present": true,
+            "hash_match": true,
+            "source_length": 175,
+            "parser_length": 175
+          },
+          "middle": {
+            "source_present": true,
+            "parser_present": true,
+            "hash_match": true,
+            "source_length": 119,
+            "parser_length": 119
+          },
+          "last": {
+            "source_present": true,
+            "parser_present": true,
+            "hash_match": true,
+            "source_length": 127,
+            "parser_length": 127
+          }
+        }
+      }
+    },
+    "actual_clutter_absence": []
+  },
+  "stable_rich35_probe": {
+    "binary_sha256": "09386c379f2dac6d3d68f3827a22f2da330077fdd576859831274ae4901fc717",
+    "binary": "bin/full-transition-rich35-probe/migration-probe",
+    "url": "https://www.aol.com/entertainment/tom-cruise-gets-ruthlessly-mocked-over-embarrassing-new-photoshoot-as-fans-zero-in-on-his-unusual-look-004640000.html",
+    "formats": {
+      "html": {
+        "title_present": true,
+        "title_sha256": "980df209d9dd7dc26ef6ad859f2e69aade3e931c7a5ac035367689fcd2a45b5e",
+        "author_present": true,
+        "date_present": false,
+        "lead_image_present": true,
+        "content_nonempty": true,
+        "content_length": 740,
+        "content_sha256": "c5e2851495f00491f3c3c6e2ad9814cdf2bb66d2495ff7b70bbee34ca7ab52d8",
+        "word_count": 109,
+        "paragraph_boundaries": {
+          "count": 5,
+          "first": {
+            "present": true,
+            "length": 175,
+            "sha256": "b15292f7da7596c6aa294f5299ccccffc9c3e22f9e6b14d1fccb3761913fa0db"
+          },
+          "middle": {
+            "present": true,
+            "length": 119,
+            "sha256": "42a286f076d19d0c088214da19b193e888cf04052ad973dea82adafe7e16a1de"
+          },
+          "last": {
+            "present": true,
+            "length": 127,
+            "sha256": "39f52cafb8c7fa71a8e7fdb24467dcfd072fa4126f15d71d401f9c01dae94be4"
+          }
+        }
+      },
+      "markdown": {
+        "title_present": true,
+        "title_sha256": "980df209d9dd7dc26ef6ad859f2e69aade3e931c7a5ac035367689fcd2a45b5e",
+        "author_present": true,
+        "date_present": false,
+        "lead_image_present": true,
+        "content_nonempty": true,
+        "content_length": 685,
+        "content_sha256": "0ddb7cf879e58da4b9d727ea05685b94d1bcc6958392b6615a6887eeae49f6ef",
+        "word_count": 113
+      },
+      "text": {
+        "title_present": true,
+        "title_sha256": "980df209d9dd7dc26ef6ad859f2e69aade3e931c7a5ac035367689fcd2a45b5e",
+        "author_present": true,
+        "date_present": false,
+        "lead_image_present": true,
+        "content_nonempty": true,
+        "content_length": 677,
+        "content_sha256": "f70132ac5dcc2a42f8e793be295511c354edf968ecc9eb1d3c290a794b3d2a34",
+        "word_count": 109
+      }
+    },
+    "source_vs_stable_probe": {
+      "paragraph_boundaries": {
+        "source": {
+          "count": 5,
+          "first": {
+            "present": true,
+            "length": 175,
+            "sha256": "b15292f7da7596c6aa294f5299ccccffc9c3e22f9e6b14d1fccb3761913fa0db"
+          },
+          "middle": {
+            "present": true,
+            "length": 119,
+            "sha256": "42a286f076d19d0c088214da19b193e888cf04052ad973dea82adafe7e16a1de"
+          },
+          "last": {
+            "present": true,
+            "length": 127,
+            "sha256": "39f52cafb8c7fa71a8e7fdb24467dcfd072fa4126f15d71d401f9c01dae94be4"
+          }
+        },
+        "probe_html": {
+          "count": 5,
+          "first": {
+            "present": true,
+            "length": 175,
+            "sha256": "b15292f7da7596c6aa294f5299ccccffc9c3e22f9e6b14d1fccb3761913fa0db"
+          },
+          "middle": {
+            "present": true,
+            "length": 119,
+            "sha256": "42a286f076d19d0c088214da19b193e888cf04052ad973dea82adafe7e16a1de"
+          },
+          "last": {
+            "present": true,
+            "length": 127,
+            "sha256": "39f52cafb8c7fa71a8e7fdb24467dcfd072fa4126f15d71d401f9c01dae94be4"
+          }
+        },
+        "comparison": {
+          "first": {
+            "source_present": true,
+            "probe_present": true,
+            "hash_match": true,
+            "source_length": 175,
+            "probe_length": 175
+          },
+          "middle": {
+            "source_present": true,
+            "probe_present": true,
+            "hash_match": true,
+            "source_length": 119,
+            "probe_length": 119
+          },
+          "last": {
+            "source_present": true,
+            "probe_present": true,
+            "hash_match": true,
+            "source_length": 127,
+            "probe_length": 127
+          }
+        }
+      },
+      "metadata_presence_match": {
+        "author_present": true,
+        "date_present": true,
+        "lead_image_present": true
+      },
+      "headline_exact_hash_match": false
+    },
+    "input_encoding": {
+      "original_raw_sha256": "be73a7e3ced96ba4a1b269ab450cb88bfe358c397254e3f14f90c09cb740cf12",
+      "declared_content_type": "text/html; charset=utf-8",
+      "decoded_input_encoding": "UTF-8",
+      "decoded_input_sha256": "be73a7e3ced96ba4a1b269ab450cb88bfe358c397254e3f14f90c09cb740cf12",
+      "transcoded": false,
+      "decoding_errors": false
+    }
+  },
+  "superseded_2026_09_19": {
+    "reason": "The earlier positional paragraph/hash claim is not acceptance evidence after the corrected independent-oracle review.",
+    "correction": "correction_2026_09_19"
+  },
+  "correction_2026_09_19": {
+    "protocol": 1,
+    "capture_artifact": {
+      "path": "../hermes/bin/issue37-cohortA-correction/capture-report-v2.json",
+      "sha256": "e6d9d23d68ea6d1e24c4cc48078cd7c3c33ee7f5fa5b6965652bb7d0baca5d10"
+    },
+    "probe": {
+      "binary": "../hermes/bin/full-transition-structured41-probe/migration-probe",
+      "sha256": "e64c98838ebfde3e9be59de048eec7e41f19e46406b3e097d3ded964ebb179ac"
+    },
+    "independent_oracle": {
+      "capture": {
+        "captured_at": "2026-09-19T13:43:17.479715+00:00",
+        "content_type": "text/html; charset=utf-8",
+        "encoding": {
+          "declared": "utf-8",
+          "declared_by": "http-content-type",
+          "decoded_utf8_sha256": "c33eb9d6bd3ec1d48992bf5d8c3fb56b03610c0f7d825830dcf85d81ebebafa5",
+          "strict_decode": true
+        },
+        "final_url": "https://www.aol.com/entertainment/tom-cruise-gets-ruthlessly-mocked-over-embarrassing-new-photoshoot-as-fans-zero-in-on-his-unusual-look-004640000.html",
+        "http_status": 200,
+        "raw_bytes": 788054,
+        "raw_sha256": "c33eb9d6bd3ec1d48992bf5d8c3fb56b03610c0f7d825830dcf85d81ebebafa5"
+      },
+      "parser": {
+        "errors": [],
+        "formats": {
+          "html": {
+            "clutter": [],
+            "headline_matches_source": true,
+            "headline_sha256": "980df209d9dd7dc26ef6ad859f2e69aade3e931c7a5ac035367689fcd2a45b5e",
+            "named_body_edges": {
+              "first": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "f70132ac5dcc2a42f8e793be295511c354edf968ecc9eb1d3c290a794b3d2a34",
+                "source_sha256": "b15292f7da7596c6aa294f5299ccccffc9c3e22f9e6b14d1fccb3761913fa0db"
+              },
+              "last": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "f70132ac5dcc2a42f8e793be295511c354edf968ecc9eb1d3c290a794b3d2a34",
+                "source_sha256": "39f52cafb8c7fa71a8e7fdb24467dcfd072fa4126f15d71d401f9c01dae94be4"
+              },
+              "middle": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "f70132ac5dcc2a42f8e793be295511c354edf968ecc9eb1d3c290a794b3d2a34",
+                "source_sha256": "42a286f076d19d0c088214da19b193e888cf04052ad973dea82adafe7e16a1de"
+              }
+            },
+            "rendered_visible_text_length": 677,
+            "rendered_visible_text_sha256": "f70132ac5dcc2a42f8e793be295511c354edf968ecc9eb1d3c290a794b3d2a34",
+            "source_body_exactly_contained": false
+          },
+          "markdown": {
+            "clutter": [],
+            "headline_matches_source": true,
+            "headline_sha256": "980df209d9dd7dc26ef6ad859f2e69aade3e931c7a5ac035367689fcd2a45b5e",
+            "named_body_edges": {
+              "first": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "d071f4857a4490dd7664c0bf2856368167881640ce3f55ca6c87c9d4c5c737b2",
+                "source_sha256": "b15292f7da7596c6aa294f5299ccccffc9c3e22f9e6b14d1fccb3761913fa0db"
+              },
+              "last": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "d071f4857a4490dd7664c0bf2856368167881640ce3f55ca6c87c9d4c5c737b2",
+                "source_sha256": "39f52cafb8c7fa71a8e7fdb24467dcfd072fa4126f15d71d401f9c01dae94be4"
+              },
+              "middle": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "d071f4857a4490dd7664c0bf2856368167881640ce3f55ca6c87c9d4c5c737b2",
+                "source_sha256": "42a286f076d19d0c088214da19b193e888cf04052ad973dea82adafe7e16a1de"
+              }
+            },
+            "rendered_visible_text_length": 681,
+            "rendered_visible_text_sha256": "d071f4857a4490dd7664c0bf2856368167881640ce3f55ca6c87c9d4c5c737b2",
+            "source_body_exactly_contained": false
+          },
+          "text": {
+            "clutter": [],
+            "headline_matches_source": true,
+            "headline_sha256": "980df209d9dd7dc26ef6ad859f2e69aade3e931c7a5ac035367689fcd2a45b5e",
+            "named_body_edges": {
+              "first": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "f70132ac5dcc2a42f8e793be295511c354edf968ecc9eb1d3c290a794b3d2a34",
+                "source_sha256": "b15292f7da7596c6aa294f5299ccccffc9c3e22f9e6b14d1fccb3761913fa0db"
+              },
+              "last": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "f70132ac5dcc2a42f8e793be295511c354edf968ecc9eb1d3c290a794b3d2a34",
+                "source_sha256": "39f52cafb8c7fa71a8e7fdb24467dcfd072fa4126f15d71d401f9c01dae94be4"
+              },
+              "middle": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "f70132ac5dcc2a42f8e793be295511c354edf968ecc9eb1d3c290a794b3d2a34",
+                "source_sha256": "42a286f076d19d0c088214da19b193e888cf04052ad973dea82adafe7e16a1de"
+              }
+            },
+            "rendered_visible_text_length": 677,
+            "rendered_visible_text_sha256": "f70132ac5dcc2a42f8e793be295511c354edf968ecc9eb1d3c290a794b3d2a34",
+            "source_body_exactly_contained": false
+          }
+        }
+      },
+      "source": {
+        "body": {
+          "body_exclusions": [],
+          "kind": "semantic-paragraphs",
+          "named_edges": {
+            "first": {
+              "length": 175,
+              "sha256": "b15292f7da7596c6aa294f5299ccccffc9c3e22f9e6b14d1fccb3761913fa0db"
+            },
+            "last": {
+              "length": 127,
+              "sha256": "39f52cafb8c7fa71a8e7fdb24467dcfd072fa4126f15d71d401f9c01dae94be4"
+            },
+            "middle": {
+              "length": 119,
+              "sha256": "42a286f076d19d0c088214da19b193e888cf04052ad973dea82adafe7e16a1de"
+            }
+          },
+          "normalized_length": 695,
+          "normalized_sha256": "6005a8553f66e5432fb7fe87eb093346331318469fa71d6ae67686e86878b244",
+          "root": "article#article-ea287c1c-5cbb-4347-8797-fe960d55b97b.article-container",
+          "segments": [
+            {
+              "length": 175,
+              "selector": "p",
+              "sha256": "b15292f7da7596c6aa294f5299ccccffc9c3e22f9e6b14d1fccb3761913fa0db"
+            },
+            {
+              "length": 143,
+              "selector": "p",
+              "sha256": "f796fdfddaae888e45beb856f5e32dc7e87674c104a062f09b362f8634588623"
+            },
+            {
+              "length": 13,
+              "selector": "p",
+              "sha256": "e175f9d813a1ef473eec7391ab19f0fceb1b1c43520f06459ba204c2657e0d7c"
+            },
+            {
+              "length": 119,
+              "selector": "p",
+              "sha256": "42a286f076d19d0c088214da19b193e888cf04052ad973dea82adafe7e16a1de"
+            },
+            {
+              "length": 113,
+              "selector": "p",
+              "sha256": "74ecd6e45abc3dc79dc72bcfb62a0d653c4d78d35f4c683626e34b5930465bda"
+            },
+            {
+              "length": 127,
+              "selector": "p",
+              "sha256": "39f52cafb8c7fa71a8e7fdb24467dcfd072fa4126f15d71d401f9c01dae94be4"
+            }
+          ]
+        },
+        "clutter": [],
+        "headline_length": 110,
+        "headline_origin": "meta[property=og:title] (AOL canonical article title)",
+        "headline_sha256": "980df209d9dd7dc26ef6ad859f2e69aade3e931c7a5ac035367689fcd2a45b5e"
+      }
+    },
+    "metadata_presence": {
+      "source": {
+        "author": true,
+        "date_published": false,
+        "lead_image": true
+      },
+      "rendered_html": {
+        "author": true,
+        "date_published": false,
+        "lead_image": true
+      },
+      "matches": {
+        "author": true,
+        "date_published": true,
+        "lead_image": true
+      }
+    }
+  },
+  "historical_conformance": {
+    "before_final_cohort_reconciliation": {
+      "tested_engine": {
+        "contract": "hermes-local-definitions-v1",
+        "build_id": "f727851a7ca4123d73ce939f2830f2d9b35f8a8cc2293a94b6547b4b8d4f03b2",
+        "executable_sha256": "9245d570c9396867228f4e68e5f54c6e3e58610f947fa2027b683c40ada6d91c",
+        "receipt": "bin/issue33-current-candidate-final/engine.json"
+      },
+      "bundle": {
+        "version": "cohort37-pilot",
+        "scope": "pilot",
+        "spec": "evidence/cohorts/37-spec.json",
+        "manifest_sha256": "824558ce15a0c653f5545215ef2a61233596913a8990698e12237ce0e9fb69b7",
+        "archive_sha256": "732bc4f2d8018b11d01916897c87eef29fdb3e0ac567c8d0993688a6a675f933",
+        "case_format_runs": 141,
+        "http_operations": 0,
+        "offline_lookups": 282
+      }
+    }
+  }
+}

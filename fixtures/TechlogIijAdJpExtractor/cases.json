@@ -1,0 +1,38 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/techlog_iij_ad_jp.go",
+  "cases": [
+    {
+      "file": "TechlogIijAdJpExtractor-missing-optional.html",
+      "seed": "issue37 TechlogIijAdJpExtractor missing optional metadata edge case",
+      "url": "https://techlog.iij.ad.jp/issue37/missing-optional",
+      "title": "Synthetic TechlogIijAdJpExtractor headline",
+      "exactly_once": [
+        "TechlogIijAdJpExtractor primary paragraph.",
+        "TechlogIijAdJpExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_TechlogIijAdJpExtractor",
+        "OUTSIDE_RELATED_TechlogIijAdJpExtractor"
+      ]
+    },
+    {
+      "file": "TechlogIijAdJpExtractor-synthetic-article.html",
+      "seed": "issue37 TechlogIijAdJpExtractor synthetic article boundary",
+      "url": "https://techlog.iij.ad.jp/issue37/synthetic-article",
+      "title": "Synthetic TechlogIijAdJpExtractor headline",
+      "exactly_once": [
+        "TechlogIijAdJpExtractor primary paragraph.",
+        "TechlogIijAdJpExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_TechlogIijAdJpExtractor",
+        "OUTSIDE_RELATED_TechlogIijAdJpExtractor"
+      ],
+      "author": "Synthetic TechlogIijAdJpExtractor author",
+      "lead_image_url": "https://techlog.iij.ad.jp/assets/TechlogIijAdJpExtractor.jpg",
+      "date_published": "2024-03-04"
+    }
+  ]
+}

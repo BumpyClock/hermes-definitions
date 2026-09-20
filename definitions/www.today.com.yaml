@@ -1,0 +1,22 @@
+schema: 1
+site: "www.today.com"
+hosts: ["www.today.com"]
+metadata:
+  title:
+    - text: "h1.article-hero-headline__htag"
+    - text: "h1.entry-headline"
+  author:
+    - text: "span.byline-name"
+    - attribute: {selector: "meta[name=\"author\"]", name: "value"}
+  date_published:
+    - text: "time[datetime]"
+    - attribute: {selector: "meta[name=\"DC.date.issued\"]", name: "value"}
+  lead_image_url:
+    - attribute: {selector: "meta[name=\"og:image\"]", name: "value"}
+content:
+  groups:
+    - ["div.article-body__content"]
+    - [".entry-container"]
+  remove:
+    - ".label-comment"
+  default_cleaner: true

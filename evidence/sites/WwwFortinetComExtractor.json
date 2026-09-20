@@ -1,0 +1,153 @@
+{
+  "id": "WwwFortinetComExtractor",
+  "cohort": "dom-noscript-44",
+  "definition": "definitions/www.fortinet.com.yaml",
+  "cases": [
+    "fixtures/WwwFortinetComExtractor/WwwFortinetComExtractor-synthetic.html"
+  ],
+  "sourcepin": {
+    "inventory_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+    "source_file": "internal/extractors/custom/www_fortinet_com.go",
+    "source_sha256": "a1c35709250b46081f9568ab9fc865dda709d4f22771f7daa97bc391af2ba62d"
+  },
+  "freshattempts": [
+    {
+      "source_url": "https://www.fortinet.com/blog/threat-research/defeating-an-android-packer-with-frida",
+      "attempted_at": "2026-09-19",
+      "discovery": "Retained fixture canonical article URL; one bounded direct public request, no crawl.",
+      "response_body_retained": false,
+      "probe": {
+        "executable_sha256": "09386c379f2dac6d3d68f3827a22f2da330077fdd576859831274ae4901fc717",
+        "base_candidate_build_id": "a8c7ade4b6a6fd23a34e9c7a8f7592521fe45bc6c63fb30e4dc3c97f6c0c40e7",
+        "host_binding": "only the actual source hostname was mapped in memory; HTTP is denied by the probe"
+      },
+      "http_status": 200,
+      "final_url": "https://www.fortinet.com/blog/threat-research/defeating-an-android-packer-with-frida",
+      "bytes": 115453,
+      "html_sha256": "909507b0fc50801bbb772270d5c716736e82dade7e5fc5654068d339d11eba76",
+      "independent_expected": {
+        "title": "How-to Guide: Defeating an Android Packer with FRIDA",
+        "meta": {
+          "og:title": "How-to Guide: Defeating an Android Packer with FRIDA",
+          "og:image": "https://www.fortinet.com/content/dam/fortinet-blog/article-images/defeating_an_android_packer_with_frida/frida_02.png",
+          "article:published_time": "2018-11-02T07:00:00.000Z"
+        },
+        "paragraph_normalization": "Source text and every rendered format use HTML entity decoding, Unicode NFKC, typography folding, and whitespace collapse. HTML is parsed by paragraph; Markdown is rendered with Goldmark 1.7.1 and parsed as visible text; text is normalized directly.",
+        "paragraph_sha256": [
+          "78ea58510133267b619bb9b215a48291638ccaa0464cdd0a4488500ef8ce83e9",
+          "37f71f07302c4b73ba5249579f572be98c49f97f5337657d0175186fd42d67b4",
+          "1233eff157a16cee63a20c35b16d3aebc10b11c780b86310289c0e59b03f70de"
+        ]
+      },
+      "yaml_parser": {
+        "entrypoint": "migration-probe ParseHTML with caller-supplied capture, actual source URL, and per-host in-memory DNS",
+        "formats": {
+          "html": {
+            "exit_code": 0,
+            "title": "How-to Guide: Defeating an Android Packer with FRIDA",
+            "author": "Dario Durando",
+            "date_published": "2018-11-02T07:00:00Z",
+            "lead_image_url": "https://www.fortinet.com/content/dam/fortinet-blog/article-images/defeating_an_android_packer_with_frida/frida_02.png",
+            "content_sha256": "1361c54e7783f018c6c1a93fa50b5b0b6fc49ca8d24355533886bc051d69e0cc",
+            "paragraph_sha256_match": [
+              true,
+              true,
+              true
+            ],
+            "clutter_markers_absent": true
+          },
+          "markdown": {
+            "exit_code": 0,
+            "title": "How-to Guide: Defeating an Android Packer with FRIDA",
+            "author": "Dario Durando",
+            "date_published": "2018-11-02T07:00:00Z",
+            "lead_image_url": "https://www.fortinet.com/content/dam/fortinet-blog/article-images/defeating_an_android_packer_with_frida/frida_02.png",
+            "content_sha256": "6aaf45cc369179f283adce80af83bdd001f39b93a03a2882ba3f14bf2ba4844f",
+            "paragraph_sha256_match": [
+              true,
+              true,
+              true
+            ],
+            "clutter_markers_absent": true
+          },
+          "text": {
+            "exit_code": 0,
+            "title": "How-to Guide: Defeating an Android Packer with FRIDA",
+            "author": "Dario Durando",
+            "date_published": "2018-11-02T07:00:00Z",
+            "lead_image_url": "https://www.fortinet.com/content/dam/fortinet-blog/article-images/defeating_an_android_packer_with_frida/frida_02.png",
+            "content_sha256": "771b3981101cafb7f830113099cb082faed671d0f31438c80f01f4ec7f77c4c6",
+            "paragraph_sha256_match": [
+              true,
+              true,
+              true
+            ],
+            "clutter_markers_absent": true
+          }
+        },
+        "comparison": "Presence, never paragraph index: each source first/middle/last article paragraph must occur in the corresponding parsed rendered output.",
+        "decoded_input": "The probe received the strict decoded UTF-8 capture. No replacement decoding is used."
+      },
+      "capture_encoding": {
+        "content_type": "text/html;charset=utf-8",
+        "http_charset": "utf-8",
+        "meta_charset": "utf-8",
+        "declared_encoding": "utf-8",
+        "decoded_encoding": "utf-8",
+        "encoding_source": "http-content-type",
+        "raw_bytes": 115453,
+        "raw_sha256": "909507b0fc50801bbb772270d5c716736e82dade7e5fc5654068d339d11eba76",
+        "decoded_input_bytes": 115453,
+        "decoded_input_sha256": "909507b0fc50801bbb772270d5c716736e82dade7e5fc5654068d339d11eba76",
+        "transcoded": false
+      }
+    }
+  ],
+  "status": "fresh-validated",
+  "actualoutcome": {
+    "review": "Bounded public article capture passed HTML, Markdown, and text parsed-rendered paragraph retention checks. Source HTML was temporary and is not retained.",
+    "parser_evaluation": {
+      "entrypoint": "ParseHTML",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "fixture_backed": true,
+      "network": false
+    },
+    "repairs": [
+      "Typed DOM transform retains source nodes and removes only the declared structural noise."
+    ],
+    "noscript_recovery": {
+      "mode": "per-selected-noscript self replacement",
+      "images": [
+        "https://www.fortinet.com/assets/recovered.jpg"
+      ],
+      "image_url_count": 1,
+      "noscript_count": 0,
+      "fixture": "fixtures/WwwFortinetComExtractor/WwwFortinetComExtractor-synthetic.html"
+    }
+  },
+  "known_changes": [
+    "Migrated effective scalar metadata and content selectors into schema-1 YAML.",
+    "Meta property/name lookups use the schema metadata attribute name/value form; legacy Attribute=content was normalized from actual DOM attribute access."
+  ],
+  "droppedsettings": [
+    "Format, timezone, AllowMultiple, Dek, Excerpt, Extend and NextPageURL have no applicable public schema-1 consumer; see inventory/settings-audit.md."
+  ],
+  "declared_aliases": [],
+  "canonical_domain": "www.fortinet.com",
+  "hosts": [
+    "www.fortinet.com"
+  ],
+  "testedengine": {
+    "probe": {
+      "path": "/Users/adityasharma/Projects/hermes/bin/full-transition-recovery-probe/migration-probe",
+      "executable_sha256": "3a57cdbfacb95d7882bae6ef23b23f2a00563410ac1d303fbca443781e7c2b64",
+      "base_candidate_build_id": "51f96517837f6a21b72936b8a3061f95b06d1fb1e6113ac83f4f4e307aedc754",
+      "purpose": "caller-supplied decoded UTF-8 HTML with actual host-only in-memory DNS and HTTP denial"
+    },
+    "parser_eval": "Recovery candidate ParseHTML source-shaped regression."
+  }
+}

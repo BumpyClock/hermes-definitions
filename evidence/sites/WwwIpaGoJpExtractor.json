@@ -1,0 +1,864 @@
+{
+  "protocol": 1,
+  "id": "WwwIpaGoJpExtractor",
+  "cohort": "selector-string-1",
+  "definition": "definitions/www.ipa.go.jp.yaml",
+  "source_pin": {
+    "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+    "inventory": "inventory/sites/WwwIpaGoJpExtractor.json",
+    "extractor": "internal/extractors/custom/www_ipa_go_jp.go"
+  },
+  "case_paths": [
+    "fixtures/WwwIpaGoJpExtractor/cases.json",
+    "fixtures/WwwIpaGoJpExtractor/current-main-content.html",
+    "fixtures/WwwIpaGoJpExtractor/WwwIpaGoJpExtractor-missing-optional.html",
+    "fixtures/WwwIpaGoJpExtractor/WwwIpaGoJpExtractor-synthetic-article.html"
+  ],
+  "attempts": [
+    {
+      "kind": "homepage",
+      "url": "https://www.ipa.go.jp/",
+      "attempted_at": "2026-09-19T13:07:01.249447+00:00",
+      "status": 200,
+      "final_url": "https://www.ipa.go.jp/",
+      "content_type": "text/html",
+      "bytes": 103925,
+      "original_html_sha256": "e6360c32532d56770717151d38a71fb2199f89b3e57c762dd27c8170e4335ed7",
+      "error": null
+    },
+    {
+      "kind": "article-specific",
+      "url": "https://www.ipa.go.jp/news/2026/shiken_20260917.html",
+      "attempted_at": "2026-09-19T13:09:45.563177+00:00",
+      "status": 200,
+      "final_url": "https://www.ipa.go.jp/news/2026/shiken_20260917.html",
+      "content_type": "text/html",
+      "bytes": 40874,
+      "original_html_sha256": "bf1b4dad93078c32295b5b8926165f51ae633fd867759ebeae559ad32ff706ec",
+      "error": null
+    }
+  ],
+  "status": "repaired",
+  "status_reason": "Current-layout selector repair has all-format source proof and a generic-fallback-disabled red/green artifact.",
+  "observations": {
+    "homepage_candidate_links": [
+      "https://www.ipa.go.jp/news/2026/shiken_20260917.html",
+      "https://www.ipa.go.jp/news/2023/announce/ex20240111.html",
+      "https://www.ipa.go.jp/shiken/2026/r08zen_exam.html",
+      "https://www.ipa.go.jp/shiken/2026/index.html",
+      "https://www.ipa.go.jp/shiken/2026/ap_koudo_sc_kikan.html"
+    ],
+    "titles": [
+      "\u4ee4\u548c8\u5e74\u5ea6\u524d\u671f\u8a66\u9a13\u306b\u304a\u3051\u308b\u30e1\u30e2\u7528\u7d19\u306e\u914d\u5e03\u306b\u3064\u3044\u3066 | \u65b0\u7740\u60c5\u5831 | IPA \u72ec\u7acb\u884c\u653f\u6cd5\u4eba \u60c5\u5831\u51e6\u7406\u63a8\u9032\u6a5f\u69cb",
+      "\u4ee4\u548c8\u5e74\u5ea6\u524d\u671f\u8a66\u9a13\u306b\u304a\u3051\u308b\u30e1\u30e2\u7528\u7d19\u306e\u914d\u5e03\u306b\u3064\u3044\u3066",
+      "organization",
+      "category"
+    ],
+    "substantive_paragraph_hashes": [
+      {
+        "sha256": "f6ae6db478b81f480c519a05a4627518198a8921526747745d88449325554895",
+        "length": 97
+      },
+      {
+        "sha256": "43d34c20a6c7f766b64d741534c0eecf3ec0faa2ad832faebb8a69a536da3ae6",
+        "length": 134
+      },
+      {
+        "sha256": "d83496014c67c3dc110d2fa22b8e147c53961d2a8f9469d704e66c88787e62b7",
+        "length": 66
+      }
+    ],
+    "media_element_count": 16,
+    "noise_observations": [
+      "Publisher HTML was reviewed in session-state only; no raw publisher body is committed."
+    ]
+  },
+  "intentional_output_changes": {
+    "metadata": "Ordered typed title/author/date/image selectors preserve frozen alternatives; Dek/Excerpt are omitted because the legacy custom path does not publish them.",
+    "content": "Ordered groups, removals, default-cleaner state, and simple renames are represented in schema 1.",
+    "fresh_repairs": []
+  },
+  "dead_settings": {
+    "omitted": [
+      "allowMultiple",
+      "format",
+      "timezone",
+      "Extend",
+      "NextPageURL"
+    ],
+    "evidence": "inventory/settings-audit.md",
+    "consumer_evidence": {
+      "allowMultiple": "Frozen customFieldValue always selects First and firstCustomField returns the first nonempty selector; no active definition relies on multivalue output.",
+      "format_timezone": "Frozen extract_all_fields never reads FieldExtractor.Format or Timezone; parseDate uses fixed layouts, and the baseline differential probe found unchanged results when these settings vary.",
+      "Extend": "Frozen custom extraction constructs fixed public results and the public Result has no extension map; Extend is not consumed.",
+      "NextPageURL": "Frozen extraction does not set pagination and public Result does not expose it; no active pagination consumer exists."
+    }
+  },
+  "tested_engine": {
+    "contract": "hermes-local-definitions-v1",
+    "build_id": "64e66221884dbcff2b8ec9cd2e66ed8d8f6693f0a99d8ba63575d487ba6324ce",
+    "executable_sha256": "e09da3a4bd8e891409fe4602f51e0be532aaeab9f4d82bae4f765cc7b5f86172",
+    "receipt": "../hermes/bin/full-transition-acceptance-candidate-v3/engine.json",
+    "scope": "current canonical fixture conformance; individual public-capture proofs retain their own pinned probe identities"
+  },
+  "bundle": {
+    "version": "cohort37-acceptance-v3",
+    "scope": "pilot",
+    "spec": "evidence/cohorts/37-spec.json",
+    "manifest_sha256": "a297cfdfe5c361a478fddd0e30887cce8dfaa4765fc56e5e0c8c52ede1d50ac7",
+    "archive_sha256": "0ac90a5c384d88216890022edbc344819ce57083b634908014f4f0240398cee0",
+    "case_format_runs": 183,
+    "http_operations": 0,
+    "offline_lookups": 366,
+    "report": "../hermes/bin/cohort37-acceptance-v3/conformance-report.json",
+    "report_sha256": "d92c294f598c865bef843ee0de08118074242bef34fb96298f2210f2932a3d5d"
+  },
+  "source_inventory": "inventory/sites/WwwIpaGoJpExtractor.json",
+  "parser_probe": {
+    "entrypoint": "hermes.New(WithDefinitions).ParseHTML",
+    "url": "https://www.ipa.go.jp/news/2026/shiken_20260917.html",
+    "title": "\u4ee4\u548c8\u5e74\u5ea6\u524d\u671f\u8a66\u9a13\u306b\u304a\u3051\u308b\u30e1\u30e2\u7528\u7d19\u306e\u914d\u5e03\u306b\u3064\u3044\u3066",
+    "author_present": false,
+    "date_published": "",
+    "lead_image_present": false,
+    "content_nonempty": true,
+    "content_length": 1840,
+    "content_sha256": "5abffd257dff7d1c52dc02209ae02e96ef9993d7777843a0849a6f1a09d79d75",
+    "errors": ""
+  },
+  "independent_source_parser": {
+    "source_capture": {
+      "url": "https://www.ipa.go.jp/news/2026/shiken_20260917.html",
+      "raw_file": "WwwIpaGoJpExtractor-article.html",
+      "bytes": 40874,
+      "sha256": "bf1b4dad93078c32295b5b8926165f51ae633fd867759ebeae559ad32ff706ec",
+      "retained_outside_repository": true,
+      "encoding": {
+        "original_raw_sha256": "bf1b4dad93078c32295b5b8926165f51ae633fd867759ebeae559ad32ff706ec",
+        "declared_content_type": "text/html",
+        "decoded_input_encoding": "UTF-8",
+        "decoded_input_sha256": "bf1b4dad93078c32295b5b8926165f51ae633fd867759ebeae559ad32ff706ec",
+        "transcoded": false,
+        "decoding_errors": false
+      }
+    },
+    "source_expected": {
+      "title_present": true,
+      "title_sha256": "f8c6350ea33a77230b6285a968718610ed217056ca9429fc43e994725ff08ef0",
+      "author_present": false,
+      "date_present": false,
+      "lead_image_present": true,
+      "paragraphs": {
+        "count": 6,
+        "first": {
+          "present": true,
+          "length": 97,
+          "sha256": "f6ae6db478b81f480c519a05a4627518198a8921526747745d88449325554895"
+        },
+        "middle": {
+          "present": true,
+          "length": 229,
+          "sha256": "1d3322e8f0a9123cdf0a1f8a50abfdef2974f1d967786f86c6dae7cb985009dd"
+        },
+        "last": {
+          "present": true,
+          "length": 45,
+          "sha256": "bbee0a3b874e78c89f1144376779288ac5ca72edf0c3c6690f859263685c35e9"
+        }
+      }
+    },
+    "parser_observed": {
+      "title_present": true,
+      "title_sha256": "f8c6350ea33a77230b6285a968718610ed217056ca9429fc43e994725ff08ef0",
+      "author_present": false,
+      "date_present": false,
+      "lead_image_present": false,
+      "content_nonempty": true
+    },
+    "source_vs_parser": {
+      "headline_match": true,
+      "metadata_presence_match": {
+        "author": true,
+        "date": true,
+        "lead_image": false
+      },
+      "paragraph_boundaries": {
+        "source": {
+          "count": 6,
+          "first": {
+            "present": true,
+            "length": 97,
+            "sha256": "f6ae6db478b81f480c519a05a4627518198a8921526747745d88449325554895"
+          },
+          "middle": {
+            "present": true,
+            "length": 229,
+            "sha256": "1d3322e8f0a9123cdf0a1f8a50abfdef2974f1d967786f86c6dae7cb985009dd"
+          },
+          "last": {
+            "present": true,
+            "length": 45,
+            "sha256": "bbee0a3b874e78c89f1144376779288ac5ca72edf0c3c6690f859263685c35e9"
+          }
+        },
+        "parser": {
+          "count": 4,
+          "first": {
+            "present": true,
+            "length": 97,
+            "sha256": "f6ae6db478b81f480c519a05a4627518198a8921526747745d88449325554895"
+          },
+          "middle": {
+            "present": true,
+            "length": 65,
+            "sha256": "c96e070bf49db82f4f8dbe78430228679a4bbffe9bb8d471d501814063509bbd"
+          },
+          "last": {
+            "present": true,
+            "length": 229,
+            "sha256": "1d3322e8f0a9123cdf0a1f8a50abfdef2974f1d967786f86c6dae7cb985009dd"
+          }
+        },
+        "comparison": {
+          "first": {
+            "source_present": true,
+            "parser_present": true,
+            "hash_match": true,
+            "source_length": 97,
+            "parser_length": 97
+          },
+          "middle": {
+            "source_present": true,
+            "parser_present": true,
+            "hash_match": false,
+            "source_length": 229,
+            "parser_length": 65
+          },
+          "last": {
+            "source_present": true,
+            "parser_present": true,
+            "hash_match": false,
+            "source_length": 45,
+            "parser_length": 229
+          }
+        }
+      }
+    },
+    "actual_clutter_absence": []
+  },
+  "stable_rich35_probe": {
+    "binary_sha256": "09386c379f2dac6d3d68f3827a22f2da330077fdd576859831274ae4901fc717",
+    "binary": "bin/full-transition-rich35-probe/migration-probe",
+    "url": "https://www.ipa.go.jp/news/2026/shiken_20260917.html",
+    "formats": {
+      "html": {
+        "title_present": true,
+        "title_sha256": "f8c6350ea33a77230b6285a968718610ed217056ca9429fc43e994725ff08ef0",
+        "author_present": false,
+        "date_present": false,
+        "lead_image_present": false,
+        "content_nonempty": true,
+        "content_length": 722,
+        "content_sha256": "5abffd257dff7d1c52dc02209ae02e96ef9993d7777843a0849a6f1a09d79d75",
+        "word_count": 7,
+        "paragraph_boundaries": {
+          "count": 4,
+          "first": {
+            "present": true,
+            "length": 97,
+            "sha256": "f6ae6db478b81f480c519a05a4627518198a8921526747745d88449325554895"
+          },
+          "middle": {
+            "present": true,
+            "length": 65,
+            "sha256": "c96e070bf49db82f4f8dbe78430228679a4bbffe9bb8d471d501814063509bbd"
+          },
+          "last": {
+            "present": true,
+            "length": 229,
+            "sha256": "1d3322e8f0a9123cdf0a1f8a50abfdef2974f1d967786f86c6dae7cb985009dd"
+          }
+        }
+      },
+      "markdown": {
+        "title_present": true,
+        "title_sha256": "f8c6350ea33a77230b6285a968718610ed217056ca9429fc43e994725ff08ef0",
+        "author_present": false,
+        "date_present": false,
+        "lead_image_present": false,
+        "content_nonempty": true,
+        "content_length": 573,
+        "content_sha256": "3d45e1e148953c384fa8218118806e6fdf5dd473d5bc6a68e7de7d3b1462391f",
+        "word_count": 7
+      },
+      "text": {
+        "title_present": true,
+        "title_sha256": "f8c6350ea33a77230b6285a968718610ed217056ca9429fc43e994725ff08ef0",
+        "author_present": false,
+        "date_present": false,
+        "lead_image_present": false,
+        "content_nonempty": true,
+        "content_length": 567,
+        "content_sha256": "7a3da92289abdd10ed7d7ae9cf35194764b994cc23bbe479c975148df651f00b",
+        "word_count": 7
+      }
+    },
+    "source_vs_stable_probe": {
+      "paragraph_boundaries": {
+        "source": {
+          "count": 6,
+          "first": {
+            "present": true,
+            "length": 97,
+            "sha256": "f6ae6db478b81f480c519a05a4627518198a8921526747745d88449325554895"
+          },
+          "middle": {
+            "present": true,
+            "length": 229,
+            "sha256": "1d3322e8f0a9123cdf0a1f8a50abfdef2974f1d967786f86c6dae7cb985009dd"
+          },
+          "last": {
+            "present": true,
+            "length": 45,
+            "sha256": "bbee0a3b874e78c89f1144376779288ac5ca72edf0c3c6690f859263685c35e9"
+          }
+        },
+        "probe_html": {
+          "count": 4,
+          "first": {
+            "present": true,
+            "length": 97,
+            "sha256": "f6ae6db478b81f480c519a05a4627518198a8921526747745d88449325554895"
+          },
+          "middle": {
+            "present": true,
+            "length": 65,
+            "sha256": "c96e070bf49db82f4f8dbe78430228679a4bbffe9bb8d471d501814063509bbd"
+          },
+          "last": {
+            "present": true,
+            "length": 229,
+            "sha256": "1d3322e8f0a9123cdf0a1f8a50abfdef2974f1d967786f86c6dae7cb985009dd"
+          }
+        },
+        "comparison": {
+          "first": {
+            "source_present": true,
+            "probe_present": true,
+            "hash_match": true,
+            "source_length": 97,
+            "probe_length": 97
+          },
+          "middle": {
+            "source_present": true,
+            "probe_present": true,
+            "hash_match": false,
+            "source_length": 229,
+            "probe_length": 65
+          },
+          "last": {
+            "source_present": true,
+            "probe_present": true,
+            "hash_match": false,
+            "source_length": 45,
+            "probe_length": 229
+          }
+        }
+      },
+      "metadata_presence_match": {
+        "author_present": true,
+        "date_present": true,
+        "lead_image_present": false
+      },
+      "headline_exact_hash_match": true
+    },
+    "input_encoding": {
+      "original_raw_sha256": "bf1b4dad93078c32295b5b8926165f51ae633fd867759ebeae559ad32ff706ec",
+      "declared_content_type": "text/html",
+      "decoded_input_encoding": "UTF-8",
+      "decoded_input_sha256": "bf1b4dad93078c32295b5b8926165f51ae633fd867759ebeae559ad32ff706ec",
+      "transcoded": false,
+      "decoding_errors": false
+    }
+  },
+  "superseded_2026_09_19": {
+    "reason": "The earlier positional paragraph/hash claim is not acceptance evidence after the corrected independent-oracle review.",
+    "correction": "correction_2026_09_19"
+  },
+  "correction_2026_09_19": {
+    "protocol": 1,
+    "capture_artifact": {
+      "path": "../hermes/bin/issue37-cohortA-correction/ipa-repair-v2.json",
+      "sha256": "c228129a4bce2b07887c3f0fdcf0c5410db4f0bc7c751d2fea0fd3e58471c75d"
+    },
+    "probe": {
+      "binary": "../hermes/bin/full-transition-structured41-probe/migration-probe",
+      "sha256": "e81510f5819e3786ad3e6423c9b3fe521601e5a7440510ea3ed15b47438cba21"
+    },
+    "independent_oracle": {
+      "capture": {
+        "captured_at": "2026-09-19T14:46:19.281657+00:00",
+        "content_type": "text/html",
+        "encoding": {
+          "declared": "UTF-8",
+          "declared_by": "html-meta",
+          "decoded_utf8_sha256": "bf1b4dad93078c32295b5b8926165f51ae633fd867759ebeae559ad32ff706ec",
+          "strict_decode": true
+        },
+        "final_url": "https://www.ipa.go.jp/news/2026/shiken_20260917.html",
+        "http_status": 200,
+        "raw_bytes": 40874,
+        "raw_sha256": "bf1b4dad93078c32295b5b8926165f51ae633fd867759ebeae559ad32ff706ec"
+      },
+      "parser": {
+        "errors": [],
+        "formats": {
+          "html": {
+            "author_present": false,
+            "body_segments": [
+              {
+                "contained_anywhere": true,
+                "length": 97,
+                "selector": "html > body > main > div#mainContent.container.news-detail",
+                "source_sha256": "d49c503f214843695dc7bfc941116ca934b1d0f1feb5ce63ad1d0d7fccb19bb8"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 134,
+                "selector": "html > body > main > div#mainContent.container.news-detail",
+                "source_sha256": "43d34c20a6c7f766b64d741534c0eecf3ec0faa2ad832faebb8a69a536da3ae6"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 65,
+                "selector": "html > body > main > div#mainContent.container.news-detail",
+                "source_sha256": "c96e070bf49db82f4f8dbe78430228679a4bbffe9bb8d471d501814063509bbd"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 229,
+                "selector": "html > body > main > div#mainContent.container.news-detail",
+                "source_sha256": "1d3322e8f0a9123cdf0a1f8a50abfdef2974f1d967786f86c6dae7cb985009dd"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 38,
+                "selector": "html > body > main > div#mainContent.container.news-detail",
+                "source_sha256": "19b9820c6cde485768393bea45c6bee365f28be8cf0cc443b33e6803d141c3a5"
+              }
+            ],
+            "clutter": [],
+            "date_published_present": false,
+            "headline_matches_source": true,
+            "headline_sha256": "f8c6350ea33a77230b6285a968718610ed217056ca9429fc43e994725ff08ef0",
+            "lead_image_present": true,
+            "named_body_edges": {
+              "first": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "76535aa73fccc36e5784a2054b5e88caa22444f9c5784d07a219c20b6da20589",
+                "source_sha256": "d49c503f214843695dc7bfc941116ca934b1d0f1feb5ce63ad1d0d7fccb19bb8"
+              },
+              "last": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "76535aa73fccc36e5784a2054b5e88caa22444f9c5784d07a219c20b6da20589",
+                "source_sha256": "19b9820c6cde485768393bea45c6bee365f28be8cf0cc443b33e6803d141c3a5"
+              },
+              "middle": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "76535aa73fccc36e5784a2054b5e88caa22444f9c5784d07a219c20b6da20589",
+                "source_sha256": "c96e070bf49db82f4f8dbe78430228679a4bbffe9bb8d471d501814063509bbd"
+              }
+            },
+            "rendered_visible_text_length": 592,
+            "rendered_visible_text_sha256": "76535aa73fccc36e5784a2054b5e88caa22444f9c5784d07a219c20b6da20589",
+            "source_body_exactly_contained": false
+          },
+          "markdown": {
+            "author_present": false,
+            "body_segments": [
+              {
+                "contained_anywhere": true,
+                "length": 97,
+                "selector": "html > body > main > div#mainContent.container.news-detail",
+                "source_sha256": "d49c503f214843695dc7bfc941116ca934b1d0f1feb5ce63ad1d0d7fccb19bb8"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 134,
+                "selector": "html > body > main > div#mainContent.container.news-detail",
+                "source_sha256": "43d34c20a6c7f766b64d741534c0eecf3ec0faa2ad832faebb8a69a536da3ae6"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 65,
+                "selector": "html > body > main > div#mainContent.container.news-detail",
+                "source_sha256": "c96e070bf49db82f4f8dbe78430228679a4bbffe9bb8d471d501814063509bbd"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 229,
+                "selector": "html > body > main > div#mainContent.container.news-detail",
+                "source_sha256": "1d3322e8f0a9123cdf0a1f8a50abfdef2974f1d967786f86c6dae7cb985009dd"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 38,
+                "selector": "html > body > main > div#mainContent.container.news-detail",
+                "source_sha256": "19b9820c6cde485768393bea45c6bee365f28be8cf0cc443b33e6803d141c3a5"
+              }
+            ],
+            "clutter": [],
+            "date_published_present": false,
+            "headline_matches_source": true,
+            "headline_sha256": "f8c6350ea33a77230b6285a968718610ed217056ca9429fc43e994725ff08ef0",
+            "lead_image_present": true,
+            "named_body_edges": {
+              "first": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "76535aa73fccc36e5784a2054b5e88caa22444f9c5784d07a219c20b6da20589",
+                "source_sha256": "d49c503f214843695dc7bfc941116ca934b1d0f1feb5ce63ad1d0d7fccb19bb8"
+              },
+              "last": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "76535aa73fccc36e5784a2054b5e88caa22444f9c5784d07a219c20b6da20589",
+                "source_sha256": "19b9820c6cde485768393bea45c6bee365f28be8cf0cc443b33e6803d141c3a5"
+              },
+              "middle": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "76535aa73fccc36e5784a2054b5e88caa22444f9c5784d07a219c20b6da20589",
+                "source_sha256": "c96e070bf49db82f4f8dbe78430228679a4bbffe9bb8d471d501814063509bbd"
+              }
+            },
+            "rendered_visible_text_length": 592,
+            "rendered_visible_text_sha256": "76535aa73fccc36e5784a2054b5e88caa22444f9c5784d07a219c20b6da20589",
+            "source_body_exactly_contained": false
+          },
+          "text": {
+            "author_present": false,
+            "body_segments": [
+              {
+                "contained_anywhere": true,
+                "length": 97,
+                "selector": "html > body > main > div#mainContent.container.news-detail",
+                "source_sha256": "d49c503f214843695dc7bfc941116ca934b1d0f1feb5ce63ad1d0d7fccb19bb8"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 134,
+                "selector": "html > body > main > div#mainContent.container.news-detail",
+                "source_sha256": "43d34c20a6c7f766b64d741534c0eecf3ec0faa2ad832faebb8a69a536da3ae6"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 65,
+                "selector": "html > body > main > div#mainContent.container.news-detail",
+                "source_sha256": "c96e070bf49db82f4f8dbe78430228679a4bbffe9bb8d471d501814063509bbd"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 229,
+                "selector": "html > body > main > div#mainContent.container.news-detail",
+                "source_sha256": "1d3322e8f0a9123cdf0a1f8a50abfdef2974f1d967786f86c6dae7cb985009dd"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 38,
+                "selector": "html > body > main > div#mainContent.container.news-detail",
+                "source_sha256": "19b9820c6cde485768393bea45c6bee365f28be8cf0cc443b33e6803d141c3a5"
+              }
+            ],
+            "clutter": [],
+            "date_published_present": false,
+            "headline_matches_source": true,
+            "headline_sha256": "f8c6350ea33a77230b6285a968718610ed217056ca9429fc43e994725ff08ef0",
+            "lead_image_present": true,
+            "named_body_edges": {
+              "first": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "76535aa73fccc36e5784a2054b5e88caa22444f9c5784d07a219c20b6da20589",
+                "source_sha256": "d49c503f214843695dc7bfc941116ca934b1d0f1feb5ce63ad1d0d7fccb19bb8"
+              },
+              "last": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "76535aa73fccc36e5784a2054b5e88caa22444f9c5784d07a219c20b6da20589",
+                "source_sha256": "19b9820c6cde485768393bea45c6bee365f28be8cf0cc443b33e6803d141c3a5"
+              },
+              "middle": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "76535aa73fccc36e5784a2054b5e88caa22444f9c5784d07a219c20b6da20589",
+                "source_sha256": "c96e070bf49db82f4f8dbe78430228679a4bbffe9bb8d471d501814063509bbd"
+              }
+            },
+            "rendered_visible_text_length": 592,
+            "rendered_visible_text_sha256": "76535aa73fccc36e5784a2054b5e88caa22444f9c5784d07a219c20b6da20589",
+            "source_body_exactly_contained": false
+          }
+        }
+      },
+      "source": {
+        "body": {
+          "body_exclusions": [
+            {
+              "reason": "caption/deck is not article body",
+              "selector": "p.article-txt.article-txt--right"
+            }
+          ],
+          "kind": "semantic-paragraphs",
+          "named_edges": {
+            "first": {
+              "length": 97,
+              "sha256": "d49c503f214843695dc7bfc941116ca934b1d0f1feb5ce63ad1d0d7fccb19bb8"
+            },
+            "last": {
+              "length": 38,
+              "sha256": "19b9820c6cde485768393bea45c6bee365f28be8cf0cc443b33e6803d141c3a5"
+            },
+            "middle": {
+              "length": 65,
+              "sha256": "c96e070bf49db82f4f8dbe78430228679a4bbffe9bb8d471d501814063509bbd"
+            }
+          },
+          "normalized_length": 567,
+          "normalized_sha256": "5c1f31ea6a8ee1b6024e7c3c74885b53a50b44cbbd4b400f5352b7d81581fd99",
+          "root": "div#mainContent.container.news-detail",
+          "segments": [
+            {
+              "length": 97,
+              "selector": "html > body > main > div#mainContent.container.news-detail",
+              "sha256": "d49c503f214843695dc7bfc941116ca934b1d0f1feb5ce63ad1d0d7fccb19bb8"
+            },
+            {
+              "length": 134,
+              "selector": "html > body > main > div#mainContent.container.news-detail",
+              "sha256": "43d34c20a6c7f766b64d741534c0eecf3ec0faa2ad832faebb8a69a536da3ae6"
+            },
+            {
+              "length": 65,
+              "selector": "html > body > main > div#mainContent.container.news-detail",
+              "sha256": "c96e070bf49db82f4f8dbe78430228679a4bbffe9bb8d471d501814063509bbd"
+            },
+            {
+              "length": 229,
+              "selector": "html > body > main > div#mainContent.container.news-detail",
+              "sha256": "1d3322e8f0a9123cdf0a1f8a50abfdef2974f1d967786f86c6dae7cb985009dd"
+            },
+            {
+              "length": 38,
+              "selector": "html > body > main > div#mainContent.container.news-detail",
+              "sha256": "19b9820c6cde485768393bea45c6bee365f28be8cf0cc443b33e6803d141c3a5"
+            }
+          ]
+        },
+        "body_candidates": [
+          {
+            "paragraph_count": 7,
+            "selector": "main",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 656
+          },
+          {
+            "paragraph_count": 6,
+            "selector": "div#mainContent.container.news-detail",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 607
+          },
+          {
+            "paragraph_count": 6,
+            "selector": "div.container--m",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 607
+          },
+          {
+            "paragraph_count": 1,
+            "selector": "div.l-header__bar",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 37
+          },
+          {
+            "paragraph_count": 1,
+            "selector": "div.news-detail__update-info",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 14
+          },
+          {
+            "paragraph_count": 1,
+            "selector": "div#header-search.l-header__search",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 6
+          },
+          {
+            "paragraph_count": 1,
+            "selector": "div.l-header__search-inner",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 6
+          },
+          {
+            "paragraph_count": 1,
+            "selector": "div.l-header__search-head",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 6
+          },
+          {
+            "paragraph_count": 1,
+            "selector": "div.category-mv",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 4
+          },
+          {
+            "paragraph_count": 0,
+            "selector": "div#menu-\u60c5\u5831\u30bb\u30ad\u30e5\u30ea\u30c6\u30a3.l-header__panel",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 527
+          },
+          {
+            "paragraph_count": 0,
+            "selector": "div.l-header__panel-inner",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 527
+          },
+          {
+            "paragraph_count": 0,
+            "selector": "div.l-header__panel-main",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 527
+          }
+        ],
+        "clutter": [],
+        "headline_candidates": {
+          "document_h1": {
+            "length": 24,
+            "sha256": "f8c6350ea33a77230b6285a968718610ed217056ca9429fc43e994725ff08ef0"
+          },
+          "document_title": {
+            "length": 53,
+            "sha256": "47ff89519aea6122f87d46f81eb195f72555c3a2b2f79186fe180d17d44b7678"
+          },
+          "og_title": {
+            "length": 53,
+            "sha256": "47ff89519aea6122f87d46f81eb195f72555c3a2b2f79186fe180d17d44b7678"
+          }
+        },
+        "headline_length": 24,
+        "headline_origin": "semantic-main h1",
+        "headline_sha256": "f8c6350ea33a77230b6285a968718610ed217056ca9429fc43e994725ff08ef0"
+      }
+    },
+    "metadata_presence": {
+      "source": {
+        "author": false,
+        "date_published": false,
+        "lead_image": true
+      },
+      "rendered_html": {
+        "author": false,
+        "date_published": false,
+        "lead_image": true
+      },
+      "matches": {
+        "author": true,
+        "date_published": true,
+        "lead_image": true
+      }
+    },
+    "content_no_fallback_proof": {
+      "artifact": {
+        "path": "../hermes/bin/issue37-cohortA-content-repairs-v5/results.json",
+        "sha256": "1941e65f5912da41832822e4d66d2e130e4e86a03cc0c05a02e4c22201c956b6"
+      },
+      "result": {
+        "current": {
+          "definitions_configured": true,
+          "fallback": false,
+          "content_empty": false,
+          "contains": [
+            true,
+            true
+          ],
+          "excludes": [
+            true
+          ]
+        },
+        "legacy": {
+          "definitions_configured": true,
+          "fallback": false,
+          "content_empty": true,
+          "contains": [
+            false,
+            false
+          ],
+          "excludes": [
+            true
+          ]
+        }
+      }
+    }
+  },
+  "historical_conformance": {
+    "before_final_cohort_reconciliation": {
+      "tested_engine": {
+        "contract": "hermes-local-definitions-v1",
+        "build_id": "f727851a7ca4123d73ce939f2830f2d9b35f8a8cc2293a94b6547b4b8d4f03b2",
+        "executable_sha256": "9245d570c9396867228f4e68e5f54c6e3e58610f947fa2027b683c40ada6d91c",
+        "receipt": "bin/issue33-current-candidate-final/engine.json"
+      },
+      "bundle": {
+        "version": "cohort37-pilot",
+        "scope": "pilot",
+        "spec": "evidence/cohorts/37-spec.json",
+        "manifest_sha256": "824558ce15a0c653f5545215ef2a61233596913a8990698e12237ce0e9fb69b7",
+        "archive_sha256": "732bc4f2d8018b11d01916897c87eef29fdb3e0ac567c8d0993688a6a675f933",
+        "case_format_runs": 141,
+        "http_operations": 0,
+        "offline_lookups": 282
+      }
+    }
+  }
+}

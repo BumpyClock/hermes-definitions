@@ -1,0 +1,19 @@
+schema: 1
+site: www.lifehacker.jp
+hosts: [www.lifehacker.jp]
+metadata:
+  title: [{text: 'h1[class^="article_pArticle_Title"]'}, {text: 'h1.lh-summary-title'}]
+  author: [{attribute: {selector: 'meta[name="author"]', name: value}}, {text: 'p.lh-entryDetailInner--credit'}]
+  date_published: [{attribute: {selector: 'meta[name="article:published_time"]', name: value}}, {attribute: {selector: 'div.lh-entryDetail-header time', name: datetime}}]
+  lead_image_url: [{attribute: {selector: 'meta[name="og:image"]', name: value}}]
+content:
+  groups: [['div[class^="article_pArticle_Body__"]'], ['div.lh-entryDetail-body']]
+  remove: ['p.lh-entryDetailInner--credit']
+  default_cleaner: true
+  transforms:
+    - target: descendants
+      selector: img.lazyload
+      string.replace: {attribute: src, old: '%27', new: "'", required: false}
+    - target: descendants
+      selector: img.lazyload
+      regex.capture: {attribute: src, pattern: "^.*='(.*)';$", group: 1, required: false}

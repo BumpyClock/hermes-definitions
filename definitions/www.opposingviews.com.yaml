@@ -1,0 +1,22 @@
+schema: 1
+site: 'www.opposingviews.com'
+hosts: ['www.opposingviews.com']
+metadata:
+  title:
+    - text: 'h1.m-detail-header--title'
+    - text: 'h1.title'
+  author:
+    - attribute: {selector: 'meta[name="author"]', name: value}
+    - text: 'div.date span span a'
+  date_published:
+    - attribute: {selector: 'meta[name="published"]', name: value}
+    - attribute: {selector: 'meta[name="publish_date"]', name: value}
+  lead_image_url:
+    - attribute: {selector: 'meta[name="og:image"]', name: value}
+content:
+  groups:
+    - ['.m-detail--body']
+    - ['.article-content']
+  remove:
+    - '.show-for-small-only'
+  default_cleaner: true

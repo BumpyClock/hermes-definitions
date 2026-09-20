@@ -1,0 +1,27 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_theguardian_com.go",
+  "cases": [
+    {
+      "file": "TheGuardianExtractor-synthetic-article.html",
+      "seed": "issue40 TheGuardianExtractor selector-string-3 synthetic article boundary",
+      "url": "https://www.theguardian.com/issue40/synthetic-article",
+      "title": "Synthetic TheGuardianExtractor headline",
+      "exactly_once": [
+        "Main article paragraph one.",
+        "Main article paragraph two."
+      ],
+      "exclude": [
+        "Noise marker aside",
+        "Noise marker data-gu-name-after-content",
+        "Noise marker data-component-related-content",
+        "Noise marker hide-on-mobile",
+        "Noise marker inline-icon"
+      ],
+      "author": "Ada Reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.theguardian.com/assets/TheGuardianExtractor.jpg"
+    }
+  ]
+}

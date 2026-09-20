@@ -1,0 +1,360 @@
+{
+  "protocol": 1,
+  "id": "LittleThingsExtractor",
+  "cohort": "selector-string-4",
+  "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "definition": "definitions/www.littlethings.com.yaml",
+  "live_capture": {
+    "attempted_at": "2026-09-19T12:07:41.570556+00:00",
+    "homepage_url": "https://littlethings.com/",
+    "article_url": "https://littlethings.com/entertainment/ash-dykes-congo-basin-inflatable-kayak",
+    "homepage": {
+      "status": 200,
+      "final_url": "https://littlethings.com/",
+      "bytes": 202392,
+      "sha256": "9cbd225014c01cf634a36eecd905f196a6668a698a160f691fc984393602711a",
+      "content_type": "text/html; charset=UTF-8"
+    },
+    "article": {
+      "status": 200,
+      "final_url": "https://littlethings.com/entertainment/ash-dykes-congo-basin-inflatable-kayak",
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "a1e408a48c40d0e51403de6b6a489d44d16f6b23ef1bf6725ec69a03842eb1c8",
+      "bytes": 189944
+    },
+    "status": "fresh-validated",
+    "observations": {
+      "content_score": 20,
+      "title_or_h1_present": true,
+      "substantive_paragraph_count": 13,
+      "media_element_count": 15
+    },
+    "errors": [],
+    "candidate_links": [
+      "https://littlethings.com/entertainment/ash-dykes-congo-basin-inflatable-kayak",
+      "https://littlethings.com/entertainment/jasmine-crockett-chris-brown-congressional-honor-backlash",
+      "https://littlethings.com/family-and-parenting/adult-grandkids-sleepovers"
+    ],
+    "discovery_method": "homepage anchor scoring with article/card text, dated/permalink paths, and content-shape validation; max 3 candidates",
+    "candidate_attempts": [
+      {
+        "url": "https://littlethings.com/entertainment/ash-dykes-congo-basin-inflatable-kayak",
+        "status": 200,
+        "final_url": "https://littlethings.com/entertainment/ash-dykes-congo-basin-inflatable-kayak",
+        "content_type": "text/html; charset=UTF-8",
+        "content_score": 20
+      },
+      {
+        "url": "https://littlethings.com/entertainment/jasmine-crockett-chris-brown-congressional-honor-backlash",
+        "status": 200,
+        "final_url": "https://littlethings.com/entertainment/jasmine-crockett-chris-brown-congressional-honor-backlash",
+        "content_type": "text/html; charset=UTF-8",
+        "content_score": 20
+      },
+      {
+        "url": "https://littlethings.com/family-and-parenting/adult-grandkids-sleepovers",
+        "status": 200,
+        "final_url": "https://littlethings.com/family-and-parenting/adult-grandkids-sleepovers",
+        "content_type": "text/html; charset=UTF-8",
+        "content_score": 20
+      }
+    ],
+    "representative_candidate_shape": true,
+    "parser_probe": {
+      "url": "https://littlethings.com/entertainment/ash-dykes-congo-basin-inflatable-kayak",
+      "title": "Adventurer Announces He's Taking An Inflatable Kayak Through The Congo Basin & TikTok Is Already Stressed",
+      "author": "Chrissy Bobic",
+      "date": "2026-09-16",
+      "lead_image_url": "https://littlethings.com/wp-content/uploads/2026/09/ash-dykes.jpg",
+      "content_nonempty": true,
+      "content_length": 6115,
+      "content_marker_observations": []
+    }
+  },
+  "offline_cases": [
+    "LittleThingsExtractor-synthetic-article"
+  ],
+  "source_inventory": "inventory/sites/LittleThingsExtractor.json",
+  "legacy_audit": {
+    "omitted_or_unsupported": [
+      "Extend=null (no active behavior)",
+      "NextPageURL=null (no active behavior)"
+    ],
+    "evidence_source": "inventory/settings-audit.md and inventory/settings.json; isolated baseline differential probe recorded at inventory/settings-audit.md:16-21",
+    "effectiveness_evidence": {
+      "allowMultiple": "inventory/settings-audit.md: active definitions never set it true; customFieldValue always selects First and firstCustomField returns the first nonempty selector.",
+      "format_timezone": "inventory/settings-audit.md: no FieldExtractor.Format or timezone member reads; the isolated baseline probe found unchanged results and Japanese custom dates fail the fixed parser.",
+      "Extend": "inventory/settings-audit.md: no consumer; extraction constructs fixed results and public Result exposes no extension map.",
+      "NextPageURL": "inventory/settings-audit.md: no consumer; extraction does not set it and public Result does not expose pagination."
+    }
+  },
+  "representative_sample": {
+    "url": "https://littlethings.com/entertainment/ash-dykes-congo-basin-inflatable-kayak",
+    "sha256": "a1e408a48c40d0e51403de6b6a489d44d16f6b23ef1bf6725ec69a03842eb1c8",
+    "bytes": 189944,
+    "storage": "platform session-state capture area"
+  },
+  "fresh_validation": {
+    "source": {
+      "url": "https://littlethings.com/entertainment/ash-dykes-congo-basin-inflatable-kayak",
+      "sha256": "a1e408a48c40d0e51403de6b6a489d44d16f6b23ef1bf6725ec69a03842eb1c8",
+      "bytes": 189944,
+      "headline": "Adventurer Ash Dykes Plans To Kayak 434 Miles Through The Congo Basin In An Inflatable Kayak",
+      "metadata_keys": [
+        "article:published_time",
+        "author",
+        "description",
+        "msapplication-tileimage",
+        "og:description",
+        "og:image",
+        "og:image:height",
+        "og:image:type",
+        "og:image:width",
+        "og:locale",
+        "og:site_name",
+        "og:title",
+        "og:type",
+        "og:url",
+        "robots",
+        "twitter:card",
+        "viewport"
+      ],
+      "paragraph_boundaries": {
+        "count": 15,
+        "first": {
+          "present": true,
+          "sha256": "2b041249cee8a1f4bdd4bf97d4699ee0149a887a385017004f85063d294632aa",
+          "length": 360
+        },
+        "middle": {
+          "present": true,
+          "sha256": "bbe839a70c80afd9c0cf7aea520f23df2346efd75a76c23d14c3e4a933675918",
+          "length": 485
+        },
+        "last": {
+          "present": true,
+          "sha256": "96149d0f3b427fdfed89216b5ebddaf92dfe2dc7d0cf7a8f42372a5ef2fd93f0",
+          "length": 43
+        }
+      },
+      "clutter_markers_observed": [
+        "class=\"block-recent-posts__header has-text-color has-primary-color has-font-size-11-font-size has-text-color has-main-color\"",
+        "class=\"block-recent-posts__header has-text-color has-primary-color has-font-size-11-font-size\"",
+        "class=\"breadcrumb\"",
+        "class=\"entry-header simple-p-top\"",
+        "class=\"gam-injector__ad-container gam-injector__footer-ad\"",
+        "class=\"gam-injector__ad-container gam-injector__header-ad\"",
+        "class=\"gam-injector__ad-container gam-injector__sidebar-ad\"",
+        "class=\"gam-injector__ad-footer-wrapper\"",
+        "class=\"mega-menu__menu-header\"",
+        "class=\"mega-menu__menu-header-button wp-block-buttons is-layout-flex wp-block-buttons-is-layout-flex\"",
+        "class=\"mega-menu__menu-header-button-mobile wp-block-buttons is-layout-flex wp-block-buttons-is-layout-flex\"",
+        "class=\"mega-menu__menu-header-menu\""
+      ],
+      "retained_outside_repository": true
+    },
+    "parser": {
+      "headline": "Adventurer Announces He's Taking An Inflatable Kayak Through The Congo Basin & TikTok Is Already Stressed",
+      "author_present": true,
+      "date_present": true,
+      "lead_image_present": true,
+      "paragraph_boundaries": {
+        "count": 20,
+        "first": {
+          "present": true,
+          "sha256": "95e8fbc6906c28ae4c2707f5ffa68ce546edb08b43e11f0738c833b0b897d591",
+          "length": 159
+        },
+        "middle": {
+          "present": true,
+          "sha256": "f1a47f3fe8224f6ab13d7f400162ec530b70e46646e2487927dc8a2fa30017de",
+          "length": 75
+        },
+        "last": {
+          "present": true,
+          "sha256": "26ec8c50d4c19bbf8ea8c00863272caa50c33a22ac56c9fd86f7cd50a4981c0f",
+          "length": 85
+        }
+      },
+      "content_length": 6115,
+      "clutter_absent": true
+    },
+    "comparison": {
+      "headline_normalized_match": false,
+      "source_has_first_middle_last": true,
+      "parser_has_first_middle_last": true,
+      "actual_clutter_absent": true
+    }
+  },
+  "encoding_contract": {
+    "original_raw_sha256": "a1e408a48c40d0e51403de6b6a489d44d16f6b23ef1bf6725ec69a03842eb1c8",
+    "original_bytes": 189944,
+    "declared_encoding": "UTF-8",
+    "used_encoding": "utf-8",
+    "decoded_input_sha256": "a1e408a48c40d0e51403de6b6a489d44d16f6b23ef1bf6725ec69a03842eb1c8",
+    "transcoded": false,
+    "replacement_errors": false,
+    "probe_input_contract": "migration-probe received the strict UTF-8 decoded string"
+  },
+  "independent_capture_2026_09_19": {
+    "capture": {
+      "attempted_at": "2026-09-19T13:19:34.352676+00:00",
+      "http_status": 200,
+      "final_url": "https://littlethings.com/entertainment/ash-dykes-congo-basin-inflatable-kayak",
+      "content_type": "text/html; charset=UTF-8",
+      "encoding": "UTF-8",
+      "raw_sha256": "9f8d01ab23e034728d214cca27a5dfef5821707365b93be4f7e6551c2acc85ef",
+      "decoded_utf8_sha256": "9f8d01ab23e034728d214cca27a5dfef5821707365b93be4f7e6551c2acc85ef"
+    },
+    "source": {
+      "headline": "Adventurer Ash Dykes Plans To Kayak 434 Miles Through The Congo Basin In An Inflatable Kayak",
+      "headline_sha256": "334cc2eee29c7fd974ed98af85b32e98e03bd39c39a0a49eb4da92aef75f783b",
+      "headline_selector": "h1.entry-title",
+      "body_selector": ".entry-content",
+      "body_selector_reason": "entry-content is the current post's prose block; subscription and related-post sections are outside it.",
+      "body_kind": "paragraphs",
+      "paragraph_count": 12,
+      "paragraph_sha256": [
+        "2b041249cee8a1f4bdd4bf97d4699ee0149a887a385017004f85063d294632aa",
+        "cde385d06dbf3f23680c91430a405851f482365009b7402934ec11c8d7ed87b2",
+        "8982429c49c9e865a8093723a0dd4b2ff71385786994ca258c40a11a467a9344",
+        "495e4db5dac2700e4b6d917ecda61c2d1f6b08bb4b9a7c9e2932b1646a1ed0c8",
+        "cd6edd780fa186acbc4ecc1f27640994830665a896e9650c3fa93ffa2f8eccf3",
+        "1e15dc91f969de3d7474422236ca2a2c320fa46be4888f2ebc17431cc44bb405",
+        "433465dd428393df1fb9ba553c61afb5e167c029f151a0d3864423e4ca0f3b88",
+        "bbe839a70c80afd9c0cf7aea520f23df2346efd75a76c23d14c3e4a933675918",
+        "f5ca221e213bb7dc70799d2785b62924ac2e764aad2beefdf254c8b039366341",
+        "6a3a523bfbbd94e181414d8a065609cf7975469389c41e48c9d8fd68655556df",
+        "d60ffbcfc0ba78743091fba58745974a53a86d198666ae6ec95698c0557d2fee",
+        "2c5f5ae5e47a809f1a986820ffb7bcdddca28c379551429170fee75d9812ae7f"
+      ],
+      "paragraph_lengths": [
+        360,
+        324,
+        426,
+        348,
+        261,
+        145,
+        167,
+        485,
+        373,
+        135,
+        402,
+        96
+      ]
+    },
+    "parser": {
+      "formats": {
+        "html": {
+          "headline": "Adventurer Ash Dykes Plans To Kayak 434 Miles Through The Congo Basin In An Inflatable Kayak",
+          "headline_matches_source": true,
+          "content_sha256": "f2912d46ec429f426437dfbc209fe04d2d4fa609580e85654a3f044a9261a4ac",
+          "content_length": 4092,
+          "source_parts_present_anywhere": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "markdown": {
+          "headline": "Adventurer Ash Dykes Plans To Kayak 434 Miles Through The Congo Basin In An Inflatable Kayak",
+          "headline_matches_source": true,
+          "content_sha256": "2d9a6d652f6d213adc94573704bd1c449180b9f641fe1db724cabaf322f8af24",
+          "content_length": 4133,
+          "source_parts_present_anywhere": [
+            true,
+            true,
+            true,
+            false,
+            true,
+            true,
+            true,
+            false,
+            false,
+            true,
+            false,
+            true
+          ]
+        },
+        "text": {
+          "headline": "Adventurer Ash Dykes Plans To Kayak 434 Miles Through The Congo Basin In An Inflatable Kayak",
+          "headline_matches_source": true,
+          "content_sha256": "55a8baa7901d4304feb185ac2b87258fc025163f2f2457502f84fef872255feb",
+          "content_length": 4098,
+          "source_parts_present_anywhere": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    }
+  },
+  "fresh_validation_superseded": {
+    "replaced_by": "independent_capture_2026_09_19",
+    "reason": "The prior comparison recorded only source/parser field-presence booleans. It did not establish independently selected source-body retention in parser output.",
+    "historical_capture_preserved": true
+  },
+  "paired_no_fallback_proof": {
+    "artifact": "bin/issue39-cohortD-paired-proof-v2/paired-results.json",
+    "artifact_sha256": "734d69e1f214a08117cf7e1428964be20e5175396f1133fef7e7471aa881b4c9",
+    "result": {
+      "definitions_configured": true,
+      "fallback": false,
+      "content_type": "html",
+      "legacy": {
+        "content_empty": true,
+        "content_length": 0,
+        "extractor_used": "custom:www.littlethings.com",
+        "contains": [
+          false,
+          false
+        ],
+        "excludes": [
+          true,
+          true
+        ]
+      },
+      "current": {
+        "content_empty": false,
+        "content_length": 193,
+        "extractor_used": "custom:www.littlethings.com",
+        "contains": [
+          true,
+          true
+        ],
+        "excludes": [
+          true,
+          true
+        ]
+      },
+      "fixture": "fixtures/LittleThingsExtractor/LittleThingsExtractor-synthetic-article.html",
+      "url": "https://www.littlethings.com/issue39/synthetic-article",
+      "current_definition": "bin/issue39-cohortD-paired-proof-v2/current-definitions/LittleThingsExtractor/www.littlethings.com.yaml",
+      "legacy_definition": "bin/issue39-cohortD-paired-proof-v2/legacy-equivalent-definitions/LittleThingsExtractor/www.littlethings.com.yaml"
+    },
+    "legacy_equivalent": {
+      "source": "../hermes/bin/issue39-parent-verified/loaded-definitions/www.littlethings.com.yaml",
+      "dead_fields_omitted": "The frozen schema-1 baseline has no runtime-only legacy fields; no dead field was reintroduced."
+    },
+    "scope_note": "This proves the new custom rule repairs this fixture with generic fallback disabled. It does not claim generic fallback was broken on public pages."
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/blogger.go",
+  "cases": [
+    {
+      "file": "current-modern-post.html",
+      "seed": "issue37 BloggerExtractor wildcard modern post boundary",
+      "url": "https://nekoinfolabo.blogspot.com/issue37/current-modern-post",
+      "title": "Synthetic BloggerExtractor headline",
+      "exactly_once": [
+        "BloggerExtractor primary paragraph.",
+        "BloggerExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_BloggerExtractor",
+        "OUTSIDE_RELATED_BloggerExtractor"
+      ]
+    },
+    {
+      "file": "current-host-metadata.html",
+      "seed": "issue37 BloggerExtractor current wildcard host metadata",
+      "url": "https://current-layout.blogspot.com/issue37/current-host-metadata",
+      "title": "Synthetic BloggerExtractor current-host headline",
+      "date_published": "2024-03-04",
+      "lead_image_url": "https://blogger.example/assets/current-host.jpg",
+      "exactly_once": [
+        "BloggerExtractor current-host primary paragraph.",
+        "BloggerExtractor current-host closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_BloggerExtractor",
+        "OUTSIDE_RELATED_BloggerExtractor",
+        "FALSE_BLOGGER_PROFILE_AUTHOR"
+      ]
+    },
+    {
+      "file": "sidebar-profile-author.html",
+      "seed": "issue37 BloggerExtractor sidebar profile is not a byline",
+      "url": "https://current-layout.blogspot.com/issue37/sidebar-profile-author",
+      "title": "Synthetic BloggerExtractor sidebar profile headline",
+      "author": "",
+      "date_published": "2024-03-04",
+      "lead_image_url": "https://blogger.example/assets/sidebar-profile.jpg",
+      "exactly_once": [
+        "BloggerExtractor sidebar profile primary paragraph.",
+        "BloggerExtractor sidebar profile closing paragraph."
+      ],
+      "exclude": [
+        "FALSE_BLOGGER_PROFILE_AUTHOR"
+      ]
+    },
+    {
+      "file": "BloggerExtractor-missing-optional.html",
+      "seed": "issue37 BloggerExtractor missing optional metadata edge case",
+      "url": "https://blogspot.com/issue37/missing-optional",
+      "title": "Synthetic BloggerExtractor headline",
+      "exactly_once": [
+        "BloggerExtractor primary paragraph.",
+        "BloggerExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_BloggerExtractor",
+        "OUTSIDE_RELATED_BloggerExtractor"
+      ]
+    },
+    {
+      "file": "BloggerExtractor-synthetic-article.html",
+      "seed": "issue37 BloggerExtractor synthetic article boundary",
+      "url": "https://blogspot.com/issue37/synthetic-article",
+      "title": "Synthetic BloggerExtractor headline",
+      "exactly_once": [
+        "BloggerExtractor primary paragraph.",
+        "BloggerExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_BloggerExtractor",
+        "OUTSIDE_RELATED_BloggerExtractor"
+      ],
+      "author": "Synthetic BloggerExtractor author",
+      "date_published": "2024-03-04"
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "id": "NYMagExtractor",
+  "cohort": "dom-noscript-44",
+  "definition": "definitions/nymag.com.yaml",
+  "cases": [
+    "fixtures/NYMagExtractor/NYMagExtractor-synthetic.html"
+  ],
+  "sourcepin": {
+    "inventory_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+    "source_file": "internal/extractors/custom/nymag_com.go",
+    "source_sha256": "7f2a4370f8aaf81fa58e2d4639b6085aa21befd50ef2102072fda2ccd42b5895"
+  },
+  "freshattempts": [
+    {
+      "source_url": "https://nymag.com/intelligencer/2016/09/how-fox-news-women-took-down-roger-ailes.html",
+      "attempted_at": "2026-09-19",
+      "discovery": "Retained fixture canonical article URL; one bounded direct public request, no crawl.",
+      "response_body_retained": false,
+      "probe": {
+        "executable_sha256": "09386c379f2dac6d3d68f3827a22f2da330077fdd576859831274ae4901fc717",
+        "base_candidate_build_id": "a8c7ade4b6a6fd23a34e9c7a8f7592521fe45bc6c63fb30e4dc3c97f6c0c40e7",
+        "host_binding": "only the actual source hostname was mapped in memory; HTTP is denied by the probe"
+      },
+      "http_status": 200,
+      "final_url": "https://nymag.com/intelligencer/2016/09/how-fox-news-women-took-down-roger-ailes.html",
+      "bytes": 1756759,
+      "html_sha256": "203a01af66b0cb026654bea912c6497a2116f609a0618c3dc476f7bd9293eaa7",
+      "independent_expected": {
+        "title": "How Fox News Women Took Down Roger Ailes Search Close Search Close",
+        "meta": {
+          "og:title": "How Fox News Women Took Down Roger Ailes",
+          "article:published_time": "2016-09-02T07:30:01.000-04:00",
+          "og:image": "https://pyxis.nymag.com/v1/imgs/dd3/375/2271e36302dd810085a5acbebf4cb5c066-01-ailes.1x.rsocial.w1200.jpg"
+        },
+        "paragraph_normalization": "Source text and every rendered format use HTML entity decoding, Unicode NFKC, typography folding, and whitespace collapse. HTML is parsed by paragraph; Markdown is rendered with Goldmark 1.7.1 and parsed as visible text; text is normalized directly.",
+        "paragraph_sha256": [
+          "eba363d154d69ab4acb00733f7427ebe248453eca20611e58d6920609ad3737b",
+          "cafeba3d23db9e46bfe37bf8a5ea6acdf0b17ef6088ee3aa3f07ca753fbb287d",
+          "b4640bc6d60e9adc894fc2e5014884add16edf93cc01f159607e340e96825c53"
+        ]
+      },
+      "yaml_parser": {
+        "entrypoint": "migration-probe ParseHTML with caller-supplied capture, actual source URL, and per-host in-memory DNS",
+        "formats": {
+          "html": {
+            "exit_code": 0,
+            "title": "The Revenge of Roger\u2019s Angels",
+            "author": "Gabriel Sherman",
+            "date_published": "2016-09-02T06:30:00-04:00",
+            "lead_image_url": "",
+            "content_sha256": "48edd6ca351249ec01ca42959cd423e6ebe38319a2c8a83e460017feeed8f4e5",
+            "paragraph_sha256_match": [
+              true,
+              true,
+              true
+            ],
+            "clutter_markers_absent": true
+          },
+          "markdown": {
+            "exit_code": 0,
+            "title": "The Revenge of Roger\u2019s Angels",
+            "author": "Gabriel Sherman",
+            "date_published": "2016-09-02T06:30:00-04:00",
+            "lead_image_url": "",
+            "content_sha256": "ca001bd003d6d72d7cae8b33ed75e6f3fd5c76f80cf518419ad9db6b8daa7a8e",
+            "paragraph_sha256_match": [
+              true,
+              true,
+              true
+            ],
+            "clutter_markers_absent": true
+          },
+          "text": {
+            "exit_code": 0,
+            "title": "The Revenge of Roger\u2019s Angels",
+            "author": "Gabriel Sherman",
+            "date_published": "2016-09-02T06:30:00-04:00",
+            "lead_image_url": "",
+            "content_sha256": "a18cc59d68e458ade4479deedc182d0732142f5a4f4566df45c08ce597a143af",
+            "paragraph_sha256_match": [
+              true,
+              true,
+              true
+            ],
+            "clutter_markers_absent": true
+          }
+        },
+        "comparison": "Presence, never paragraph index: each source first/middle/last article paragraph must occur in the corresponding parsed rendered output.",
+        "decoded_input": "The probe received the strict decoded UTF-8 capture. No replacement decoding is used."
+      },
+      "capture_encoding": {
+        "content_type": "text/html; charset=utf-8",
+        "http_charset": "utf-8",
+        "meta_charset": "utf-8",
+        "declared_encoding": "utf-8",
+        "decoded_encoding": "utf-8",
+        "encoding_source": "http-content-type",
+        "raw_bytes": 1756759,
+        "raw_sha256": "203a01af66b0cb026654bea912c6497a2116f609a0618c3dc476f7bd9293eaa7",
+        "decoded_input_bytes": 1756759,
+        "decoded_input_sha256": "203a01af66b0cb026654bea912c6497a2116f609a0618c3dc476f7bd9293eaa7",
+        "transcoded": false
+      }
+    }
+  ],
+  "status": "fresh-validated",
+  "actualoutcome": {
+    "review": "Bounded public article capture passed HTML, Markdown, and text parsed-rendered paragraph retention checks. Source HTML was temporary and is not retained.",
+    "parser_evaluation": {
+      "entrypoint": "ParseHTML",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "fixture_backed": true,
+      "network": false
+    },
+    "repairs": [
+      "Typed DOM transform retains source nodes and removes only the declared structural noise."
+    ],
+    "noscript_recovery": {
+      "mode": "per-selected-noscript self replacement",
+      "images": [
+        "https://nymag.com/assets/recovered.jpg"
+      ],
+      "image_url_count": 1,
+      "noscript_count": 0,
+      "fixture": "fixtures/NYMagExtractor/NYMagExtractor-synthetic.html"
+    }
+  },
+  "known_changes": [
+    "Migrated effective scalar metadata and content selectors into schema-1 YAML.",
+    "Meta property/name lookups use the schema metadata attribute name/value form; legacy Attribute=content was normalized from actual DOM attribute access."
+  ],
+  "droppedsettings": [
+    "Format, timezone, AllowMultiple, Dek, Excerpt, Extend and NextPageURL have no applicable public schema-1 consumer; see inventory/settings-audit.md."
+  ],
+  "declared_aliases": [],
+  "canonical_domain": "nymag.com",
+  "hosts": [
+    "nymag.com"
+  ],
+  "testedengine": {
+    "probe": {
+      "path": "/Users/adityasharma/Projects/hermes/bin/full-transition-recovery-probe/migration-probe",
+      "executable_sha256": "3a57cdbfacb95d7882bae6ef23b23f2a00563410ac1d303fbca443781e7c2b64",
+      "base_candidate_build_id": "51f96517837f6a21b72936b8a3061f95b06d1fb1e6113ac83f4f4e307aedc754",
+      "purpose": "caller-supplied decoded UTF-8 HTML with actual host-only in-memory DNS and HTTP denial"
+    },
+    "parser_eval": "Recovery candidate ParseHTML source-shaped regression."
+  }
+}

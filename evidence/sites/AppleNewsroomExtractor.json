@@ -1,0 +1,289 @@
+{
+  "protocol": 1,
+  "id": "AppleNewsroomExtractor",
+  "cohort": "selector-string-4",
+  "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "definition": "definitions/www.apple.com.yaml",
+  "live_capture": {
+    "attempted_at": "2026-09-19T12:07:30.791892+00:00",
+    "homepage_url": "https://www.apple.com/newsroom/",
+    "article_url": "https://www.apple.com/newsroom/2026/09/the-latest-iphone-apple-watch-and-airpods-lineups-arrive-in-stores-worldwide/",
+    "homepage": {
+      "status": 200,
+      "final_url": "https://www.apple.com/newsroom/",
+      "bytes": 122932,
+      "sha256": "0ca227061c50520508771565fcf44d22d5ba6594a910a76ead0b36ab265a2ed4",
+      "content_type": "text/html;charset=utf-8"
+    },
+    "article": {
+      "status": 200,
+      "final_url": "https://www.apple.com/newsroom/2026/09/the-latest-iphone-apple-watch-and-airpods-lineups-arrive-in-stores-worldwide/",
+      "bytes": 303371,
+      "sha256": "6d4f6e95f62e3d42aa45ea1d80bd9941b6dc9b2c07db39d7abf87d5f92c62c45",
+      "content_type": "text/html"
+    },
+    "status": "fresh-validated",
+    "observations": {
+      "titles": [
+        "iPhone 18 Pro, Apple Watch Series 12, Apple Watch Ultra 4, and AirPods 5 arrive in stores worldwide"
+      ],
+      "media_element_count": 45,
+      "noise_class_observations": [
+        "docsanddownloads",
+        "presscontacts",
+        "globalnav"
+      ],
+      "substantive_paragraph_hashes": [
+        {
+          "sha256": "c1cd3d4ca296adc183abb8661d2c84ada13de2f1ac1f14bf07d0bf5d6f3730f0",
+          "length": 120
+        },
+        {
+          "sha256": "639f149a63ae647c2b38e321a4f4b52de0e60148036005e92af00310e3333f6a",
+          "length": 120
+        }
+      ]
+    },
+    "errors": [],
+    "candidate_links": [
+      "https://www.apple.com/newsroom/2026/09/the-latest-iphone-apple-watch-and-airpods-lineups-arrive-in-stores-worldwide/",
+      "https://www.apple.com/newsroom/2026/09/celebrating-what-holds-us-on-iphone-18-pro/"
+    ],
+    "parser_probe": {
+      "entrypoint": "hermes.New(WithDefinitions).ParseHTML",
+      "title": "iPhone 18 Pro, Apple Watch Series 12, Apple Watch Ultra 4, and AirPods 5 arrive in stores worldwide",
+      "author": "",
+      "date_published": "",
+      "lead_image_url": "https://www.apple.com/newsroom/images/2026/09/the-latest-iphone-apple-watch-and-airpods-lineups-arrive-in-stores-worldwide/tile/Apple-Fifth-Avenue-New-York-Deirdre-O-Brien-and-John-Ternus-welcome-customers-260918-lp.jpg.og.jpg?202609181726",
+      "content_nonempty": false,
+      "content_marker_count": 2,
+      "content_length": 0,
+      "content_marker_observations": [
+        "On Friday, September 18, Apple debuted iPhone 18 Pro and iPhone 18 Pro Max, as well as Apple Watch Series 12, Apple Watch Ultra 4, and AirPods 5, at Apple Store locations worldwide.",
+        "Whether shopping in person, online at apple.com, or through the Apple Store app, customers have multiple ways to explore the new lineup."
+      ]
+    }
+  },
+  "offline_cases": [
+    "AppleNewsroomExtractor-synthetic-article",
+    "AppleNewsroomExtractor-missing-image"
+  ],
+  "source_inventory": "inventory/sites/AppleNewsroomExtractor.json",
+  "legacy_audit": {
+    "omitted_or_unsupported": [
+      "Extend=null (no active behavior)",
+      "NextPageURL=null (no active behavior)"
+    ],
+    "evidence_source": "inventory/settings-audit.md and inventory/settings.json; isolated baseline differential probe recorded at inventory/settings-audit.md:16-21",
+    "effectiveness_evidence": {
+      "allowMultiple": "inventory/settings-audit.md: active definitions never set it true; customFieldValue always selects First and firstCustomField returns the first nonempty selector.",
+      "format_timezone": "inventory/settings-audit.md: no FieldExtractor.Format or timezone member reads; the isolated baseline probe found unchanged results and Japanese custom dates fail the fixed parser.",
+      "Extend": "inventory/settings-audit.md: no consumer; extraction constructs fixed results and public Result exposes no extension map.",
+      "NextPageURL": "inventory/settings-audit.md: no consumer; extraction does not set it and public Result does not expose pagination."
+    }
+  },
+  "representative_sample": {
+    "url": "https://www.apple.com/newsroom/2026/09/the-latest-iphone-apple-watch-and-airpods-lineups-arrive-in-stores-worldwide/",
+    "sha256": "6d4f6e95f62e3d42aa45ea1d80bd9941b6dc9b2c07db39d7abf87d5f92c62c45",
+    "bytes": 303371,
+    "stored_outside_repository": true,
+    "storage": "platform session-state capture area"
+  },
+  "fresh_validation": {
+    "source": {
+      "url": "https://www.apple.com/newsroom/2026/09/the-latest-iphone-apple-watch-and-airpods-lineups-arrive-in-stores-worldwide/",
+      "sha256": "6d4f6e95f62e3d42aa45ea1d80bd9941b6dc9b2c07db39d7abf87d5f92c62c45",
+      "bytes": 303371,
+      "headline": "iPhone 18 Pro, Apple Watch Series 12, Apple Watch Ultra 4, and AirPods 5 arrive in stores worldwide",
+      "metadata_keys": [
+        "analytics-s-bucket-0",
+        "analytics-s-bucket-1",
+        "analytics-s-bucket-2",
+        "analytics-s-channel",
+        "analytics-track",
+        "description",
+        "globalnav-store-key",
+        "globalnav-submenus-enabled",
+        "og:description",
+        "og:image",
+        "og:locale",
+        "og:site_name",
+        "og:title",
+        "og:type",
+        "og:url",
+        "position",
+        "twitter:card",
+        "twitter:description",
+        "twitter:image",
+        "twitter:site",
+        "twitter:title",
+        "viewport"
+      ],
+      "paragraph_boundaries": {
+        "count": 4,
+        "first": {
+          "present": true,
+          "sha256": "bb75372fba2abc99bbf69657b54236ab1fadcdc2bc21a8f2b39525413785c6a5",
+          "length": 99
+        },
+        "middle": {
+          "present": true,
+          "sha256": "3b575346ae278c39ef1b19b609a86ad6fff018c0a99c3d50a19812a76267730e",
+          "length": 440
+        },
+        "last": {
+          "present": true,
+          "sha256": "e253494a4c9f3a40e4922296f5d211739b843cc47909711d76ebbef7919a29e2",
+          "length": 47
+        }
+      },
+      "clutter_markers_observed": [
+        "class=\"\n\t\t\t\tglobalnav-item\n\t\t\t\tglobalnav-item-accessories\n\t\t\t\tglobalnav-item-menu\n\t\t\t\t\n\t\t\t\"",
+        "class=\"\n\t\t\t\tglobalnav-item\n\t\t\t\tglobalnav-item-airpods\n\t\t\t\tglobalnav-item-menu\n\t\t\t\t\n\t\t\t\"",
+        "class=\"\n\t\t\t\tglobalnav-item\n\t\t\t\tglobalnav-item-apple\n\t\t\t\t\n\t\t\t\t\n\t\t\t\"",
+        "class=\"\n\t\t\t\tglobalnav-item\n\t\t\t\tglobalnav-item-entertainment\n\t\t\t\tglobalnav-item-menu\n\t\t\t\t\n\t\t\t\"",
+        "class=\"\n\t\t\t\tglobalnav-item\n\t\t\t\tglobalnav-item-ipad\n\t\t\t\tglobalnav-item-menu\n\t\t\t\t\n\t\t\t\"",
+        "class=\"\n\t\t\t\tglobalnav-item\n\t\t\t\tglobalnav-item-iphone\n\t\t\t\tglobalnav-item-menu\n\t\t\t\t\n\t\t\t\"",
+        "class=\"\n\t\t\t\tglobalnav-item\n\t\t\t\tglobalnav-item-mac\n\t\t\t\tglobalnav-item-menu\n\t\t\t\t\n\t\t\t\"",
+        "class=\"\n\t\t\t\tglobalnav-item\n\t\t\t\tglobalnav-item-store\n\t\t\t\tglobalnav-item-menu\n\t\t\t\t\n\t\t\t\"",
+        "class=\"\n\t\t\t\tglobalnav-item\n\t\t\t\tglobalnav-item-support\n\t\t\t\tglobalnav-item-menu\n\t\t\t\t\n\t\t\t\"",
+        "class=\"\n\t\t\t\tglobalnav-item\n\t\t\t\tglobalnav-item-tv-home\n\t\t\t\tglobalnav-item-menu\n\t\t\t\t\n\t\t\t\"",
+        "class=\"\n\t\t\t\tglobalnav-item\n\t\t\t\tglobalnav-item-vision\n\t\t\t\tglobalnav-item-menu\n\t\t\t\t\n\t\t\t\"",
+        "class=\"\n\t\t\t\tglobalnav-item\n\t\t\t\tglobalnav-item-watch\n\t\t\t\tglobalnav-item-menu\n\t\t\t\t\n\t\t\t\""
+      ],
+      "retained_outside_repository": true
+    },
+    "parser": {
+      "headline": "iPhone 18 Pro, Apple Watch Series 12, Apple Watch Ultra 4, and AirPods 5 arrive in stores worldwide",
+      "author_present": false,
+      "date_present": false,
+      "lead_image_present": true,
+      "paragraph_boundaries": {
+        "count": 2,
+        "first": {
+          "present": true,
+          "sha256": "ea80ddbcc0c9bacde98956ed8750f9cc846b4d11c62f4b653f608c714de8941e",
+          "length": 366
+        },
+        "middle": {
+          "present": true,
+          "sha256": "2bc5f8aee3f9df9c75a694dfdbdf6ba0ec634ab18609799ba820fb507ed6b4a6",
+          "length": 392
+        },
+        "last": {
+          "present": true,
+          "sha256": "2bc5f8aee3f9df9c75a694dfdbdf6ba0ec634ab18609799ba820fb507ed6b4a6",
+          "length": 392
+        }
+      },
+      "content_length": 1510,
+      "clutter_absent": true
+    },
+    "comparison": {
+      "headline_normalized_match": true,
+      "source_has_first_middle_last": true,
+      "parser_has_first_middle_last": true,
+      "actual_clutter_absent": true
+    }
+  },
+  "rich35_probe": {
+    "binary_sha256": "09386c379f2dac6d3d68f3827a22f2da330077fdd576859831274ae4901fc717",
+    "probe_json_sha256": "94f380b6712ddf5442c527ca8ad9cff43fa439500b27675e7434d324422cc5c9",
+    "source_capture_area": "platform session-state issue39-captures",
+    "formats": {
+      "html": {
+        "title": "iPhone 18 Pro, Apple Watch Series 12, Apple Watch Ultra 4, and AirPods 5 arrive in stores worldwide",
+        "content_sha256": "985dfc804dc6e01ee0932ec4833c35b9a68a9a7ce2203d06571c8b133f548eab",
+        "content_length": 1510,
+        "word_count": 151,
+        "lead_image_url_present": true,
+        "clutter_markers": []
+      },
+      "markdown": {
+        "title": "iPhone 18 Pro, Apple Watch Series 12, Apple Watch Ultra 4, and AirPods 5 arrive in stores worldwide",
+        "content_sha256": "0835461ce5d622e679cb1a611d0ee9ecfe84a00a1d15320a0ab95aa13a4bc285",
+        "content_length": 1143,
+        "word_count": 151,
+        "lead_image_url_present": true,
+        "clutter_markers": []
+      },
+      "text": {
+        "title": "iPhone 18 Pro, Apple Watch Series 12, Apple Watch Ultra 4, and AirPods 5 arrive in stores worldwide",
+        "content_sha256": "7b02fa6ddc110c1a0fa22602e38356f39ce2f06f164ad2e3ae1502e643fc3cd0",
+        "content_length": 950,
+        "word_count": 151,
+        "lead_image_url_present": true,
+        "clutter_markers": []
+      }
+    },
+    "http_operations": 0,
+    "memory_dns_only": true
+  },
+  "encoding_contract": {
+    "original_raw_sha256": "6d4f6e95f62e3d42aa45ea1d80bd9941b6dc9b2c07db39d7abf87d5f92c62c45",
+    "original_bytes": 303371,
+    "declared_encoding": "utf-8",
+    "used_encoding": "utf-8",
+    "decoded_input_sha256": "6d4f6e95f62e3d42aa45ea1d80bd9941b6dc9b2c07db39d7abf87d5f92c62c45",
+    "transcoded": false,
+    "replacement_errors": false,
+    "probe_input_contract": "migration-probe received the strict UTF-8 decoded string"
+  },
+  "independent_capture_2026_09_19": {
+    "capture": {
+      "attempted_at": "2026-09-19T13:19:28.735109+00:00",
+      "http_status": 200,
+      "final_url": "https://www.apple.com/newsroom/2026/09/the-latest-iphone-apple-watch-and-airpods-lineups-arrive-in-stores-worldwide/",
+      "content_type": "text/html;charset=utf-8",
+      "encoding": "utf-8",
+      "raw_sha256": "2d43a2d44d4393a224df868475e946c2d6ecf262cce4c2c65a94ef27d69d8bcc",
+      "decoded_utf8_sha256": "2d43a2d44d4393a224df868475e946c2d6ecf262cce4c2c65a94ef27d69d8bcc"
+    },
+    "source": {
+      "headline": "iPhone 18 Pro, Apple Watch Series 12, Apple Watch Ultra 4, and AirPods 5 arrive in stores worldwide",
+      "headline_sha256": "bb75372fba2abc99bbf69657b54236ab1fadcdc2bc21a8f2b39525413785c6a5",
+      "headline_selector": "h1.hero-headline",
+      "body_selector": ".pagebody",
+      "body_selector_reason": "The Newsroom article pagebody is the publisher's prose container; navigation, press contacts, and legal asides are outside it.",
+      "body_kind": "normalized-body-text",
+      "normalized_body_sha256": "7b02fa6ddc110c1a0fa22602e38356f39ce2f06f164ad2e3ae1502e643fc3cd0",
+      "normalized_body_length": 950
+    },
+    "parser": {
+      "formats": {
+        "html": {
+          "headline": "iPhone 18 Pro, Apple Watch Series 12, Apple Watch Ultra 4, and AirPods 5 arrive in stores worldwide",
+          "headline_matches_source": true,
+          "content_sha256": "e9733e9e4575f5e8b252d04de62e9ea7ab6da6a2a7f10d6010681ce4192bae9e",
+          "content_length": 950,
+          "source_parts_present_anywhere": [
+            true
+          ]
+        },
+        "markdown": {
+          "headline": "iPhone 18 Pro, Apple Watch Series 12, Apple Watch Ultra 4, and AirPods 5 arrive in stores worldwide",
+          "headline_matches_source": true,
+          "content_sha256": "e9733e9e4575f5e8b252d04de62e9ea7ab6da6a2a7f10d6010681ce4192bae9e",
+          "content_length": 950,
+          "source_parts_present_anywhere": [
+            true
+          ]
+        },
+        "text": {
+          "headline": "iPhone 18 Pro, Apple Watch Series 12, Apple Watch Ultra 4, and AirPods 5 arrive in stores worldwide",
+          "headline_matches_source": true,
+          "content_sha256": "e9733e9e4575f5e8b252d04de62e9ea7ab6da6a2a7f10d6010681ce4192bae9e",
+          "content_length": 950,
+          "source_parts_present_anywhere": [
+            true
+          ]
+        }
+      }
+    }
+  },
+  "fresh_validation_superseded": {
+    "replaced_by": "independent_capture_2026_09_19",
+    "reason": "The prior comparison recorded only source/parser field-presence booleans. It did not establish independently selected source-body retention in parser output.",
+    "historical_capture_preserved": true
+  }
+}

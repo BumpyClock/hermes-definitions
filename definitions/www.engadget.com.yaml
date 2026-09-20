@@ -1,0 +1,24 @@
+schema: 1
+site: 'www.engadget.com'
+hosts: ['www.engadget.com']
+metadata:
+  title:
+    - attribute: {selector: 'meta[name="og:title"]', name: value}
+  author:
+    - text: 'a[data-ylk*="elm:author"]'
+    - text: '.byline-author'
+  date_published:
+    - attribute: {selector: 'meta[name="article:published_time"]', name: value}
+  lead_image_url:
+    - attribute: {selector: 'meta[name="og:image"]', name: value}
+content:
+  groups:
+    - ['div[data-article-body="true"]']
+    - ['article']
+  remove:
+    - '.productModule'
+    - '.commerce'
+    - '[class*="Advertisement"]'
+    - 'nav'
+    - 'footer'
+  default_cleaner: true

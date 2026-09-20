@@ -1,0 +1,95 @@
+{
+  "protocol": 1,
+  "definitions": [
+    "definitions/abendblatt.yaml",
+    "definitions/apartmenttherapy.yaml",
+    "definitions/medium.yaml",
+    "definitions/natgeo.yaml",
+    "definitions/newsnatgeo.yaml",
+    "definitions/wikipedia.yaml",
+    "definitions/youtube.yaml"
+  ],
+  "case_sources": [
+    {
+      "definition": "definitions/abendblatt.yaml",
+      "path": "fixtures/abendblatt/cases.json",
+      "prefix": "abendblattdeextractor",
+      "formats": ["html", "markdown", "text"],
+      "contains_formats": ["html"]
+    },
+    {
+      "definition": "definitions/apartmenttherapy.yaml",
+      "path": "fixtures/apartmenttherapy/cases.json",
+      "prefix": "apartmenttherapyextractor",
+      "formats": ["html", "markdown", "text"],
+      "contains_formats": ["html", "markdown"]
+    },
+    {
+      "definition": "definitions/medium.yaml",
+      "path": "fixtures/medium/cases.json",
+      "prefix": "mediumextractor",
+      "formats": ["html", "markdown", "text"],
+      "contains_formats": ["html", "markdown"]
+    },
+    {
+      "definition": "definitions/natgeo.yaml",
+      "path": "fixtures/natgeo/cases.json",
+      "prefix": "wwwnationalgeographiccomextractor",
+      "formats": ["html", "markdown", "text"],
+      "contains_formats": ["html", "markdown"]
+    },
+    {
+      "definition": "definitions/newsnatgeo.yaml",
+      "path": "fixtures/newsnatgeo/cases.json",
+      "prefix": "newsnationalgeographiccomextractor",
+      "formats": ["html", "markdown", "text"],
+      "contains_formats": ["html", "markdown"]
+    },
+    {
+      "definition": "definitions/wikipedia.yaml",
+      "path": "fixtures/wikipedia/cases.json",
+      "prefix": "wikipediaextractor",
+      "formats": ["html", "markdown", "text"],
+      "contains_formats": ["html", "markdown"]
+    },
+    {
+      "definition": "definitions/youtube.yaml",
+      "path": "fixtures/youtube/cases.json",
+      "prefix": "youtubeextractor",
+      "formats": ["html", "markdown", "text"],
+      "contains_formats": ["html", "markdown"]
+    }
+  ],
+  "operations": [
+    "condition.descendant",
+    "condition.exists",
+    "condition.number",
+    "condition.text",
+    "content.default_cleaner",
+    "content.groups",
+    "content.preserve",
+    "content.remove",
+    "element.create.self_target",
+    "element.create.typed_attributes",
+    "hosts.exact-www",
+    "hosts.wildcard",
+    "metadata.attribute",
+    "metadata.text",
+    "transform.algorithm.apply",
+    "transform.attribute.remove",
+    "transform.attribute.set_from",
+    "transform.element.create",
+    "transform.element.remove",
+    "transform.element.rename",
+    "transform.element.retain",
+    "transform.element.unwrap",
+    "transform.regex.capture",
+    "transform.string.replace",
+    "transform.url.build",
+    "value.descendant_attribute",
+    "value.json"
+  ],
+  "algorithms": [
+    "abendblatt.deobfuscate"
+  ]
+}

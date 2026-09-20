@@ -1,0 +1,351 @@
+{
+  "id": "TodayExtractor",
+  "cohort": "selector-string-2",
+  "definition": "definitions/www.today.com.yaml",
+  "cases": [
+    "fixtures/TodayExtractor/positive.html",
+    "fixtures/TodayExtractor/missing-metadata.html"
+  ],
+  "sourcepin": {
+    "inventory_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+    "source_file": "internal/extractors/custom/www_today_com.go",
+    "source_sha256": "9076303f1181a5d391400ab81e659a2bc4c5bd2a65fa6dd6460d482588da998e"
+  },
+  "freshattempts": [
+    {
+      "source_url": "https://www.today.com/home/zsa-zsa-gabor-s-palm-springs-home-sale-see-inside-t106323",
+      "attempted_at": "2026-09-19",
+      "http_status": 200,
+      "final_url": "https://www.today.com/home/zsa-zsa-gabor-s-palm-springs-home-sale-see-inside-t106323",
+      "bytes": 370118,
+      "html_sha256": "6ef28df4c1570dc8edcd1e00507ddc96e456fa6cb512daa667aba65c2d16e9ce",
+      "response_body_retained": false,
+      "title_seen": "Zsa Zsa Gabor&#x27;s Palm Springs home is for sale — see inside"
+    }
+  ],
+  "status": "fresh-capture-only",
+  "actualoutcome": {
+    "review": "Fresh article HTML was reviewed in memory for title, substantive body, media/noise signals and the listed selector anchors; upstream HTML was not retained and this is not a production compatibility claim.",
+    "selector_signals": [
+      "div.article-body__content",
+      "h1.article-hero-headline__htag",
+      "time[datetime]"
+    ],
+    "title_seen": "Zsa Zsa Gabor&#x27;s Palm Springs home is for sale — see inside",
+    "parser_evaluation": {
+      "entrypoint": "ParseHTML",
+      "formats": {
+        "html": {
+          "author_present": false,
+          "content_bytes": 5139,
+          "date_present": true,
+          "lead_image_present": true,
+          "nonempty": true,
+          "paragraphs": {
+            "count": 9,
+            "first": {
+              "sha256": "d7c94b63daaa4de75ee98f74f6507e251bae0493b080179320ecedba4b70f8f5",
+              "length": 108,
+              "present": true
+            },
+            "middle": {
+              "sha256": "5067c2887bcc86265cfa565f762df4ab5f38fa8fdeca41a3ec9929f1f1fdbb8c",
+              "length": 134,
+              "present": true
+            },
+            "last": {
+              "sha256": "e652052afd3fcc02ae5322773aae2975a67bf9f05e0549b9c72b71255ea15329",
+              "length": 129,
+              "present": true
+            },
+            "parser_matches": {
+              "first": true,
+              "last": true,
+              "middle": true
+            },
+            "parser_contains": {
+              "first": true,
+              "last": true,
+              "middle": true
+            }
+          },
+          "title": "Take a tour inside Zsa Zsa Gabor's former Palm Springs retreat — it's for sale!",
+          "word_count": 246
+        },
+        "markdown": {
+          "author_present": false,
+          "content_bytes": 3775,
+          "date_present": true,
+          "lead_image_present": true,
+          "nonempty": true,
+          "paragraphs": {
+            "count": 0,
+            "first": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "middle": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "last": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "parser_matches": {},
+            "parser_contains": {}
+          },
+          "title": "Take a tour inside Zsa Zsa Gabor's former Palm Springs retreat — it's for sale!",
+          "word_count": 307
+        },
+        "text": {
+          "author_present": false,
+          "content_bytes": 1536,
+          "date_present": true,
+          "lead_image_present": true,
+          "nonempty": true,
+          "paragraphs": {
+            "count": 0,
+            "first": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "middle": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "last": {
+              "sha256": "",
+              "length": 0,
+              "present": false
+            },
+            "parser_matches": {},
+            "parser_contains": {}
+          },
+          "title": "Take a tour inside Zsa Zsa Gabor's former Palm Springs retreat — it's for sale!",
+          "word_count": 246
+        }
+      },
+      "substantive_body_observed": true,
+      "upstream_body_retained": false
+    },
+    "noise_review": {
+      ".label-comment": {
+        "absence_proven": false,
+        "parser_html_matches": 0,
+        "source_matches": 0,
+        "source_observed": false
+      }
+    },
+    "paragraph_retention": {
+      "first_middle_last": {
+        "first": true,
+        "last": true,
+        "middle": true
+      },
+      "source_paragraph_count": 9,
+      "evidence": "SHA-256/length/presence flags only; no paragraph quotations retained."
+    }
+  },
+  "known_changes": [
+    "Typed schema migration of effective selectors, ordered content groups, removals and default-cleaner state."
+  ],
+  "droppedsettings": [
+    "allowMultiple",
+    "format",
+    "timezone",
+    "Extend",
+    "NextPageURL",
+    "unsupported Dek/Excerpt outputs"
+  ],
+  "testedengine": {
+    "build_id": "f727851a7ca4123d73ce939f2830f2d9b35f8a8cc2293a94b6547b4b8d4f03b2",
+    "source_revision": "d1db16178411f5a7f3b508047e37a2a216acb709",
+    "executable_sha256": "9245d570c9396867228f4e68e5f54c6e3e58610f947fa2027b683c40ada6d91c",
+    "parser_eval": "Hermes ParseHTML via current worktree LoadDefinitions; three output formats, no network during parser evaluation."
+  },
+  "bundledigests": {
+    "base_revision": "8a2c997db78011cd41be6cae0fe4334b5a6f4119",
+    "manifest_sha256": "d71e87b9d9aa381e96867e22a43a51051a3d59c5fe80cf11d95e20993627af0c",
+    "archive_sha256": "5a0734a0db330b81ff8dfb26dc1696364447ef30e5502aaf384b96ada98e6869",
+    "version": "cohort-b-38"
+  },
+  "canonical_domain": "www.today.com",
+  "hosts": [
+    "www.today.com"
+  ],
+  "declared_aliases": [],
+  "alias_semantics": "Exact source-declared hosts with engine exact/www normalization; no aliases beyond frozen configuration.",
+  "source_vs_parser": {
+    "expected_source": {
+      "metadata": {
+        "author": {
+          "source": "",
+          "actual": "",
+          "match": true,
+          "present": false
+        },
+        "date": {
+          "source": "2016-12-22T15:36:00.000Z",
+          "actual": "2016-12-22",
+          "match": true,
+          "present": true
+        },
+        "lead_image_url": {
+          "source": "https://media-cldnry.s-nbcnews.com/image/upload/t_social_share_1200x630_center,f_auto,q_auto:best/newscms/2016_51/1183946/zsa-zsa-pool-2-today-161222-tease.jpg",
+          "actual": "https://media-cldnry.s-nbcnews.com/image/upload/t_social_share_1200x630_center,f_auto,q_auto:best/newscms/2016_51/1183946/zsa-zsa-pool-2-today-161222-tease.jpg",
+          "match": true,
+          "present": true
+        },
+        "title": {
+          "source": "Take a tour inside Zsa Zsa Gabor's former Palm Springs retreat — it's for sale!",
+          "actual": "Take a tour inside Zsa Zsa Gabor's former Palm Springs retreat — it's for sale!",
+          "match": true,
+          "present": true
+        }
+      },
+      "paragraphs": {
+        "count": 9,
+        "first": {
+          "sha256": "d7c94b63daaa4de75ee98f74f6507e251bae0493b080179320ecedba4b70f8f5",
+          "length": 108,
+          "present": true
+        },
+        "middle": {
+          "sha256": "5067c2887bcc86265cfa565f762df4ab5f38fa8fdeca41a3ec9929f1f1fdbb8c",
+          "length": 134,
+          "present": true
+        },
+        "last": {
+          "sha256": "e652052afd3fcc02ae5322773aae2975a67bf9f05e0549b9c72b71255ea15329",
+          "length": 129,
+          "present": true
+        },
+        "parser_matches": {},
+        "parser_contains": {}
+      },
+      "root": "div.article-body__content"
+    },
+    "actual_parser": {
+      "html": {
+        "author_present": false,
+        "content_bytes": 5139,
+        "date_present": true,
+        "lead_image_present": true,
+        "nonempty": true,
+        "paragraphs": {
+          "count": 9,
+          "first": {
+            "sha256": "d7c94b63daaa4de75ee98f74f6507e251bae0493b080179320ecedba4b70f8f5",
+            "length": 108,
+            "present": true
+          },
+          "middle": {
+            "sha256": "5067c2887bcc86265cfa565f762df4ab5f38fa8fdeca41a3ec9929f1f1fdbb8c",
+            "length": 134,
+            "present": true
+          },
+          "last": {
+            "sha256": "e652052afd3fcc02ae5322773aae2975a67bf9f05e0549b9c72b71255ea15329",
+            "length": 129,
+            "present": true
+          },
+          "parser_matches": {
+            "first": true,
+            "last": true,
+            "middle": true
+          },
+          "parser_contains": {
+            "first": true,
+            "last": true,
+            "middle": true
+          }
+        },
+        "title": "Take a tour inside Zsa Zsa Gabor's former Palm Springs retreat — it's for sale!",
+        "word_count": 246
+      },
+      "markdown": {
+        "author_present": false,
+        "content_bytes": 3775,
+        "date_present": true,
+        "lead_image_present": true,
+        "nonempty": true,
+        "paragraphs": {
+          "count": 0,
+          "first": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "middle": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "last": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "parser_matches": {},
+          "parser_contains": {}
+        },
+        "title": "Take a tour inside Zsa Zsa Gabor's former Palm Springs retreat — it's for sale!",
+        "word_count": 307
+      },
+      "text": {
+        "author_present": false,
+        "content_bytes": 1536,
+        "date_present": true,
+        "lead_image_present": true,
+        "nonempty": true,
+        "paragraphs": {
+          "count": 0,
+          "first": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "middle": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "last": {
+            "sha256": "",
+            "length": 0,
+            "present": false
+          },
+          "parser_matches": {},
+          "parser_contains": {}
+        },
+        "title": "Take a tour inside Zsa Zsa Gabor's former Palm Springs retreat — it's for sale!",
+        "word_count": 246
+      }
+    },
+    "actual_clutter_absence": {
+      ".label-comment": {
+        "absence_proven": false,
+        "parser_html_matches": 0,
+        "source_matches": 0,
+        "source_observed": false
+      }
+    },
+    "retained_prose": false
+  },
+  "droppedsettings_evidence": {
+    "source": "inventory/settings-audit.md",
+    "facts": {
+      "AllowMultiple": "No active true values; customFieldValue/custom field extraction takes the first result.",
+      "Format/Timezone": "No member reads; configured hints are ineffective and fixed date parsing remains the consumer.",
+      "Extend": "No consumer; public Result has no extension map.",
+      "NextPageURL": "No active configuration/traversal consumer and no public pagination field.",
+      "Dek/Excerpt": "Not read by tryCustomExtractor as site-specific outputs; generic fallback/result-derived behavior is separate."
+    }
+  }
+}

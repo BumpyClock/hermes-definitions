@@ -1,0 +1,143 @@
+{
+  "id": "LATimesExtractor",
+  "cohort": "dom-noscript-44",
+  "definition": "definitions/www.latimes.com.yaml",
+  "cases": [
+    "fixtures/LATimesExtractor/LATimesExtractor-synthetic.html"
+  ],
+  "sourcepin": {
+    "inventory_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+    "source_file": "internal/extractors/custom/www_latimes_com.go",
+    "source_sha256": "6ad84c7704c184bcdf235375103ca9f7ffb1af29bcb796702379b7a139cd7b72"
+  },
+  "freshattempts": [
+    {
+      "source_url": "https://www.latimes.com/local/education/la-me-edu-report-on-la-school-shutdown-20161216-story.html",
+      "attempted_at": "2026-09-19",
+      "discovery": "Retained fixture canonical article URL; one bounded direct public request, no crawl.",
+      "response_body_retained": false,
+      "probe": {
+        "executable_sha256": "09386c379f2dac6d3d68f3827a22f2da330077fdd576859831274ae4901fc717",
+        "base_candidate_build_id": "a8c7ade4b6a6fd23a34e9c7a8f7592521fe45bc6c63fb30e4dc3c97f6c0c40e7",
+        "host_binding": "only the actual source hostname was mapped in memory; HTTP is denied by the probe"
+      },
+      "http_status": 200,
+      "final_url": "https://www.latimes.com/local/education/la-me-edu-report-on-la-school-shutdown-20161216-story.html",
+      "bytes": 500730,
+      "html_sha256": "00f7bb12c4b7df33d7ae643e65775ac285e47aec93ae05782de63d9130b222f8",
+      "independent_expected": {
+        "title": "Report on L.A. school shutdown shows confusion over who was in charge, technology shortcomings - Los Angeles Times",
+        "meta": {
+          "og:title": "Report on L.A. school shutdown shows confusion over who was in charge, technology shortcomings",
+          "og:image": "https://ca-times.brightspotcdn.com/dims4/default/3bf8cfc/2147483647/strip/true/crop/2048x1075+0+38/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2Ff7%2F58%2Fa6329ffd4ef9fb4992750ddfbe32%2Fla-hblume-1481909376-snap-photo",
+          "article:published_time": "2016-12-16T22:05:00"
+        },
+        "paragraph_normalization": "Source text and every rendered format use HTML entity decoding, Unicode NFKC, typography folding, and whitespace collapse. HTML is parsed by paragraph; Markdown is rendered with Goldmark 1.7.1 and parsed as visible text; text is normalized directly.",
+        "paragraph_sha256": [
+          "324bbd04c8d43fe40ebe9974139cf38c33f92016ceb1a744dd038350879199c7",
+          "3998e48218b7f69879318ebdd801a075f51846b376aa1aefbd7c1df33c0fd29a",
+          "df9819e18996a8815573124757a49e96a8c53658696148e462aea30150fc3575"
+        ]
+      },
+      "yaml_parser": {
+        "entrypoint": "migration-probe ParseHTML with caller-supplied capture, actual source URL, and per-host in-memory DNS",
+        "formats": {
+          "html": {
+            "exit_code": 0,
+            "title": "Report on L.A. school shutdown shows confusion over who was in charge, technology shortcomings",
+            "author": "Howard Blume Staff Writer Follow Dec. 16, 2016 2:05 PM PT",
+            "date_published": "2016-12-17T06:05:00Z",
+            "lead_image_url": "https://ca-times.brightspotcdn.com/dims4/default/3bf8cfc/2147483647/strip/true/crop/2048x1075+0+38/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2Ff7%2F58%2Fa6329ffd4ef9fb4992750ddfbe32%2Fla-hblume-1481909376-snap-photo",
+            "content_sha256": "a03c0453df8ce9e75956d22a56b3d7f73ba04266aeb57b48f78bcc0b2d29d7c0",
+            "paragraph_sha256_match": [
+              true,
+              true,
+              true
+            ],
+            "clutter_structural_matches": [],
+            "clutter_markers_absent": true
+          },
+          "markdown": {
+            "exit_code": 0,
+            "title": "Report on L.A. school shutdown shows confusion over who was in charge, technology shortcomings",
+            "author": "Howard Blume Staff Writer Follow Dec. 16, 2016 2:05 PM PT",
+            "date_published": "2016-12-17T06:05:00Z",
+            "lead_image_url": "https://ca-times.brightspotcdn.com/dims4/default/3bf8cfc/2147483647/strip/true/crop/2048x1075+0+38/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2Ff7%2F58%2Fa6329ffd4ef9fb4992750ddfbe32%2Fla-hblume-1481909376-snap-photo",
+            "content_sha256": "eb22ac4ae7a580edefe0762818fda944eb1dab8d217d2cf9836b06d39562fe88",
+            "paragraph_sha256_match": [
+              true,
+              true,
+              true
+            ]
+          },
+          "text": {
+            "exit_code": 0,
+            "title": "Report on L.A. school shutdown shows confusion over who was in charge, technology shortcomings",
+            "author": "Howard Blume Staff Writer Follow Dec. 16, 2016 2:05 PM PT",
+            "date_published": "2016-12-17T06:05:00Z",
+            "lead_image_url": "https://ca-times.brightspotcdn.com/dims4/default/3bf8cfc/2147483647/strip/true/crop/2048x1075+0+38/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2Ff7%2F58%2Fa6329ffd4ef9fb4992750ddfbe32%2Fla-hblume-1481909376-snap-photo",
+            "content_sha256": "6c242de8a72d3c2a6d05dac2616def2c9153c45e29bf97db9b56efb90082cce9",
+            "paragraph_sha256_match": [
+              true,
+              true,
+              true
+            ]
+          }
+        },
+        "comparison": "Presence, never paragraph index: each source first/middle/last article paragraph must occur in the corresponding parsed rendered output.",
+        "decoded_input": "The probe received the strict decoded UTF-8 capture. No replacement decoding is used."
+      },
+      "capture_encoding": {
+        "content_type": "text/html;charset=UTF-8",
+        "http_charset": "utf-8",
+        "meta_charset": "utf-8",
+        "declared_encoding": "utf-8",
+        "decoded_encoding": "utf-8",
+        "encoding_source": "http-content-type",
+        "raw_bytes": 500730,
+        "raw_sha256": "00f7bb12c4b7df33d7ae643e65775ac285e47aec93ae05782de63d9130b222f8",
+        "decoded_input_bytes": 500730,
+        "decoded_input_sha256": "00f7bb12c4b7df33d7ae643e65775ac285e47aec93ae05782de63d9130b222f8",
+        "transcoded": false
+      }
+    }
+  ],
+  "status": "fresh-validated",
+  "actualoutcome": {
+    "review": "Bounded public article capture passed HTML, Markdown, and text parsed-rendered paragraph retention checks. Source HTML was temporary and is not retained.",
+    "parser_evaluation": {
+      "entrypoint": "ParseHTML",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "fixture_backed": true,
+      "network": false
+    },
+    "repairs": [
+      "Typed DOM transform retains source nodes and removes only the declared structural noise."
+    ]
+  },
+  "known_changes": [
+    "Migrated effective scalar metadata and content selectors into schema-1 YAML.",
+    "Meta property/name lookups use the schema metadata attribute name/value form; legacy Attribute=content was normalized from actual DOM attribute access."
+  ],
+  "droppedsettings": [
+    "Format, timezone, AllowMultiple, Dek, Excerpt, Extend and NextPageURL have no applicable public schema-1 consumer; see inventory/settings-audit.md."
+  ],
+  "declared_aliases": [],
+  "canonical_domain": "www.latimes.com",
+  "hosts": [
+    "www.latimes.com"
+  ],
+  "testedengine": {
+    "probe": {
+      "path": "/Users/adityasharma/Projects/hermes/bin/full-transition-rich35-probe/migration-probe",
+      "executable_sha256": "09386c379f2dac6d3d68f3827a22f2da330077fdd576859831274ae4901fc717",
+      "base_candidate_build_id": "a8c7ade4b6a6fd23a34e9c7a8f7592521fe45bc6c63fb30e4dc3c97f6c0c40e7",
+      "purpose": "caller-supplied public HTML only; actual hostname mapped in memory; HTTP denied"
+    },
+    "parser_eval": "migration-probe executed ParseHTML against caller-supplied capture and actual source URL."
+  }
+}

@@ -1,0 +1,413 @@
+{
+  "id": "NPRExtractor",
+  "cohort": "selector-string-2",
+  "definition": "definitions/www.npr.org.yaml",
+  "cases": [
+    "fixtures/NPRExtractor/positive.html",
+    "fixtures/NPRExtractor/missing-metadata.html"
+  ],
+  "sourcepin": {
+    "inventory_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+    "source_file": "internal/extractors/custom/www_npr_org.go",
+    "source_sha256": "a1e4d68e7528f959cb783a98ecb59eb461f7df51b9c82b4a707a1a5ceded5b21"
+  },
+  "freshattempts": [
+    {
+      "source_url": "https://www.npr.org/sections/thetwo-way/2016/12/15/505723552/jury-finds-dylann-roof-guilty-in-s-c-church-shooting",
+      "final_url": "https://www.npr.org/sections/thetwo-way/2016/12/15/505723552/jury-finds-dylann-roof-guilty-in-s-c-church-shooting",
+      "http_status": 200,
+      "bytes": 156992,
+      "html_sha256": "def546df4eb51af12ea81a493f5d004838783ae0aba72d91ee3cd26b6d652ba7",
+      "attempted_at": "2026-09-19",
+      "response_body_retained": false,
+      "title_seen": "Dylann Roof Convicted Of Charleston Church Massacre : The Two-Way : NPR"
+    }
+  ],
+  "status": "fresh-capture-only",
+  "actualoutcome": {
+    "review": "Representative public article retained all 19 selected article paragraphs in order through the stable rich35 probe. Four image-caption paragraphs are intentionally transformed to figure/figcaption and excluded from the article-body oracle.",
+    "selector_signals": [
+      ".storytext",
+      "p.byline__name.byline__name--block",
+      ".dateblock time[datetime]"
+    ],
+    "title_seen": "Dylann Roof Convicted Of Charleston Church Massacre : The Two-Way : NPR",
+    "parser_evaluation": {
+      "entrypoint": "ParseHTML",
+      "formats": {
+        "html": {
+          "title": "Jury Finds Dylann Roof Guilty In S.C. Church Shooting",
+          "author_present": true,
+          "date_present": true,
+          "lead_image_present": true,
+          "content_bytes": 8160,
+          "content_sha256": "2a273d2d021123f5b1e7dc3cffed5e97a926c43f5d9bdf19cf0dc0ee37e6ea7f",
+          "word_count": 665,
+          "nonempty": true,
+          "body_paragraphs": {
+            "count": 19,
+            "first": {
+              "sha256": "f502a407601aa58d5c6fe34c31bcfd0edcf1e947fd6e22efec69b7140e194428",
+              "length": 215,
+              "present": true
+            },
+            "middle": {
+              "sha256": "769f8f305985f07986ac2b5adc78b99468681f6019691696d2412d4d9b6b4c41",
+              "length": 52,
+              "present": true
+            },
+            "last": {
+              "sha256": "572c0854492cfb0486b6cc14d1335489d3d3edeb368753d81a88e6eb72dd8fe9",
+              "length": 161,
+              "present": true
+            }
+          }
+        },
+        "markdown": {
+          "title": "Jury Finds Dylann Roof Guilty In S.C. Church Shooting",
+          "author_present": true,
+          "date_present": true,
+          "lead_image_present": true,
+          "content_bytes": 5273,
+          "content_sha256": "a72709efed2e5bf523fb315c6aefe5dfc7f85e170cf4f2654c9b8ac503632f5f",
+          "word_count": 662,
+          "nonempty": true
+        },
+        "text": {
+          "title": "Jury Finds Dylann Roof Guilty In S.C. Church Shooting",
+          "author_present": true,
+          "date_present": true,
+          "lead_image_present": true,
+          "content_bytes": 4024,
+          "content_sha256": "0d0288ac8097a538d5a2fddd5ff69bbf25b9e60ac657bfb4368549f30f7c1eb9",
+          "word_count": 655,
+          "nonempty": true
+        }
+      },
+      "substantive_body_observed": true,
+      "upstream_body_retained": false,
+      "engine": "full-transition-rich35-probe/migration-probe"
+    },
+    "noise_review": {
+      ".ad-header": {
+        "absence_proven": true,
+        "parser_html_matches": 0,
+        "source_matches": 3,
+        "source_observed": true
+      },
+      ".ad-wrap": {
+        "absence_proven": true,
+        "parser_html_matches": 0,
+        "source_matches": 3,
+        "source_observed": true
+      },
+      ".bucketwrap .hide-caption": {
+        "absence_proven": true,
+        "parser_html_matches": 0,
+        "source_matches": 2,
+        "source_observed": true
+      },
+      ".bucketwrap .toggle-caption": {
+        "absence_proven": true,
+        "parser_html_matches": 0,
+        "source_matches": 2,
+        "source_observed": true
+      },
+      "aside.ad-wrap": {
+        "absence_proven": true,
+        "parser_html_matches": 0,
+        "source_matches": 3,
+        "source_observed": true
+      },
+      "aside[id*='ad-']": {
+        "absence_proven": true,
+        "parser_html_matches": 0,
+        "source_matches": 3,
+        "source_observed": true
+      },
+      "b.hide-caption": {
+        "absence_proven": true,
+        "parser_html_matches": 0,
+        "source_matches": 2,
+        "source_observed": true
+      },
+      "b.toggle-caption": {
+        "absence_proven": true,
+        "parser_html_matches": 0,
+        "source_matches": 2,
+        "source_observed": true
+      },
+      "button": {
+        "absence_proven": true,
+        "parser_html_matches": 0,
+        "source_matches": 12,
+        "source_observed": true
+      },
+      "div.enlarge_measure": {
+        "absence_proven": true,
+        "parser_html_matches": 0,
+        "source_matches": 2,
+        "source_observed": true
+      }
+    },
+    "paragraph_retention": {
+      "first_middle_last": {
+        "first": true,
+        "middle": true,
+        "last": true
+      },
+      "source_paragraph_count": 19,
+      "evidence": "Selected article-body SHA-256/length/presence flags match stable probe output in order; image-caption paragraphs are recorded separately without publisher prose."
+    },
+    "source_selection": {
+      "body_selector": ".storytext p excluding image-caption descendants",
+      "excluded_image_caption_paragraphs": 4,
+      "reason": "The existing typed transforms rename image wrappers and credits to figure/figcaption; those captions are not article-body paragraphs."
+    }
+  },
+  "known_changes": [
+    "Typed schema migration of effective selectors, ordered content groups, removals and default-cleaner state.",
+    "Ordered child-before-parent element renames preserve both legacy simple-tag transforms under the typed executor."
+  ],
+  "droppedsettings": [
+    "allowMultiple",
+    "format",
+    "timezone",
+    "Extend",
+    "NextPageURL",
+    "unsupported Dek/Excerpt outputs"
+  ],
+  "testedengine": {
+    "probe_path": "../hermes/bin/full-transition-rich35-probe/migration-probe",
+    "isolated_probe_sha256": "09386c379f2dac6d3d68f3827a22f2da330077fdd576859831274ae4901fc717",
+    "base_candidate": {
+      "algorithms": [],
+      "boundary": "fixture-resolver-v1",
+      "build_id": "a8c7ade4b6a6fd23a34e9c7a8f7592521fe45bc6c63fb30e4dc3c97f6c0c40e7",
+      "executable_sha256": "b42da73a8d10a3ca3971c407a237b1e5038b79c12bcaca994868cca382341348",
+      "operations": [
+        "condition.descendant",
+        "condition.exists",
+        "condition.number",
+        "condition.text",
+        "content.default_cleaner",
+        "content.groups",
+        "content.preserve",
+        "content.remove",
+        "hosts.exact-www",
+        "hosts.wildcard",
+        "metadata.attribute",
+        "metadata.text",
+        "transform.attribute.copy",
+        "transform.attribute.remove",
+        "transform.attribute.set",
+        "transform.element.create",
+        "transform.element.move",
+        "transform.element.remove",
+        "transform.element.rename",
+        "transform.element.retain",
+        "transform.element.unwrap",
+        "transform.noscript.recover",
+        "transform.regex.capture",
+        "transform.string.replace",
+        "transform.url.build",
+        "transform.url.resolve"
+      ],
+      "protocol": 1,
+      "schema": 1,
+      "source_revision": "d1db16178411f5a7f3b508047e37a2a216acb709",
+      "source_sha256": "c4fea7538aa21b2808e978b607b0066a116b013662ca1fe879df621114491df5"
+    },
+    "probe_source_sha256": "59a66f3b9648ebdf97d997d9110453d6bfa5ca069a0cc29a581d111a62da0040",
+    "parser_eval": "Stable rich35 migration-probe ParseHTML with explicit one-definition YAML sets, caller-supplied public HTML, and no probe HTTP or DNS."
+  },
+  "bundledigests": {
+    "base_revision": "8a2c997db78011cd41be6cae0fe4334b5a6f4119",
+    "manifest_sha256": "d71e87b9d9aa381e96867e22a43a51051a3d59c5fe80cf11d95e20993627af0c",
+    "archive_sha256": "5a0734a0db330b81ff8dfb26dc1696364447ef30e5502aaf384b96ada98e6869",
+    "version": "cohort-b-38"
+  },
+  "canonical_domain": "www.npr.org",
+  "hosts": [
+    "www.npr.org"
+  ],
+  "declared_aliases": [],
+  "alias_semantics": "Exact source-declared hosts with engine exact/www normalization; no aliases beyond frozen configuration.",
+  "source_vs_parser": {
+    "expected_source": {
+      "metadata": {
+        "author": {
+          "source": "Rebecca Hersher",
+          "actual": "Rebecca Hersher",
+          "match": true,
+          "present": true
+        },
+        "date": {
+          "source": "2016-12-15T15:33:00-05:00",
+          "actual": "2016-12-15",
+          "match": true,
+          "present": true
+        },
+        "lead_image_url": {
+          "source": "https://media.npr.org/assets/img/2016/12/15/ap_16342669033405_wide-9b18dd245a5af8f0908ed3801bb5397f17a9e371.jpg?s=1400&c=85&f=jpeg",
+          "actual": "https://media.npr.org/assets/img/2016/12/15/ap_16342669033405_wide-9b18dd245a5af8f0908ed3801bb5397f17a9e371.jpg?s=1400&c=85&f=jpeg",
+          "match": true,
+          "present": true
+        },
+        "title": {
+          "source": "Jury Finds Dylann Roof Guilty In S.C. Church Shooting",
+          "actual": "Jury Finds Dylann Roof Guilty In S.C. Church Shooting",
+          "match": true,
+          "present": true
+        }
+      },
+      "paragraphs": {
+        "count": 19,
+        "first": {
+          "sha256": "f502a407601aa58d5c6fe34c31bcfd0edcf1e947fd6e22efec69b7140e194428",
+          "length": 215,
+          "present": true
+        },
+        "middle": {
+          "sha256": "769f8f305985f07986ac2b5adc78b99468681f6019691696d2412d4d9b6b4c41",
+          "length": 52,
+          "present": true
+        },
+        "last": {
+          "sha256": "572c0854492cfb0486b6cc14d1335489d3d3edeb368753d81a88e6eb72dd8fe9",
+          "length": 161,
+          "present": true
+        }
+      },
+      "root": ".storytext",
+      "source_selection": {
+        "body_selector": ".storytext p excluding image-caption descendants",
+        "excluded_image_caption_paragraphs": 4,
+        "reason": "The existing typed transforms rename image wrappers and credits to figure/figcaption; those captions are not article-body paragraphs."
+      }
+    },
+    "actual_parser": {
+      "html": {
+        "title": "Jury Finds Dylann Roof Guilty In S.C. Church Shooting",
+        "author_present": true,
+        "date_present": true,
+        "lead_image_present": true,
+        "content_bytes": 8160,
+        "content_sha256": "2a273d2d021123f5b1e7dc3cffed5e97a926c43f5d9bdf19cf0dc0ee37e6ea7f",
+        "word_count": 665,
+        "nonempty": true,
+        "body_paragraphs": {
+          "count": 19,
+          "first": {
+            "sha256": "f502a407601aa58d5c6fe34c31bcfd0edcf1e947fd6e22efec69b7140e194428",
+            "length": 215,
+            "present": true
+          },
+          "middle": {
+            "sha256": "769f8f305985f07986ac2b5adc78b99468681f6019691696d2412d4d9b6b4c41",
+            "length": 52,
+            "present": true
+          },
+          "last": {
+            "sha256": "572c0854492cfb0486b6cc14d1335489d3d3edeb368753d81a88e6eb72dd8fe9",
+            "length": 161,
+            "present": true
+          }
+        }
+      },
+      "markdown": {
+        "title": "Jury Finds Dylann Roof Guilty In S.C. Church Shooting",
+        "author_present": true,
+        "date_present": true,
+        "lead_image_present": true,
+        "content_bytes": 5273,
+        "content_sha256": "a72709efed2e5bf523fb315c6aefe5dfc7f85e170cf4f2654c9b8ac503632f5f",
+        "word_count": 662,
+        "nonempty": true
+      },
+      "text": {
+        "title": "Jury Finds Dylann Roof Guilty In S.C. Church Shooting",
+        "author_present": true,
+        "date_present": true,
+        "lead_image_present": true,
+        "content_bytes": 4024,
+        "content_sha256": "0d0288ac8097a538d5a2fddd5ff69bbf25b9e60ac657bfb4368549f30f7c1eb9",
+        "word_count": 655,
+        "nonempty": true
+      }
+    },
+    "actual_clutter_absence": {
+      ".ad-header": {
+        "absence_proven": true,
+        "parser_html_matches": 0,
+        "source_matches": 3,
+        "source_observed": true
+      },
+      ".ad-wrap": {
+        "absence_proven": true,
+        "parser_html_matches": 0,
+        "source_matches": 3,
+        "source_observed": true
+      },
+      ".bucketwrap .hide-caption": {
+        "absence_proven": true,
+        "parser_html_matches": 0,
+        "source_matches": 2,
+        "source_observed": true
+      },
+      ".bucketwrap .toggle-caption": {
+        "absence_proven": true,
+        "parser_html_matches": 0,
+        "source_matches": 2,
+        "source_observed": true
+      },
+      "aside.ad-wrap": {
+        "absence_proven": true,
+        "parser_html_matches": 0,
+        "source_matches": 3,
+        "source_observed": true
+      },
+      "aside[id*='ad-']": {
+        "absence_proven": true,
+        "parser_html_matches": 0,
+        "source_matches": 3,
+        "source_observed": true
+      },
+      "b.hide-caption": {
+        "absence_proven": true,
+        "parser_html_matches": 0,
+        "source_matches": 2,
+        "source_observed": true
+      },
+      "b.toggle-caption": {
+        "absence_proven": true,
+        "parser_html_matches": 0,
+        "source_matches": 2,
+        "source_observed": true
+      },
+      "button": {
+        "absence_proven": true,
+        "parser_html_matches": 0,
+        "source_matches": 12,
+        "source_observed": true
+      },
+      "div.enlarge_measure": {
+        "absence_proven": true,
+        "parser_html_matches": 0,
+        "source_matches": 2,
+        "source_observed": true
+      }
+    },
+    "retained_prose": false
+  },
+  "droppedsettings_evidence": {
+    "source": "inventory/settings-audit.md",
+    "facts": {
+      "AllowMultiple": "No active true values; customFieldValue/custom field extraction takes the first result.",
+      "Format/Timezone": "No member reads; configured hints are ineffective and fixed date parsing remains the consumer.",
+      "Extend": "No consumer; public Result has no extension map.",
+      "NextPageURL": "No active configuration/traversal consumer and no public pagination field.",
+      "Dek/Excerpt": "Not read by tryCustomExtractor as site-specific outputs; generic fallback/result-derived behavior is separate."
+    }
+  }
+}

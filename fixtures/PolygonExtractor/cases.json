@@ -1,0 +1,35 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_polygon_com.go",
+  "cases": [
+    {
+      "file": "PolygonExtractor-synthetic.html",
+      "seed": "issue44 PolygonExtractor synthetic DOM/noscript migration regression; original synthetic article content",
+      "url": "https://www.polygon.com/issue44/polygonextractor-synthetic",
+      "title": "Polygon migrated headline",
+      "author": "Kai Polygon",
+      "exactly_once": [
+        "PolygonExtractor opening article paragraph.",
+        "PolygonExtractor closing article paragraph."
+      ],
+      "exclude": [
+        "Placeholder image",
+        "Advertisement noise",
+        "Related noise",
+        "Footer noise",
+        "Button noise",
+        "Share noise",
+        "Newsletter noise",
+        "Pitch noise",
+        "Description noise",
+        "<noscript"
+      ],
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.polygon.com/assets/lead.jpg",
+      "contains": [
+        "https://www.polygon.com/assets/recovered.jpg"
+      ]
+    }
+  ]
+}

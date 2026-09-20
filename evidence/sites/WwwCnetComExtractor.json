@@ -1,0 +1,204 @@
+{
+  "id": "WwwCnetComExtractor",
+  "cohort": "dom-noscript-44",
+  "definition": "definitions/www.cnet.com.yaml",
+  "cases": [
+    "fixtures/WwwCnetComExtractor/WwwCnetComExtractor-synthetic.html"
+  ],
+  "sourcepin": {
+    "inventory_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+    "source_file": "internal/extractors/custom/www_cnet_com.go",
+    "source_sha256": "e02618a87a34b28aba9c549cd1ef4bec4ead7bdab1780297e2df5087b725f520"
+  },
+  "freshattempts": [
+    {
+      "source_url": "https://www.cnet.com/tech/mobile/seven-mobile-trends-to-look-for-in-2017/",
+      "attempted_at": "2026-09-19",
+      "discovery": "Retained fixture canonical article URL; one bounded direct public request, no crawl.",
+      "response_body_retained": false,
+      "probe": {
+        "executable_sha256": "09386c379f2dac6d3d68f3827a22f2da330077fdd576859831274ae4901fc717",
+        "base_candidate_build_id": "a8c7ade4b6a6fd23a34e9c7a8f7592521fe45bc6c63fb30e4dc3c97f6c0c40e7",
+        "host_binding": "only the actual source hostname was mapped in memory; HTTP is denied by the probe"
+      },
+      "http_status": 200,
+      "final_url": "https://www.cnet.com/tech/mobile/seven-mobile-trends-to-look-for-in-2017/",
+      "bytes": 264532,
+      "html_sha256": "18d0b6a5449940543289b35f47378039e3da98b5771d7e8a3efab3c8cd98dfa2",
+      "independent_expected": {
+        "title": "Seven mobile trends to look for in 2017 - CNET",
+        "meta": {
+          "og:title": "Seven mobile trends to look for in 2017 - CNET",
+          "og:image": "https://www.cnet.com/wp-content/uploads/sites/2/48966e5f-87df-4915-ad68-ed70cdd37fdd.jpg",
+          "article:published_time": "2016-12-22T13:00:00-05:00"
+        },
+        "paragraph_normalization": "Source text and every rendered format use HTML entity decoding, Unicode NFKC, typography folding, and whitespace collapse. HTML is parsed by paragraph; Markdown is rendered with Goldmark 1.7.1 and parsed as visible text; text is normalized directly.",
+        "paragraph_sha256": [
+          "50d7684f937020fe32738c36d2d7f1e883371323a274ea07355c4cff42051f68",
+          "ddc2e61d954416b737041e3bc1c34f52aa8187ccd9a2b727675a2aa0197d8988",
+          "24d049d5b1b931599f5323861421cc189540e2ed9dcd0eaaae99798d00818e63"
+        ]
+      },
+      "yaml_parser": {
+        "entrypoint": "migration-probe ParseHTML with caller-supplied capture, actual source URL, and per-host in-memory DNS",
+        "formats": {
+          "html": {
+            "exit_code": 0,
+            "title": "Seven mobile trends to look for in 2017 - CNET",
+            "author": "See full bio",
+            "date_published": "2016-12-22T18:00:00Z",
+            "lead_image_url": "https://www.cnet.com/wp-content/uploads/sites/2/48966e5f-87df-4915-ad68-ed70cdd37fdd.jpg",
+            "content_sha256": "544fd35eb743b5388eaf58bc573386756d26ac4e0caba13f27cea1f583aabcc1",
+            "paragraph_sha256_match": [
+              true,
+              true,
+              true
+            ],
+            "clutter_markers_absent": true
+          },
+          "markdown": {
+            "exit_code": 0,
+            "title": "Seven mobile trends to look for in 2017 - CNET",
+            "author": "See full bio",
+            "date_published": "2016-12-22T18:00:00Z",
+            "lead_image_url": "https://www.cnet.com/wp-content/uploads/sites/2/48966e5f-87df-4915-ad68-ed70cdd37fdd.jpg",
+            "content_sha256": "4b9d9286d3c8d4fb871f370848b8fb07487faf6568e217f885ea0c35feb1a399",
+            "paragraph_sha256_match": [
+              true,
+              true,
+              false
+            ],
+            "clutter_markers_absent": true
+          },
+          "text": {
+            "exit_code": 0,
+            "title": "Seven mobile trends to look for in 2017 - CNET",
+            "author": "See full bio",
+            "date_published": "2016-12-22T18:00:00Z",
+            "lead_image_url": "https://www.cnet.com/wp-content/uploads/sites/2/48966e5f-87df-4915-ad68-ed70cdd37fdd.jpg",
+            "content_sha256": "816c3e4bce61be35a4d7930399a8169699889612adc00a196393b4c76e41e52f",
+            "paragraph_sha256_match": [
+              true,
+              true,
+              true
+            ],
+            "clutter_markers_absent": true
+          }
+        },
+        "comparison": "Presence, never paragraph index: each source first/middle/last article paragraph must occur in the corresponding parsed rendered output.",
+        "decoded_input": "The probe received the strict decoded UTF-8 capture. No replacement decoding is used.",
+        "corefinal_formats": {
+          "html": [
+            true,
+            true,
+            true
+          ],
+          "markdown": [
+            true,
+            true,
+            false
+          ],
+          "text": [
+            true,
+            true,
+            true
+          ]
+        },
+        "corefinal_semantic_formats": {
+          "html": [
+            true,
+            true,
+            true
+          ],
+          "markdown": [
+            true,
+            true,
+            true
+          ],
+          "text": [
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "capture_encoding": {
+        "declared_encoding": "UTF-8",
+        "raw_sha256": "2309de046d04803f63a9bd37aeb32609f70f8dfb2264f28f818c2ed18178213c",
+        "decoded_input_sha256": "2309de046d04803f63a9bd37aeb32609f70f8dfb2264f28f818c2ed18178213c",
+        "transcoded": false
+      },
+      "coherent_capture_manifest": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/files/issue44-corefinal-coherent-repro/repro-manifest.json"
+    }
+  ],
+  "status": "fresh-validated",
+  "actualoutcome": {
+    "review": "Independent coherent-capture review confirmed all three semantic body hashes exactly once in rendered HTML, Goldmark-rendered Markdown, and text. No production YAML change was required.",
+    "parser_evaluation": {
+      "entrypoint": "ParseHTML",
+      "formats": [
+        "html",
+        "markdown",
+        "text"
+      ],
+      "fixture_backed": true,
+      "network": false
+    },
+    "repairs": [
+      "CNET preserves moved image DOM rather than serializing an empty inner HTML image wrapper."
+    ],
+    "semantic_body_proof": {
+      "manifest": "/Users/adityasharma/.copilot/session-state/ae6105e8-cde5-40da-8381-c8f7325a7f8f/files/issue44-corefinal-coherent-repro/repro-manifest.json",
+      "source_group_selector": ".entry-content",
+      "source_root_count": 1,
+      "source_paragraph_count": 27,
+      "normalizer": "scripts/migration/text_evidence.py::normalized_fragment_text",
+      "node_exclusions": [
+        "source",
+        "script",
+        "style",
+        "template"
+      ],
+      "normalization": "inline adjacency preserved; block and break separators inserted; NFKC plus whitespace collapse",
+      "rendered_format_matches": {
+        "html": [
+          true,
+          true,
+          true
+        ],
+        "markdown": [
+          true,
+          true,
+          true
+        ],
+        "text": [
+          true,
+          true,
+          true
+        ]
+      },
+      "cause_of_previous_mismatch": "The earlier oracle counted non-visible source/style/script/template text rather than only the selected visible article body."
+    }
+  },
+  "known_changes": [
+    "Migrated effective scalar metadata and content selectors into schema-1 YAML.",
+    "Meta property/name lookups use the schema metadata attribute name/value form; legacy Attribute=content was normalized from actual DOM attribute access."
+  ],
+  "droppedsettings": [
+    "Format, timezone, AllowMultiple, Dek, Excerpt, Extend and NextPageURL have no applicable public schema-1 consumer; see inventory/settings-audit.md."
+  ],
+  "declared_aliases": [],
+  "canonical_domain": "www.cnet.com",
+  "hosts": [
+    "www.cnet.com"
+  ],
+  "testedengine": {
+    "probe": {
+      "path": "/Users/adityasharma/Projects/hermes/bin/full-transition-rich35-probe/migration-probe",
+      "executable_sha256": "09386c379f2dac6d3d68f3827a22f2da330077fdd576859831274ae4901fc717",
+      "base_candidate_build_id": "a8c7ade4b6a6fd23a34e9c7a8f7592521fe45bc6c63fb30e4dc3c97f6c0c40e7",
+      "purpose": "caller-supplied public HTML only; actual hostname mapped in memory; HTTP denied"
+    },
+    "parser_eval": "migration-probe executed ParseHTML against caller-supplied capture and actual source URL."
+  }
+}

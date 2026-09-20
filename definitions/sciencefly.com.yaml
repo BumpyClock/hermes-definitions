@@ -1,0 +1,19 @@
+schema: 1
+site: "sciencefly.com"
+hosts: ["sciencefly.com"]
+metadata:
+  title:
+    - text: ".entry-title"
+    - text: ".cb-entry-title"
+    - text: ".cb-single-title"
+  author:
+    - text: "div.cb-author"
+    - text: "div.cb-author-title"
+  date_published:
+    - attribute: {selector: "meta[name=\"article:published_time\"]", name: "value"}
+  lead_image_url:
+    - attribute: {selector: "div.theiaPostSlider_slides img", name: "src"}
+content:
+  groups:
+    - ["div.theiaPostSlider_slides"]
+  default_cleaner: true

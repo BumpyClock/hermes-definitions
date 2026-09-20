@@ -1,0 +1,29 @@
+schema: 1
+site: "www.eonline.com"
+hosts: ["www.eonline.com"]
+metadata:
+  title:
+    - text: "h1.article-detail__title"
+    - text: "h1.article__title"
+  author:
+    - text: ".article-detail__meta__author"
+    - text: ".entry-meta__author a"
+  date_published:
+    - attribute: {selector: "meta[name=\"article:published_time\"]", name: "value"}
+    - attribute: {selector: "meta[itemprop=\"datePublished\"]", name: "value"}
+  lead_image_url:
+    - attribute: {selector: "meta[name=\"og:image\"]", name: "value"}
+content:
+  groups:
+    - [".article-detail__main-content section"]
+    - [".post-content section, .post-content div.post-content__image"]
+  transforms:
+    - target: descendants
+      selector: "div.post-content__image .image__credits"
+      element.rename:
+        tag: "figcaption"
+    - target: descendants
+      selector: "div.post-content__image"
+      element.rename:
+        tag: "figure"
+  default_cleaner: true

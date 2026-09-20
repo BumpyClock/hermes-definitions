@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "site": "www.moongift.jp",
+  "hosts": [
+    "www.moongift.jp"
+  ],
+  "metadata": {
+    "title": [
+      {
+        "text": "h1.title a"
+      }
+    ],
+    "date_published": [
+      {
+        "text": "ul.meta li:not(.social):first-of-type"
+      }
+    ],
+    "lead_image_url": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"og:image\"]",
+          "name": "value"
+        }
+      }
+    ]
+  },
+  "content": {
+    "groups": [
+      [
+        "#main"
+      ]
+    ],
+    "remove": [
+      "ul.mg_service.cf"
+    ]
+  }
+}

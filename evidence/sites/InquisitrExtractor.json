@@ -1,0 +1,800 @@
+{
+  "protocol": 1,
+  "id": "InquisitrExtractor",
+  "cohort": "selector-string-1",
+  "definition": "definitions/www.inquisitr.com.yaml",
+  "source_pin": {
+    "engine_revision": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+    "inventory": "inventory/sites/InquisitrExtractor.json",
+    "extractor": "internal/extractors/custom/www_inquisitr_com.go"
+  },
+  "case_paths": [
+    "fixtures/InquisitrExtractor/cases.json",
+    "fixtures/InquisitrExtractor/current-article.html",
+    "fixtures/InquisitrExtractor/InquisitrExtractor-missing-optional.html",
+    "fixtures/InquisitrExtractor/InquisitrExtractor-synthetic-article.html"
+  ],
+  "attempts": [
+    {
+      "kind": "homepage",
+      "url": "https://www.inquisitr.com/",
+      "attempted_at": "2026-09-19T13:06:45.945744+00:00",
+      "status": 200,
+      "final_url": "https://www.inquisitr.com/",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 115674,
+      "original_html_sha256": "4745a9bc676766716e5fcbe73de7ed2a5fd732dcd8611fc9b258b0636c05d244",
+      "error": null
+    },
+    {
+      "kind": "article-specific",
+      "url": "https://www.inquisitr.com/savannah-chrisley-holds-onto-faith-as-parents-are-jailed/",
+      "attempted_at": "2026-09-19T13:09:54.438130+00:00",
+      "status": 200,
+      "final_url": "https://www.inquisitr.com/savannah-chrisley-holds-onto-faith-as-parents-are-jailed/",
+      "content_type": "text/html",
+      "bytes": 145151,
+      "original_html_sha256": "132cedab43e2c60c1b1ed1f88f2628f1ce3cc1298115c366c511ec09f0f0c5fa",
+      "error": null
+    }
+  ],
+  "status": "repaired",
+  "status_reason": "Current-layout selector repair has all-format source proof and a generic-fallback-disabled red/green artifact.",
+  "observations": {
+    "homepage_candidate_links": [
+      "https://www.inquisitr.com/savannah-chrisley-holds-onto-faith-as-parents-are-jailed/"
+    ],
+    "titles": [
+      "Politics",
+      "Politics",
+      "Latest Stories"
+    ],
+    "substantive_paragraph_hashes": [
+      {
+        "sha256": "69a5db9ab2d5ce8983359223f9d7c35bc37194f0c8b82fc3ca6cebf225f73e0c",
+        "length": 115
+      }
+    ],
+    "media_element_count": 5,
+    "noise_observations": [
+      "Publisher HTML was reviewed in session-state only; no raw publisher body is committed."
+    ]
+  },
+  "intentional_output_changes": {
+    "metadata": "Ordered typed title/author/date/image selectors preserve frozen alternatives; Dek/Excerpt are omitted because the legacy custom path does not publish them.",
+    "content": "Ordered groups, removals, default-cleaner state, and simple renames are represented in schema 1.",
+    "fresh_repairs": []
+  },
+  "dead_settings": {
+    "omitted": [
+      "allowMultiple",
+      "format",
+      "timezone",
+      "Extend",
+      "NextPageURL"
+    ],
+    "evidence": "inventory/settings-audit.md",
+    "consumer_evidence": {
+      "allowMultiple": "Frozen customFieldValue always selects First and firstCustomField returns the first nonempty selector; no active definition relies on multivalue output.",
+      "format_timezone": "Frozen extract_all_fields never reads FieldExtractor.Format or Timezone; parseDate uses fixed layouts, and the baseline differential probe found unchanged results when these settings vary.",
+      "Extend": "Frozen custom extraction constructs fixed public results and the public Result has no extension map; Extend is not consumed.",
+      "NextPageURL": "Frozen extraction does not set pagination and public Result does not expose it; no active pagination consumer exists."
+    }
+  },
+  "tested_engine": {
+    "contract": "hermes-local-definitions-v1",
+    "build_id": "64e66221884dbcff2b8ec9cd2e66ed8d8f6693f0a99d8ba63575d487ba6324ce",
+    "executable_sha256": "e09da3a4bd8e891409fe4602f51e0be532aaeab9f4d82bae4f765cc7b5f86172",
+    "receipt": "../hermes/bin/full-transition-acceptance-candidate-v3/engine.json",
+    "scope": "current canonical fixture conformance; individual public-capture proofs retain their own pinned probe identities"
+  },
+  "bundle": {
+    "version": "cohort37-acceptance-v3",
+    "scope": "pilot",
+    "spec": "evidence/cohorts/37-spec.json",
+    "manifest_sha256": "a297cfdfe5c361a478fddd0e30887cce8dfaa4765fc56e5e0c8c52ede1d50ac7",
+    "archive_sha256": "0ac90a5c384d88216890022edbc344819ce57083b634908014f4f0240398cee0",
+    "case_format_runs": 183,
+    "http_operations": 0,
+    "offline_lookups": 366,
+    "report": "../hermes/bin/cohort37-acceptance-v3/conformance-report.json",
+    "report_sha256": "d92c294f598c865bef843ee0de08118074242bef34fb96298f2210f2932a3d5d"
+  },
+  "source_inventory": "inventory/sites/InquisitrExtractor.json",
+  "parser_probe": {
+    "entrypoint": "hermes.New(WithDefinitions).ParseHTML",
+    "url": "https://www.inquisitr.com/savannah-chrisley-holds-onto-faith-as-parents-are-jailed/",
+    "title": "Savannah Chrisley Holds Onto Her Faith While Parents Serve Time in Prison: \u201cI Find My Hope in Jesus\u201d",
+    "author_present": false,
+    "date_published": "2023-01-25",
+    "lead_image_present": true,
+    "content_nonempty": true,
+    "content_length": 1096,
+    "content_sha256": "e942981854491a9996dd90a0d2eae5cee7714dfd8b3bdcf9513f3a0061356d26",
+    "errors": ""
+  },
+  "independent_source_parser": {
+    "source_capture": {
+      "url": "https://www.inquisitr.com/savannah-chrisley-holds-onto-faith-as-parents-are-jailed/",
+      "raw_file": "InquisitrExtractor-article.html",
+      "bytes": 145151,
+      "sha256": "132cedab43e2c60c1b1ed1f88f2628f1ce3cc1298115c366c511ec09f0f0c5fa",
+      "retained_outside_repository": true,
+      "encoding": {
+        "original_raw_sha256": "132cedab43e2c60c1b1ed1f88f2628f1ce3cc1298115c366c511ec09f0f0c5fa",
+        "declared_content_type": "text/html; charset=utf-8",
+        "decoded_input_encoding": "UTF-8",
+        "decoded_input_sha256": "132cedab43e2c60c1b1ed1f88f2628f1ce3cc1298115c366c511ec09f0f0c5fa",
+        "transcoded": false,
+        "decoding_errors": false
+      }
+    },
+    "source_expected": {
+      "title_present": true,
+      "title_sha256": "0c673df2b86cde90c9e171d4089c1bff48a011244ddf017071d9e695f4fd3e86",
+      "author_present": true,
+      "date_present": true,
+      "lead_image_present": true,
+      "paragraphs": {
+        "count": 5,
+        "first": {
+          "present": true,
+          "length": 197,
+          "sha256": "99e2651a60a0cb93a6d0386d07f3b8e4eefbfcb1d24e08855a3239717e01252e"
+        },
+        "middle": {
+          "present": true,
+          "length": 115,
+          "sha256": "69a5db9ab2d5ce8983359223f9d7c35bc37194f0c8b82fc3ca6cebf225f73e0c"
+        },
+        "last": {
+          "present": true,
+          "length": 78,
+          "sha256": "d6570a085abb431cd25b6a4f160dfe7591c2a8c0604241fb15459337eb1d8b2d"
+        }
+      }
+    },
+    "parser_observed": {
+      "title_present": true,
+      "title_sha256": "0c673df2b86cde90c9e171d4089c1bff48a011244ddf017071d9e695f4fd3e86",
+      "author_present": false,
+      "date_present": true,
+      "lead_image_present": true,
+      "content_nonempty": true
+    },
+    "source_vs_parser": {
+      "headline_match": true,
+      "metadata_presence_match": {
+        "author": false,
+        "date": true,
+        "lead_image": true
+      },
+      "paragraph_boundaries": {
+        "source": {
+          "count": 5,
+          "first": {
+            "present": true,
+            "length": 197,
+            "sha256": "99e2651a60a0cb93a6d0386d07f3b8e4eefbfcb1d24e08855a3239717e01252e"
+          },
+          "middle": {
+            "present": true,
+            "length": 115,
+            "sha256": "69a5db9ab2d5ce8983359223f9d7c35bc37194f0c8b82fc3ca6cebf225f73e0c"
+          },
+          "last": {
+            "present": true,
+            "length": 78,
+            "sha256": "d6570a085abb431cd25b6a4f160dfe7591c2a8c0604241fb15459337eb1d8b2d"
+          }
+        },
+        "parser": {
+          "count": 1,
+          "first": {
+            "present": true,
+            "length": 931,
+            "sha256": "5d8b460e0d963bbe271a3eb7d9308f48d0bd9596947aff38b70e13086c71315a"
+          },
+          "middle": {
+            "present": true,
+            "length": 931,
+            "sha256": "5d8b460e0d963bbe271a3eb7d9308f48d0bd9596947aff38b70e13086c71315a"
+          },
+          "last": {
+            "present": true,
+            "length": 931,
+            "sha256": "5d8b460e0d963bbe271a3eb7d9308f48d0bd9596947aff38b70e13086c71315a"
+          }
+        },
+        "comparison": {
+          "first": {
+            "source_present": true,
+            "parser_present": true,
+            "hash_match": false,
+            "source_length": 197,
+            "parser_length": 931
+          },
+          "middle": {
+            "source_present": true,
+            "parser_present": true,
+            "hash_match": false,
+            "source_length": 115,
+            "parser_length": 931
+          },
+          "last": {
+            "source_present": true,
+            "parser_present": true,
+            "hash_match": false,
+            "source_length": 78,
+            "parser_length": 931
+          }
+        }
+      }
+    },
+    "actual_clutter_absence": []
+  },
+  "stable_rich35_probe": {
+    "binary_sha256": "09386c379f2dac6d3d68f3827a22f2da330077fdd576859831274ae4901fc717",
+    "binary": "bin/full-transition-rich35-probe/migration-probe",
+    "url": "https://www.inquisitr.com/savannah-chrisley-holds-onto-faith-as-parents-are-jailed/",
+    "formats": {
+      "html": {
+        "title_present": true,
+        "title_sha256": "0c673df2b86cde90c9e171d4089c1bff48a011244ddf017071d9e695f4fd3e86",
+        "author_present": false,
+        "date_present": true,
+        "lead_image_present": true,
+        "content_nonempty": true,
+        "content_length": 1060,
+        "content_sha256": "e942981854491a9996dd90a0d2eae5cee7714dfd8b3bdcf9513f3a0061356d26",
+        "word_count": 156,
+        "paragraph_boundaries": {
+          "count": 1,
+          "first": {
+            "present": true,
+            "length": 931,
+            "sha256": "5d8b460e0d963bbe271a3eb7d9308f48d0bd9596947aff38b70e13086c71315a"
+          },
+          "middle": {
+            "present": true,
+            "length": 931,
+            "sha256": "5d8b460e0d963bbe271a3eb7d9308f48d0bd9596947aff38b70e13086c71315a"
+          },
+          "last": {
+            "present": true,
+            "length": 931,
+            "sha256": "5d8b460e0d963bbe271a3eb7d9308f48d0bd9596947aff38b70e13086c71315a"
+          }
+        }
+      },
+      "markdown": {
+        "title_present": true,
+        "title_sha256": "0c673df2b86cde90c9e171d4089c1bff48a011244ddf017071d9e695f4fd3e86",
+        "author_present": false,
+        "date_present": true,
+        "lead_image_present": true,
+        "content_nonempty": true,
+        "content_length": 1023,
+        "content_sha256": "4d95bee00d3c5b5ac4e8b87a289071c44d4001aa76f5d2f45f3f4117eb93f86b",
+        "word_count": 158
+      },
+      "text": {
+        "title_present": true,
+        "title_sha256": "0c673df2b86cde90c9e171d4089c1bff48a011244ddf017071d9e695f4fd3e86",
+        "author_present": false,
+        "date_present": true,
+        "lead_image_present": true,
+        "content_nonempty": true,
+        "content_length": 931,
+        "content_sha256": "5d8b460e0d963bbe271a3eb7d9308f48d0bd9596947aff38b70e13086c71315a",
+        "word_count": 156
+      }
+    },
+    "source_vs_stable_probe": {
+      "paragraph_boundaries": {
+        "source": {
+          "count": 5,
+          "first": {
+            "present": true,
+            "length": 197,
+            "sha256": "99e2651a60a0cb93a6d0386d07f3b8e4eefbfcb1d24e08855a3239717e01252e"
+          },
+          "middle": {
+            "present": true,
+            "length": 115,
+            "sha256": "69a5db9ab2d5ce8983359223f9d7c35bc37194f0c8b82fc3ca6cebf225f73e0c"
+          },
+          "last": {
+            "present": true,
+            "length": 78,
+            "sha256": "d6570a085abb431cd25b6a4f160dfe7591c2a8c0604241fb15459337eb1d8b2d"
+          }
+        },
+        "probe_html": {
+          "count": 1,
+          "first": {
+            "present": true,
+            "length": 931,
+            "sha256": "5d8b460e0d963bbe271a3eb7d9308f48d0bd9596947aff38b70e13086c71315a"
+          },
+          "middle": {
+            "present": true,
+            "length": 931,
+            "sha256": "5d8b460e0d963bbe271a3eb7d9308f48d0bd9596947aff38b70e13086c71315a"
+          },
+          "last": {
+            "present": true,
+            "length": 931,
+            "sha256": "5d8b460e0d963bbe271a3eb7d9308f48d0bd9596947aff38b70e13086c71315a"
+          }
+        },
+        "comparison": {
+          "first": {
+            "source_present": true,
+            "probe_present": true,
+            "hash_match": false,
+            "source_length": 197,
+            "probe_length": 931
+          },
+          "middle": {
+            "source_present": true,
+            "probe_present": true,
+            "hash_match": false,
+            "source_length": 115,
+            "probe_length": 931
+          },
+          "last": {
+            "source_present": true,
+            "probe_present": true,
+            "hash_match": false,
+            "source_length": 78,
+            "probe_length": 931
+          }
+        }
+      },
+      "metadata_presence_match": {
+        "author_present": false,
+        "date_present": true,
+        "lead_image_present": true
+      },
+      "headline_exact_hash_match": true
+    },
+    "input_encoding": {
+      "original_raw_sha256": "132cedab43e2c60c1b1ed1f88f2628f1ce3cc1298115c366c511ec09f0f0c5fa",
+      "declared_content_type": "text/html; charset=utf-8",
+      "decoded_input_encoding": "UTF-8",
+      "decoded_input_sha256": "132cedab43e2c60c1b1ed1f88f2628f1ce3cc1298115c366c511ec09f0f0c5fa",
+      "transcoded": false,
+      "decoding_errors": false
+    }
+  },
+  "superseded_2026_09_19": {
+    "reason": "The earlier positional paragraph/hash claim is not acceptance evidence after the corrected independent-oracle review.",
+    "correction": "correction_2026_09_19"
+  },
+  "correction_2026_09_19": {
+    "protocol": 1,
+    "capture_artifact": {
+      "path": "../hermes/bin/issue37-cohortA-correction/inquisitr-current-selector-v2.json",
+      "sha256": "43228f7f68f5ea2a3543972a158cd8d1ed043a1536bd95f23605a2250df2fac9"
+    },
+    "probe": {
+      "binary": "../hermes/bin/full-transition-structured41-probe/migration-probe",
+      "sha256": "e81510f5819e3786ad3e6423c9b3fe521601e5a7440510ea3ed15b47438cba21"
+    },
+    "independent_oracle": {
+      "capture": {
+        "captured_at": "2026-09-19T14:45:53.955415+00:00",
+        "content_type": "text/html; charset=utf-8",
+        "encoding": {
+          "declared": "utf-8",
+          "declared_by": "http-content-type",
+          "decoded_utf8_sha256": "b545917a97a8b31dba742dce528fa9614f8d599540ef4933ca11acd69df12cfa",
+          "strict_decode": true
+        },
+        "final_url": "https://www.inquisitr.com/savannah-chrisley-holds-onto-faith-as-parents-are-jailed/",
+        "http_status": 200,
+        "raw_bytes": 145518,
+        "raw_sha256": "b545917a97a8b31dba742dce528fa9614f8d599540ef4933ca11acd69df12cfa"
+      },
+      "parser": {
+        "errors": [],
+        "formats": {
+          "html": {
+            "author_present": true,
+            "body_segments": [
+              {
+                "contained_anywhere": true,
+                "length": 197,
+                "selector": "html.inter_a869fe2d-module__Nl2jCG__variable.poppins_97ae1e30-module__b6aGQG__variable > body > main.content-wrap > div.page-module-scss-module__vTxz7W__pageWrap",
+                "source_sha256": "99e2651a60a0cb93a6d0386d07f3b8e4eefbfcb1d24e08855a3239717e01252e"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 931,
+                "selector": "html.inter_a869fe2d-module__Nl2jCG__variable.poppins_97ae1e30-module__b6aGQG__variable > body > main.content-wrap > div.page-module-scss-module__vTxz7W__pageWrap",
+                "source_sha256": "5d8b460e0d963bbe271a3eb7d9308f48d0bd9596947aff38b70e13086c71315a"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 931,
+                "selector": "html.inter_a869fe2d-module__Nl2jCG__variable.poppins_97ae1e30-module__b6aGQG__variable > body > main.content-wrap > div.page-module-scss-module__vTxz7W__pageWrap",
+                "source_sha256": "5d8b460e0d963bbe271a3eb7d9308f48d0bd9596947aff38b70e13086c71315a"
+              }
+            ],
+            "clutter": [],
+            "date_published_present": true,
+            "headline_matches_source": true,
+            "headline_sha256": "0c673df2b86cde90c9e171d4089c1bff48a011244ddf017071d9e695f4fd3e86",
+            "lead_image_present": true,
+            "named_body_edges": {
+              "first": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "b67627cd6af864fd5264c3935e58b3e218a5dd86b7f88633d7e0fa6ebfc4677c",
+                "source_sha256": "99e2651a60a0cb93a6d0386d07f3b8e4eefbfcb1d24e08855a3239717e01252e"
+              },
+              "last": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "b67627cd6af864fd5264c3935e58b3e218a5dd86b7f88633d7e0fa6ebfc4677c",
+                "source_sha256": "5d8b460e0d963bbe271a3eb7d9308f48d0bd9596947aff38b70e13086c71315a"
+              },
+              "middle": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "b67627cd6af864fd5264c3935e58b3e218a5dd86b7f88633d7e0fa6ebfc4677c",
+                "source_sha256": "5d8b460e0d963bbe271a3eb7d9308f48d0bd9596947aff38b70e13086c71315a"
+              }
+            },
+            "rendered_visible_text_length": 1191,
+            "rendered_visible_text_sha256": "b67627cd6af864fd5264c3935e58b3e218a5dd86b7f88633d7e0fa6ebfc4677c",
+            "source_body_exactly_contained": false
+          },
+          "markdown": {
+            "author_present": true,
+            "body_segments": [
+              {
+                "contained_anywhere": true,
+                "length": 197,
+                "selector": "html.inter_a869fe2d-module__Nl2jCG__variable.poppins_97ae1e30-module__b6aGQG__variable > body > main.content-wrap > div.page-module-scss-module__vTxz7W__pageWrap",
+                "source_sha256": "99e2651a60a0cb93a6d0386d07f3b8e4eefbfcb1d24e08855a3239717e01252e"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 931,
+                "selector": "html.inter_a869fe2d-module__Nl2jCG__variable.poppins_97ae1e30-module__b6aGQG__variable > body > main.content-wrap > div.page-module-scss-module__vTxz7W__pageWrap",
+                "source_sha256": "5d8b460e0d963bbe271a3eb7d9308f48d0bd9596947aff38b70e13086c71315a"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 931,
+                "selector": "html.inter_a869fe2d-module__Nl2jCG__variable.poppins_97ae1e30-module__b6aGQG__variable > body > main.content-wrap > div.page-module-scss-module__vTxz7W__pageWrap",
+                "source_sha256": "5d8b460e0d963bbe271a3eb7d9308f48d0bd9596947aff38b70e13086c71315a"
+              }
+            ],
+            "clutter": [],
+            "date_published_present": true,
+            "headline_matches_source": true,
+            "headline_sha256": "0c673df2b86cde90c9e171d4089c1bff48a011244ddf017071d9e695f4fd3e86",
+            "lead_image_present": true,
+            "named_body_edges": {
+              "first": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "dd913b07aafd7f1da7c1eb0e3ce0bd61e181bc7a8f883921e100e1e910b06000",
+                "source_sha256": "99e2651a60a0cb93a6d0386d07f3b8e4eefbfcb1d24e08855a3239717e01252e"
+              },
+              "last": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "dd913b07aafd7f1da7c1eb0e3ce0bd61e181bc7a8f883921e100e1e910b06000",
+                "source_sha256": "5d8b460e0d963bbe271a3eb7d9308f48d0bd9596947aff38b70e13086c71315a"
+              },
+              "middle": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "dd913b07aafd7f1da7c1eb0e3ce0bd61e181bc7a8f883921e100e1e910b06000",
+                "source_sha256": "5d8b460e0d963bbe271a3eb7d9308f48d0bd9596947aff38b70e13086c71315a"
+              }
+            },
+            "rendered_visible_text_length": 1528,
+            "rendered_visible_text_sha256": "dd913b07aafd7f1da7c1eb0e3ce0bd61e181bc7a8f883921e100e1e910b06000",
+            "source_body_exactly_contained": false
+          },
+          "text": {
+            "author_present": true,
+            "body_segments": [
+              {
+                "contained_anywhere": true,
+                "length": 197,
+                "selector": "html.inter_a869fe2d-module__Nl2jCG__variable.poppins_97ae1e30-module__b6aGQG__variable > body > main.content-wrap > div.page-module-scss-module__vTxz7W__pageWrap",
+                "source_sha256": "99e2651a60a0cb93a6d0386d07f3b8e4eefbfcb1d24e08855a3239717e01252e"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 931,
+                "selector": "html.inter_a869fe2d-module__Nl2jCG__variable.poppins_97ae1e30-module__b6aGQG__variable > body > main.content-wrap > div.page-module-scss-module__vTxz7W__pageWrap",
+                "source_sha256": "5d8b460e0d963bbe271a3eb7d9308f48d0bd9596947aff38b70e13086c71315a"
+              },
+              {
+                "contained_anywhere": true,
+                "length": 931,
+                "selector": "html.inter_a869fe2d-module__Nl2jCG__variable.poppins_97ae1e30-module__b6aGQG__variable > body > main.content-wrap > div.page-module-scss-module__vTxz7W__pageWrap",
+                "source_sha256": "5d8b460e0d963bbe271a3eb7d9308f48d0bd9596947aff38b70e13086c71315a"
+              }
+            ],
+            "clutter": [],
+            "date_published_present": true,
+            "headline_matches_source": true,
+            "headline_sha256": "0c673df2b86cde90c9e171d4089c1bff48a011244ddf017071d9e695f4fd3e86",
+            "lead_image_present": true,
+            "named_body_edges": {
+              "first": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "b67627cd6af864fd5264c3935e58b3e218a5dd86b7f88633d7e0fa6ebfc4677c",
+                "source_sha256": "99e2651a60a0cb93a6d0386d07f3b8e4eefbfcb1d24e08855a3239717e01252e"
+              },
+              "last": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "b67627cd6af864fd5264c3935e58b3e218a5dd86b7f88633d7e0fa6ebfc4677c",
+                "source_sha256": "5d8b460e0d963bbe271a3eb7d9308f48d0bd9596947aff38b70e13086c71315a"
+              },
+              "middle": {
+                "contained_anywhere": true,
+                "rendered_visible_text_sha256": "b67627cd6af864fd5264c3935e58b3e218a5dd86b7f88633d7e0fa6ebfc4677c",
+                "source_sha256": "5d8b460e0d963bbe271a3eb7d9308f48d0bd9596947aff38b70e13086c71315a"
+              }
+            },
+            "rendered_visible_text_length": 1191,
+            "rendered_visible_text_sha256": "b67627cd6af864fd5264c3935e58b3e218a5dd86b7f88633d7e0fa6ebfc4677c",
+            "source_body_exactly_contained": false
+          }
+        }
+      },
+      "source": {
+        "body": {
+          "body_exclusions": [],
+          "kind": "semantic-paragraphs",
+          "named_edges": {
+            "first": {
+              "length": 197,
+              "sha256": "99e2651a60a0cb93a6d0386d07f3b8e4eefbfcb1d24e08855a3239717e01252e"
+            },
+            "last": {
+              "length": 931,
+              "sha256": "5d8b460e0d963bbe271a3eb7d9308f48d0bd9596947aff38b70e13086c71315a"
+            },
+            "middle": {
+              "length": 931,
+              "sha256": "5d8b460e0d963bbe271a3eb7d9308f48d0bd9596947aff38b70e13086c71315a"
+            }
+          },
+          "normalized_length": 2061,
+          "normalized_sha256": "77c856b3bffad55a86c75a9a94f435127b527ff44d46d73ab66621b6fe77d8db",
+          "root": "article",
+          "segments": [
+            {
+              "length": 197,
+              "selector": "html.inter_a869fe2d-module__Nl2jCG__variable.poppins_97ae1e30-module__b6aGQG__variable > body > main.content-wrap > div.page-module-scss-module__vTxz7W__pageWrap",
+              "sha256": "99e2651a60a0cb93a6d0386d07f3b8e4eefbfcb1d24e08855a3239717e01252e"
+            },
+            {
+              "length": 931,
+              "selector": "html.inter_a869fe2d-module__Nl2jCG__variable.poppins_97ae1e30-module__b6aGQG__variable > body > main.content-wrap > div.page-module-scss-module__vTxz7W__pageWrap",
+              "sha256": "5d8b460e0d963bbe271a3eb7d9308f48d0bd9596947aff38b70e13086c71315a"
+            },
+            {
+              "length": 931,
+              "selector": "html.inter_a869fe2d-module__Nl2jCG__variable.poppins_97ae1e30-module__b6aGQG__variable > body > main.content-wrap > div.page-module-scss-module__vTxz7W__pageWrap",
+              "sha256": "5d8b460e0d963bbe271a3eb7d9308f48d0bd9596947aff38b70e13086c71315a"
+            }
+          ]
+        },
+        "body_candidates": [
+          {
+            "paragraph_count": 3,
+            "selector": "main.content-wrap",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 1323
+          },
+          {
+            "paragraph_count": 3,
+            "selector": "div.page-module-scss-module__vTxz7W__pageWrap",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 1323
+          },
+          {
+            "paragraph_count": 3,
+            "selector": "div.container.page-module-scss-module__vTxz7W__postDetailContainer",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 1323
+          },
+          {
+            "paragraph_count": 3,
+            "selector": "div.page-module-scss-module__vTxz7W__postDetailWrp",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 1323
+          },
+          {
+            "paragraph_count": 3,
+            "selector": "div.page-module-scss-module__vTxz7W__postDetailCont",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 1323
+          },
+          {
+            "paragraph_count": 3,
+            "selector": "article",
+            "semantic_signals": {
+              "article": true,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 1312
+          },
+          {
+            "paragraph_count": 2,
+            "selector": "div.post-content",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 931
+          },
+          {
+            "paragraph_count": 0,
+            "selector": "div#S:1",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 318
+          },
+          {
+            "paragraph_count": 0,
+            "selector": "section.RecommendedGrid-module-scss-module__23FHIq__wrp.recommended-grid",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 318
+          },
+          {
+            "paragraph_count": 0,
+            "selector": "div.container",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 318
+          },
+          {
+            "paragraph_count": 0,
+            "selector": "div.RecommendedGrid-module-scss-module__23FHIq__grid",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 302
+          },
+          {
+            "paragraph_count": 0,
+            "selector": "div.RecommendedGrid-module-scss-module__23FHIq__card",
+            "semantic_signals": {
+              "article": false,
+              "article_body": false,
+              "main": false
+            },
+            "visible_length": 106
+          }
+        ],
+        "clutter": [],
+        "headline_candidates": {
+          "article_h1": {
+            "length": 100,
+            "sha256": "0c673df2b86cde90c9e171d4089c1bff48a011244ddf017071d9e695f4fd3e86"
+          },
+          "document_h1": {
+            "length": 100,
+            "sha256": "0c673df2b86cde90c9e171d4089c1bff48a011244ddf017071d9e695f4fd3e86"
+          },
+          "document_title": {
+            "length": 100,
+            "sha256": "0c673df2b86cde90c9e171d4089c1bff48a011244ddf017071d9e695f4fd3e86"
+          },
+          "og_title": {
+            "length": 100,
+            "sha256": "0c673df2b86cde90c9e171d4089c1bff48a011244ddf017071d9e695f4fd3e86"
+          }
+        },
+        "headline_length": 100,
+        "headline_origin": "article h1",
+        "headline_sha256": "0c673df2b86cde90c9e171d4089c1bff48a011244ddf017071d9e695f4fd3e86"
+      }
+    },
+    "metadata_presence": {
+      "source": {
+        "author": true,
+        "date_published": true,
+        "lead_image": true
+      },
+      "rendered_html": {
+        "author": true,
+        "date_published": true,
+        "lead_image": true
+      },
+      "matches": {
+        "author": true,
+        "date_published": true,
+        "lead_image": true
+      }
+    },
+    "content_no_fallback_proof": {
+      "artifact": {
+        "path": "../hermes/bin/issue37-cohortA-content-repairs-v5/results.json",
+        "sha256": "1941e65f5912da41832822e4d66d2e130e4e86a03cc0c05a02e4c22201c956b6"
+      },
+      "result": {
+        "current": {
+          "definitions_configured": true,
+          "fallback": false,
+          "content_empty": false,
+          "contains": [
+            true,
+            true
+          ],
+          "excludes": []
+        },
+        "legacy": {
+          "definitions_configured": true,
+          "fallback": false,
+          "content_empty": true,
+          "contains": [
+            false,
+            false
+          ],
+          "excludes": []
+        }
+      }
+    }
+  },
+  "historical_conformance": {
+    "before_final_cohort_reconciliation": {
+      "tested_engine": {
+        "contract": "hermes-local-definitions-v1",
+        "build_id": "f727851a7ca4123d73ce939f2830f2d9b35f8a8cc2293a94b6547b4b8d4f03b2",
+        "executable_sha256": "9245d570c9396867228f4e68e5f54c6e3e58610f947fa2027b683c40ada6d91c",
+        "receipt": "bin/issue33-current-candidate-final/engine.json"
+      },
+      "bundle": {
+        "version": "cohort37-pilot",
+        "scope": "pilot",
+        "spec": "evidence/cohorts/37-spec.json",
+        "manifest_sha256": "824558ce15a0c653f5545215ef2a61233596913a8990698e12237ce0e9fb69b7",
+        "archive_sha256": "732bc4f2d8018b11d01916897c87eef29fdb3e0ac567c8d0993688a6a675f933",
+        "case_format_runs": 141,
+        "http_operations": 0,
+        "offline_lookups": 282
+      }
+    }
+  }
+}

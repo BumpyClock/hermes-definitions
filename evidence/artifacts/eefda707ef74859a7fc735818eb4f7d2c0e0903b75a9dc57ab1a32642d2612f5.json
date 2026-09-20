@@ -1,0 +1,478 @@
+{
+  "protocol": 1,
+  "probe": "/Users/adityasharma/Projects/hermes/bin/full-transition-bound-probe/migration-probe",
+  "probe_sha256": "4d6dd1ec744710e7b0dc7d17405ef1039e040220c0716983300e258c8ea36d0a",
+  "normalizer_sha256": "9ae1c43595f9593fd8f547173cdc062d15b01d2c8bb268e42d8dbf6b3e146287",
+  "markdown_renderer_sha256": "280987c220bc8a3cbe788a1c634d2d31926ad78114e27d506d8429375b11c7e0",
+  "sites": {
+    "RawStoryExtractor": {
+      "capture": {
+        "captured_at": "2026-09-19T14:50:02.415487+00:00",
+        "content_type": "text/html; charset=utf-8",
+        "encoding": {
+          "declared": "utf-8",
+          "declared_by": "http-content-type",
+          "decoded_utf8_sha256": "8bf4d2808c3411524f39199dbc169dd087ccc037c001ea9038d74affac308213",
+          "strict_decode": true
+        },
+        "final_url": "https://www.rawstory.com/raw-investigates/i-will-punch-someone-in-the-face-republican-goes-berserk-over-heseth-impeachment-threat/",
+        "http_status": 200,
+        "raw_bytes": 374369,
+        "raw_sha256": "8bf4d2808c3411524f39199dbc169dd087ccc037c001ea9038d74affac308213",
+        "retained_decoded_path": "../hermes/bin/issue37-cohortA-correction/retained-markdown-v1/RawStoryExtractor-8bf4d2808c3411524f39199dbc169dd087ccc037c001ea9038d74affac308213.utf8.html"
+      },
+      "definition": "definitions/www.rawstory.com.yaml",
+      "definition_sha256": "7fec208830c86d191c35c8712b67e89c7f447cf7966fc9808fa04e070b05eaf1",
+      "source": {
+        "root": "div.article-body.post-body",
+        "exclusions_by_role": [
+          "nonvisible script/style/template text",
+          "site author/social controls outside the article region"
+        ],
+        "title": {
+          "length": 89,
+          "sha256": "fa254853068b355a69223ffc0a293792368e93d8d865b695e48a051d9f2f7c06"
+        },
+        "author": {
+          "length": 10,
+          "sha256": "23ac361ac9bd994cd10728b8fd43523f5b52d6ddbd7b42dfe7c365031d6caed9"
+        },
+        "date_published": "2026-09-17T17:02:24+00:00",
+        "lead_image_url": "https://www.rawstory.com/media-library/image.jpg?id=66874518&width=1200&height=600&coordinates=0%2C166%2C0%2C167",
+        "segments": [
+          {
+            "length": 233,
+            "sha256": "cba5c35936a7059750438463d378e11a76979a91d4363bdb6113ddd270af2e1e"
+          },
+          {
+            "length": 145,
+            "sha256": "29d64a4fcc863299f5b28ea35c7b03e092e3ed6d9544ae8f0dd9a08a3491eda1"
+          },
+          {
+            "length": 235,
+            "sha256": "0e5663aa8a3a5cbe75ebae8cb894e569b0c5113a9a0756de3a14ed280a605ff9"
+          },
+          {
+            "length": 58,
+            "sha256": "208738e1aae93fdfa53e0026d9161aa0ba72a76c3dc2c1e1b3d15786812ca500"
+          },
+          {
+            "length": 118,
+            "sha256": "3d8c22401b340e53d6ea19d34692d512fef535d6d6d7366e0f3775118775b065"
+          },
+          {
+            "length": 142,
+            "sha256": "1e2af78b036fa47d2850fc88a6c0ae3762bcab8a810c8ab981712f47406836f6"
+          },
+          {
+            "length": 288,
+            "sha256": "ce6fd97e695ae98606ba95b7c1e7eea9dcfef34d8289f79fc83bb96684f65351"
+          },
+          {
+            "length": 204,
+            "sha256": "df48f92d85dd33d91ce546f28f543af7c354b53bd5418b16ded18abffacb3c6e"
+          },
+          {
+            "length": 331,
+            "sha256": "f05d9286e8bbb65efdc44c17776473b74ebdd5585c96d590d6cb47b72684d5f6"
+          },
+          {
+            "length": 125,
+            "sha256": "6fb601470a11a5691f35646ef4403439ec120d795509c0216ef0b149b83a8d54"
+          },
+          {
+            "length": 181,
+            "sha256": "c5fff9abcd03316ea8934fc96a7267e449a349b4de9aaed9bc3a0f03a9711abc"
+          },
+          {
+            "length": 129,
+            "sha256": "5abca45f6cc26f5f3bb9744dcb83050947250c9932f94464c561117009bbbbc5"
+          },
+          {
+            "length": 143,
+            "sha256": "1853a24ebe43823520860aa69ebbb545ded33b615fe5494f2e010cc796319d25"
+          },
+          {
+            "length": 128,
+            "sha256": "91af6caada75f4cf9e146fb74da8390e12e66f847b8880dcb7bbd71bf6b78fcb"
+          },
+          {
+            "length": 91,
+            "sha256": "9faf3652107a5bb9d26c2503955be68006a52e0e1bd63307c59737bc9300368f"
+          },
+          {
+            "length": 215,
+            "sha256": "28521e55b08534a52c3aacbfa776da8bac5b55a79a3ea0d3a036d82b04046563"
+          },
+          {
+            "length": 113,
+            "sha256": "7d50d225fb646bb3f0eec2d101e330bc63a540e997428620e2aeb253dbe83941"
+          },
+          {
+            "length": 33,
+            "sha256": "13d0e375bea5b9dd044f6ef4c2596e43c2370c4f1734088006c55b76c77bfc6a"
+          },
+          {
+            "length": 91,
+            "sha256": "a9b5e7c2849cf6e0d34456c2748003a3af06ed3e629ed6999479ba27ed3a77b8"
+          },
+          {
+            "length": 33,
+            "sha256": "13d0e375bea5b9dd044f6ef4c2596e43c2370c4f1734088006c55b76c77bfc6a"
+          },
+          {
+            "length": 177,
+            "sha256": "d9cc9dc4f4f4141f8a479943e7e237fa535975f01a29b8a0cdd8dff7f78e6b7f"
+          }
+        ],
+        "lead_image_source": "https://www.rawstory.com/media-library/image.jpg?id=66874518&width=1200&height=600&coordinates=0%2C166%2C0%2C167",
+        "clutter_markers": [
+          {
+            "length": 999,
+            "sha256": "ac2bf1b57577d82391afb3d851a80e25104cdeb9d7eb4249f0fce793ac50b3e4"
+          }
+        ]
+      },
+      "formats": {
+        "html": {
+          "checks": {
+            "definition_bound": true,
+            "title": true,
+            "author": true,
+            "date_published": true,
+            "lead_image_url": true,
+            "body_segments": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "clutter_absent": [
+              true
+            ],
+            "cover": true
+          },
+          "content_sha256": "6f5cbefc24f51f62ae4fdb467aa54239287cdd67c9d11fa159798245f9239dea",
+          "visible_text": {
+            "length": 3605,
+            "sha256": "921d28144b7ba04eb2fa440225f5383043adae530867e7c431b5f36bc1d10cb8"
+          },
+          "matched_segments": 21,
+          "segment_count": 21,
+          "command": [
+            "/Users/adityasharma/Projects/hermes/bin/full-transition-bound-probe/migration-probe",
+            "--definitions",
+            "/Users/adityasharma/Projects/hermes/bin/cohort37-parent-raw-tech-v2/RawStoryExtractor/definitions",
+            "--html",
+            "/Users/adityasharma/Projects/hermes/bin/issue37-cohortA-correction/retained-markdown-v1/RawStoryExtractor-8bf4d2808c3411524f39199dbc169dd087ccc037c001ea9038d74affac308213.utf8.html",
+            "--url",
+            "https://www.rawstory.com/raw-investigates/i-will-punch-someone-in-the-face-republican-goes-berserk-over-heseth-impeachment-threat/",
+            "--site",
+            "www.rawstory.com",
+            "--format",
+            "html"
+          ]
+        },
+        "markdown": {
+          "checks": {
+            "definition_bound": true,
+            "title": true,
+            "author": true,
+            "date_published": true,
+            "lead_image_url": true,
+            "body_segments": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "clutter_absent": [
+              true
+            ],
+            "cover": true
+          },
+          "content_sha256": "12ffd0a28ad11795be9dfdbfd574b645b62ffa2f8539eca7622f1cda50f10b9c",
+          "visible_text": {
+            "length": 3605,
+            "sha256": "921d28144b7ba04eb2fa440225f5383043adae530867e7c431b5f36bc1d10cb8"
+          },
+          "matched_segments": 21,
+          "segment_count": 21,
+          "command": [
+            "/Users/adityasharma/Projects/hermes/bin/full-transition-bound-probe/migration-probe",
+            "--definitions",
+            "/Users/adityasharma/Projects/hermes/bin/cohort37-parent-raw-tech-v2/RawStoryExtractor/definitions",
+            "--html",
+            "/Users/adityasharma/Projects/hermes/bin/issue37-cohortA-correction/retained-markdown-v1/RawStoryExtractor-8bf4d2808c3411524f39199dbc169dd087ccc037c001ea9038d74affac308213.utf8.html",
+            "--url",
+            "https://www.rawstory.com/raw-investigates/i-will-punch-someone-in-the-face-republican-goes-berserk-over-heseth-impeachment-threat/",
+            "--site",
+            "www.rawstory.com",
+            "--format",
+            "markdown"
+          ]
+        },
+        "text": {
+          "checks": {
+            "definition_bound": true,
+            "title": true,
+            "author": true,
+            "date_published": true,
+            "lead_image_url": true,
+            "body_segments": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "clutter_absent": [
+              true
+            ],
+            "cover": true
+          },
+          "content_sha256": "72d14161eaa386c797cccaf10112fcb37514b016cfe5639143382f473addbbbd",
+          "visible_text": {
+            "length": 3595,
+            "sha256": "72d14161eaa386c797cccaf10112fcb37514b016cfe5639143382f473addbbbd"
+          },
+          "matched_segments": 21,
+          "segment_count": 21,
+          "command": [
+            "/Users/adityasharma/Projects/hermes/bin/full-transition-bound-probe/migration-probe",
+            "--definitions",
+            "/Users/adityasharma/Projects/hermes/bin/cohort37-parent-raw-tech-v2/RawStoryExtractor/definitions",
+            "--html",
+            "/Users/adityasharma/Projects/hermes/bin/issue37-cohortA-correction/retained-markdown-v1/RawStoryExtractor-8bf4d2808c3411524f39199dbc169dd087ccc037c001ea9038d74affac308213.utf8.html",
+            "--url",
+            "https://www.rawstory.com/raw-investigates/i-will-punch-someone-in-the-face-republican-goes-berserk-over-heseth-impeachment-threat/",
+            "--site",
+            "www.rawstory.com",
+            "--format",
+            "text"
+          ]
+        }
+      }
+    },
+    "TechlogIijAdJpExtractor": {
+      "capture": {
+        "captured_at": "2026-09-19T14:50:02.951897+00:00",
+        "content_type": "text/html",
+        "encoding": {
+          "declared": "UTF-8",
+          "declared_by": "html-meta",
+          "decoded_utf8_sha256": "ea0f3a65497a992d4d6edd10e0a53244ca86dd3ffbfae7250249c047387f0fa1",
+          "strict_decode": true
+        },
+        "final_url": "https://techlog.iij.ad.jp/archives/2562/",
+        "http_status": 200,
+        "raw_bytes": 38039,
+        "raw_sha256": "ea0f3a65497a992d4d6edd10e0a53244ca86dd3ffbfae7250249c047387f0fa1",
+        "retained_decoded_path": "../hermes/bin/issue37-cohortA-correction/retained-markdown-v1/TechlogIijAdJpExtractor-ea0f3a65497a992d4d6edd10e0a53244ca86dd3ffbfae7250249c047387f0fa1.utf8.html"
+      },
+      "definition": "definitions/techlog.iij.ad.jp.yaml",
+      "definition_sha256": "99372a1b88847f8ccc20740f1544a82e2391833b494316b997b832e248fb0ac5",
+      "source": {
+        "root": "div.entry-content",
+        "exclusions_by_role": [
+          "nonvisible script/style/template text",
+          "site author/social controls outside the article region"
+        ],
+        "title": {
+          "length": 50,
+          "sha256": "37e76d44afad8efab862a47357ea332d138714ff15dc21d86f0c55e5e44b1145"
+        },
+        "author": {
+          "length": 6,
+          "sha256": "15f18d561ab7284ddb528aee561c3484c1b9d1f65f46241b3c58d01effa68999"
+        },
+        "date_published": "2019-04-13T16:08:44+09:00",
+        "lead_image_url": "https://techlog.iij.ad.jp/images/og-icon.png",
+        "segments": [
+          {
+            "length": 26,
+            "sha256": "75258ff73f4e93cceb712dce34ac2ae9ef03272863065f2ab6f0a5e04c722356"
+          },
+          {
+            "length": 85,
+            "sha256": "268dc58fc89a1f70e4e01ee9eea733bf5fe40f9993b0c6ba2a2a71c7b1478d36"
+          },
+          {
+            "length": 75,
+            "sha256": "fcc9b272562f9f233448139dead633d3fc5c29b2c2727a087cbb56a6fdb71bb9"
+          },
+          {
+            "length": 146,
+            "sha256": "85d86258825b925b8dc4d09b120fd4b9701a443665e8ea047712f20759827268"
+          }
+        ],
+        "lead_image_source": "/images/og-icon.png",
+        "clutter_markers": []
+      },
+      "formats": {
+        "html": {
+          "checks": {
+            "definition_bound": true,
+            "title": true,
+            "author": true,
+            "date_published": true,
+            "lead_image_url": true,
+            "body_segments": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "clutter_absent": [],
+            "cover": true
+          },
+          "content_sha256": "70fd73a84321da2edc4b5a721f14f83dd4aa6d551baf39d27caae04ff63dfa24",
+          "visible_text": {
+            "length": 1456,
+            "sha256": "e1067232f33e8be24279eab7e937fbaa18cf81a3a1449e1f2a45bda7b4d46ad4"
+          },
+          "matched_segments": 4,
+          "segment_count": 4,
+          "command": [
+            "/Users/adityasharma/Projects/hermes/bin/full-transition-bound-probe/migration-probe",
+            "--definitions",
+            "/Users/adityasharma/Projects/hermes/bin/cohort37-parent-raw-tech-v2/TechlogIijAdJpExtractor/definitions",
+            "--html",
+            "/Users/adityasharma/Projects/hermes/bin/issue37-cohortA-correction/retained-markdown-v1/TechlogIijAdJpExtractor-ea0f3a65497a992d4d6edd10e0a53244ca86dd3ffbfae7250249c047387f0fa1.utf8.html",
+            "--url",
+            "https://techlog.iij.ad.jp/archives/2562/",
+            "--site",
+            "techlog.iij.ad.jp",
+            "--format",
+            "html"
+          ]
+        },
+        "markdown": {
+          "checks": {
+            "definition_bound": true,
+            "title": true,
+            "author": true,
+            "date_published": true,
+            "lead_image_url": true,
+            "body_segments": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "clutter_absent": [],
+            "cover": true
+          },
+          "content_sha256": "af9328d081d01b45cc329957b80f2135f0623ace72726e6b3a10d27981c2edcc",
+          "visible_text": {
+            "length": 1456,
+            "sha256": "e1067232f33e8be24279eab7e937fbaa18cf81a3a1449e1f2a45bda7b4d46ad4"
+          },
+          "matched_segments": 4,
+          "segment_count": 4,
+          "command": [
+            "/Users/adityasharma/Projects/hermes/bin/full-transition-bound-probe/migration-probe",
+            "--definitions",
+            "/Users/adityasharma/Projects/hermes/bin/cohort37-parent-raw-tech-v2/TechlogIijAdJpExtractor/definitions",
+            "--html",
+            "/Users/adityasharma/Projects/hermes/bin/issue37-cohortA-correction/retained-markdown-v1/TechlogIijAdJpExtractor-ea0f3a65497a992d4d6edd10e0a53244ca86dd3ffbfae7250249c047387f0fa1.utf8.html",
+            "--url",
+            "https://techlog.iij.ad.jp/archives/2562/",
+            "--site",
+            "techlog.iij.ad.jp",
+            "--format",
+            "markdown"
+          ]
+        },
+        "text": {
+          "checks": {
+            "definition_bound": true,
+            "title": true,
+            "author": true,
+            "date_published": true,
+            "lead_image_url": true,
+            "body_segments": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "clutter_absent": [],
+            "cover": true
+          },
+          "content_sha256": "36243ab3385d65292c4f61086670a72eef675393b188fe64a3a9cd435c5d35d0",
+          "visible_text": {
+            "length": 1456,
+            "sha256": "e1067232f33e8be24279eab7e937fbaa18cf81a3a1449e1f2a45bda7b4d46ad4"
+          },
+          "matched_segments": 4,
+          "segment_count": 4,
+          "command": [
+            "/Users/adityasharma/Projects/hermes/bin/full-transition-bound-probe/migration-probe",
+            "--definitions",
+            "/Users/adityasharma/Projects/hermes/bin/cohort37-parent-raw-tech-v2/TechlogIijAdJpExtractor/definitions",
+            "--html",
+            "/Users/adityasharma/Projects/hermes/bin/issue37-cohortA-correction/retained-markdown-v1/TechlogIijAdJpExtractor-ea0f3a65497a992d4d6edd10e0a53244ca86dd3ffbfae7250249c047387f0fa1.utf8.html",
+            "--url",
+            "https://techlog.iij.ad.jp/archives/2562/",
+            "--site",
+            "techlog.iij.ad.jp",
+            "--format",
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "passed": true
+}

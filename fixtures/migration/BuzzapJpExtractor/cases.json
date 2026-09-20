@@ -1,0 +1,23 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/buzzap_jp.go",
+  "cases": [
+    {
+      "file": "BuzzapJpExtractor-synthetic-article.html",
+      "seed": "issue39 BuzzapJpExtractor selector-string-4 synthetic article boundary",
+      "url": "https://buzzap.jp/issue39/synthetic-article",
+      "title": "Synthetic BuzzapJpExtractor headline",
+      "exactly_once": [
+        "BuzzapJpExtractor primary paragraph.",
+        "BuzzapJpExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_BuzzapJpExtractor",
+        "DO_NOT_INCLUDE_BuzzapJpExtractor"
+      ],
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://buzzap.jp/assets/BuzzapJpExtractor.jpg"
+    }
+  ]
+}

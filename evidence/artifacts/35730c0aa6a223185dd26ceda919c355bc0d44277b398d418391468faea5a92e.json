@@ -1,0 +1,289 @@
+{
+  "protocol": 1,
+  "probe": "/Users/adityasharma/Projects/hermes/bin/full-transition-acceptance-bound-probe-v1/migration-probe",
+  "probe_sha256": "8ee29a6b877eed208cdb608d041bdc40bdbacba0f57455d4083bb38514aab1e2",
+  "normalizer_sha256": "9ae1c43595f9593fd8f547173cdc062d15b01d2c8bb268e42d8dbf6b3e146287",
+  "markdown_renderer_sha256": "280987c220bc8a3cbe788a1c634d2d31926ad78114e27d506d8429375b11c7e0",
+  "sites": {
+    "HuffingtonPostExtractor": {
+      "capture": {
+        "requested_url": "https://www.huffpost.com/entry/donald-trump-obama_n_583c8f01e4b06539a789ddd4",
+        "final_url": "https://www.huffpost.com/entry/donald-trump-obama_n_583c8f01e4b06539a789ddd4",
+        "status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "captured_at": "2026-09-19T15:28:07.362927+00:00",
+        "sha256": "65b1d31aa63c9654421e58c300004ef2b88434c8dc923968ab97c5f9ebe2a193",
+        "bytes": 457056,
+        "retained_decoded_path": "/var/folders/0z/49tv5qdd5wsd4gh7wm4vrxq40000gn/T/hermes-huffpost-review-dhqu8qsn/article.html",
+        "encoding": {
+          "decoded_utf8_sha256": "65b1d31aa63c9654421e58c300004ef2b88434c8dc923968ab97c5f9ebe2a193",
+          "strict_decode": true
+        }
+      },
+      "definition": "definitions/www.huffingtonpost.com.yaml",
+      "definition_sha256": "63a4f3443525e0ab1cd117a603c026168d31062ed90e88edbfd0c6ec66e25fe7",
+      "source": {
+        "root": "article.entry__content",
+        "exclusions_by_role": [
+          "headline deck outside the article region",
+          "cli-pullquote duplicates rather than primary prose",
+          "newsletter forms and related-link units",
+          "legacy modified-time metadata priority is retained"
+        ],
+        "title": {
+          "length": 74,
+          "sha256": "54c5564a5363d4a542135e883aac0a7a4225a01446a7950ccdad16bb23234ebc"
+        },
+        "author": {
+          "length": 9,
+          "sha256": "d2ae6f31aca347ea30357d471224d4814daa83dba3d4b7ac03e197c56aec8791"
+        },
+        "date_published": "2016-12-19T22:09:06Z",
+        "lead_image_url": "https://img.huffingtonpost.com/asset/58585a60120000590eef0397.jpeg?ops=1200_630",
+        "segments": [
+          {
+            "length": 358,
+            "sha256": "9a41de34ac863976b85c44c6a0f4aee995004ec3abc5c39d5df8a5888dbf2c9c"
+          },
+          {
+            "length": 367,
+            "sha256": "6890dcf995c61db50a4e9a435e96f6a5a7d63f19bc050ffbe03d5e7582975df6"
+          },
+          {
+            "length": 300,
+            "sha256": "a6f83c3dbd2a81af89f580574e386ad19e58a379a4f6789668b47a2c82720163"
+          },
+          {
+            "length": 284,
+            "sha256": "d552e39c9341e927280cdb1ba0902ce466009dfa39d8e5e3d7619ef58f456118"
+          },
+          {
+            "length": 373,
+            "sha256": "fdf6b40fad627c46b78b6cdb3cfa47f190578e4a2b7f0e199c45614644dbc8ce"
+          },
+          {
+            "length": 378,
+            "sha256": "594d356c28023aeeeec2346408e78389e72c58b40f09607c805303bb9b754f7e"
+          },
+          {
+            "length": 355,
+            "sha256": "5c1e70b3250a1cd8c9465b7da41ec9aaf41f5b0aa785b8152d8c8701d9db6fde"
+          },
+          {
+            "length": 187,
+            "sha256": "a735318cc894bacfa0996b65b7a689cc559ec325804e869625486063de5cf9e9"
+          },
+          {
+            "length": 982,
+            "sha256": "0a67a02cc8abc46801135e96d78c3ef77f03bafd663e0c215062d87b288355e6"
+          },
+          {
+            "length": 304,
+            "sha256": "bef0e7e66c2e3880e92d5c559d436cda3f65e9ef74105ff719bede0323f509c5"
+          },
+          {
+            "length": 906,
+            "sha256": "c9d5def3db6a739bcb69949acccfdecfd216254570ca4d6797f460c2176c9173"
+          },
+          {
+            "length": 178,
+            "sha256": "49eec29f1c89bba231ede110d29c57b61e9551b07b6f6febb939e96f9d0865b4"
+          },
+          {
+            "length": 291,
+            "sha256": "72fde6d795fbae5c4eabdb781de30a677d28636672df508d47be8764212a90b3"
+          },
+          {
+            "length": 590,
+            "sha256": "53eb530abee5bd4763076da1ed0d2420b81bc6684b64fc628af0c650be5875a2"
+          },
+          {
+            "length": 175,
+            "sha256": "eff2eb06aa37ef7fdaa520741b97575cb561605d5d6f116b6c1c78f3eb617d8e"
+          },
+          {
+            "length": 350,
+            "sha256": "e1ad078edce2dd0e536c9111db69bdfe0f31e0bd456b5029d29766b7158eacf3"
+          },
+          {
+            "length": 123,
+            "sha256": "335b027e4eec32fbdaa0918717cf89c707f5c09cf1a68a2aaebb7341360a52d9"
+          }
+        ],
+        "lead_image_source": "https://img.huffingtonpost.com/asset/58585a60120000590eef0397.jpeg?ops=1200_630",
+        "clutter_markers": [
+          {
+            "length": 10,
+            "sha256": "47d2a515ef2f05b87d688656286a61e4f743da4b878684c7654969db17711c40"
+          },
+          {
+            "length": 25,
+            "sha256": "cd7181312bf1e42d20265243c232267b16be9d06f09a74157f2e0c3dc3fe6e5a"
+          }
+        ]
+      },
+      "formats": {
+        "html": {
+          "checks": {
+            "definition_bound": true,
+            "title": true,
+            "author": true,
+            "date_published": true,
+            "lead_image_url": true,
+            "body_segments": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "clutter_absent": [
+              true,
+              true
+            ],
+            "cover": true
+          },
+          "content_sha256": "6082bf3d5737d8846fcc21bdd8b58ab0ecc364cc86f9fd9262e57fe19ca56b9e",
+          "visible_text": {
+            "length": 6702,
+            "sha256": "c2223b7c865e95ce5e9b8e4f0aa8b396f5f15ecc2e9a99d7d75212beec0210e8"
+          },
+          "matched_segments": 17,
+          "segment_count": 17,
+          "command": [
+            "/Users/adityasharma/Projects/hermes/bin/full-transition-acceptance-bound-probe-v1/migration-probe",
+            "--definitions",
+            "/Users/adityasharma/Projects/hermes/bin/cohort40-parent-huffpost-v1/HuffingtonPostExtractor/definitions",
+            "--html",
+            "/private/var/folders/0z/49tv5qdd5wsd4gh7wm4vrxq40000gn/T/hermes-huffpost-review-dhqu8qsn/article.html",
+            "--url",
+            "https://www.huffpost.com/entry/donald-trump-obama_n_583c8f01e4b06539a789ddd4",
+            "--site",
+            "www.huffingtonpost.com",
+            "--format",
+            "html"
+          ]
+        },
+        "markdown": {
+          "checks": {
+            "definition_bound": true,
+            "title": true,
+            "author": true,
+            "date_published": true,
+            "lead_image_url": true,
+            "body_segments": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "clutter_absent": [
+              true,
+              true
+            ],
+            "cover": true
+          },
+          "content_sha256": "2e01f1639db3d6ecb6e94653fe72ec8b93b1f1acc5c6068388b8c3fad77bc2e8",
+          "visible_text": {
+            "length": 6702,
+            "sha256": "c2223b7c865e95ce5e9b8e4f0aa8b396f5f15ecc2e9a99d7d75212beec0210e8"
+          },
+          "matched_segments": 17,
+          "segment_count": 17,
+          "command": [
+            "/Users/adityasharma/Projects/hermes/bin/full-transition-acceptance-bound-probe-v1/migration-probe",
+            "--definitions",
+            "/Users/adityasharma/Projects/hermes/bin/cohort40-parent-huffpost-v1/HuffingtonPostExtractor/definitions",
+            "--html",
+            "/private/var/folders/0z/49tv5qdd5wsd4gh7wm4vrxq40000gn/T/hermes-huffpost-review-dhqu8qsn/article.html",
+            "--url",
+            "https://www.huffpost.com/entry/donald-trump-obama_n_583c8f01e4b06539a789ddd4",
+            "--site",
+            "www.huffingtonpost.com",
+            "--format",
+            "markdown"
+          ]
+        },
+        "text": {
+          "checks": {
+            "definition_bound": true,
+            "title": true,
+            "author": true,
+            "date_published": true,
+            "lead_image_url": true,
+            "body_segments": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "clutter_absent": [
+              true,
+              true
+            ],
+            "cover": true
+          },
+          "content_sha256": "bc54de23f2d655c1a4d2c27d7da4eaadfac28f4cb1b6a5b16d7b0c5e99f7ed7d",
+          "visible_text": {
+            "length": 6686,
+            "sha256": "bc54de23f2d655c1a4d2c27d7da4eaadfac28f4cb1b6a5b16d7b0c5e99f7ed7d"
+          },
+          "matched_segments": 17,
+          "segment_count": 17,
+          "command": [
+            "/Users/adityasharma/Projects/hermes/bin/full-transition-acceptance-bound-probe-v1/migration-probe",
+            "--definitions",
+            "/Users/adityasharma/Projects/hermes/bin/cohort40-parent-huffpost-v1/HuffingtonPostExtractor/definitions",
+            "--html",
+            "/private/var/folders/0z/49tv5qdd5wsd4gh7wm4vrxq40000gn/T/hermes-huffpost-review-dhqu8qsn/article.html",
+            "--url",
+            "https://www.huffpost.com/entry/donald-trump-obama_n_583c8f01e4b06539a789ddd4",
+            "--site",
+            "www.huffingtonpost.com",
+            "--format",
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "passed": true
+}

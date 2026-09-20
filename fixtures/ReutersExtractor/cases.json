@@ -1,0 +1,41 @@
+{
+  "synthetic": true,
+  "source_commit": "2cc319bac8ce6d869f64b4268a74ce293cfe336b",
+  "source_file": "internal/extractors/custom/www_reuters_com.go",
+  "cases": [
+    {
+      "file": "ReutersExtractor-missing-optional.html",
+      "seed": "issue37 ReutersExtractor missing optional metadata edge case",
+      "url": "https://www.reuters.com/issue37/missing-optional",
+      "title": "Synthetic ReutersExtractor headline",
+      "exactly_once": [
+        "ReutersExtractor primary paragraph.",
+        "ReutersExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_ReutersExtractor",
+        "OUTSIDE_RELATED_ReutersExtractor"
+      ]
+    },
+    {
+      "file": "ReutersExtractor-synthetic-article.html",
+      "seed": "issue37 ReutersExtractor synthetic article boundary",
+      "url": "https://www.reuters.com/issue37/synthetic-article",
+      "title": "Synthetic ReutersExtractor headline",
+      "exactly_once": [
+        "ReutersExtractor primary paragraph.",
+        "ReutersExtractor closing paragraph."
+      ],
+      "exclude": [
+        "OUTSIDE_NAV_ReutersExtractor",
+        "OUTSIDE_RELATED_ReutersExtractor"
+      ],
+      "author": "Synthetic ReutersExtractor author",
+      "lead_image_url": "https://www.reuters.com/assets/ReutersExtractor.jpg",
+      "date_published": "2024-03-04",
+      "contains": [
+        "Reuters transformed subtitle."
+      ]
+    }
+  ]
+}

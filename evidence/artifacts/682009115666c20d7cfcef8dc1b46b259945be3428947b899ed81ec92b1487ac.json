@@ -1,0 +1,184 @@
+{
+  "protocol": 1,
+  "probe": "/Users/adityasharma/Projects/hermes/bin/full-transition-acceptance-bound-probe-v1/migration-probe",
+  "probe_sha256": "8ee29a6b877eed208cdb608d041bdc40bdbacba0f57455d4083bb38514aab1e2",
+  "normalizer_sha256": "9ae1c43595f9593fd8f547173cdc062d15b01d2c8bb268e42d8dbf6b3e146287",
+  "markdown_renderer_sha256": "280987c220bc8a3cbe788a1c634d2d31926ad78114e27d506d8429375b11c7e0",
+  "sites": {
+    "BookwalkerJpExtractor": {
+      "capture": {
+        "captured_at": "2026-09-19T15:07:15.024358+00:00",
+        "content_type": "text/html; charset=UTF-8",
+        "encoding": {
+          "declared": "UTF-8",
+          "declared_by": "http-content-type",
+          "decoded_utf8_sha256": "ce2443eb8a77d321bb36934cd005684dcc237d17f946263a1673988977476ab8",
+          "strict_decode": true
+        },
+        "final_url": "https://bookwalker.jp/de2b8f78c6-f6bb-4da9-8d15-202e8c6c185b/",
+        "http_status": 200,
+        "raw_bytes": 348827,
+        "raw_sha256": "ce2443eb8a77d321bb36934cd005684dcc237d17f946263a1673988977476ab8",
+        "retained_decoded_path": "../hermes/bin/issue37-cohortA-correction/retained-nonmarkdown-v1/BookwalkerJpExtractor-ce2443eb8a77d321bb36934cd005684dcc237d17f946263a1673988977476ab8.utf8.html"
+      },
+      "definition": "definitions/bookwalker.jp.yaml",
+      "definition_sha256": "b93afd1311f212fb5214cf8c298992d169e732db9abe3fa098e38037bd098d6d",
+      "source": {
+        "root": "section.t-c-product-synopsis-main",
+        "exclusions_by_role": [
+          "button (expand control)",
+          "alternate synopsis copies outside the primary synopsis",
+          "cart, rewards and purchase controls outside the selected synopsis"
+        ],
+        "title": {
+          "length": 25,
+          "sha256": "a761ab1b614e89fae246c16afe884dc724e034dc868192fd5375f0282b91e3cd"
+        },
+        "author": {
+          "length": 5,
+          "sha256": "7741544af8726132f9dad3d23a5ea44290f218fad90b902c318f72dc57afbf68"
+        },
+        "date_published": "2019-03-05",
+        "lead_image_url": "https://c.bookwalker.jp/7775823/t_700x780.jpg",
+        "segments": [
+          {
+            "length": 31,
+            "sha256": "7db936892bcaf85d379dd7b1a9cdf6198dc9fd66c1ff47ec2b68e580f819e322"
+          },
+          {
+            "length": 445,
+            "sha256": "e143bcdc60e1d8ea44df6b93a0557c38227a040f0f469e199599d1ff6635b971"
+          },
+          {
+            "length": 19,
+            "sha256": "166580d264c314c67a5916dd4ae36f67aa5dd62f1b912143ef15f4903185a45d"
+          }
+        ],
+        "lead_image_source": "https://c.bookwalker.jp/7775823/t_700x780.jpg",
+        "clutter_markers": [
+          {
+            "length": 94,
+            "sha256": "6987c957ad8785dda2e1b69a55d6d61e059847ef52e4a5a9e422ee3616beea36"
+          }
+        ]
+      },
+      "formats": {
+        "html": {
+          "checks": {
+            "definition_bound": true,
+            "title": true,
+            "author": true,
+            "date_published": true,
+            "lead_image_url": true,
+            "body_segments": [
+              true,
+              true,
+              true
+            ],
+            "clutter_absent": [
+              true
+            ],
+            "cover": true
+          },
+          "content_sha256": "310016aaffd40222cff6b8d151ec5edd0b5f7219418075a73dcdf2d256aa47a9",
+          "visible_text": {
+            "length": 497,
+            "sha256": "ac0ead24888051e76e724bc100ffa12354fda9c1b9752052d7f724c35df80fa0"
+          },
+          "matched_segments": 3,
+          "segment_count": 3,
+          "command": [
+            "/Users/adityasharma/Projects/hermes/bin/full-transition-acceptance-bound-probe-v1/migration-probe",
+            "--definitions",
+            "/Users/adityasharma/Projects/hermes/bin/cohort37-parent-book-v2/BookwalkerJpExtractor/definitions",
+            "--html",
+            "/Users/adityasharma/Projects/hermes/bin/issue37-cohortA-correction/retained-nonmarkdown-v1/BookwalkerJpExtractor-ce2443eb8a77d321bb36934cd005684dcc237d17f946263a1673988977476ab8.utf8.html",
+            "--url",
+            "https://bookwalker.jp/de2b8f78c6-f6bb-4da9-8d15-202e8c6c185b/",
+            "--site",
+            "bookwalker.jp",
+            "--format",
+            "html"
+          ]
+        },
+        "markdown": {
+          "checks": {
+            "definition_bound": true,
+            "title": true,
+            "author": true,
+            "date_published": true,
+            "lead_image_url": true,
+            "body_segments": [
+              true,
+              true,
+              true
+            ],
+            "clutter_absent": [
+              true
+            ],
+            "cover": true
+          },
+          "content_sha256": "3255c2907fc3cd7a8ae6ee84ec408a9c218d2b6ff90753108d5d6f235434103f",
+          "visible_text": {
+            "length": 497,
+            "sha256": "ac0ead24888051e76e724bc100ffa12354fda9c1b9752052d7f724c35df80fa0"
+          },
+          "matched_segments": 3,
+          "segment_count": 3,
+          "command": [
+            "/Users/adityasharma/Projects/hermes/bin/full-transition-acceptance-bound-probe-v1/migration-probe",
+            "--definitions",
+            "/Users/adityasharma/Projects/hermes/bin/cohort37-parent-book-v2/BookwalkerJpExtractor/definitions",
+            "--html",
+            "/Users/adityasharma/Projects/hermes/bin/issue37-cohortA-correction/retained-nonmarkdown-v1/BookwalkerJpExtractor-ce2443eb8a77d321bb36934cd005684dcc237d17f946263a1673988977476ab8.utf8.html",
+            "--url",
+            "https://bookwalker.jp/de2b8f78c6-f6bb-4da9-8d15-202e8c6c185b/",
+            "--site",
+            "bookwalker.jp",
+            "--format",
+            "markdown"
+          ]
+        },
+        "text": {
+          "checks": {
+            "definition_bound": true,
+            "title": true,
+            "author": true,
+            "date_published": true,
+            "lead_image_url": true,
+            "body_segments": [
+              true,
+              true,
+              true
+            ],
+            "clutter_absent": [
+              true
+            ],
+            "cover": true
+          },
+          "content_sha256": "7804cc7646f2810deee61f1ba576b61bb0cbb9f6be20bc096fb9cb98743d06a0",
+          "visible_text": {
+            "length": 497,
+            "sha256": "ac0ead24888051e76e724bc100ffa12354fda9c1b9752052d7f724c35df80fa0"
+          },
+          "matched_segments": 3,
+          "segment_count": 3,
+          "command": [
+            "/Users/adityasharma/Projects/hermes/bin/full-transition-acceptance-bound-probe-v1/migration-probe",
+            "--definitions",
+            "/Users/adityasharma/Projects/hermes/bin/cohort37-parent-book-v2/BookwalkerJpExtractor/definitions",
+            "--html",
+            "/Users/adityasharma/Projects/hermes/bin/issue37-cohortA-correction/retained-nonmarkdown-v1/BookwalkerJpExtractor-ce2443eb8a77d321bb36934cd005684dcc237d17f946263a1673988977476ab8.utf8.html",
+            "--url",
+            "https://bookwalker.jp/de2b8f78c6-f6bb-4da9-8d15-202e8c6c185b/",
+            "--site",
+            "bookwalker.jp",
+            "--format",
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "passed": true
+}

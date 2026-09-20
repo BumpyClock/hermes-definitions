@@ -1,0 +1,42 @@
+{
+  "synthetic": true,
+  "source_commit": "d1db16178411f5a7f3b508047e37a2a216acb709",
+  "source_file": "BumpyClock/hermes/internal/extractors/custom/www_nationalgeographic_com.go",
+  "cases": [
+    {
+      "file": "image-group.html",
+      "seed": "Original synthetic National Geographic imageGroup two-image branch",
+      "url": "https://www.nationalgeographic.com/synthetic/image-group",
+      "title": "Synthetic National Geographic image group",
+      "author": "Bea Reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.nationalgeographic.com/images/lead.jpg",
+      "exactly_once": ["National Geographic grouped opening.", "National Geographic grouped closing."],
+      "contains": ["https://www.nationalgeographic.com/images/one.jpg", "https://www.nationalgeographic.com/images/two.jpg"],
+      "exclude": ["Small pull quote"]
+    },
+    {
+      "file": "single-image.html",
+      "seed": "Original synthetic National Geographic single platform-src branch",
+      "url": "https://www.nationalgeographic.com/synthetic/single-image",
+      "title": "Synthetic National Geographic single image",
+      "author": "Bea Reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.nationalgeographic.com/images/lead.jpg",
+      "exactly_once": ["National Geographic single opening.", "National Geographic single closing."],
+      "contains": ["https://www.nationalgeographic.com/images/single.jpg"],
+      "exclude": ["Small pull quote"]
+    },
+    {
+      "file": "current-article-container.html",
+      "seed": "Observed 2026 public National Geographic Article-container article root",
+      "url": "https://www.nationalgeographic.com/science/article/synthetic-current-article",
+      "title": "Synthetic current National Geographic article",
+      "author": "Bea Reporter",
+      "date_published": "2026-09-19",
+      "lead_image_url": "https://www.nationalgeographic.com/images/lead.jpg",
+      "exactly_once": ["Current National Geographic opening.", "Current National Geographic middle.", "Current National Geographic closing."],
+      "exclude": ["Small pull quote"]
+    }
+  ]
+}

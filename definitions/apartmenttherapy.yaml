@@ -1,0 +1,40 @@
+schema: 1
+site: apartmenttherapy
+hosts: [apartmenttherapy.com]
+metadata:
+  title: [{text: h1.headline}]
+  author: [{text: .PostByline__name}]
+  date_published:
+    - attribute: {selector: '.PostByline__timestamp[datetime]', name: datetime}
+  lead_image_url:
+    - attribute: {selector: 'meta[name="og:image"]', name: value}
+content:
+  groups: [[div.post__content]]
+  default_cleaner: true
+  transforms:
+    - target: descendants
+      selector: 'div[data-render-react-id="images/LazyPicture"]'
+      attribute.set_from:
+        name: data-media-src
+        value:
+          json:
+            attribute: data-props
+            path: [{field: sources}, {index: 0}, {field: src}]
+            required: false
+    - target: descendants
+      selector: 'div[data-render-react-id="images/LazyPicture"]'
+      when:
+        - text: {attribute: data-media-src, comparison: equals, value: ""}
+      attribute.remove: {name: data-media-src}
+    - target: descendants
+      selector: 'div[data-render-react-id="images/LazyPicture"]'
+      when:
+        - exists: {attribute: data-media-src}
+      element.create:
+        target: {self: true}
+        position: replace
+        node:
+          tag: img
+          attributes:
+            src: {attribute: data-media-src, required: true}
+            alt: "Apartment Therapy article image"

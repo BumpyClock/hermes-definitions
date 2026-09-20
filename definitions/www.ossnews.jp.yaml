@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "site": "www.ossnews.jp",
+  "hosts": [
+    "www.ossnews.jp"
+  ],
+  "metadata": {
+    "title": [
+      {
+        "text": "#alpha-block h1.hxnewstitle"
+      }
+    ],
+    "date_published": [
+      {
+        "text": "p.fs12"
+      }
+    ],
+    "lead_image_url": [
+      {
+        "attribute": {
+          "selector": "meta[name=\"og:image\"]",
+          "name": "value"
+        }
+      }
+    ]
+  },
+  "content": {
+    "groups": [
+      [
+        "#alpha-block .section:has(h1.hxnewstitle)"
+      ]
+    ],
+    "default_cleaner": false
+  }
+}
